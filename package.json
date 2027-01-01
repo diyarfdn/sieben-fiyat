@@ -1,0 +1,1 @@
+{ "name": "sieben-fiyat", "private": true, "type": "module", "scripts": { "test": "node --test test.mjs", "start": "node roboter.mjs" } }
