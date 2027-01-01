@@ -3,35 +3,146 @@
 
 
 no product found yet:
-kartoffel.0 Kartoffeln g:2500 1.99
-toast.0 Toastbrot g:500 0.89
-baguette.0 Baguette g:250 0.65
-sahne.0 Sahne ml:200 0.89
-huettenkaese.0 Hüttenkäse g:200 1.29
-hartkaese.0 Hartkäse (Parmesan-Art) g:200 2.99
-hartkaese.2 Hartkäse (Parmesan-Art) g:200 5.99
-pute.0 Putengeschnetzeltes g:800 6.99
-rinderhack.0 Rinderhack g:1000 8.99
-blattspinat.0 TK-Blattspinat g:450 0.89
-fusilli.2 Fusilli g:500 0.85
-bandnudeln.0 Bandnudeln g:500 0.99
-mehl.0 Mehl g:1000 0.59
-kokosmilch.0 Kokosmilch canml:400 1.19
-kidneybohnen.0 Kidneybohnen can:255 0.69
-rotkohl.0 Apfelrotkohl (Glas) g:400 0.89
-gewuerzgurken.0 Gewürzgurke jar:850 2.19
-konfituere.0 Konfitüre jar:300 1.29
-kakao.0 Backkakao g:250 3.29
-currypulver.0 Currypulver g:60 0.95
-zimt.0 Zimt g:68 0.99
-senf.0 Senf jar:200 0.69
-ketchup.0 Ketchup g:500 1.29
-mayo.0 Mayonnaise g:500 1.69
-zucker.0 Zucker g:500 1.29
-vanillezucker.0 Vanillezucker g:120 0.39
-sojasosse.0 Sojasoße ml:250 1.39
-staerke.0 Speisestärke g:400 0.79
-paniermehl.0 Paniermehl g:1000 1.49
-backpulver.0 Backpulver g:150 0.45
-hefe.0 Trockenhefe g:42 0.49
-sojajoghurt.0 Sojajoghurt g:500 0.99
+kartoffel.0 Kartoffeln g:2500 1.99  <  meine-backwelt-kartoffelkruestchen 0.45 | goldaehren-kartoffelkruestchen-480-g 1.79 | my-vay-bio-gemueseaufstrich-180-g-suesskartoffel-zucchini 1.69 | landfreude-knoedel-266-g-kartoffelknoedel 1.19 | speisezeit-gulaschsuppe-mit-kartoffeln-400-ml 1.79 | speisezeit-kartoffelwedges-750-g-paprika 1.69
+toast.0 Toastbrot g:500 0.89  <  golden-toast-toastbrot-500-g-butter 1.89 | golden-toast-toastbrot-500-g-vollkorn 1.89 | goldaehren-toastbroetchen-335-g-weizen 0.99 | goldaehren-toastbroetchen-335-g-mehrkorn 0.99 | goldaehren-toastbroetchen-335-g-dinkel 0.99
+baguette.0 Baguette g:250 0.65  <  meggle-baguette-160-g-kraeuterbutter 0.99 | meggle-baguette-160-g-knoblauchbutter 0.99 | meggle-baguette-160-g-chili-cheese 0.99 | meggle-baguette-160-g-rustikal 0.99 | goldaehren-franzoesisches-steinofenbaguette-300-g 0.99 | goldaehren-franzoesisches-steinofenbaguette-250-g 1.19
+sahne.0 Sahne ml:200 0.89  <  buko-frischkaese-300-g-sahnig 1.49 | meine-kuchenwelt-sahneschnitten-450-g-schwarzwaelder-kirsch 3.59 | meine-kuchenwelt-sahneschnitten-500-g-donauwelle 3.59 | meine-kuchenwelt-sahneschnitten-425-g-erdbeer 3.59 | meine-kuchenwelt-sahneschnitten-490-g-kaese-mandarine 3.59 | landliebe-landkaese-sahnig-mild-150-g 1.39
+huettenkaese.0 Hüttenkäse g:200 1.29  <  
+hartkaese.0 Hartkäse (Parmesan-Art) g:200 2.99  <  nur-nur-natur-bio-tomatensauce-325-ml-gemuese-parmesan 1.99 | wonnemeyer-salat-menue-classic-350-g-haehnchen-hartkaese 2.79 | delikato-mayo-spezialitaeten-250-ml-parmesan 1.89
+hartkaese.2 Hartkäse (Parmesan-Art) g:200 5.99  <  nur-nur-natur-bio-tomatensauce-325-ml-gemuese-parmesan 1.99 | wonnemeyer-salat-menue-classic-350-g-haehnchen-hartkaese 2.79 | delikato-mayo-spezialitaeten-250-ml-parmesan 1.89
+pute.0 Putengeschnetzeltes g:800 6.99  <  
+rinderhack.0 Rinderhack g:1000 8.99  <  
+blattspinat.0 TK-Blattspinat g:450 0.89  <  bio-bio-gemuesesortiment-750-g-blattspinat 2.69
+fusilli.2 Fusilli g:500 0.85  <  bio-bio-gemuese-pasta-250-g-kichererbse-fusilli 1.45 | cucina-fusilli-500-g 0.59 | cucina-bronze-fusilli-500-g 1.29
+bandnudeln.0 Bandnudeln g:500 0.99  <  landfreude-bandnudeln-500-g 1.19
+mehl.0 Mehl g:1000 0.59  <  nur-nur-natur-bio-dinkelmehl-1-kg-t630 1.25 | nur-nur-natur-bio-dinkelmehl-1-kg-t1050 1.25 | nur-nur-natur-bio-dinkelmehl-1-kg-vollkorn 1.25
+kokosmilch.0 Kokosmilch canml:400 1.19  <  
+kidneybohnen.0 Kidneybohnen can:255 0.69  <  
+rotkohl.0 Apfelrotkohl (Glas) g:400 0.89  <  nur-nur-natur-bio-apfelrotkohl-520-g 1.49
+gewuerzgurken.0 Gewürzgurke jar:850 2.19  <  le-gusto-bio-hi-spice-gewuerzmischung-avocado-gewuerzsalz-60-g 0.99 | le-gusto-bio-hi-spice-gewuerzmischung-stullen-genie-50-g 0.99 | le-gusto-bio-hi-spice-gewuerzmischung-haehnchen-mix-79-g 0.99 | le-gusto-bio-hi-spice-gewuerzmischung-gemuese-allerlei-75-g 0.99 | le-gusto-bio-hi-spice-gewuerzmischung-ruehrei-vielfalt-47-g 0.99 | nur-nur-natur-bio-landhaehnchen-fluegel-350-g-gewuerzt 2.99
+konfituere.0 Konfitüre jar:300 1.29  <  grandessa-aprikosenkonfituere-450-g 1.79 | grandessa-erdbeerkonfituere-450-g 1.59 | bio-bio-konfituere-340-g-erdbeere 1.75 | bio-bio-konfituere-340-g-aprikose 1.75 | bio-bio-konfituere-340-g-himbeere 1.75
+kakao.0 Backkakao g:250 3.29  <  
+currypulver.0 Currypulver g:60 0.95  <  
+zimt.0 Zimt g:68 0.99  <  golden-bridge-porridge-325-g-apfel-zimt 1.89 | golden-bridge-zimt-chips-750-g 2.79 | mueller-milchreis-200-g-zimt 0.39 | milsani-high-protein-griesspudding-500-g-zimt 1.59 | gourmet-finest-cuisine-zimtsterne-400-ml-klassik 1.99
+senf.0 Senf jar:200 0.69  <  wonnemeyer-antipasti-creme-150-g-honig-senf 1.49 | nur-nur-natur-bio-huelsenfruechte-230-g-gartenerbsen 1.49 | nur-nur-natur-bio-huelsenfruechte-220-g-belugalinsen 1.49 | bio-bio-huelsenfruechte-500-g-rote-linsen 1.45 | bio-bio-huelsenfruechte-500-g-berglinsen 1.45 | almare-seafood-heringsfilet-200-g-eier-senfcreme 1.09
+ketchup.0 Ketchup g:500 1.29  <  heinz-ketchup-1-17-l 2.99 | delikato-tomaten-ketchup-500-ml 0.89 | heinz-tomatenketchup-400-ml 2.79 | delikato-tomatenketchup-250-ml 0.79 | hela-gewuerzketchup-0-8-l-leicht-scharf 1.99 | hela-gewuerzketchup-0-8-l-delikat 1.99
+mayo.0 Mayonnaise g:500 1.69  <  heinz-mayonnaise-800-ml 2.99 | delikato-mayonnaise-500-ml 1.69
+zucker.0 Zucker g:500 1.29  <  golden-bridge-muesli-750-g-schoko-weniger-zucker 2.49 | bio-bio-backzutaten-bourbon-vanillezucker-24-g 0.69 | bio-bio-apfelmus-ohne-zuckerzusatz-360-g 0.75 | alpro-haferdrink-1-l-ohne-zucker 2.49 | sweet-land-traubenzucker-duo-2-x-55-g-mango-maracuja 1.29 | sweet-land-traubenzucker-duo-2-x-55-g-himbeere 1.29
+vanillezucker.0 Vanillezucker g:120 0.39  <  meine-backwelt-vanillestange 0.69 | meine-kuchenwelt-gefuellte-mini-muffins-225-g-vanille-mit-schokoladenstue 1.89 | biscotto-waffeln-250-g-vanille 1.99 | biscotto-spritzgebaeck-300-g-vanille 1.79 | bio-bio-fruchtquark-150-g-vanille 0.85 | bio-bio-vanilleextrakt-50-ml 2.49
+sojasosse.0 Sojasoße ml:250 1.39  <  
+staerke.0 Speisestärke g:400 0.79  <  
+paniermehl.0 Paniermehl g:1000 1.49  <  
+backpulver.0 Backpulver g:150 0.45  <  bio-bio-backzutaten-backpulver-mit-reinweinstein-68-g 0.69
+hefe.0 Trockenhefe g:42 0.49  <  farmer-erdnuesse-trockengeroestet-150-g-pikant 0.69 | farmer-erdnuesse-trockengeroestet-150-g-erdnuss-mais-mix 0.69 | farmer-naturals-trockenpflaumen-500-g 4.99 | farmer-naturals-exotische-trockenfruechte-125-g-mango 2.09 | farmer-naturals-exotische-trockenfruechte-100-g-ananas 2.09 | farmer-naturals-exotische-trockenfruechte-250-g-banane 2.09
+sojajoghurt.0 Sojajoghurt g:500 0.99  <  
+
+found:
+rotebete.0 1.19 king-s-crown-rote-bete-430-g
+brot.0 1.19 zitterwaelder-rheinisches-vollkornbrot-fein-400-g
+brot.2 0.95 nur-nur-natur-bio-roggenvollkornbrot-375-g
+broetchen.0 0.59 goldaehren-weizenbroetchen-0-3-kg
+wrap.0 1.59 goldaehren-weizen-wraps-496-g
+burgerbun.0 1.69 goldaehren-brioche-burger-broetchen-300-g
+bagel.0 1.59 goldaehren-bagels-340-g-korn
+knaecke.0 1.29 goldaehren-knaeckebrot-250-g-sesam
+croissant.0 1.39 wonnemeyer-fruehstuecksbackwaren-340-g-croissants
+laugen.0 1.99 goldaehren-laugenbrezen-868-g
+laugenstange.0 0.39 meine-backwelt-laugenstange
+milch.0 0.95 milsani-h-milch-3-5-fett-1-l
+milch.2 1.25 bio-bio-h-vollmilch-3-8-fett-1-l
+haferdrink.0 0.9 my-vay-bio-haferdrink-natur-1-l
+haferdrink.2 0.9 my-vay-bio-haferdrink-natur-1-l
+joghurt.0 0.89 milsani-joghurt-3-5-fett-500-g-milder-naturjoghurt
+gjoghurt.0 1.39 lyttos-joghurt-nach-griechischer-art-natur-600-g
+quark.0 0.69 milsani-speisequark-250-g-20-fett
+skyr.0 1.29 milsani-skyr-500-g
+cremefraiche.0 0.79 milsani-h-schmand-200-g
+butter.0 0.99 no-brand-butter-genuss-250-g
+frischkaese.0 1.69 milsani-frischkaese-300-g-natur
+reibekaese.0 1.79 milsani-gratinkaese-gerieben-250-g-der-leichte
+kaese.0 1.89 milsani-kaese-aufschnitt-250-g
+feta.0 1.59 lyttos-hirtenkaese-250-g
+feta.2 2.99 gut-bio-bio-feta-200-g
+mozzarella.0 0.89 cucina-mozzarella-125-g-light
+camembert.0 0.99 milsani-deutscher-camembert-125-g
+eier.0 2.99 landfreude-bunte-eier-gekocht-10er-packung
+eier.2 3.99 bio-bio-eier-10er-packung
+gnocchi.0 0.99 cucina-gnocchi-500-g
+spaetzle.0 1.69 landfreude-eierspaetzle-500-g
+schupfnudeln.0 1.69 landfreude-schupfnudeln-500-g
+tortelloni.0 1.69 cucina-nobile-tortelloni-400-g-kaese
+pizzateig.0 0.99 cucina-pizzateig-550-g
+hummus.0 0.79 wonnemeyer-hummus-200-g-natur
+tofu.0 2.29 my-vay-bio-tofu-natur-400-g
+tofu.2 2.29 my-vay-bio-tofu-natur-400-g
+rtofu.0 2.29 my-vay-bio-tofu-geraeuchert-360-g
+speck.0 1.99 wonnemeyer-pasta-salate-250-g-penne-schinken
+schinken.0 1.69 gut-drei-eichen-kochschinken-genuss-100-g-saft-kochschinken
+salami.0 1.39 gut-drei-eichen-herzhafte-edelsalami-150-g
+rlachs.0 1.69 almare-seafood-lachsfilet-120-g-geraeuchert
+haehnchen.0 6.79 meine-metzgerei-haehnchen-brustfilet-600-g
+keule.0 5.29 meine-metzgerei-haehnchen-schenkel-mit-rueckenstueck-1-1-kg
+hack.0 4.99 meine-metzgerei-hackfleisch-gemischt-500-g
+hack.2 5.79 bio-bio-hackfleisch-gemischt-400-g
+bratwurst.0 2.79 meine-metzgerei-schweine-bratwurst-400-g
+wiener.0 2.89 gut-drei-eichen-wiener-wu-rstchen-400-g
+schnitzel.0 2.99 meine-metzgerei-schweine-minutensteaks-400-g
+gulasch.0 7.79 meine-metzgerei-rindergulasch-500-g
+sgulasch.0 3.79 meine-metzgerei-schweine-gyros-500-g
+leberkaese.0 3.79 meine-metzgerei-leberkaese-450-g
+lachs.0 7.49 golden-seafood-lachsfiletportionen-500-g
+garnelen.0 7.99 golden-seafood-garnelen-720-g
+fischstaebchen.0 2.99 golden-seafood-fischstaebchen-450-g
+erbsen.0 2.39 all-seasons-gemuesesortiment-1-kg-erbsen
+bohnen.0 2.69 bio-bio-gemuesesortiment-750-g-junge-bohnen
+rlinsen.0 1.45 bio-bio-huelsenfruechte-500-g-berglinsen
+rlinsen.2 1.45 bio-bio-huelsenfruechte-500-g-berglinsen
+linsen.0 1.45 bio-bio-huelsenfruechte-500-g-berglinsen
+linsen.2 1.45 bio-bio-huelsenfruechte-500-g-berglinsen
+spaghetti.0 0.59 cucina-spaghetti-500-g
+spaghetti.2 0.85 bio-bio-spaghetti-500-g-vollkorn
+penne.0 0.59 cucina-penne-500-g
+fusilli.0 0.59 cucina-fusilli-500-g
+lasagneplatten.0 0.99 cucina-lasagneblaetter-500-g
+mienudeln.0 0.89 asia-green-garden-mie-nudeln-250-g
+reis.0 0.79 bon-ri-kochbeutel-reis-500-g
+milchreis.0 0.99 bon-ri-milchreis-500-g
+haferflocken.0 0.85 nur-nur-natur-bio-haferflocken-zart-500-g
+muesli.0 1.69 bio-bio-basis-muesli-750-g-5-kornmix
+muesli.2 1.69 bio-bio-basis-muesli-750-g-5-kornmix
+passata.0 0.65 king-s-crown-passierte-tomaten-500-g
+tomatenmark.0 0.89 king-s-crown-tomatenmark-200-g
+weissebohnen.0 0.99 king-s-crown-weisse-riesenbohnen-im-glas-210-g-im-aufguss
+mais.0 0.89 king-s-crown-sonnenmais-285-g
+oliven.0 1.29 cucina-grissotti-200-g-olivenoel-meersalz
+oliven.2 1.79 bio-bio-oliven-entsteint-180-g-gruen
+trockentomaten.0 1.99 wonnemeyer-pasta-salate-250-g-makkaroni-tomate
+sauerkraut.0 0.89 king-s-crown-weinsauerkraut-500-g
+rotkohl.2 1.49 nur-nur-natur-bio-apfelrotkohl-520-g
+kapern.0 3.49 gourmet-finest-cuisine-bio-gourmet-kapern-180-g-olivenoel
+honig.0 3.29 grandessa-bluetenhonig-500-g
+erdnussmus.0 1.7 grandessa-erdnusscreme-340-g-creamy
+pesto.0 0.99 cucina-pesto-190-g-rosso
+thunfisch.0 1.29 almare-seafood-thunfischstuecke-in-gemuese-185-g
+knoedel.0 0.99 landfreude-knoedel-im-kochbeutel-200-g-semmelknoedel
+walnuesse.0 2.49 farmer-naturals-walnusskerne-200-g
+mandeln.0 1.25 back-family-mandeln-gehobelt-100-g
+sonnenblumenkerne.0 1.19 farmer-naturals-sonnenblumenkerne-400-g
+leinsamen.0 1.55 bio-bio-leinsamen-500-g-leinsamen-geschrotet
+chia.0 1.55 bio-bio-chiasamen-250-g
+datteln.0 1.29 aldi-datteln-getrocknet-und-entsteint-200-g
+schokolade.0 0.99 back-family-raspelschokolade-100-g-zartbitter
+kirschen.0 3.69 sweet-valley-sauerkirschen-350-g
+rapsoel.0 1.39 bellasan-natives-rapsoel-500-ml
+salz.0 0.29 le-gusto-jodsalz-500-g
+pfeffer.0 0.85 le-gusto-schwarzer-pfeffer-gemahlen-50-g
+paprikapulver.0 0.75 le-gusto-paprika-edelsuess-gemahlen-50-g
+oregano.0 0.75 le-gusto-kraeutersortiment-oregano-12-g
+thymian.0 0.75 le-gusto-kraeutersortiment-thymian-20-g
+bruehe.0 2.85 bio-premium-bio-gemuesebruehe-290-g
+meerrettich.0 0.99 delikato-meerrettich-sahne-185-g
+balsamico.0 1.49 cucina-balsamico-di-modena-igp-500-ml-balsamico
+falafel.0 1.79 my-vay-vegane-falafel-200-g
+lyoner.0 0.99 wonnemeyer-fleischsalat-200-g-pikant
+pommes.0 1.59 speisezeit-pommes-frites-1-kg
+margarine.0 0.79 bellasan-margarine-250-g
