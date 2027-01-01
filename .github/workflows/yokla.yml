@@ -1,0 +1,24 @@
+name: Market yoklama
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: fiyat
+jobs:
+  yokla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node yokla.mjs
+        timeout-minutes: 25
+        continue-on-error: true
+      - name: Kaydet
+        run: |
+          git config user.name "fiyat-robotu"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Yoklama $(date -u +%F)"
+          git push
