@@ -13,12 +13,14 @@ export function products(html) {
   while ((m = re.exec(html))) hits.push([m.index, m[1], m[2]]);
   const out = new Map();
   hits.forEach(([at, slug, id], i) => {
-    const t = text('<a ' + html.slice(at, hits[i + 1]?.[0] ?? at + 6000).slice(0, 12000));
+    const raw = html.slice(at, hits[i + 1]?.[0] ?? at + 6000).slice(0, 12000), t = text('<a ' + raw);
+    // on offer: the usual price stands first, struck through
+    const was = /Originalpreis:\s*(\d{1,3},\d{2})/.exec(raw)?.[1], cut = /base-price__discounted[^>]*>\s*(?:<[^>]*>\s*)*(\d{1,3},\d{2})/.exec(raw)?.[1];
     const unit = t.match(/\((\d+(?:,\d+)?)\s?€\s?\/\s?(?:1\s?)?(kg|l|Stück|St|100 g|100 ml)\)/i);
-    const price = [...t.replace(/\([^)]*€[^)]*\)/g, ' ').matchAll(/(\d{1,3},\d{2})\s?€/g)].map((x) => num(x[1]))[0];
+    const price = was && cut ? num(cut) : [...t.replace(/\([^)]*€[^)]*\)/g, ' ').matchAll(/(\d{1,3},\d{2})\s?€/g)].map((x) => num(x[1]))[0];
     if (price === undefined || out.has(id)) return;
     const name = `${slug.replace(/-/g, ' ')} ${t.slice(0, 260)}`.toLowerCase();
-    out.set(id, { id, slug, name, packs: packs(`${slug.replace(/(\d)-(g|kg|ml|l)\b/g, '$1 $2').replace(/-/g, ' ')} ${t}`), price, unit: unit ? num(unit[1]) : null });
+    out.set(id, { id, slug, name, packs: packs(`${slug.replace(/(\d)-(g|kg|ml|l)\b/g, '$1 $2').replace(/-/g, ' ')} ${t}`), price, unit: unit ? num(unit[1]) : null, ...(was && cut && num(was) > num(cut) ? { was: num(was) } : {}) });
   });
   return [...out.values()];
 }
@@ -71,11 +73,31 @@ export function build(basis, seen, cpi, today, memory) {
     const key = `${id}.${col}`, f = moved(cpi[item.group], month);
     if (shop === 'AS') {
       known++; if (map[key]?.slug && !suits(item, map[key])) delete map[key]; const old = map[key], hit = old ? seen.find((q) => q.id === old.id) : find(item, col, seen);
-      if (hit && hit.price >= base * 0.4 && hit.price <= base * 2.5) { read++; map[key] = { id: hit.id, slug: hit.slug, price: hit.price, day: today }; return [hit.price, 'AS']; }
-      if (old && (Date.parse(today) - Date.parse(old.day)) / 864e5 <= 21) return [old.price, 'AS'];
+      if (hit && hit.price >= base * 0.4 && hit.price <= base * 2.5) { read++; map[key] = { id: hit.id, slug: hit.slug, price: hit.price, day: today, ...(hit.was ? { was: hit.was } : {}) }; return hit.was ? [hit.price, 'AS', hit.was] : [hit.price, 'AS']; }
+      if (old && (Date.parse(today) - Date.parse(old.day)) / 864e5 <= 21) return [old.was ?? old.price, 'AS'];
     }
     if (Math.abs(f - 1) < 0.004) return [base, shop];
     return [shelf(base * f), shop ? `${shop}~` : ''];
   });
   return { file: { v: 1, stand: today, p }, map, read, known };
+}
+
+/**
+ * The weekly offers: a product on offer that is the same thing in a similar pack
+ * and cheaper than the one that is usually bought takes its place for the day.
+ */
+const OTHER = /salat|suppe|sauce|sosse|chips|wuerst|spiess|paniert|gefuellt|mariniert|burger|pizza|aufstrich|creme|dip|drink|saft|eis\b|kuchen|keks|riegel|geschmack|gewuerzt|snack|schoko|joghurt-|pfanne|gericht|cordon|nugget|rolle|tasche|aufschnitt|vegan|veggie|pulver|dessert|torte|stange|ecke|taler|baellchen/;
+export function offers(item, list) {
+  const [pack, label, base] = item.sell[0], s = size(label); if (s.u === 'pc' && s.n < 2) return null; const st = plain(item.names[0]).replace(/\(.*\)/, '').split(/[\s-]+/).filter((w) => w.length > 2 && !STOP.has(w)).map((w) => new RegExp(`(^|-)[a-z]*${w.replace(/(en|n|e|s)$/, '')}(en|n|e|s)?(filets?|scheiben|stuecke|wuerfel|steaks?)?(-|$)`)); if (!st.length) return null;
+  const fit = list.filter((p) => p.was && p.packs.length && suits(item, p) && st.every((w) => w.test(plain(p.slug))) && !(OTHER.test(plain(p.slug)) && !OTHER.test(plain(item.names.join(' ')))))
+    .flatMap((p) => { const k = p.packs.find(([v, u]) => u === s.u && v / s.n >= 0.4 && v / s.n <= 2.6); if (!k) return []; const r = (p.price / k[0]) / (base / s.n); return r >= 0.35 && r < 0.97 ? [{ r, p, v: k[0] }] : []; }).sort((a, b) => a.r - b.r)[0];
+  return fit ? { row: [Math.round((pack * fit.v / s.n) * 100) / 100, `${label.split(':')[0]}:${fit.v}`, fit.p.price, 'AS', fit.p.was], slug: fit.p.slug } : null;
+}
+/** the file the app reads for Germany */
+export function german(basis, file, list) {
+  const s = {}, found = {};
+  for (const [id, item] of Object.entries(basis.items)) {
+    s[id] = item.sell.map(([pack, label], i) => [pack, label, ...file.p[id][i]]); const o = s[id][0][4] ? null : offers(item, list); if (o) { s[id][0] = o.row; found[id] = o.slug; }
+  }
+  return { file: { v: 2, land: 'de', stand: file.stand, s }, found };
 }

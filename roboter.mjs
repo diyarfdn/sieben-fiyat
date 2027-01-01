@@ -1,7 +1,9 @@
-/** reads today's prices and writes fiyat.json; started every morning by GitHub, see README.md */
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
-import { allowed, build, index, links, near, products } from './lesen.mjs';
-if (existsSync('probe.mjs')) { await import('./probe.mjs'); process.exit(0); }
+/** reads today's prices in every country and writes preise/<country>.json; started every morning by GitHub, see README.md */
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { HOST, update, visit } from './laender.mjs';
+import { allowed, build, german, index, links, near, products } from './lesen.mjs';
+// what was written while the shops were being looked for
+for (const f of ['probe', 'probe.mjs', 'kandidaten.json']) if (existsSync(f)) rmSync(f, { recursive: true });
 const SITE = 'https://www.aldi-sued.de', AGENT = `SiebenPreisRoboter/1.0 (+https://github.com/${process.env.GITHUB_REPOSITORY ?? 'sieben-fiyat'})`;
 const FOOD = /\/produkte\/(backwaren|backzutaten|asiatische|italienischer|griechischer|milchprodukte|kaese|fleisch|wurst|nudeln|konserven|tiefkuehl|saucen|obst|gemuese|suess|snacks|salziges|backen|getraenke\/milch|kuehl|vegetarisch|vegan|bio|feinkost|fruehstueck)/;
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -39,6 +41,23 @@ console.log(`${r.read} of ${r.known} ALDI prices read today`); notes.forEach((n)
 writeFileSync('index.json', JSON.stringify(cpi) + '\n'); writeFileSync('zuordnung.json', JSON.stringify(r.map, null, 1) + '\n');
 const missing = Object.entries(basis.items).flatMap(([id, i]) => i.sell.flatMap((s, c) => (s[3] === 'AS' && !r.map[`${id}.${c}`] ? [`${id}.${c} ${i.names[0]} ${s[1]} ${s[2]}  <  ${near(i, c, seen).map((p) => `${p.slug} ${p.price}`).join(' | ')}`] : [])));
 writeFileSync('bericht.txt', `${today}\n${r.read} of ${r.known} read\n${notes.join('\n')}\n\nno product found yet:\n${missing.join('\n')}\n\nfound:\n${Object.entries(r.map).map(([k, v]) => `${k} ${v.price} ${v.slug ?? v.id}`).join('\n')}\n`);
+/* Germany for the app, with the offers of the week */
+mkdirSync('preise', { recursive: true });
+if (r.read >= r.known * 0.3) { const g = german(basis, r.file, seen); writeFileSync('preise/de.json', JSON.stringify(g.file) + '\n'); console.log('offers:', JSON.stringify(g.found)); }
+/* the other countries, all at the same time, each shop one page after the other */
+const end = Date.now() + 19 * 6e4;
+async function ask(url, body) {
+  if (Date.now() > end) throw Object.assign(new Error('out of time'), { stop: true });
+  for (let i = 0; ; i++) try {
+    const q = await fetch(url, { method: body ? 'POST' : 'GET', body: body ? JSON.stringify(body) : undefined, headers: { 'user-agent': AGENT, 'accept-language': 'en', ...(body ? { 'content-type': 'application/json' } : {}) }, signal: AbortSignal.timeout(40000) });
+    if (q.status === 403 || q.status === 429) throw Object.assign(new Error(`${q.status} ${url}`), { stop: true }); if (!q.ok) throw Object.assign(new Error(`${q.status} ${url}`), { no: q.status === 404 }); return await q.text();
+  } catch (e) { if (e.stop || e.no || i >= 1) throw e; await wait(4000); }
+}
+const pins = read('pins.json', {}), seenDays = read('gelesen.json', {}), lines = [];
+await Promise.all(Object.keys(HOST).filter((c) => pins[c] && existsSync(`preise/${c}.json`)).map(async (c) => {
+  try { const u = update(read(`preise/${c}.json`), await visit(c, pins[c], ask, (x) => { lines.push(x); console.log(x); }), seenDays[c] ?? {}, today); seenDays[c] = u.seen; writeFileSync(`preise/${c}.json`, JSON.stringify(u.file) + '\n'); } catch (e) { lines.push(`${c}: ${e.message}`); console.log('!', c, e.message); }
+}));
+writeFileSync('gelesen.json', JSON.stringify(seenDays) + '\n'); writeFileSync('laender.txt', `${today}\n${lines.sort().join('\n')}\n`);
 // too little was read: the old file stays, its day tells the app how old the prices are, and GitHub sends a mail
 if (r.read < r.known * 0.3) { console.error('::error::too few prices read, fiyat.json stays as it was'); process.exit(1); }
 writeFileSync('fiyat.json', JSON.stringify(r.file) + '\n');
