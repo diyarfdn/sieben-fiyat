@@ -1,42 +1,0 @@
-== www.ryansgrocery.com
-robots 202 html 177 https://www.ryansgrocery.com/robots.txt
-
-== www.fairprice.com.sg
-robots 403 all:true names-ai-bots:false https://storage.googleapis.com/dev-martech-asia-southeast1-product-feed/site_robot_txt/robots.txt | 
-
-== giant.sg
-robots 200 all:true names-ai-bots:false https://giant.sg/robots.txt | Disallow: /switch/mobile ; Disallow: /the-ultimate-guide-to-halal-supermarket-shopping-in-singapore ; Disallow: /cart-mobile-app
-home 200 646790 https://giant.sg/  "https://fonts.googleapis.com/css2?family=Signika:wght@300;400;600;700&display=swap" "https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&display=swap" "https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@300;400;700;800" "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900" "https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap"
-map https://giantonline.com.sg/sitemap.xml fetch failed
-0 urls
-
-== shengsiong.com.sg
-robots 200 html 954 https://shengsiong.com.sg/robots.txt
-robots 200 all:true names-ai-bots:false https://shengsiong.com.sg/robots.txt | 
-home 200 952 https://shengsiong.com.sg/  
-map https://shengsiong.com.sg/sitemap.xml 200 0 
-0 urls
-
-== www.littlefarms.com
-robots 200 all:true names-ai-bots:false https://littlefarms.com/robots.txt | Disallow: /app/ ; Disallow: /bin/ ; Disallow: /dev/ ; Disallow: /lib/ ; Disallow: /phpserver/ ; Disallow: /pkginfo/ ; Disallow: /report/ ; Disallow: /setup/ ; Disallow: /update/ ; Disallow: /var/ ; Disallow: /vendor/ ; Disallow: /index.php/ ; Disallow: /catalogsearch/ ; Disallow: /checkout/ ; Disallow: /control/ ; Disallow: /contacts/ ; Disallow: /customer/ ; Disallow: /catalog/ ; Disallow: /customize/ ; Disallow: /newsletter/ ; Disallow: /review/ ; Disallow: /sendfriend/ ; Disallow: /wishlist/ ; Disallow: /composer.json ; Disallow: /composer.lock
-home 200 1198007 https://littlefarms.com/  
-map https://littlefarms.com/media/sitemap.xml 200 6094 https://littlefarms.com/
-map https://littlefarms.com/sitemap.xml 200 6108 https://littlefarms.com/
-12202 urls
-page 200 219929 https://littlefarms.com/groceries/pantry/cans-jars-packaged-food/coconut-cream-milk {"name":"Coconut Cream & Milk","size":"","unit":"","price":null,"was":null} ld:true next:false | ,"item_category5":"Little Farms Taxonomy","item_variant":"","price":8.48,"item_list_id":"1792","item_list_name":"Coconut Cream & Milk","qu ##  & Kid Corner","item_category5":"Organic","item_variant":"","price":6.48,"item_list_id":"1792","item_list_name":"Coconut Cream & Milk","qu
-page 200 244236 https://littlefarms.com/shop-groceries/deli/cheese-platters {"name":"Cheese & Deli Platters","size":"","unit":"","price":null,"was":null} ld:true next:false | ","item_category4":"","item_category5":"","item_variant":"","price":80,"item_list_id":"6297","item_list_name":"Cheese & Deli Platters","qu ## ","item_category4":"","item_category5":"","item_variant":"","price":110,"item_list_id":"6297","item_list_name":"Cheese & Deli Platters","q
-page 200 184300 https://littlefarms.com/shop-by-brand/l/latteria-soresina {"name":"Latteria Soresina","size":"","unit":"","price":null,"was":null} ld:true next:false | isplayArea":"details-area","__disableTmpl":{"label":true}}},"price":{"type":"column.text","name":"price","config":{"dataType":"text","comp ## ortOrder":"1","displayArea":"product-item-inner","renders":{"prices":{"default":{"component":"Magento_Catalog\/js\/product\/list\/columns\/
-
-== coldstorage.com.sg
-robots 200 all:true names-ai-bots:false https://coldstorage.com.sg/robots.txt | Disallow:
-home 200 679275 https://coldstorage.com.sg/  
-map https://coldstorage.com.sg/sitemap.xml 200 9 https://coldstorage.com.sg/sitemap_static.xml
-map https://coldstorage.com.sg/sitemap_static.xml 200 7 https://coldstorage.com.sg/
-map https://coldstorage.com.sg/sitemap_product.xml 200 10860 https://coldstorage.com.sg/product/pick-asize-valuepack-kitchen-6-roll-5021945
-map https://coldstorage.com.sg/sitemap_page.xml 200 6 https://coldstorage.com.sg/privacy-policy
-map https://coldstorage.com.sg/sitemap_category.xml 200 773 https://coldstorage.com.sg/category/060700-pet-supplies
-map https://coldstorage.com.sg/sitemap_brand.xml 200 15418 https://coldstorage.com.sg/brand/7d
-27064 urls
-page 200 294774 https://coldstorage.com.sg/product/a1-rice-vermicelli-10s-x-50g {"name":"A1 Rice Vermicelli 10 x 50g","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-page 200 296821 https://coldstorage.com.sg/product/lindt-swiss-classic-milk-100g {"name":"Lindt Swiss Classic Milk Chocolate 100g","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-page 200 299952 https://coldstorage.com.sg/product/san-remo-pulse-pasta-penne-250g {"name":"San Remo Pulse Pasta Penne 250g","size":"","unit":"","price":null,"was":null} ld:false next:false | 

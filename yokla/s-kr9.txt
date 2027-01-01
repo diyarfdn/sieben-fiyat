@@ -1,0 +1,2 @@
+false https://api.kurly.com/collection/v2/home/sites/market/product-categories/907/products?sort_type=4&page=1&per_page=96&filters=
+false https://api.kurly.com/search/v4/sites/market/normal-search?keyword=%EC%96%91%ED%8C%8C&page=1

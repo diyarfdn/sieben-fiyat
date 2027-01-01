@@ -1,54 +1,0 @@
-== www.carrefour.es
-robots 200 all:true names-ai-bots:false https://www.carrefour.es/robots.txt | Disallow: /ayuda/mas-info ; Disallow: /nuevatienda/ ; Disallow: /buscador/ ; Disallow: /city/ ; Disallow: /supermercado/ajax/* ; Disallow: /supermercado/CambioCentro ; Disallow: /supermercado/ConfirmarPedido ; Disallow: /supermercado/ConfirmarPendientePedido ; Disallow: /supermercado/forms/* ; Disallow: /supermercado/MiCarrito ; Disallow: /supermercado/mylists ; Disallow: /supermercado/myorders ; Disallow: /supermercado/orderDetail ; Disallow: /supermercado/Paypal ; Disallow: /supermercado/PaypalProcesandoPago ; Disallow: /supermercado/ProcesandoPago ; Disallow: /supermercado/ProcesandoSeguridad ; Disallow: /supermercado/ProcesoPago ; Disallow: /supermercado/ProcesandoPagoPendiente ; Disallow: /supermercado/Test_list_products ; Disallow: /MiCarrito/ProcessIframe ; Disallow: /MiCarrito/Process3ds ; Disallow: /pedido-exitoso ; Disallow: /pedido-erroneo ; Disallow: /
-home 403 5664 https://www.carrefour.es/ CHALLENGE 
-
-== supermercado.eroski.es
-robots 403 html 134 https://supermercado.eroski.es/robots.txt
-
-== www.dia.es
-robots 200 all:true names-ai-bots:false https://www.dia.es/robots.txt | Disallow: /pt/* ; Disallow: /en/* ; Disallow: /ca/* ; Disallow: */pag-* ; Allow: */pag-1/* ; Allow: */pag-2/* ; Allow: */pag-3/* ; Allow: */pag-4/* ; Allow: */pag-5/* ; Disallow: /cart ; Disallow: /checkout ; Disallow: /my-account ; Disallow: /thank-you ; Disallow: /*/reviewhtml/  ; Disallow: /products/  ; Disallow: /productes/  ; Disallow: /prueba-compra-online  ; Disallow: /l/politica-cookies  ; Disallow: /l/aviso-legal ; Disallow: */ofertas/L* ; Disallow: */plp-insight/initial_analytics/* ; Disallow: *?filters=* ; Disallow: *?sort=* ; Disallow: */search?* ; Disallow: */search/reduced?*
-home 200 199911 https://www.dia.es/  "http://home-back-api-service-v2.home.svc.cluster.local:8080" "http://cart-api-service-v1.checkout.svc.cluster.local:8080" "http://common-aggregator-api-service-v1.commonweb.svc.cluster.local:8080" "http://search-back-api-service-v1.commonweb.svc.cluster.local:8080" "http://search-insight-api-service-v1.search.svc.cluster.local:8080"
-map https://www.dia.es/sitemap.xml 200 7979 https://www.dia.es/charcuteria/pate-y-sobrasada/p/303255
-7979 urls
-page 200 165737 https://www.dia.es/salud-y-parafarmacia/parafarmacia/c/L2184 {"name":"Preservativos natural Imaqe 12 unidades","size":"","unit":"","price":2.99,"was":null} ld:true next:false | ":"Offer","availability":"https:\/\/schema.org\/OutOfStock","price":1,"priceCurrency":"EUR"}},"position":1,"url":"https:\/\/www.dia.es\/sa ## ype":"Offer","availability":"https:\/\/schema.org\/InStock","price":1.6,"priceCurrency":"EUR"}},"position":2,"url":"https:\/\/www.dia.es\/
-page 200 163660 https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/c/L2020 {"name":"Bacalao desmigado salado MSC Selección de Dia 250 g","size":"","unit":"","price":5.99,"was":null} ld:true next:false | ype":"Offer","availability":"https:\/\/schema.org\/InStock","price":3.69,"priceCurrency":"EUR"}},"position":1,"url":"https:\/\/www.dia.es\ ## ype":"Offer","availability":"https:\/\/schema.org\/InStock","price":3.7,"priceCurrency":"EUR"}},"position":2,"url":"https:\/\/www.dia.es\/
-
-== tienda.mercadona.es
-robots 200 all:true names-ai-bots:false https://tienda.mercadona.es/robots.txt | Allow: /$ ; Allow: /favicon.ico ; Allow: /sitemap.xml ; Allow: /product ; Disallow: / ; Disallow: /api ; Disallow: /legal
-home 200 2160 https://tienda.mercadona.es/  
-map https://tienda.mercadona.es/sitemap.xml 200 4390 https://tienda.mercadona.es
-4390 urls
-page 200 1995 https://tienda.mercadona.es/product/10043/batido-chocolate-90-leche-puleva-pack-6 {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-page 200 2214 https://tienda.mercadona.es/product/13240/ensalada-pollo-queso-frutos-secos-listo-comer-compuesta-pollo-asado-tomate-cherry-queso-fresco-brotes-espinaca-lechuga-verde-lechuga-roja-mezcla-frutos-secos-fruta-desecada-con-monodosis-bol {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-page 200 2129 https://tienda.mercadona.es/product/35652/pasta-fresca-girasoles-queso-cabra-cebolla-caramelizada-hacendado-bandeja {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-
-== www.lidl.es
-robots 200 all:true names-ai-bots:false https://www.lidl.es/robots.txt | Disallow: /cc.js* ; Disallow: /cdn/assets/cwv/ ; Disallow: /user-api/* ; Disallow: /cqe/* ; Disallow: *search?q=* ; Disallow: *?offset=* ; Disallow: *idsOnly=* ; Disallow: *productsOnly=* ; Disallow: *id=* ; Disallow: *pageId=* ; Disallow: *advisor=* ; Disallow: *sort=*
-home 200 740173 https://www.lidl.es/  
-map https://www.lidl.es/static/sitemap.xml 200 3 https://www.lidl.es/p/export/ES/es/product_sitemap.xml.gz
-map https://www.lidl.es/p/export/ES/es/product_sitemap.xml.gz 200 7999 https://www.lidl.es/p/safety-1st-safety-1st-y-spindel-befestigungen-2-stuck-ohne-mutter-zur-montage-von-kindergittern/p100210257
-map https://www.lidl.es/s/es-ES/tiendas/sitemap.xml 200 877 https://www.lidl.es/s/
-map https://www.lidl.es/explore/assets/s/pages_es-ES_es.xml.gz 200 1331 https://www.lidl.es/c/bricolaje-y-jardin/s10067761
-10207 urls
-page 200 398830 https://www.lidl.es/h/calendarios-de-adviento/h10105772 {"name":"Calendarios de Adviento","size":"","unit":"prL","price":3.49,"was":null} ld:true next:false | ro:"LidlFontCondPro";--ods-typography-font-family-lidl-font-price:"LidlFontPrice";--ods-typography-font-family-lidl-font-pro:"LidlFontPr ## lor-text-surface-notification:#fff;--ods-color-text-surface-price:#e60a14;--ods-color-text-surface-primary:#1e2124;--ods-color-text-surf
-page 200 708802 https://www.lidl.es/h/luces-de-navidad/h10105774 {"name":"Luces de Navidad","size":"","unit":"","price":1.49,"was":null} ld:true next:false | ro:"LidlFontCondPro";--ods-typography-font-family-lidl-font-price:"LidlFontPrice";--ods-typography-font-family-lidl-font-pro:"LidlFontPr ## lor-text-surface-notification:#fff;--ods-color-text-surface-price:#e60a14;--ods-color-text-surface-primary:#1e2124;--ods-color-text-surf
-
-== tienda.consum.es
-robots 200 all:true names-ai-bots:false https://tienda.consum.es/robots.txt | Allow:/ ; Disallow: */s/ ; Disallow: */modal ; Disallow: /api/ ; Disallow: /labels/ ; Disallow: */user-management ; Disallow: */authentication ; Disallow: */purchase ; Disallow: */error ; Disallow: */m/ ; Disallow: */sm/
-home 200 153540 https://tienda.consum.es/  
-map https://tienda.consum.es/sitemap.xml 200 13 https://tienda.consum.es/sitemap_base.xml
-map https://tienda.consum.es/sitemap_base.xml 200 3 https://tienda.consum.es
-map https://tienda.consum.es/sitemap_category_es.xml 200 855 https://tienda.consum.es/es/c/despensa/2811
-map https://tienda.consum.es/sitemap_category_vl.xml 200 855 https://tienda.consum.es/vl/c/rebost/2811
-map https://tienda.consum.es/sitemap_group_es.xml 200 28 https://tienda.consum.es/es/g/brindemos-por-mas-celebraciones-juntos/2ESTUBEBIDA26
-map https://tienda.consum.es/sitemap_group_vl.xml 200 28 https://tienda.consum.es/vl/g/brindem-per-mes-celebracions-junts/2ESTUBEBIDA26
-1769 urls
-page 200 153540 https://tienda.consum.es/vl/g/fa-olor-a-nadal/OLORNAV26 {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-page 200 153542 https://tienda.consum.es/vl/g/productes-vegans/VEGANOS {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-
-== www.compraonline.alcampo.es
-robots 200 all:true names-ai-bots:false https://www.compraonline.alcampo.es/robots.txt | Disallow: /sso-login ; Disallow: /basket ; Disallow: /delivery/ ; Disallow: /delivery$ ; Disallow: /delivery? ; Disallow: /checkout/ ; Disallow: /checkout$ ; Disallow: /checkout? ; Disallow: *?sortBy= ; Disallow: *&sortBy= ; Disallow: /
-ERR UND_ERR_CONNECT_TIMEOUT
-
-== www.condisline.com
-ERR UND_ERR_CONNECT_TIMEOUT

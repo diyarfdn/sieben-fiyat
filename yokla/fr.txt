@@ -1,41 +1,0 @@
-== www.carrefour.fr
-robots 200 all:true names-ai-bots:false https://www.carrefour.fr/robots.txt | Allow: /set-store ; Allow: /get-store ; Allow: /g ; Disallow: /set-store ; Disallow: /get-store ; Disallow: /webview ; Disallow: /g ; Disallow: /b
-home 403 573515 https://www.carrefour.fr/  
-
-== www.coursesu.com
-robots 403 html 4546 https://www.coursesu.com/robots.txt
-
-== www.auchan.fr
-robots 403 html 134 https://www.auchan.fr/robots.txt
-
-== www.monoprix.fr
-robots 200 all:true names-ai-bots:false https://www.monoprix.fr/robots.txt | Disallow: /on/demandware.store/Sites- ; Disallow: /on/demandware.static/Sites- ; Disallow: /on/demandware.store/ ; Disallow: /on/demandware.store* ; Disallow: /dw/shop/v ; Disallow: /.dwcss$ ; Disallow: /.dwg$ ; Disallow: /search/ ; Disallow: /Search-Show? ; Disallow: /cart/ ; Disallow: /checkout/ ; Disallow: /account/ ; Disallow: /wishlist/ ; Disallow: /COBilling-Start ; Disallow: /COCustomer-Start ; Disallow: /COShipping-Start ; Disallow: /COSummary-Start ; Disallow: /?prefn ; Disallow: /?prefv ; Disallow: /?dwcont ; Disallow: /?srule= ; Disallow: /&srule= ; Disallow: /?q= ; Disallow: /&q= ; Disallow: /?pid=
-home 403 5407 https://www.monoprix.fr/ CHALLENGE 
-
-== www.houra.fr
-robots 200 all:true names-ai-bots:false https://www.houra.fr/robots.txt | Disallow: */checkout* ; Disallow: */404 ; Disallow: */mon-compte ; Disallow:
-home 200 83152 https://www.houra.fr/  
-map https://www.houra.fr/sitemap.xml 200 2 https://www.houra.fr
-2 urls
-page 200 83152 https://www.houra.fr {"name":"","size":"","unit":"","price":null,"was":null} ld:true next:true | tuit","text-tax":"Taxe","text-amount":"Montant","text-total-price":"Prix total","text-total-item":"Total produit","text-total-amount":"Mo ## xt-products":"produit(s)","text-sort":"Trier","text-sort-by-price":"Trier par prix","text-sort-by-author":"Trier par auteur","text-sort-b
-ERR UND_ERR_SOCKET
-
-== www.lidl.fr
-robots 200 all:true names-ai-bots:false https://www.lidl.fr/robots.txt | Disallow: /cc.js* ; Disallow: /cdn/assets/cwv/ ; Disallow: /user-api/* ; Disallow: /cqe/* ; Disallow: *search?q=* ; Disallow: *?offset=* ; Disallow: *idsOnly=* ; Disallow: *productsOnly=* ; Disallow: *id=* ; Disallow: *pageId=* ; Disallow: *advisor=* ; Disallow: *sort=*
-home 200 866271 https://www.lidl.fr/  
-map https://www.lidl.fr/static/sitemap.xml 200 3 https://www.lidl.fr/p/export/FR/fr/product_sitemap.xml.gz
-map https://www.lidl.fr/p/export/FR/fr/product_sitemap.xml.gz 200 10771 https://www.lidl.fr/p/gude-palan-electrique-gude-jusqu-a-600-kg-de-force-de-levage-cable-de-12-m-puissance-de-1050-w/p100018075
-map https://www.lidl.fr/s/fr-FR/supermarches/sitemap.xml 200 1771 https://www.lidl.fr/s/
-map https://www.lidl.fr/explore/assets/s/pages_fr-FR_fr.xml.gz 200 1574 https://www.lidl.fr/c/mentions-legales-du-site-lidl-fr/s10007952
-14116 urls
-page 200 575652 https://www.lidl.fr/p/esmara-lot-de-2-soutiens-gorges-d-allaitement-femme/p100340332 {"name":"Lot de 2 soutiens-gorges d'allaitement femme","size":"","unit":"","price":11.99,"was":null} ld:true next:false | l,"name":"Lot de 2 soutiens-gorges d'allaitement femme","netPrice":null,"parentId":null,"position":null,"price":11.99,"productDeliveryTim ## ro:"LidlFontCondPro";--ods-typography-font-family-lidl-font-price:"LidlFontPrice";--ods-typography-font-family-lidl-font-pro:"LidlFontPr
-page 200 558165 https://www.lidl.fr/p/esmara-soutiens-gorge-d-allaitement-pour-femmes-2-pieces/p100395045 {"name":"Soutiens-gorge d'allaitement pour femmes, 2 pièces.","size":"","unit":"","price":11.99,"was":null} ld:true next:false | ":"Soutiens-gorge d'allaitement pour femmes, 2 pièces.","netPrice":null,"parentId":null,"position":null,"price":11.99,"productDeliveryTim ## ro:"LidlFontCondPro";--ods-typography-font-family-lidl-font-price:"LidlFontPrice";--ods-typography-font-family-lidl-font-pro:"LidlFontPr
-page 200 354788 https://www.lidl.fr/h/accessoires-d-allaitement/h10027820 {"name":"Accessoires d'allaitement","size":"","unit":"","price":7.99,"was":null} ld:true next:false | ro:"LidlFontCondPro";--ods-typography-font-family-lidl-font-price:"LidlFontPrice";--ods-typography-font-family-lidl-font-pro:"LidlFontPr ## lor-text-surface-notification:#fff;--ods-color-text-surface-price:#e60a14;--ods-color-text-surface-primary:#1e2124;--ods-color-text-surf
-
-== courses.monoprix.fr
-robots 200 all:true names-ai-bots:false https://courses.monoprix.fr/robots.txt | Disallow: ; Disallow: /sso-login ; Disallow: /search?q=* ; Disallow: /login?destination=* ; Disallow: ?sublocationId= ; Disallow: ?source=navigation&sublocationId= ; Disallow: /api/ ; Disallow: /events/
-ERR UND_ERR_CONNECT_TIMEOUT
-
-== www.intermarche.com
-robots 200 all:true names-ai-bots:false https://www.intermarche.com/robots.txt | Allow: /magasins/*/*/infos-pratiques ; Disallow: /accueil/drive-catalogue/* ; Disallow: /magasins/* ; Disallow: /rechercheproduits/* ; Disallow: /?pdvref* ; Disallow: /localisation/* ; Disallow: *trier* ; Disallow: *voir-tout* ; Disallow: /catalogues/* ; Disallow: /s/* ; Disallow: *?itemId=* ; Disallow: /recherche/* ; Disallow: /api/* ; Disallow: /catalog/* ; Disallow: /_next/* ; Disallow: /src/components/* ; Disallow: *..png*
-ERR UND_ERR_CONNECT_TIMEOUT

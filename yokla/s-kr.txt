@@ -1,5 +1,0 @@
-https://www.kurly.com/search?sword=%EC%96%91%ED%8C%8C 200 84269
-{"name":"","size":"","unit":"","price":null,"was":null}
-{"@context":"https://schema.org","@type":"Organization","@id":"https://www.kurly.com/#organization","name":"컬리","url":"https://www.kurly.com","logo":"https://res.kurly.com/images/marketkurly/logo_x3.png","sameAs":["https://www.instagram.com/marketkurly","https://www.youtube.com/channel/UCfpdjL5pl-1qKT7Xp4UQzQg","https://ko-kr.facebook.com/marketkurly","https://blog.naver.com/marketkurly","https://twitter.com/marketkurly","https://apps.apple.com/kr/app/id1080244833","https://play.google.com/store/apps/details?id=com.dbs.kurly.m2","https://www.youtube.com/channel/UCWaWvDRyhmSKOQWah7t7wuA"],"contactPoint":{"@type":"ContactPoint","telephone":"+82-2-6959-0550","contactType":"customer service","areaServed":"KR","availableLanguage":"Korean"}}
-{"@context":"https://schema.org","@type":"WebSite","url":"https://www.kurly.com/main","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.kurly.com/search?sword={search_term_string}&ref=site_search"},"query-input":"required name=search_term_string"}}
-=====

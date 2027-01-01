@@ -1,0 +1,129 @@
+/no/products/11248-nestle-min-frukt-smoothie-med-eple-og-paere-fra-6/	Min Frukt smoothie med eple og pære	Fra 6 mnd, 90 g, Nestlé	172,22 kr /kg	15.5	
+/no/products/12622-ringnes-mozell-light-eple-drue/	Mozell Light	Eple & Drue, 1,5 l, Ringnes	29,20 kr /l	43.8	
+/no/products/13177-fjordland-byggrynslunsj-med-bringebaer/	Byggrynslunsj	Med bringebær, 150 g, Fjordland	136,67 kr /kg	20.5	
+/no/products/13438-nestle-min-smoothie-med-banan-paere-eple-og-ferske/	Min Smoothie med banan, pære, eple og fersken	Fra 6 mnd, 110 g, Nestlé	177,27 kr /kg	19.5	
+/no/products/14182-schar-flerkornbrod-glutenfri/	Flerkornbrød	Glutenfri, 300 g, Schär	176,33 kr /kg	52.9	
+/no/products/14467-grandiosa-grandiosa-var-hjemmelagde-med-kjottdeig/	Grandiosa Vår Hjemmelagde med Kjøttdeig Pizza	1000 g, Grandiosa	157,50 kr /kg	157.5	
+/no/products/15435-always-truseinnlegg-large-lett-parfymert/	Truseinnlegg Large	Lett parfymert, 26 stk, Always		30.9	
+/no/products/15501-apetina-apetina-oliven-og-hvitlok/	Apetina oliven og hvitløk	100 g, Apetina	270,00 kr /kg	27	
+/no/products/15753-brisk-glutenfri-havrebrod/	Glutenfri Havrebrød	500 g, Brisk	109,80 kr /kg	54.9	
+/no/products/1612-wasa-knekkebrod-husman/	Knekkebrød Husman	520 g, Wasa	57,50 kr /kg	29.9	
+/no/products/16960-semper-barnemat-grot-med-paere-og-aprikos-fra-6-mn/	Grøt med pære og aprikos	Fra 6 mnd, 120 g, Semper Barnemat	237,50 kr /kg	28.5	
+/no/products/18145-zeroh-villbringebaer/	Villbringebær	0,8 l, Zeroh!	4,69 kr /l	37.5	
+/no/products/19672-bakepotet-ca-350g-frankrike-england/	Bakepotet	Ca 350G, Frankrike/ England	67,14 kr /kg	23.5	
+/no/products/20626-twinings-eple-kanel-rosin-te/	Eple, Kanel &amp; Rosin-te	25 stk, Twinings		68	
+/no/products/23476-tine-piano-bringebaergele/	Piano Bringebærgelé	1 l, TINE	41,90 kr /l	41.9	
+/no/products/24061-masalamagic-nirus-mango-lime-chutney/	Nirus Mango &amp; Lime Chutney	250 g, Masalamagic	175,20 kr /kg	43.8	
+/no/products/24524-stange-kyllinglar-med-smor-rett-i-ovnen/	Kyllinglår med smør	Rett i ovnen, 260 g, Stange	188,46 kr /kg	49	
+/no/products/24682-tine-biola-r-yoghurtdrikk-rodbet-eple-lime/	Biola® yoghurtdrikk rødbet, eple &amp; lime	1000 g, TINE	48,50 kr /kg	48.5	
+/no/products/24847-la-cestita-rod-paprika-med-hvitlok-pimientos/	Rød paprika med hvitløk	Pimientos, 290 g, LA CESTITA	255,11 kr /kg	57.4	
+/no/products/25945-norske-poteter-colombo-lucera/	Norske poteter	Colombo / Lucera, 2,5 kg	25,16 kr /kg	62.9	
+/no/products/26408-okologisk-hvitlok-2-3-stk-kina/	Økologisk Hvitløk 2/3 stk	Kina, 2 stk	166,67 kr /kg	25	
+/no/products/26471-ferdigkokte-poteter-uten-skall-norge/	Ferdigkokte poteter uten skall	Norge, 3 kg	49,30 kr /kg	147.9	
+/no/products/26540-bringebaer-marokko-tanzania/	Bringebær	Marokko / Tanzania, 125 g	358,40 kr /kg	44.8	
+/no/products/26580-always-always-truseinnlegg-large/	Always Truseinnlegg Large	52 stk, Always		57.9	
+/no/products/26870-fjordland-kjottkaker-med-ertestuing-og-poteter/	Kjøttkaker	Med ertestuing og poteter, 605 g, Fjordland	132,07 kr /kg	79.9	
+/no/products/27168-epler-gronne-4-pk-granny-smith-italia/	Epler, grønne, 4 pk	Granny Smith, Italia, 600 g	41,38 kr /kg	33.1	
+/no/products/27792-sevan-ferskpresset-hvitlok/	Ferskpresset hvitløk	100 g, SEVAN	399,00 kr /kg	39.9	
+/no/products/28866-prior-okologiske-egg-str-m-l-xl/	Økologiske egg	Str M/L/XL, 6 stk, Prior	76,05 kr /kg	28.9	
+/no/products/28868-prior-prior-egg-str-m/	Prior egg	Str M, 12 stk, Prior	83,89 kr /kg	60.4	
+/no/products/28870-prior-frokostegg-fra-frittgaende-honer-str-l/	Frokostegg fra frittgående høner	Str L, 12 stk, Prior	79,53 kr /kg	64.9	
+/no/products/28998-halal-produsenten-kjottdeig-halal-fryst/	Kjøttdeig halal	Fryst, 500 g, Halal Produsenten	197,80 kr /kg	98.9	
+/no/products/29152-bjerke-spekemat-hvitlok-og-rommedressing/	Hvitløk- og rømmedressing	450 g, Bjerke Spekemat	97,71 kr /l	46.9	
+/no/products/31115-prior-egg-fra-frittgaende-honer-str-m/	Egg fra frittgående høner	Str M, 18 stk, Prior	65,19 kr /kg	70.4	
+/no/products/31208-nordas-gardskjott-karbonadedeig-av-elg-fryst/	Karbonadedeig av elg	Fryst, 400 g, Nordås Gårdskjøtt	527,25 kr /kg	210.9	
+/no/products/31238-homlagarden-okologisk-kalkunkjottdeig/	Økologisk kalkunkjøttdeig	ca. 420 g, Homlagarden	309,29 kr /kg	129.9	
+/no/products/31240-homlagarden-okologisk-kyllingkjottdeig/	Økologisk kyllingkjøttdeig	ca. 500 g, Homlagarden	295,80 kr /kg	147.9	
+/no/products/3133-grans-grans-taffel-eple/	Grans Taffel Eple	1,5 l, Grans	11,27 kr /l	16.9	
+/no/products/31882-stange-pepperpalegg-av-kyllingfilet/	Pepperpålegg av kyllingfilet	90 g, Stange	411,11 kr /kg	37	
+/no/products/32379-egge-gard-liereple-eplemost-bag-in-box/	Liereple eplemost	Bag in Box, 2 l, Egge Gård	94,45 kr /l	188.9	
+/no/products/32503-tena-mini-magic-truseinnlegg/	Mini Magic	Truseinnlegg, 34 stk, Tena		55.9	
+/no/products/32514-libresse-truseinnlegg-extra-protection-long/	Truseinnlegg Extra Protection Long	22 stk, Libresse		39.8	
+/no/products/32566-fjordland-biffsnadder-med-krydderpoteter-og-bearna/	Biffsnadder	Med krydderpoteter og béarnaisesaus, 490 g, Fjordland	214,08 kr /kg	104.9	
+/no/products/32759-stange-kyllingfilet-palegg-naturell/	Kyllingfilet pålegg	Naturell, 90 g, Stange	411,11 kr /kg	37	
+/no/products/32833-hovelsrud-okologisk-fersk-kyllingbryst/	Økologisk fersk kyllingbryst	ca. 425 g, Hovelsrud	477,41 kr /kg	202.9	
+/no/products/32834-hovelsrud-okologisk-fersk-kyllinglar/	Økologisk fersk kyllinglår	ca. 400 g, Hovelsrud	335,00 kr /kg	134	
+/no/products/3304-pagen-energibrod/	Energibrød	700 g, Pågen	59,29 kr /kg	41.5	
+/no/products/3307-pagen-lantgodabrod/	Lantgodabrød	650 g, Pågen	73,69 kr /kg	47.9	
+/no/products/33330-grogro-okologisk-grot-med-blabaer-og-paere-fra-6-m/	Økologisk grøt med blåbær og pære	Fra 6 mnd, 100 g, Grogro	338,00 kr /kg	33.8	
+/no/products/36224-strom-larsen-hoyrygg-uten-ben/	Høyrygg uten ben	ca. 1,4 kg, Strøm-Larsen	267,07 kr /kg	373.9	
+/no/products/36624-always-truseinnlegg-long-plus/	Truseinnlegg Long Plus	44 stk, Always	678,00 kr /l	86.6	
+/no/products/39048-libresse-libresse-truseinnlegg-long/	Libresse Truseinnlegg Long	26 stk, Libresse		42.2	
+/no/products/39844-always-truseinnlegg-duftfri-large/	Truseinnlegg duftfri	Large, 48 stk, Always		90.2	
+/no/products/40703-q-q-yoghurt-jordbaer-og-lime-uten-tilsatt-sukker/	Q yoghurt jordbær og lime	Uten tilsatt sukker, 800 g, Q	54,38 kr /kg	43.5	
+/no/products/41908-gorines-egg-og-rekesalat/	Egg og rekesalat	200 g, Gorines	289,00 kr /kg	57.8	
+/no/products/51400-knoll-knoll-smapoteter-norge/	Knoll Småpoteter	Norge, 650 g, Knoll	57,69 kr /kg	37.5	
+/no/products/51401-knoll-langpanne-poteter-norge/	Knoll Langpanne Poteter	Norge, 1 kg	34,90 kr /kg	34.9	
+/no/products/52346-ek-store-egg-fra-frittgaende-honer-str-l/	Store egg fra frittgående høner	Str L, 10 stk, Ek	95,29 kr /kg	64.8	
+/no/products/54078-fjordland-medisterkaker-med-surkal-og-poteter/	Medisterkaker	med surkål og poteter, 540 g, Fjordland	132,41 kr /kg	71.5	
+/no/products/57741-melange-flytende-melange-med-smor-og-rapsolje/	Flytende Melange	Med smør og rapsolje, 500 ml, Melange	92,00 kr /l	46	
+/no/products/5887-nidar-gullbrod/	Gullbrød	50 g, Nidar	470,00 kr /kg	23.5	
+/no/products/60262-bonaqua-bonaqua-telemark-eple-sprudlende/	Bonaqua Telemark eple	Sprudlende, 0,5 l, Bonaqua	40,80 kr /l	20.4	
+/no/products/61200-klokk-co-fripa-radler-lime-mango/	FRIPA Radler Lime &amp; Mango	0,33 l, Klokk & Co	60,00 kr /l	19.8	
+/no/products/63585-ph-thorstensen-blanchert-halv-hummer-med-hvitlok-o/	Blanchert halv hummer	Med hvitløk og estragonsmør, 215 g, PH Thorstensen	697,21 kr /kg	149.9	
+/no/products/64105-noisom-ludvigs-bringebaerbrus/	Ludvigs Bringebærbrus	0,33 l, Nøisom	93,64 kr /l	30.9	
+/no/products/6421-norgesmollene-solsikkebrod/	Solsikkebrød	1 kg, Norgesmøllene	32,50 kr /kg	32.5	
+/no/products/64252-superbra-dressing-med-hvitlok-gresslok-og-sitron/	Dressing	Med hvitløk, gressløk og sitron, 250 ml, Superbra	271,20 kr /l	67.8	
+/no/products/64277-froosh-smoothie-jordbaer-solbaer-eple/	Smoothie Jordbær, Solbær &amp; Eple	750 ml, Froosh	63,79 kr /l	47.84	
+/no/products/64278-froosh-smoothie-mango-pasjonsfrukt-eple/	Smoothie Mango, Pasjonsfrukt &amp; Eple	750 ml, Froosh	63,79 kr /l	47.84	
+/no/products/64315-ytteroy-kjottdeig-av-kylling-saktevoksende-kylling/	Kjøttdeig av kylling	Saktevoksende kylling, 700 g, Ytterøy	110,71 kr /kg	77.5	
+/no/products/64316-ytteroy-kyllingfilet-naturell-strimlet-saktevoksen/	Kyllingfilet naturell strimlet	Saktevoksende kylling, 450 g, Ytterøy	243,78 kr /kg	109.7	
+/no/products/64417-nestle-min-fruktgrot-med-paere-og-banan-fra-6-mnd/	Min fruktgrøt med pære og banan	Fra 6 mnd, 110 g, Nestlé	177,27 kr /kg	19.5	
+/no/products/64922-prior-okologiske-egg-str-m-xl/	Økologiske egg	Str M/XL, 12 stk, Prior	75,92 kr /kg	57.7	
+/no/products/64923-prior-store-egg-fra-frittgaende-honer-str-l-xl/	Store egg fra frittgående høner	Str L/XL, 10 stk, Prior	93,75 kr /kg	67.5	
+/no/products/65310-rygge-meieri-okologisk-kremost-ramslok/	Økologisk kremost ramsløk	180 g, Rygge Meieri	477,78 kr /kg	86	
+/no/products/66348-tine-e-biola-bringebaer/	E+ Biola bringebær	300 ml, TINE	131,67 kr /l	39.5	
+/no/products/66821-solvinge-kyllingfilet-med-paprika/	Kyllingfilet med paprika	80 g, solvinge	367,50 kr /kg	29.4	
+/no/products/66895-ytteroy-kyllingfilet-naturell-saktevoksende-kyllin/	Kyllingfilet naturell	Saktevoksende kylling, 950 g, Ytterøy	175,68 kr /kg	166.9	
+/no/products/66898-ytteroy-kyllingfilet-chunks-saktevoksende-kylling/	Kyllingfilet Chunks	Saktevoksende kylling, 500 g, Ytterøy	265,40 kr /kg	132.7	
+/no/products/66899-ytteroy-kyllingfilet-naturell-saktevoksende-kyllin/	Kyllingfilet naturell	Saktevoksende kylling, 400 g, Ytterøy	227,25 kr /kg	90.9	
+/no/products/67039-r-smoothieblanding-bringebaer-blabaer/	Smoothieblanding bringebær &amp; blåbær	400 g, R	164,75 kr /kg	65.9	
+/no/products/67046-strom-larsen-as-kjottdeig-okologisk/	Kjøttdeig	Økologisk, 400 g, Strøm-Larsen AS	277,25 kr /kg	110.9	
+/no/products/67142-sous-vide-smapoteter-med-bbq/	Sous vide småpoteter	Med BBQ, 300 g	116,33 kr /kg	34.9	
+/no/products/67490-bringebaer/	Bringebær	500 g	141,00 kr /kg	70.5	
+/no/products/67660-minde-risbrod/	Risbrød	240 g, MINDE	252,08 kr /kg	60.5	
+/no/products/67887-rorosmeieriet-syrna-bringebaer-okologisk/	Syrna bringebær	Økologisk, 1000 g, Rørosmeieriet	43,80 kr /kg	43.8	
+/no/products/67937-grilstad-kjottdeig-av-storfe/	Kjøttdeig av storfe	600 g, Grilstad	208,17 kr /kg	124.9	
+/no/products/67998-norgesmollene-speltbrod/	Speltbrød	1 kg, Norgesmøllene	51,50 kr /kg	51.5	
+/no/products/68011-r-sjokobaer-bringebaer-med-melkesjokolade/	Sjokobær	Bringebær med melkesjokolade, 90 g, R	421,11 kr /kg	37.9	
+/no/products/68024-nordfjord-kjott-og-gronnsaksdeig/	Kjøtt- og grønnsaksdeig	400 g, Nordfjord	151,25 kr /kg	60.5	
+/no/products/68062-q-kefir-bringebaer/	Kefir bringebær	1000 g, Q	35,90 kr /kg	35.9	
+/no/products/68098-fredriks-rokeri-steinbitkaker-chili-hvitlok-og-sol/	Steinbitkaker	Chili, hvitløk og søl-tare, ca. 250 g, Fredriks Røkeri	279,60 kr /kg	69.9	
+/no/products/68104-seicha-matcha-yuzu/	Matcha yuzu	330 ml, Seicha	106,06 kr /l	35	
+/no/products/68138-gardsbrenneriet-frisider-eple/	Frisider eple	75 cl, Gardsbrenneriet	100,16 kr /l	75.12	
+/no/products/68139-gardsbrenneriet-frisider-eple-og-bringebaer/	Frisider	Eple og bringebær, 0,75 l, Gardsbrenneriet	100,16 kr /l	75.12	
+/no/products/68144-r-marsipanbrod/	Marsipanbrød	50 g, R	336,00 kr /kg	16.8	
+/no/products/68212-zeta-crostini-med-hvitlok-og-persille/	Crostini med hvitløk og persille	120 g, Zeta	325,00 kr /kg	39	
+/no/products/68465-kolonihagen-okologiske-egg-str-m-l-xl/	Økologiske egg	Str M/L/XL, 10 stk, Kolonihagen	107,46 kr /kg	72	
+/no/products/68544-lu-kjeks-petit-beurre-smor-og-litt-havsalt/	Kjeks Petit Beurre	Smør og litt havsalt, 167 g, LU	208,98 kr /kg	34.9	
+/no/products/68848-nestle-min-fullkornsgrot-paere-og-banan-fra-6-mnd/	Min Fullkornsgrøt Pære og banan	Fra 6 mnd, 410 g, Nestlé	42,08 kr /kg	90.9	
+/no/products/68905-nestle-min-fruktgrot-eple-banan/	Min FruktGrøt Eple banan	90 g, Nestlé	144,44 kr /kg	13	
+/no/products/68931-r-riflede-poteter/	Riflede poteter	600 g, R	66,50 kr /kg	39.9	
+/no/products/69109-gronne-folk-rosti-potet-sellerirot-og-lok/	Røsti	Potet, sellerirot og løk, 170 g, GRØNNE FOLK	367,65 kr /kg	62.5	
+/no/products/69139-l-k-haaland-grillrub-til-gronnsaker-poteter/	Grillrub til Grønnsaker &amp; poteter	110 g, L.K. Haaland	453,64 kr /kg	49.9	
+/no/products/69366-prior-frokostegg-fra-frittgaende-honer-str-l/	Frokostegg fra frittgående høner	Str L, 6 stk, Prior	83,09 kr /kg	33.9	
+/no/products/69384-strom-larsen-as-kjottdeig/	Kjøttdeig	1 kg, Strøm-Larsen AS	199,90 kr /kg	199.9	
+/no/products/69434-leksands-surdeigsknekkebrod/	Surdeigsknekkebrød	200 g, Leksands	187,00 kr /kg	37.4	
+/no/products/69449-solvinge-skivet-kyllingfilet-naturell/	Skivet kyllingfilet	Naturell, 200 g, Solvinge	307,50 kr /kg	61.5	
+/no/products/69530-prior-solegg-fra-frittgaende-honer-m-l-xl/	Solegg fra frittgående høner	M/L/XL, 10 stk, Prior	91,12 kr /kg	59.5	
+/no/products/69580-eng-fugl-saktevoksende-kyllingfilet/	Saktevoksende kyllingfilet	1,1 kg, Eng Fugl	154,45 kr /kg	169.9	
+/no/products/69581-eng-fugl-saktevoksende-kyllingfilet/	Saktevoksende kyllingfilet	600 g, Eng Fugl	175,67 kr /kg	105.4	
+/no/products/69684-helios-okologiske-moste-epler-rabarbra/	Økologiske moste epler &amp; rabarbra	360 g, Helios	124,72 kr /kg	44.9	
+/no/products/69778-minde-krispbrod/	Krispbrød	200 g, MINDE	279,50 kr /kg	55.9	
+/no/products/69856-yummytime-kebabdressing-hvitlok/	Kebabdressing	Hvitløk, 250 ml, Yummytime	119,60 kr /l	29.9	
+/no/products/69893-ode-torskeburger-2pk/	Torskeburger	2pk, 220 g, Ode	317,27 kr /kg	69.8	
+/no/products/69918-powerade-active-water-lemon-lime/	Active water Lemon lime	500 ml, Powerade	59,60 kr /l	29.8	
+/no/products/7003-tena-ultra-mini-truseinnlegg/	Ultra Mini	Truseinnlegg, 28 stk, Tena		58.8	
+/no/products/70044-leroy-fisketerninger-torsk-sei/	Fisketerninger	Torsk & sei, 300 g, Lerøy	276,33 kr /kg	82.9	
+/no/products/70047-pfanner-iste-sitron-lime/	Iste sitron-lime	0,33 l, Pfanner	75,45 kr /l	24.9	
+/no/products/70091-brodr-ringstad-storfe-bibringe-frittgaende-storfe/	Storfe bibringe	Frittgående storfe, ca. 1,5 kg, Brødr Ringstad	166,60 kr /kg	249.9	
+/no/products/70182-gilde-lammekjottdeig-uten-salt-og-vann-20-fett/	Lammekjøttdeig uten salt og vann	20% fett, 400 g, Gilde	221,25 kr /kg	88.5	
+/no/products/70247-fjordland-lasagnette-til-familien-med-kjottdeig-og/	Lasagnette til familien	Med kjøttdeig og grønnsaker, 1 kg, Fjordland	148,90 kr /kg	148.9	
+/no/products/7027-libresse-truseinnlegg-so-slim/	Truseinnlegg So Slim	30 stk, Libresse		29.8	
+/no/products/70327-stange-kyllingbryst/	Kyllingbryst	260 g, Stange	265,38 kr /kg	69	
+/no/products/70380-broken-taco-lime-kissed-taco-topping/	Lime-kissed taco topping	200 ml, Broken Taco	169,50 kr /l	33.9	
+/no/products/7177-freia-bringebaergele/	Bringebærgelé	125 g, FREIA	172,00 kr /kg	21.5	
+/no/products/8484-r-hakkede-tomater-med-hvitlok/	Hakkede tomater	Med hvitløk, 390 g, R	40,77 kr /kg	15.9	
+/no/products/9371-hvitlok-2-3pk-kina-spania/	Hvitløk	2-3pk, Kina/Spania, 100 g	160,00 kr /kg	16	
+/no/products/9413-okologiske-epler-gala-argentina-italia/	Økologiske Epler Gala	Argentina / Italia, 1 kg	82,70 kr /kg	82.7	
+# 0 not read

@@ -1,0 +1,103 @@
+/groceries/product/auntie-annes-at-home-cinnamon-sugar-pretzel-nuggets-frozen-9-7-oz-box/358208	Auntie Anne's At Home Cinnamon Sugar Pretzel Nuggets Frozen		perl	4.79	
+/groceries/product/axe-phoenix-crushed-mint-rosemary-48h-antiperspirant-stick-2-7-oz-pkg/137417	AXE Phoenix Crushed Mint & Rosemary 48H Antiperspirant Stick		perl	5.69	
+/groceries/product/ben-jerrys-pb-pretzel-ice-cream-bars-4-ct-10-1-oz-box/394764	Ben & Jerry's PB Pretzel Ice Cream Bars - 4 ct		perl	4.79	
+/groceries/product/betty-crocker-roasted-garlic-mashed-potatoes-4-oz-pkg/348008	Betty Crocker Roasted Garlic Mashed Potatoes		perl	1.39	
+/groceries/product/bibigo-original-seaweed-chips-1-41-oz-pkg/378552	Bibigo Original Seaweed Chips		perl	4.31	
+/groceries/product/bob-evans-garlic-mashed-potatoes-refrigerated-24-oz-pkg/138702	Bob Evans Garlic Mashed Potatoes Refrigerated		perl	5.39	
+/groceries/product/bomb-pop-banana-fudge-dairy-ice-pops-12-ct-21-oz-box/340811	Bomb Pop Banana Fudge Dairy Ice Pops - 12 ct		perl	4.29	
+/groceries/product/bomb-pop-original-cherry-lime-blue-raspberry-ice-pops-12-ct-21-oz-box/230981	Bomb Pop Original Cherry Lime & Blue Raspberry Ice Pops - 12 ct		perl	4.29	
+/groceries/product/bomb-pop-sugar-free-original-cherry-lime-blue-raspberry-ice-pops-12-ct-21-oz-box/307714	Bomb Pop Sugar Free Original Cherry Lime & Blue Raspberry Ice Pops - 12 ct		perl	4.29	
+/groceries/product/bumble-bee-prime-wild-caught-tiny-shrimp-6-oz-can/371171	Bumble Bee Prime Wild Caught Tiny Shrimp		perl	5.49	
+/groceries/product/burts-bees-refreshing-cucumber-mint-facial-cleansing-towelettes-30-ct-pkg/218653	Burt's Bees Refreshing Cucumber & Mint Facial Cleansing Towelettes		perl	6.29	
+/groceries/product/careone-self-adhering-bandage-wrap-2-inch-1-ct-pkg/318687	CareOne Self-Adhering Bandage Wrap 2 inch		perl	3.89	
+/groceries/product/cedars-mediterranean-salsa-pita-chips-6-oz-bag/389938	Cedar's Mediterranean Salsa Pita Chips		perl	4.49	
+/groceries/product/cha-ching-original-potato-chips-8-oz-bag/295278	Cha-Ching Original Potato Chips		perl	1.79	
+/groceries/product/cleveland-kraut-roasted-garlic-refrigerated-16-oz-pkg/267195	Cleveland Kraut Roasted Garlic Refrigerated		perl	5.49	
+/groceries/product/coxs-wild-domestic-caught-raw-small-peeled-deveined-shrimp-frozen-12-oz-bag/248643	Cox's Wild Domestic Caught Raw Small Peeled & Deveined Shrimp Frozen		perl	8.49	
+/groceries/product/crest-pro-health-multi-protection-clean-mint-oral-rinse-1-ltr-btl/149964	Crest Pro-Health Multi-Protection Clean Mint Oral Rinse		perl	6.69	
+/groceries/product/crest-pro-health-multi-protection-clean-mint-oral-rinse-500-ml-btl/140338	Crest Pro-Health Multi-Protection Clean Mint Oral Rinse		perl	4.29	
+/groceries/product/dietz-watson-tavern-ham-imported-7-oz-pkg/310370	Dietz & Watson Tavern Ham Imported		perl	6.49	
+/groceries/product/egglands-best-organic-cage-free-large-brown-eggs-12-ct-1-doz/149104	Eggland's Best Organic Cage Free Large Brown Eggs - 12 ct		perl	5.99	
+/groceries/product/el-monterey-signature-egg-chorizo-cheese-breakfast-burritos-4-ct-18-oz-box/401052	El Monterey Signature Egg Chorizo & Cheese Breakfast Burritos - 4 ct		perl	6.49	
+/groceries/product/el-monterey-signature-egg-sausage-cheese-breakfast-burritos-8-ct-36-oz-pkg/231286	El Monterey Signature Egg Sausage & Cheese Breakfast Burritos - 8 ct		perl	11.99	
+/groceries/product/el-monterey-signature-egg-sausage-potatoes-cheese-burritos-4-ct-18-oz-box/401054	El Monterey Signature Egg Sausage Potatoes & Cheese Burritos - 4 ct		perl	6.49	
+/groceries/product/fage-total-whole-milk-5-milkfat-plain-strained-greek-yogurt-32-oz-tub/216311	FAGE Total Whole Milk 5% Milkfat Plain Strained Greek Yogurt		perl	7.79	
+/groceries/product/febreze-air-downy-calm-lavender-vanilla-bean-freshener-spray-2-ct-16-2-oz-pkg/401629	Febreze AIR Downy Calm Lavender & Vanilla Bean Freshener Spray - 2 ct		perl	6.49	
+/groceries/product/febreze-air-mist-downy-calm-lavender-vanilla-bean-air-freshener-spray-8-1-oz-can/404711	Febreze AIR Mist Downy Calm Lavender & Vanilla Bean Air Freshener Spray		perl	4.29	
+/groceries/product/food-lion-farm-raised-fully-cooked-tail-off-peeled-salad-shrimp-frozen-3-5-oz-bag/299303	Food Lion Farm Raised Fully Cooked Tail-Off Peeled Salad Shrimp Frozen		perl	2.49	
+/groceries/product/food-lion-flour-tortillas-for-burritos-10-inch-8-ct-20-oz-pkg/383284	Food Lion Flour Tortillas for Burritos 10 Inch - 8 ct		perl	2.39	
+/groceries/product/food-lion-non-fat-instant-dry-milk-3-ct-9-6-oz-box/297607	Food Lion Non Fat Instant Dry Milk - 3 ct		perl	3.79	
+/groceries/product/food-lion-roasted-garlic-onion-diced-tomatoes-14-5-oz-can/299536	Food Lion Roasted Garlic & Onion Diced Tomatoes		perl	0.98	
+/groceries/product/for-you-fresh-radish-chips-8-oz-bag/318125	For You Fresh Radish Chips		perl	2.39	
+/groceries/product/fricks-deli-ham-hickory-smoked-sliced-24-oz-pkg/299584	Frick's Deli Ham Hickory Smoked Sliced		perl	7.99	
+/groceries/product/fricks-deli-ham-honey-smoked-sliced-24-oz-pkg/299585	Frick's Deli Ham Honey Smoked Sliced		perl	7.99	
+/groceries/product/healit-superusgrip-compression-wrap-4-x-70-inch-1-ct-pkg/319770	Healit SuperusGrip Compression Wrap 4 x 70 Inch		perl	8.39	
+/groceries/product/hobes-country-ham-center-end-slices-6-oz-pkg/316645	Hobe's Country Ham Center & End Slices		perl	4.99	
+/groceries/product/hobes-country-ham-old-fashioned-slices-8-oz-pkg/345813	Hobe's Country Ham Old Fashioned Slices		perl	4.99	
+/groceries/product/holanda-solero-lime-citrus-ice-pops-4-ct-8-79-oz-box/395090	Holanda Solero Lime Citrus Ice Pops - 4 ct		perl	3.14	
+/groceries/product/jimmy-dean-delights-turkey-sausage-veggie-breakfast-wraps-4-ct-17-oz-box/282351	Jimmy Dean Delights Turkey Sausage & Veggie Breakfast Wraps - 4 ct		perl	8.99	
+/groceries/product/kinders-woodfired-garlic-homestyle-stuffing-mix-6-oz-box/406539	Kinder's Woodfired Garlic Homestyle Stuffing Mix		perl	3.59	
+/groceries/product/land-ofrost-delishaved-black-forest-ham-8-oz-pkg/275108	Land O'Frost DeliShaved Black Forest Ham		perl	3.49	
+/groceries/product/land-ofrost-homestyle-brown-sugar-ham-16-oz-pkg/300278	Land O'Frost Homestyle Brown Sugar Ham		perl	7.99	
+/groceries/product/land-ofrost-old-fashioned-cooked-ham-16-oz-pkg/300280	Land O'Frost Old Fashioned Cooked Ham		perl	7.99	
+/groceries/product/land-ofrost-premium-ham-honey-16-oz-pkg/277999	Land O'Frost Premium Ham Honey		perl	7.99	
+/groceries/product/land-ofrost-smoked-ham-natural-hickory-16-oz-pkg/300289	Land O'Frost Natural Hickory Smoked Ham		perl	7.99	
+/groceries/product/lays-barbecue-potato-chips-7-75-oz-bag/38412	Lay's Barbecue Potato Chips		perl	4.59	
+/groceries/product/lays-classic-potato-chips-2-5-oz-bag/377036	Lay's Gluten Free Classic Potato Chips		perl	2.79	
+/groceries/product/michelob-ultra-zero-lime-alcohol-free-brew-6-pk-12-oz-btls/396973	Michelob Ultra Zero Lime Alcohol-Free Brew - 6 pk		perl	10.99	
+/groceries/product/mission-large-burrito-flour-tortillas-10-inch-8-ct-20-oz-pkg/25379	Mission Large Burrito Flour Tortillas 10 Inch - 8 ct		perl	3.99	
+/groceries/product/mission-sun-dried-tomato-basil-wraps-6-ct-15-oz-pkg/199342	Mission Sun-Dried Tomato Basil Wraps - 6 ct		perl	4.99	
+/groceries/product/mission-super-soft-fajita-flour-tortillas-8-inch-20-ct-23-oz-pkg/189295	Mission Super Soft Fajita Flour Tortillas 8 Inch - 20 ct		perl	3.99	
+/groceries/product/motts-banana-streusel-soft-baked-bars-6-ct-5-76-oz-box/368190	Mott's Banana Streusel Soft Baked Bars - 6 ct		perl	4.29	
+/groceries/product/nakano-roasted-garlic-rice-vinegar-12-oz-btl/115698	Nakano Roasted Garlic Rice Vinegar		perl	3.39	
+/groceries/product/nathans-famous-coney-island-beef-pretzel-dogs-4-ct-frozen-16-oz-box/234743	Nathan's Famous Coney Island Beef Pretzel Dogs - 4 ct Frozen		perl	8.99	
+/groceries/product/natures-promise-cage-free-large-brown-eggs-18-ct-1-5-doz/295904	Nature's Promise Cage Free Large Brown Eggs - 18 ct		perl	4.99	
+/groceries/product/natures-promise-cage-free-vegetarian-fed-extra-large-brown-eggs-12-ct-1-doz/295903	Nature's Promise Cage Free Vegetarian Fed Extra Large Brown Eggs - 12 ct		perl	3.69	
+/groceries/product/natures-promise-cooked-peeled-deveined-tail-on-large-shrimp-frozen-12-oz-bag/317067	Nature's Promise Cooked Peeled & Deveined Tail-On Large Shrimp Frozen		perl	9.49	
+/groceries/product/natures-promise-free-range-vegetarian-fed-large-brown-eggs-12-ct-1-doz/326603	Nature's Promise Free Range Vegetarian Fed Large Brown Eggs - 12 ct		perl	5.49	
+/groceries/product/natures-promise-organic-6-months-banana-rice-rusks-24-ct-1-76-oz-box/232693	Nature's Promise Organic 6+ Months Banana Rice Rusks - 24 ct		perl	3.39	
+/groceries/product/natures-promise-organic-cage-free-large-brown-eggs-12-ct-1-doz/295902	Nature's Promise Organic Cage Free Large Brown Eggs - 12 ct		perl	4.99	
+/groceries/product/natures-promise-pasture-raised-vegetarian-fed-large-brown-eggs-12-ct-1-doz/292476	Nature's Promise Pasture Raised Vegetarian Fed Large Brown Eggs - 12 ct		perl	5.99	
+/groceries/product/natures-promise-raw-peeled-deveined-tail-off-small-shrimp-frozen-12-oz-pkg/346592	Nature's Promise Raw Peeled & Deveined Tail-Off Small Shrimp Frozen		perl	10.99	
+/groceries/product/natures-promise-vegetable-chips-7-5-oz-bag/345443	Nature's Promise Vegetable Chips		perl	3.49	
+/groceries/product/nestle-nido-fortificada-dry-whole-milk-12-6-oz-can/226053	Nestle Nido Fortificada Dry Whole Milk		perl	7.29	
+/groceries/product/nestle-nido-fortificada-dry-whole-milk-56-4-oz-can/288197	Nestle Nido Fortificada Dry Whole Milk		perl	22.79	
+/groceries/product/old-el-paso-burritos-flour-tortillas-8-inch-8-ct-11-oz-pkg/29362	Old El Paso Burritos Flour Tortillas 8 Inch - 8 ct		perl	3.49	
+/groceries/product/old-el-paso-soft-flour-tortilla-bowls-8-ct-6-7-oz-pkg/218172	Old El Paso Soft Flour Tortilla Bowls - 8 ct		perl	4.59	
+/groceries/product/ole-large-burrito-tortillas-8-inch-8-ct-20-oz-pkg/342392	Ole Large Burrito Tortillas 8 Inch - 8 ct		perl	3.99	
+/groceries/product/organic-bananas-apx-1-2-lb/185786	Organic Bananas		perl	0.33	
+/groceries/product/oui-by-yoplait-whole-milk-fruit-on-bottom-black-cherry-french-style-yogurt-5-oz-jar/222667	Oui by Yoplait Whole Milk Fruit on Bottom Black Cherry French Style Yogurt		perl	1.99	
+/groceries/product/oui-by-yoplait-whole-milk-key-lime-blended-french-style-yogurt-5-oz-jar/224980	Oui by Yoplait Whole Milk Key Lime Blended French Style Yogurt		perl	1.99	
+/groceries/product/oui-by-yoplait-whole-milk-vanilla-blended-french-style-yogurt-5-oz-jar/222666	Oui by Yoplait Whole Milk Vanilla Blended French Style Yogurt		perl	1.99	
+/groceries/product/outshine-strawberry-lime-raspberry-assorted-mini-fruit-ice-bars-12-ct-18-oz-box/124150	Outshine Strawberry Lime Raspberry Assorted Mini Fruit Ice Bars - 12 ct		perl	5.99	
+/groceries/product/phillips-milk-of-magnesia-sugar-free-original-liquid-12-oz-btl/35660	Phillips' Milk Of Magnesia Sugar Free Original Liquid		perl	6.49	
+/groceries/product/plackers-micro-line-fresh-mint-floss-picks-150-ct-bag/241186	Plackers Micro Line Fresh Mint Floss Picks		perl	4.99	
+/groceries/product/polar-wild-caught-tiny-shrimp-6-35-oz-can/402004	Polar Wild Caught Tiny Shrimp		perl	3.46	
+/groceries/product/resers-mashed-potatoes-garlic-parmesan-14-oz-pkg/329649	Reser's Mashed Potatoes Garlic Parmesan		perl	3.99	
+/groceries/product/ruffles-original-potato-chips-8-5-oz-bag/12822	Ruffles Original Potato Chips		perl	5.79	
+/groceries/product/ruffles-smokehouse-barbecue-potato-chips-8-oz-bag/348604	Ruffles Smokehouse BBQ Potato Chips		perl	5.79	
+/groceries/product/samyang-buldak-habanero-lime-ramen-5-ct-23-8-oz-pkg/378553	Samyang Buldak Habanero Lime Ramen - 5 ct		perl	9.79	
+/groceries/product/seapak-crunchy-southern-style-shrimp-frozen-10-oz-box/327591	SeaPak Crunchy Southern Style Shrimp Frozen		perl	9.49	
+/groceries/product/seapak-jumbo-parmesan-shrimp-family-size-frozen-16-oz-box/371363	SeaPak Jumbo Parmesan Shrimp Family Size Frozen		perl	10.99	
+/groceries/product/smithfield-portion-ham-apx-8-8-lb/371770	Smithfield Portion Ham		perl	26.31	
+/groceries/product/snyders-of-hanover-cheddar-cheese-filled-pretzel-sandwiches-8-oz-bag/137748	Snyder's of Hanover Cheddar Cheese Filled Pretzel Sandwiches		perl	5.19	
+/groceries/product/snyders-of-hanover-cheddar-cheese-flavored-pretzel-pieces-11-25-oz-bag/106367	Snyder's of Hanover Cheddar Cheese Flavored Pretzel Pieces		perl	5.19	
+/groceries/product/snyders-of-hanover-honey-wheat-braided-pretzel-twists-12-oz-bag/133912	Snyder's of Hanover Honey Wheat Braided Pretzel Twists		perl	5.19	
+/groceries/product/snyders-of-hanover-low-fat-pretzel-snaps-family-size-16-oz-bag/127498	Snyder's of Hanover Low Fat Pretzel Snaps Family Size		perl	5.19	
+/groceries/product/spice-world-fresh-diced-garlic-5-oz-pkg/388379	Spice World Fresh Diced Garlic		perl	3.49	
+/groceries/product/spice-world-fresh-garlic-bulbs-3-ct-pkg/308912	Spice World Fresh Garlic Bulbs		perl	1.89	
+/groceries/product/spice-world-fresh-peeled-garlic-6-oz-pkg/162618	Spice World Fresh & Peeled Garlic		perl	3.79	
+/groceries/product/stacys-baked-everything-bagel-chips-7-oz-bag/207327	Stacy's Baked Everything Bagel Chips		perl	4.99	
+/groceries/product/stonyfield-organic-probiotic-whole-milk-vanilla-yogurt-32-oz-tub/127614	Stonyfield Organic Probiotic Whole Milk Vanilla Yogurt		perl	5.99	
+/groceries/product/stonyfield-organic-whole-milk-plain-greek-yogurt-30-oz-tub/226000	Stonyfield Organic Whole Milk Plain Greek Yogurt		perl	7.99	
+/groceries/product/taste-of-inspirations-spinach-dip-with-pretzels-3-oz-pkg/293205	Taste of Inspirations Spinach Dip with Pretzels		perl	1.99	
+/groceries/product/therabreath-antiseptic-deep-clean-fresh-mint-oral-rinse-16-oz-btl/362293	TheraBreath Antiseptic Deep Clean Fresh Mint Oral Rinse		perl	9.99	
+/groceries/product/tillamook-limited-edition-salty-caramel-pretzel-ice-cream-1-5-quart/399595	Tillamook Limited Edition Salty Caramel Pretzel Ice Cream		perl	5.99	
+/groceries/product/town-house-flipsides-original-pretzel-crackers-9-2-oz-box/149866	Town House FlipSides Original Pretzel Crackers		perl	5.99	
+/groceries/product/vital-farms-organic-pasture-raised-large-brown-eggs-12-ct-1-dozen/331453	Vital Farms Organic Pasture Raised Large Brown Eggs - 12 ct		perl	9.99	
+/groceries/product/vital-farms-pasture-raised-extra-large-brown-eggs-12-ct-1-doz/348682	Vital Farms Pasture Raised Extra Large Brown Eggs - 12 ct		perl	7.99	
+/groceries/product/vital-farms-pasture-raised-large-brown-eggs-12-ct-1-doz/222629	Vital Farms Pasture Raised Large Brown Eggs - 12 ct		perl	6.99	
+/groceries/product/weber-garlic-parmesan-seasoning-2-6-oz-jar/312897	Weber Garlic Parmesan Seasoning		perl	2.99	
+/groceries/product/zapps-new-orleans-style-voodoo-flavored-pretzel-stix-16-oz-bag/334940	Zapp's New Orleans Style Voodoo Flavored Pretzel Stix		perl	6.29	
+/groceries/product/zatarains-crawfish-shrimp-crab-boil-in-bag-3-oz-box/240714	Zatarain's Crawfish Shrimp & Crab Boil in Bag		perl	1.79	
+# 16 not read
