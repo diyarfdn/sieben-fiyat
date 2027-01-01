@@ -1,0 +1,83 @@
+== www.efarmz.be
+robots 429 html 21237 https://www.efarmz.be/robots.txt
+
+== yardo.bio
+ERR ENOTFOUND
+
+== www.rob-brussels.be
+robots 429 html 162 https://www.rob-brussels.be/robots.txt
+
+== www.regiofein.ch
+ERR ENOTFOUND
+
+== www.buuremart.ch
+ERR ENOTFOUND
+
+== shop.spar.ch
+ERR ENOTFOUND
+
+== www.hofladen.ch
+robots 200 all:true names-ai-bots:false https://www.hofladen.ch/robots.txt | Allow: / ; Disallow: *?lightbox= ; Disallow: /_partials* ; Disallow: /pro-gallery-webapp/v1/galleries/* ; Disallow: / ; Disallow: *?lightbox=
+home 200 670828 https://www.rohrergemuese.ch/ CHALLENGE 
+map https://www.hofladen.ch/sitemap.xml 404 0 
+0 urls
+
+== portanatura.ch
+robots 200 all:true names-ai-bots:false https://portanatura.ch/robots.txt | Disallow:
+home 200 24682 https://www.portanatura.ch/de/portanatura  
+map https://portanatura.ch/sitemap.xml 200 0 
+0 urls
+
+== mahlerundco.ch
+robots 200 all:true names-ai-bots:false https://mahlerundco.ch/robots.txt | Disallow: */meine-biobox* ; Allow: */modules/*.css ; Allow: */modules/*.js ; Allow: */modules/*.png ; Allow: */modules/*.jpg ; Allow: /js/jquery/* ; Disallow: /*?order= ; Disallow: /*?tag= ; Disallow: /*?id_currency= ; Disallow: /*?search_query= ; Disallow: /*?back= ; Disallow: /*?n= ; Disallow: /*&order= ; Disallow: /*&tag= ; Disallow: /*&id_currency= ; Disallow: /*&search_query= ; Disallow: /*&back= ; Disallow: /*&n= ; Disallow: /*controller=addresses ; Disallow: /*controller=address ; Disallow: /*controller=authentication ; Disallow: /*controller=cart ; Disallow: /*controller=discount ; Disallow: /*controller=footer ; Disallow: /*controller=get-file
+home 200 291186 https://mahlerundco.ch/de/  "//ajax.googleapis.com" "https://fonts.googleapis.com" "https://fonts.googleapis.com/css2?family=Pangolin&display=swap"
+map https://mahlerundco.ch/sitemap.xml 404 0 
+0 urls
+
+== www.mahlerundco.ch
+robots 200 all:true names-ai-bots:false https://www.mahlerundco.ch/robots.txt | Disallow: */meine-biobox* ; Allow: */modules/*.css ; Allow: */modules/*.js ; Allow: */modules/*.png ; Allow: */modules/*.jpg ; Allow: /js/jquery/* ; Disallow: /*?order= ; Disallow: /*?tag= ; Disallow: /*?id_currency= ; Disallow: /*?search_query= ; Disallow: /*?back= ; Disallow: /*?n= ; Disallow: /*&order= ; Disallow: /*&tag= ; Disallow: /*&id_currency= ; Disallow: /*&search_query= ; Disallow: /*&back= ; Disallow: /*&n= ; Disallow: /*controller=addresses ; Disallow: /*controller=address ; Disallow: /*controller=authentication ; Disallow: /*controller=cart ; Disallow: /*controller=discount ; Disallow: /*controller=footer ; Disallow: /*controller=get-file
+home 200 291183 https://mahlerundco.ch/de/  "//ajax.googleapis.com" "https://fonts.googleapis.com" "https://fonts.googleapis.com/css2?family=Pangolin&display=swap"
+map https://www.mahlerundco.ch/sitemap.xml 404 0 
+0 urls
+
+== www.feld.ch
+robots 200 all:true names-ai-bots:false https://www.feld.ch/robots.txt | Disallow: /wp-admin/ ; Allow: /wp-admin/admin-ajax.php
+home 200 94014 https://www.feld.ch/  "https://fonts.googleapis.com/css?family=Abhaya+Libre:500&display=swap" "https://api.w.org/"
+map https://www.feld.ch/wp-sitemap.xml 200 3 https://www.feld.ch/wp-sitemap-posts-post-1.xml
+map https://www.feld.ch/wp-sitemap-posts-post-1.xml 200 1 https://www.feld.ch/2023/03/05/hallo-welt/
+map https://www.feld.ch/wp-sitemap-posts-page-1.xml 200 2 https://www.feld.ch/
+map https://www.feld.ch/wp-sitemap-taxonomies-category-1.xml 200 1 https://www.feld.ch/category/allgemein/
+4 urls
+page 200 41352 https://www.feld.ch/datenschutzerklaerung/ {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
+page 200 33765 https://www.feld.ch/category/allgemein/ {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
+
+== www.sequoia.bio
+ERR UND_ERR_CONNECT_TIMEOUT
+
+== www.kazidomi.com
+robots 200 all:true names-ai-bots:false https://www.kazidomi.com/robots.txt | Allow: / ; Disallow: /*nosto* ; Disallow: /*error* ; Disallow: /fr- ; Disallow: /nl- ; Disallow: /en- ; Disallow: /*react-store* ; Disallow: /*wishlists/share* ; Disallow: /cdn-cgi/l/email-protection ; Disallow: /fr/bio/* ; Disallow: /nl/bio/* ; Disallow: /en/bio/* ; Disallow: /*searchQueryId* ; Disallow: /*alternate* ; Disallow: /*_gl*
+home 200 3023920 https://www.kazidomi.com/en  "https://api.kazidomi.com" "//api.kazidomi.com" "https://api.kazidomi.com\" "//api.kazidomi.com\"
+map https://www.kazidomi.com/sitemap/sitemap.xml 200 13 https://www.kazidomi.com/sitemap-fr-product.xml
+map https://www.kazidomi.com/sitemap-fr-product.xml 200 1538 https://www.kazidomi.com/fr/catalogue/produits/de-halm-143-flocons-de-sarrasin-sans-gluten-bio
+map https://www.kazidomi.com/sitemap-nl-product.xml 200 1538 https://www.kazidomi.com/nl/catalogue/produits/de-halm-143-boekweitvlokken-glutenvrij-bio
+map https://www.kazidomi.com/sitemap-en-product.xml 200 1538 https://www.kazidomi.com/en/catalogue/produits/de-halm-143-gluten-free-buckwheat-flakes-organic
+map https://www.kazidomi.com/sitemap-fr-product-category.xml 200 635 https://www.kazidomi.com/fr/catalogue/epicerie-salee
+map https://www.kazidomi.com/sitemap-nl-product-category.xml 200 635 https://www.kazidomi.com/nl/catalogue/hartige-producten
+5884 urls
+page 200 1751383 https://www.kazidomi.com/fr/catalogue/produits/urtekram-791-urtekram-dentifrice-menthe-fluor-75ml {"name":"Dentifrice Menthe Fluor","size":"","unit":"68.53 €/L","price":5.14,"was":null} ld:true next:false | lex;flex-direction:column;gap:4px}.cart-hit-root .cart-hit__prices:not(.cart-hit__prices--member){flex-direction:column-reverse}.cart-hit ## ckground-size:15px;font-size:12px}.cart-hit-root .cart-hit__prices:not(.cart-hit__prices--member) .cart-hit__standard-price{font-size:20p
+page 200 1773319 https://www.kazidomi.com/nl/catalogue/produits/bonneterre-11361-met-melkchocolade-gevuld-koekje-1 {"name":"Chocolade Melk Koek","size":"","unit":"55.92 €/Kg","price":6.99,"was":null} ld:true next:false | lex;flex-direction:column;gap:4px}.cart-hit-root .cart-hit__prices:not(.cart-hit__prices--member){flex-direction:column-reverse}.cart-hit ## ckground-size:15px;font-size:12px}.cart-hit-root .cart-hit__prices:not(.cart-hit__prices--member) .cart-hit__standard-price{font-size:20p
+page 200 1709404 https://www.kazidomi.com/en/catalogue/produits/laiterie-des-ardennes-13808-semi-skimmed-cow-s-milk {"name":"Semi-Skimmed Cow's Milk","size":"","unit":"1.80 €/L","price":1.8,"was":null} ld:true next:false | lex;flex-direction:column;gap:4px}.cart-hit-root .cart-hit__prices:not(.cart-hit__prices--member){flex-direction:column-reverse}.cart-hit ## ckground-size:15px;font-size:12px}.cart-hit-root .cart-hit__prices:not(.cart-hit__prices--member) .cart-hit__standard-price{font-size:20p
+
+== www.farm.coop
+robots 200 all:true names-ai-bots:false https://farm.coop/robots.txt | Disallow: /wp-content/uploads/wpo/wpo-plugins-tables-list.json ; Disallow:
+home 200 133078 https://farm.coop/  "https://api.w.org/"
+map https://farm.coop/sitemap_index.xml 200 8 https://farm.coop/post-sitemap.xml
+map https://farm.coop/post-sitemap.xml 200 264 https://farm.coop/nl/farm-lanceert-het-gamma-bio-go/
+map https://farm.coop/page-sitemap.xml 200 30 https://farm.coop/
+map https://farm.coop/archive-magasin-sitemap.xml 200 8 https://farm.coop/nl/archive-magasin/brut-by-farm-tenbosch/
+map https://farm.coop/producteurice-sitemap.xml 200 166 https://farm.coop/nl/producent/de-mekerstee/
+map https://farm.coop/recette-sitemap.xml 200 260 https://farm.coop/recette/cuisinons-les-oranges-en-plat-et-en-dessert/
+728 urls
+page 200 76039 https://farm.coop/producteurice/pajottenlander/ {"name":"PAJOTTENLANDER","size":"","unit":"","price":null,"was":null} ld:true next:false | 
+page 200 74004 https://farm.coop/producteurice/margo/ {"name":"MARGO","size":"","unit":"","price":null,"was":null} ld:true next:false | 
+page 200 75234 https://farm.coop/producteurice/machandel/ {"name":"MACHANDEL","size":"","unit":"","price":null,"was":null} ld:true next:false | 

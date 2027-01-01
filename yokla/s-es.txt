@@ -1,2 +1,0 @@
-https://www.dia.es/carnes/cerdo/p/290994 200 66404 {"name":"Filete de cinta de lomo Selección de Dia 500 g aprox.","size":"","unit":"","price":3.6,"was":null}
-https://www.dia.es/verduras/patatas-y-zanahorias/p/272 200 36147 {"name":"","size":"","unit":"","price":null,"was":null}
