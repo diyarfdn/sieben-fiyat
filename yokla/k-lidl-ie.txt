@@ -1,0 +1,63 @@
+# www.lidl.ie 2671 44
+# {"currencyCode":"EUR","currencyCodeSecond":"","currencySymbol":"€","currencySymbolSecond":"","displayedCurrency":"€","hasStar":false,"hasVat":false,"specialTaxes":[],"variantsHaveDifferentPrices":false}
+# ageRestriction,hasColors,awards,brand,canonicalPath,canonicalUrl,category,cutoutimageV2,dealOfDay,designTheme,disclaimers,displayFreeDelivery,energyLabels,erpNumber,flashSales,fullTitle,gs1Attributes,guaranteeLabels,havingPrice,havingThreesixty,havingVideos,highlightedSeals,ians,image,image_V1,isLidlGiftCard,isUsedProduct,itemId,imageList,imageList_V1,imageList_V2,keyfacts,lidlPlus,multipack,nat,online,preventSelling,price,productId,productType,productOrigin,quickAddToCart,regions,regionsV2,regionsPrices,ribbons,renderedTs,seals,stockAvailability,store,storeStartDate,storeEndDate,title,timezoneId,zones,relevancyScore,keywordScore,semanticScore,keywordScoreRaw,ratingScore,freshnessScore,searchHubImpressions,searchHubClicks,searchHubCarts,businessRuleFactor,position,origPos,simi,list,listId,listName,hashParams
+11401988	LIGHTHOUSE BAY Skin On Salmon Darnes					fish-seafood
+# ageRestriction,hasColors,awards,canonicalPath,canonicalUrl,category,cutoutimageV2,dealOfDay,designTheme,disclaimers,displayFreeDelivery,energyLabels,erpNumber,flashSales,fullTitle,gs1Attributes,guaranteeLabels,havingPrice,havingThreesixty,havingVideos,highlightedSeals,ians,image,image_V1,isLidlGiftCard,isUsedProduct,itemId,imageList,imageList_V1,imageList_V2,keyfacts,lidlPlus,multipack,nat,online,preventSelling,price,productId,productType,productOrigin,quickAddToCart,regions,regionsV2,regionsPrices,ribbons,renderedTs,seals,stockAvailability,store,storeStartDate,storeEndDate,title,timezoneId,zones,relevancyScore,keywordScore,semanticScore,keywordScoreRaw,ratingScore,freshnessScore,searchHubImpressions,searchHubClicks,searchHubCarts,businessRuleFactor,position,origPos,simi,list,listId,listName,hashParams
+11397540	Fresh Irish Mini Chicken Breast Fillets					meat-poultry
+11399223	Irish Lean Pork Mince					meat-poultry
+11400347	Irish Diced Chicken Breast Fillets					meat-poultry
+11402069	Fresh Irish Chicken Thigh Fillets					meat-poultry
+11403872	Beef & Pork Meatballs					meat-poultry
+11404111	2 Irish Skinny Beef Burgers					meat-poultry
+11404804	Irish Pork Loin Chops					meat-poultry
+11397540	Fresh Irish Mini Chicken Breast Fillets					poultry
+11400347	Irish Diced Chicken Breast Fillets					poultry
+11402069	Fresh Irish Chicken Thigh Fillets					poultry
+11403872	Beef & Pork Meatballs					beef
+11404111	2 Irish Skinny Beef Burgers					beef
+11399223	Irish Lean Pork Mince					pork
+11404804	Irish Pork Loin Chops					pork
+11000287	MILBONA High Protein Coffee Drink			0.99		cheese-dairy-eggs
+11003721	MILBONA High Protein Yogurts			0.89		cheese-dairy-eggs
+11003723	MILBONA High Protein Quark			0.89		cheese-dairy-eggs
+11004506	MILBONA High Protein Drinks Chocolate			1.69		cheese-dairy-eggs
+11006120	MILBONA High Protein Mousse			1.29		cheese-dairy-eggs
+11006477	MILBONA High Protein Rice Pudding			0.85		cheese-dairy-eggs
+11006897	MILBONA High Protein Whipped Pudding					cheese-dairy-eggs
+11028485	High Protein Mozzarella			1.69		cheese-dairy-eggs
+11028923	MILBONA High Protein Chocolate Pudding			2.49		cheese-dairy-eggs
+11105122	MILBONA High Protein Natural Yogurt			2.59		cheese-dairy-eggs
+11105125	MILBONA High Protein stracciatella			1.99		cheese-dairy-eggs
+11121644	MILBONA High Protein Salted Caramel Granola			1.69		cheese-dairy-eggs
+11138091	VEMONDO Oatdrink 0% Sugar					cheese-dairy-eggs
+11138618	MILBONA XXL High Protein Vanilla Pudding			2.49		cheese-dairy-eggs
+11235214	MILBONA High Protein Quark To Go			1.19		cheese-dairy-eggs
+11399113	YOPLAIT Petit Filous Big Pots					cheese-dairy-eggs
+11401032	YOPLAIT Petit Filous Frubes					cheese-dairy-eggs
+11401082	YOPLAIT Petit Filous Big Pots					cheese-dairy-eggs
+11402557	YOPLAIT Yop					cheese-dairy-eggs
+11683440	MILBONA High Protein Yogurt Pouch			1.19		cheese-dairy-eggs
+11000287	MILBONA High Protein Coffee Drink			0.99		milk-cream
+11004506	MILBONA High Protein Drinks Chocolate			1.69		milk-cream
+11138091	VEMONDO Oatdrink 0% Sugar					milk-cream
+11003721	MILBONA High Protein Yogurts			0.89		yogurt
+11003723	MILBONA High Protein Quark			0.89		yogurt
+11105122	MILBONA High Protein Natural Yogurt			2.59		yogurt
+11105125	MILBONA High Protein stracciatella			1.99		yogurt
+11121644	MILBONA High Protein Salted Caramel Granola			1.69		yogurt
+11235214	MILBONA High Protein Quark To Go			1.19		yogurt
+11399113	YOPLAIT Petit Filous Big Pots					yogurt
+11401032	YOPLAIT Petit Filous Frubes					yogurt
+11401082	YOPLAIT Petit Filous Big Pots					yogurt
+11402557	YOPLAIT Yop					yogurt
+11683440	MILBONA High Protein Yogurt Pouch			1.19		yogurt
+11028485	High Protein Mozzarella			1.69		cheese
+11006120	MILBONA High Protein Mousse			1.29		desserts
+11006477	MILBONA High Protein Rice Pudding			0.85		desserts
+11006897	MILBONA High Protein Whipped Pudding					desserts
+11028923	MILBONA High Protein Chocolate Pudding			2.49		desserts
+11138618	MILBONA XXL High Protein Vanilla Pudding			2.49		desserts
+11677252	CHEF SELECT High Protein Soup			1.89		food-cupboard
+11677252	CHEF SELECT High Protein Soup			1.89		soups-sauces
+11677192	High Protein Sandwich			2.19		salads-fruit-antipasti-to-go
+11691888	Low Sugar/No Refine Sugar Granola					cereals-spreads

@@ -1,0 +1,114 @@
+# www.lidl.it 1020 44
+# {"basePrice":{"prefix":false,"text":"1 kg = 2.98 €"},"currencyCode":"EUR","currencyCodeSecond":"","currencySymbol":"€","currencySymbolSecond":"","discount":{"absoluteDiscount":0.5,"deletedPrice":1.99,"discountHasStar":false,"fromRecommendedPrice":false,"hideBargainHint":false,"bargainHintEnabled":false,"bargainHintText":"BargainHint_Text","percentageDiscount":25,"showDiscount":true,"showFrom":false,"showPercentage":true,"showUpTo":false},"displayedCurrency":"€","hasStar":true,"hasVat":false,"oldPrice":1.99,"packaging":{"text":"500 g confezione"},"price":1.49,"priceTheme":"white_red","specialTaxes":[],"variantsHaveDifferentPrices":false}
+# ageRestriction,hasColors,awards,canonicalPath,canonicalUrl,category,cutoutimageV2,dealOfDay,designTheme,disclaimers,displayFreeDelivery,energyLabels,erpNumber,flashSales,fullTitle,gs1Attributes,guaranteeLabels,havingPrice,havingThreesixty,havingVideos,highlightedSeals,ians,image,image_V1,isLidlGiftCard,isUsedProduct,itemId,imageList,imageList_V1,imageList_V2,keyfacts,lidlPlus,multipack,nat,online,preventSelling,price,productId,productType,productOrigin,quickAddToCart,regions,regionsV2,regionsPrices,ribbons,renderedTs,seals,stockAvailability,store,storeStartDate,storeEndDate,title,timezoneId,zones,relevancyScore,keywordScore,semanticScore,keywordScoreRaw,ratingScore,freshnessScore,searchHubImpressions,searchHubClicks,searchHubCarts,businessRuleFactor,position,origPos,simi,list,listId,listName,hashParams
+11029529	Funghi Champignon	500 g confezione	1 kg = 2.98 €	1.49	1.99	frutta-e-verdura
+# {"basePrice":{"prefix":false,"text":"1 kg = 1.24 €"},"currencyCode":"EUR","currencyCodeSecond":"","currencySymbol":"€","currencySymbolSecond":"","discount":{"absoluteDiscount":0.6,"deletedPrice":1.59,"discountHasStar":false,"fromRecommendedPrice":false,"hideBargainHint":false,"bargainHintEnabled":false,"bargainHintText":"BargainHint_Text","percentageDiscount":37,"showDiscount":true,"showFrom":false,"showPercentage":true,"showUpTo":false},"displayedCurrency":"€","hasStar":true,"hasVat":false,"oldPrice":1.59,"packaging":{"text":"800 g confezione"},"price":0.99,"priceTheme":"white_red","specialTaxes":[],"variantsHaveDifferentPrices":false}
+11029670	Carote del Fucino IGP	800 g confezione	1 kg = 1.24 €	0.99	1.59	frutta-e-verdura
+11029903	Avocado					frutta-e-verdura
+11029973	Pere Abate					frutta-e-verdura
+11030015	Uva scura senza semi					frutta-e-verdura
+11030020	Uva bianca senza semi	500 g confezione	1 kg = 3.98 €	1.99	2.99	frutta-e-verdura
+11113446	Clementine	1 kg rete		1.15	1.79	frutta-e-verdura
+11150945	Mirtilli					frutta-e-verdura
+11151097	Pomodori Piccadilly	500 g confezione	1 kg = 2.98 €	1.49	1.99	frutta-e-verdura
+11151149	Zucca Butternut					frutta-e-verdura
+12325531	Arance Tarocco					frutta-e-verdura
+11000244	VEMONDO Bits & Chips vegani	350 g confezione	1 kg = 9.40 €	3.29		cibo-congelato-cibo-congelato
+11003797	VEMONDO Macinato vegano	275 g confezione	1 kg = 9.05 €	2.49		cibo-congelato-cibo-congelato
+11004730	VEMONDO Gyros vegano con cipolla	300 g confezione	1 kg = 8.30 €	2.49		cibo-congelato-cibo-congelato
+11005209	OCEAN SEA Gamberetti boreali	270 g (sgocc.) confezione	1 kg (sgocc.) = 15.89 €	4.29	5.49	cibo-congelato-cibo-congelato
+11006626	TAVERNA GIUSEPPE Mini pizze Margherita	4x 90 g confezione	1 kg = 4.42 €	1.59	1.99	cibo-congelato-cibo-congelato
+11106016	NORIBERICA Tranci di pesce spada	500 g confezione	1 kg = 10.98 €	5.49	6.99	cibo-congelato-cibo-congelato
+11083685	GASTRONOMIA DI MARE Merluzzo d'Alaska panato	300 g confezione	1 kg = 7.63 €	2.29	2.99	pesce-e-frutti-di-mare
+11136997	GASTRONOMIA DI MARE Bastoncini di surimi	405 g confezione	1 kg = 5.65 €	2.29	2.89	pesce-e-frutti-di-mare
+11137023	GASTRONOMIA DI MARE Filetti di limanda alla mugnaia	200 g confezione	1 kg = 13.45 €	2.69	3.39	pesce-e-frutti-di-mare
+11142192	GASTRONOMIA DI MARE Bocconcini di polpo	110 g (sgocc.) confezione	1 kg (sgocc.) = 29.00 €	3.19	3.99	pesce-e-frutti-di-mare
+11146907	GASTRONOMIA DI MARE Filetti di alici marinate					pesce-e-frutti-di-mare
+11150095	GASTRONOMIA DI MARE Filetto di branzino					pesce-e-frutti-di-mare
+11029903	Avocado					la-frutta
+11029973	Pere Abate					la-frutta
+11030015	Uva scura senza semi					la-frutta
+11030020	Uva bianca senza semi	500 g confezione	1 kg = 3.98 €	1.99	2.99	la-frutta
+11113446	Clementine	1 kg rete		1.15	1.79	la-frutta
+11150945	Mirtilli					la-frutta
+12325531	Arance Tarocco					la-frutta
+11029529	Funghi Champignon	500 g confezione	1 kg = 2.98 €	1.49	1.99	verdure
+11029670	Carote del Fucino IGP	800 g confezione	1 kg = 1.24 €	0.99	1.59	verdure
+11151097	Pomodori Piccadilly	500 g confezione	1 kg = 2.98 €	1.49	1.99	verdure
+11151149	Zucca Butternut					verdure
+11000315	VEMONDO Tofu	180 g confezione	1 kg = 5.50 €	0.99		carne-e-pollame
+11081253	VEMONDO Cotolette vegetali con spinaci	200 g confezione	1 kg = 10.95 €	2.19		carne-e-pollame
+11118140	VEMONDO Cubetti vegani gusto speck	140 g confezione	1 kg = 14.21 €	1.99		carne-e-pollame
+11140011	Salsiccia di suino alla mantovana					carne-e-pollame
+11140174	DAL SALUMIERE Salame Gran Fetta	100 g confezione	1 kg = 17.90 €	1.79	2.29	carne-e-pollame
+11140216	Salsiccia di tacchino	450 g confezione	1 kg = 4.64 €	2.09	2.99	carne-e-pollame
+11140221	Petto di pollo intero	Al kg		6.49	7.99	carne-e-pollame
+11141264	Rollata allo speck	600 g confezione	1 kg = 13.32 €	7.99		carne-e-pollame
+11141360	DAL SALUMIERE Spianata piccante	120 g confezione	1 kg = 13.75 €	1.65	2.39	carne-e-pollame
+11141653	DAL SALUMIERE Prosciutto cotto Praga alta qualità					carne-e-pollame
+11141732	Tagliata di bovino adulto scottona	Al kg		16.99	19.99	carne-e-pollame
+11142744	Filetto di maiale	Al kg		7.99	9.99	carne-e-pollame
+11144169	DAL SALUMIERE Prosciutto crudo light	100 g confezione	1 kg = 19.90 €	1.99	2.59	carne-e-pollame
+11146665	DELUXE Speck Riserva					carne-e-pollame
+11147749	Anelli di pollo croccanti	270 g confezione	1 kg = 9.22 €	2.49		carne-e-pollame
+11209024	BUTCHER'S Trancio di coppa di suino	Al kg		6.99		carne-e-pollame
+11332611	Mazzancolle XXL	400 g confezione	1 kg = da 27.72 a 19.98 €	7.99		carne-e-pollame
+11472189	VEMONDO Preparazioni vegane	200 g confezione	1 kg = 12.45 €	2.49		carne-e-pollame
+11662178	Roastbeef all'Inglese					carne-e-pollame
+11140216	Salsiccia di tacchino	450 g confezione	1 kg = 4.64 €	2.09	2.99	pollame
+11140221	Petto di pollo intero	Al kg		6.49	7.99	pollame
+11147749	Anelli di pollo croccanti	270 g confezione	1 kg = 9.22 €	2.49		pollame
+11081253	VEMONDO Cotolette vegetali con spinaci	200 g confezione	1 kg = 10.95 €	2.19		carne-di-manzo
+11118140	VEMONDO Cubetti vegani gusto speck	140 g confezione	1 kg = 14.21 €	1.99		carne-di-manzo
+11141264	Rollata allo speck	600 g confezione	1 kg = 13.32 €	7.99		carne-di-manzo
+11141732	Tagliata di bovino adulto scottona	Al kg		16.99	19.99	carne-di-manzo
+11140011	Salsiccia di suino alla mantovana					carne-di-maiale
+11142744	Filetto di maiale	Al kg		7.99	9.99	carne-di-maiale
+11209024	BUTCHER'S Trancio di coppa di suino	Al kg		6.99		carne-di-maiale
+11140174	DAL SALUMIERE Salame Gran Fetta	100 g confezione	1 kg = 17.90 €	1.79	2.29	salumi-e-affettati
+11141360	DAL SALUMIERE Spianata piccante	120 g confezione	1 kg = 13.75 €	1.65	2.39	salumi-e-affettati
+11141653	DAL SALUMIERE Prosciutto cotto Praga alta qualità					salumi-e-affettati
+11144169	DAL SALUMIERE Prosciutto crudo light	100 g confezione	1 kg = 19.90 €	1.99	2.59	salumi-e-affettati
+11146665	DELUXE Speck Riserva					salumi-e-affettati
+11332611	Mazzancolle XXL	400 g confezione	1 kg = da 27.72 a 19.98 €	7.99		salumi-e-affettati
+11662178	Roastbeef all'Inglese					salumi-e-affettati
+11000315	VEMONDO Tofu	180 g confezione	1 kg = 5.50 €	0.99		sostituti-della-carne
+11472189	VEMONDO Preparazioni vegane	200 g confezione	1 kg = 12.45 €	2.49		sostituti-della-carne
+11000097	Preparazione vegana spalmabile	175 g confezione	1 kg = 10.23 €	1.79		formaggi-latticini-e-uova
+11005482	MILBONA High Protein bevanda XXL	420 g confezione	1 kg = da 4.26 a 3.55 €	1.49		formaggi-latticini-e-uova
+11040794	MILBONA Scamorza	300 g confezione	1 kg = 5.63 €	1.69	2.49	formaggi-latticini-e-uova
+11115834	LATTERIA Mozzarella High Protein	3x 100 g confezione	1 kg = 8.30 €	2.49		formaggi-latticini-e-uova
+11144050	LATTERIA Yogurt fior di latte con cereali e biscotti al cioccolato senza lattosio	150 g confezione	1 kg = 5.27 €	0.79		formaggi-latticini-e-uova
+11144051	LATTERIA Yogurt alla vaniglia con preparazione di lamponi senza lattosio	150 g confezione	1 kg = 5.27 €	0.79		formaggi-latticini-e-uova
+11144785	ANTICHI MAESTRI Grana Padano DOP in scaglie	100 g confezione	1 kg = 14.90 €	1.49	1.99	formaggi-latticini-e-uova
+11148025	MILBONA Mozzarella di Bufala Campana DOP senza lattosio	125 g confezione	1 kg = 11,92 €	1.49		formaggi-latticini-e-uova
+11148157	LATTERIA Latte parzialmente scremato senza lattosio	6x 1 l confezione	1 l = da 1.19 a 0.93 €	5.59		formaggi-latticini-e-uova
+11673381	MILBONA Budino High Protein con topping	200 g confezione	1 kg = 5.95 €	1.19		formaggi-latticini-e-uova
+11148157	LATTERIA Latte parzialmente scremato senza lattosio	6x 1 l confezione	1 l = da 1.19 a 0.93 €	5.59		latte-e-panna
+11005482	MILBONA High Protein bevanda XXL	420 g confezione	1 kg = da 4.26 a 3.55 €	1.49		yogurt
+11144050	LATTERIA Yogurt fior di latte con cereali e biscotti al cioccolato senza lattosio	150 g confezione	1 kg = 5.27 €	0.79		yogurt
+11144051	LATTERIA Yogurt alla vaniglia con preparazione di lamponi senza lattosio	150 g confezione	1 kg = 5.27 €	0.79		yogurt
+11000097	Preparazione vegana spalmabile	175 g confezione	1 kg = 10.23 €	1.79		formaggio
+11040794	MILBONA Scamorza	300 g confezione	1 kg = 5.63 €	1.69	2.49	formaggio
+11115834	LATTERIA Mozzarella High Protein	3x 100 g confezione	1 kg = 8.30 €	2.49		formaggio
+11144785	ANTICHI MAESTRI Grana Padano DOP in scaglie	100 g confezione	1 kg = 14.90 €	1.49	1.99	formaggio
+11148025	MILBONA Mozzarella di Bufala Campana DOP senza lattosio	125 g confezione	1 kg = 11,92 €	1.49		formaggio
+11673381	MILBONA Budino High Protein con topping	200 g confezione	1 kg = 5.95 €	1.19		dolci
+11673519	TASTINO Panini per burger proteici	340 g confezione	1 kg = 4.38 €	1.49		panetteria
+11673519	TASTINO Panini per burger proteici	340 g confezione	1 kg = 4.38 €	1.49		toast-e-prodotti-da-forno-a-lunga-conservazione
+11000417	DAL SALUMIERE Cotechino Modena IGP	500 g confezione	1 kg = 5.98 €	2.99	3.99	dispensa
+11139822	CAMPO LARGO Lenticchie verdi	500 g	1 kg = 1.58 €	0.79		dispensa
+11143507	BARESA Peperoni a quarti in agrodolce	160 g (sgocc.) confezione	1 kg (sgocc.) = 5.31 €	0.85	1.15	dispensa
+11144410	CAMPO LARGO Lenticchie rosse	500 g confezione	1 kg = 1.58 €	0.79	1.09	dispensa
+11139822	CAMPO LARGO Lenticchie verdi	500 g	1 kg = 1.58 €	0.79		riso-pasta-e-legumi
+11144410	CAMPO LARGO Lenticchie rosse	500 g confezione	1 kg = 1.58 €	0.79	1.09	riso-pasta-e-legumi
+11000417	DAL SALUMIERE Cotechino Modena IGP	500 g confezione	1 kg = 5.98 €	2.99	3.99	conserve-di-carne-e-pesce
+11143507	BARESA Peperoni a quarti in agrodolce	160 g (sgocc.) confezione	1 kg (sgocc.) = 5.31 €	0.85	1.15	sottaceti
+11135714	CROWNFIELD Porridge senza zuccheri aggiunti	450 g confezione	1 kg = 6.64 €	2.99		cereali-e-creme-spalmabili
+11330984	TASTINO High Protein wrap	372 g confezione	1 kg = 5.35 €	1.99		cereali-e-creme-spalmabili
+11330984	TASTINO High Protein wrap	372 g confezione	1 kg = 5.35 €	1.99		marmellate-creme-spalmabili-e-miele
+11003797	VEMONDO Macinato vegano	275 g confezione	1 kg = 9.05 €	2.49		piatti-pronti-surgelati
+11004730	VEMONDO Gyros vegano con cipolla	300 g confezione	1 kg = 8.30 €	2.49		piatti-pronti-surgelati
+11000244	VEMONDO Bits & Chips vegani	350 g confezione	1 kg = 9.40 €	3.29		pesce-e-frutti-di-mare-surgelati
+11005209	OCEAN SEA Gamberetti boreali	270 g (sgocc.) confezione	1 kg (sgocc.) = 15.89 €	4.29	5.49	pesce-e-frutti-di-mare-surgelati
+11106016	NORIBERICA Tranci di pesce spada	500 g confezione	1 kg = 10.98 €	5.49	6.99	pesce-e-frutti-di-mare-surgelati

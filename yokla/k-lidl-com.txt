@@ -1,0 +1,1619 @@
+# www.lidl.com 4598 44
+# {"basePrice":{"prefix":false,"text":"$ 1.33 per lb."},"currencyCode":"USD","currencyCodeSecond":"","currencySymbol":"$","currencySymbolSecond":"","discount":{"absoluteDiscount":0.5,"deletedPrice":4.49,"discountHasStar":false,"fromRecommendedPrice":false,"hideBargainHint":false,"bargainHintEnabled":false,"bargainHintText":"","percentageDiscount":11,"showDiscount":true,"showFrom":false,"showPercentage":true,"showUpTo":false},"displayedCurrency":"$","hasStar":true,"hasVat":false,"oldPrice":4.49,"packaging":{"text":"3 lb."},"price":3.99,"priceTheme":"white_red","specialTaxes":[],"variantsHaveDifferentPrices":false}
+# ageRestriction,hasColors,awards,canonicalPath,canonicalUrl,category,cutoutimageV2,dealOfDay,designTheme,disclaimers,displayFreeDelivery,energyLabels,erpNumber,flashSales,fullTitle,gs1Attributes,guaranteeLabels,havingPrice,havingThreesixty,havingVideos,highlightedSeals,ians,image,image_V1,isLidlGiftCard,isUsedProduct,itemId,imageList,imageList_V1,imageList_V2,keyfacts,lidlPlus,multipack,nat,online,preventSelling,price,productId,productType,productOrigin,quickAddToCart,regions,regionsV2,regionsPrices,ribbons,renderedTs,seals,stockAvailability,store,title,timezoneId,zones,relevancyScore,keywordScore,semanticScore,keywordScoreRaw,ratingScore,freshnessScore,searchHubImpressions,searchHubClicks,searchHubCarts,businessRuleFactor,position,origPos,simi,list,listId,listName,hashParams
+11237374	organic russet potatoes, 3 lb. bag	3 lb.	$ 1.33 per lb.	3.99	4.49	fruit-vegetables
+# {"basePrice":{"prefix":false,"text":"$ 2.70 per lb."},"currencyCode":"USD","currencyCodeSecond":"","currencySymbol":"$","currencySymbolSecond":"","displayedCurrency":"$","hasStar":true,"hasVat":false,"packaging":{"text":"2 lb."},"price":5.39,"priceTheme":"white_red","specialTaxes":[],"variantsHaveDifferentPrices":false}
+11237954	organic green seedless grapes, 2 lb. pack	2 lb.	$ 2.70 per lb.	5.39		fruit-vegetables
+11237996	donut peaches		$ 3.99 per lb.	3.99		fruit-vegetables
+11238005	heirloom pumpkin	1 Piece	$ 2.99 each	2.99	4.69	fruit-vegetables
+11238008	plums		$ 3.49 per lb.	3.49		fruit-vegetables
+11238034	gourds	5 Piece	$ 0.30 each	1.49	1.99	fruit-vegetables
+11238039	sliced white mushrooms	8 oz.	$ 0.17 per oz.	1.39		fruit-vegetables
+11238058	avocados	4 Piece	$ 1.12 each	4.49		fruit-vegetables
+11238070	nectarines		$ 2.99 per lb.	2.99		fruit-vegetables
+11238086	tiger stripe pumpkins	3 Piece	$ 0.50 each	1.49	1.99	fruit-vegetables
+11238094	red cabbage		$ 1.35 per lb.	1.35		fruit-vegetables
+11238105	cucumber	1 Piece	$ 0.79 each	0.79		fruit-vegetables
+11238119	whole baby bella mushrooms	8 oz.	$ 0.19 per oz.	1.49		fruit-vegetables
+11238129	cantaloupe	1 Piece	$ 2.55 each	2.55		fruit-vegetables
+11238177	persimmons	1 Piece	$ 1.89 each	1.89		fruit-vegetables
+11238193	organic red seedless grapes, 2 lb. bag	2 lb.	$ 2.70 per lb.	5.39		fruit-vegetables
+11238202	white onions	2 lb.	$ 1.40 per lb.	2.79		fruit-vegetables
+11239688	ginger		$ 4.29 per lb.	4.29		fruit-vegetables
+11239755	French green beans, 1 lb.	1 lb.	$ 3.15 per lb.	3.15	3.65	fruit-vegetables
+11239757	carrot chips	16 oz.	$ 0.14 per oz.	2.29		fruit-vegetables
+11239760	organic rainbow carrots	2 lb.	$ 1.50 per lb.	2.99		fruit-vegetables
+11239761	pineapple	1 Piece	$ 1.95 each	1.95		fruit-vegetables
+11239762	radishes	1 lb.	$ 1.85 per lb.	1.85		fruit-vegetables
+11239763	golden canary melon	1 Piece	$ 4.99 each	4.99		fruit-vegetables
+11239764	PEAK HARVEST Peak Harvest shredded carrots	10 oz.	$ 0.20 per oz.	1.99		fruit-vegetables
+11239768	organic Gala apples, 2 lb. bag	2 lb.	$ 1.90 per lb.	3.79		fruit-vegetables
+11239771	eggplant	1 Piece	$ 1.75 each	1.75		fruit-vegetables
+11239775	Vidalia onions	3 lb.	$ 1.16 per lb.	3.49		fruit-vegetables
+11239778	sweet yellow onions	3 lb.	$ 1.10 per lb.	3.29		fruit-vegetables
+11239792	yellow potatoes, 5 lb. bag	5 lb.	$ 0.80 per lb.	3.99	4.09	fruit-vegetables
+11239829	THE LITTLE POTATO CO.™ the Little Potato Co.™ golden baby potatoes	1.5 lb.	$ 1.70 per lb.	2.55		fruit-vegetables
+11239842	THE LITTLE POTATO CO.™ the Little Potato Co.™ Little Yellows™ fresh potatoes	1.5 lb.	$ 1.83 per lb.	2.75		fruit-vegetables
+11239854	sugar snap peas	8 oz.	$ 0.35 per oz.	2.79		fruit-vegetables
+11239875	green beans	12 oz.	$ 0.23 per oz.	2.79		fruit-vegetables
+11239876	baby spinach	16 oz.	$ 0.35 per oz.	5.55		fruit-vegetables
+11239884	peeled garlic	6 oz.	$ 0.53 per oz.	3.15	3.25	fruit-vegetables
+11239919	grapefruit	3 lb.	$ 1.16 per lb.	3.49		fruit-vegetables
+11239961	grapefruit	1 Piece	$ 1.45 each	1.45		fruit-vegetables
+11239966	green bell peppers, 3 count	3 Piece	$ 0.93 each	2.79	2.89	fruit-vegetables
+11239967	cilantro	1 Piece	$ 0.79 each	0.79		fruit-vegetables
+11239971	black seedless grapes		$ 2.49 per lb.	2.49		fruit-vegetables
+11239972	beefsteak tomatoes		$ 3.45 per lb.	3.45		fruit-vegetables
+11239973	red seedless grapes		$ 1.99 per lb.	1.99		fruit-vegetables
+11239974	romaine hearts, 3 pack	3 Piece	$ 1.25 each	3.75		fruit-vegetables
+11239980	sliced baby bella mushrooms	8 oz.	$ 0.31 per oz.	2.45		fruit-vegetables
+11240104	navel oranges, 8 lb.	8 lb.	$ 1.00 per lb.	7.99		fruit-vegetables
+11240108	plums	2 lb.	$ 2.10 per lb.	4.19		fruit-vegetables
+11240109	Pink Lady apples, 3 lb.	3 lb.	$ 1.30 per lb.	3.89	4.99	fruit-vegetables
+11237160	BON GELATI Bon Gelati butter pecan ice cream	48 fl.oz.	$ 0.06 per fl.oz.	3.09		frozen-food-frozen-food
+11237162	OCEAN SEA Ocean Sea frozen wild caught pink salmon	32 oz.	$ 0.47 per oz.	14.99		frozen-food-frozen-food
+11237192	BON GELATI Bon Gelati chocolate ice cream	48 fl.oz.	$ 0.06 per fl.oz.	3.09		frozen-food-frozen-food
+11237193	LIDL PREFERRED SELECTION Lidl Preferred Selection frozen wild Alaska sockeye salmon fillets	12 oz.	$ 0.75 per oz.	8.99	12.95	frozen-food-frozen-food
+11237202	LIDL PREFERRED SELECTION Lidl Preferred Selection frozen cooked shrimp ring tray with cocktail sauce	16 oz.	$ 0.62 per oz.	9.95	12.99	frozen-food-frozen-food
+11237209	Main Dish baby back pork ribs with barbecue sauce	24 oz.	$ 0.41 per oz.	9.89		frozen-food-frozen-food
+11237245	PEAK HARVEST Peak Harvest frozen whole strawberries	16 oz.	$ 0.12 per oz.	1.99	2.95	frozen-food-frozen-food
+11237253	BON GELATI Bon Gelati cookies & cream ice cream	48 fl.oz.	$ 0.06 per fl.oz.	3.09		frozen-food-frozen-food
+11237272	GELATELLI Gelatelli mint chip ice cream	48 fl.oz.	$ 0.06 per fl.oz.	3.09		frozen-food-frozen-food
+11237290	PEAK HARVEST Peak Harvest frozen mixed fruit	16 oz.	$ 0.12 per oz.	1.99	2.95	frozen-food-frozen-food
+11237334	PEAK HARVEST Peak Harvest frozen broccoli cuts	12 oz.	$ 0.08 per oz.	0.94		frozen-food-frozen-food
+11237395	sliced carrots	15 oz.	$ 0.07 per oz.	0.99		frozen-food-frozen-food
+11237401	PEAK HARVEST Peak Harvest frozen rosemary garlic potato & vegetable blend	12 oz.	$ 0.32 per oz.	3.79		frozen-food-frozen-food
+11237420	1001 DELIGHTS 1001 delights frozen pide Turkish style pizza with cheese	14.1 oz.	$ 0.21 per oz.	2.99		frozen-food-frozen-food
+11237465	OCEAN SEA Ocean Sea frozen Atlantic salmon skinless fillet portions, family size	21.1 oz.	$ 0.62 per oz.	12.99		frozen-food-frozen-food
+11237508	TRATTORIA ALFREDO Trattoria Alfredo frozen cheese stuffed crust pizza, pepperoni	28.7 oz.	$ 0.25 per oz.	7.15		frozen-food-frozen-food
+11237511	EL MONTEREY® El Monterey® frozen steak and cheese taquitos	20 oz.	$ 0.40 per oz.	7.98		frozen-food-frozen-food
+11237564	GELATELLI Gelatelli frozen mix classic dairy dessert bars, family size	32.4 fl.oz.	$ 0.24 per fl.oz.	7.89		frozen-food-frozen-food
+11237606	frozen buttermilk pancakes	33 oz.	$ 0.12 per oz.	3.95		frozen-food-frozen-food
+11237714	BON GELATI Bon Gelati frozen almond dairy dessert bars, family size	32.4 fl.oz.	$ 0.18 per fl.oz.	5.99		frozen-food-frozen-food
+11237759	frozen French toast sticks, double cinnamon	16 oz.	$ 0.18 per oz.	2.95		frozen-food-frozen-food
+11237839	CHECKERS® Checkers® Rally's® frozen famous seasoned fries	28 oz.	$ 0.17 per oz.	4.64		frozen-food-frozen-food
+11237890	baking powder	5.3 oz.	$ 0.25 per oz.	1.35		frozen-food-frozen-food
+11237979	PEAK HARVEST Peak Harvest frozen steamable petite peas	12 oz.	$ 0.17 per oz.	1.99		frozen-food-frozen-food
+11238036	frozen palak paneer	10 oz.	$ 0.40 per oz.	3.99		frozen-food-frozen-food
+11238046	PEAK HARVEST Peak Harvest frozen steamable mixed vegetables	12 oz.	$ 0.08 per oz.	0.98		frozen-food-frozen-food
+11238048	FRESHONA Freshona frozen super sweet corn	12 oz.	$ 0.07 per oz.	0.86		frozen-food-frozen-food
+11238071	PEAK HARVEST Peak Harvest frozen mango chunks	16 oz.	$ 0.12 per oz.	1.99	3.09	frozen-food-frozen-food
+11238102	OCEAN SEA Ocean Sea frozen large raw shrimp, 31-40	12 oz.	$ 0.58 per oz.	6.99		frozen-food-frozen-food
+11238162	PEAK HARVEST Peak Harvest frozen edamame with shell	12 oz.	$ 0.16 per oz.	1.89		frozen-food-frozen-food
+11238173	FRESHONA Freshona frozen cut green beans	12 oz.	$ 0.08 per oz.	0.98		frozen-food-frozen-food
+11238201	OCEAN SEA Ocean Sea frozen breaded fish sticks, family size	31.7 oz.	$ 0.22 per oz.	6.99		frozen-food-frozen-food
+11238295	GELATELLI Gelatelli frozen dairy dessert bars, pistachio & chocolate	12.1 fl.oz.	$ 0.54 per fl.oz.	6.49		frozen-food-frozen-food
+11238394	PEAK HARVEST Peak Harvest frozen sweet peas	12 oz.	$ 0.08 per oz.	0.98		frozen-food-frozen-food
+11238404	BANQUET® Banquet® frozen chicken pot pie	7 oz.	$ 0.14 per oz.	0.99		frozen-food-frozen-food
+11238446	KELLOGG'S® Kellogg's® Eggo® frozen buttermilk waffles	12.3 oz.	$ 0.24 per oz.	2.96		frozen-food-frozen-food
+11238500	EDWARDS® Edward's® Hershey's® frozen chocolate crème pie	25.5 oz.	$ 0.23 per oz.	5.87	6.87	frozen-food-frozen-food
+11238506	SOL&MAR Sol&Mar frozen churro loops	17.6 oz.	$ 0.17 per oz.	2.99		frozen-food-frozen-food
+11238554	frozen seasoned curly French fried potatoes	22.9 oz.	$ 0.12 per oz.	2.79		frozen-food-frozen-food
+11238589	RED BARON® Red Baron® frozen deep dish pizza singles, four cheese	11.2 oz.	$ 0.35 per oz.	3.97		frozen-food-frozen-food
+11238591	RED BARON® Red Baron® frozen pepperoni pizza, classic crust	20.6 oz.	$ 0.23 per oz.	4.82		frozen-food-frozen-food
+11238600	RED BARON® Red Baron® frozen deep dish pizza singles, pepperoni	11.2 oz.	$ 0.35 per oz.	3.97		frozen-food-frozen-food
+11238602	RED BARON® Red Baron® frozen four cheese pizza, classic crust	21.06 oz.	$ 0.23 per oz.	4.82		frozen-food-frozen-food
+11238644	KLONDIKE® Klondike® original ice cream bars	27 fl.oz.	$ 0.15 per fl.oz.	3.97		frozen-food-frozen-food
+11238684	NESTLÉ® Nestlé® frozen drumstick, vanilla	36.8 fl.oz.	$ 0.18 per fl.oz.	6.74		frozen-food-frozen-food
+11238804	TRATTORIA ALFREDO Trattoria Alfredo frozen BBQ recipe chicken crispy thin crust pizza	17.96 oz.	$ 0.25 per oz.	4.45		frozen-food-frozen-food
+11238846	PHILADELPHIA Philadelphia Original Cream Cheese	8 oz.	$ 0.37 per oz.	2.98		frozen-food-frozen-food
+11238935	OCEAN SEA Ocean Sea frozen battered Alaskan pollock fish fillets	18.5 oz.	$ 0.31 per oz.	5.69		frozen-food-frozen-food
+11238628	FISH MARKET Fish Market Chilean Atlantic salmon skin on fillet portions		$ 9.69 per lb.	9.69		fish-seafood
+11238687	FISH MARKET Fish Market Chilean Atlantic salmon portion with Mediterranean herb		$ 11.89 per lb.	11.89		fish-seafood
+11239036	ACME™ Acme™ Nova smoked salmon snacks	8 oz.	$ 1.50 per oz.	11.99		fish-seafood
+11239600	ACME™ Acme™ Nova smoked salmon	8 oz.	$ 1.87 per oz.	14.99		fish-seafood
+11239802	FISH MARKET Fish Market Chilean Atlantic salmon whole fillet, skin on		$ 8.69 per lb.	8.69		fish-seafood
+11240178	FISH MARKET Fish Market Chilean Atlantic salmon, skin on portions	12 oz.	$ 0.87 per oz.	10.49		fish-seafood
+11241011	FISH MARKET Fish Market steelhead trout skin on fillet		$ 10.99 per lb.	10.99		fish-seafood
+11244615	Acme™ Nova smoked salmon	4 oz.	$ 2.00 per oz.	7.99		fish-seafood
+11246705	OCEAN SEA Ocean Sea imitation crab meat, leg style	8 oz.	$ 0.25 per oz.	1.99		fish-seafood
+11247097	FISH MARKET Fish Market Faroe Island whole salmon fillet		$ 10.99 per lb.	10.99	11.99	fish-seafood
+11247809	ACME™ Acme™ smoked nova salmon	3 oz.	$ 2.00 per oz.	5.99		fish-seafood
+11248872	FISH MARKET Fish Market Chilean Atlantic salmon whole fillet		$ 8.69 per lb.	8.69		fish-seafood
+11249022	ACME™ Acme™ wild Alaskan sockeye smoked salmon	3 oz.	$ 2.00 per oz.	5.99		fish-seafood
+11249305	FISH MARKET Fish Market Chilean Atlantic salmon skin on portion		$ 9.69 per lb.	9.69		fish-seafood
+11249473	MERE mere smoked salmon in olive oil	3.88 oz.	$ 0.98 per oz.	3.79		fish-seafood
+11250549	FISH MARKET Fish Market Faroe Islands skin on Atlantic salmon portion		$ 11.99 per lb.	11.99	12.99	fish-seafood
+11250555	FISH MARKET Fish Market Faroe Islands skinless center cut salmon portions	12 oz.	$ 1.08 per oz.	12.99		fish-seafood
+11251042	FISH MARKET Fish Market Chilean Atlantic salmon portion with Mediterranean herb		$ 11.89 per lb.	11.89		fish-seafood
+11320591	FISH MARKET Fish Market steel head trout fillet		$ 10.99 per lb.	10.99		fish-seafood
+11320678	ACME™ Acme™ smoked ahi tuna	3 oz.	$ 1.83 per oz.	5.49		fish-seafood
+12180237	PACIFIC COVE Pacific Cove crab claw meat	16 oz.	$ 0.94 per oz.	14.99		fish-seafood
+12321519	LIDL PREFERRED SELECTION Lidl Preferred Selection Norwegian hot smoked pepper salmon	4 oz.	$ 1.25 per oz.	4.99		fish-seafood
+12321531	LIDL PREFERRED SELECTION Lidl Preferred Selection Norwegian hot smoked salmon trio	12 oz.	$ 1.17 per oz.	13.99		fish-seafood
+12321538	LIDL PREFERRED SELECTION Lidl Preferred Selection Norwegian cold smoked salmon	3 oz.	$ 1.46 per oz.	4.39		fish-seafood
+12321578	LIDL PREFERRED SELECTION Lidl Preferred Selection Norwegian cold smoked salmon	8 oz.	$ 1.25 per oz.	9.99		fish-seafood
+12321767	LIDL PREFERRED SELECTION Lidl Preferred Selection Norwegian cold smoked gravlax style salmon	4 oz.	$ 1.50 per oz.	5.99		fish-seafood
+11237954	organic green seedless grapes, 2 lb. pack	2 lb.	$ 2.70 per lb.	5.39		fruit
+11237996	donut peaches		$ 3.99 per lb.	3.99		fruit
+11238008	plums		$ 3.49 per lb.	3.49		fruit
+11238058	avocados	4 Piece	$ 1.12 each	4.49		fruit
+11238070	nectarines		$ 2.99 per lb.	2.99		fruit
+11238129	cantaloupe	1 Piece	$ 2.55 each	2.55		fruit
+11238177	persimmons	1 Piece	$ 1.89 each	1.89		fruit
+11238193	organic red seedless grapes, 2 lb. bag	2 lb.	$ 2.70 per lb.	5.39		fruit
+11239761	pineapple	1 Piece	$ 1.95 each	1.95		fruit
+11239763	golden canary melon	1 Piece	$ 4.99 each	4.99		fruit
+11239768	organic Gala apples, 2 lb. bag	2 lb.	$ 1.90 per lb.	3.79		fruit
+11239919	grapefruit	3 lb.	$ 1.16 per lb.	3.49		fruit
+11239961	grapefruit	1 Piece	$ 1.45 each	1.45		fruit
+11239971	black seedless grapes		$ 2.49 per lb.	2.49		fruit
+11239973	red seedless grapes		$ 1.99 per lb.	1.99		fruit
+11240104	navel oranges, 8 lb.	8 lb.	$ 1.00 per lb.	7.99		fruit
+11240108	plums	2 lb.	$ 2.10 per lb.	4.19		fruit
+11240109	Pink Lady apples, 3 lb.	3 lb.	$ 1.30 per lb.	3.89	4.99	fruit
+11240112	organic raspberries, 6 oz.	6 oz.	$ 0.55 per oz.	3.29	4.65	fruit
+11240161	mandarins, 3 lb.	3 lb.	$ 1.33 per lb.	3.99		fruit
+11240162	mandarins, 5 lb.	5 lb.	$ 1.24 per lb.	6.19		fruit
+11241840	honeycrisp apples tote		$ 2.19 per lb.	2.19		fruit
+11241841	Dino melons	1 Piece	$ 4.99 each	4.99		fruit
+11241853	organic Honeycrisp apples	2 lb.	$ 3.00 per lb.	5.99		fruit
+11241859	mini avocados	6 Piece	$ 0.37 each	2.19	2.99	fruit
+11241860	golden honeydew melons	1 Piece	$ 4.69 each	4.69		fruit
+11241870	Red Delicious apples, 3 lb. bag	3 lb.	$ 1.02 per lb.	3.05		fruit
+11241879	peaches	2 lb.	$ 1.78 per lb.	3.55		fruit
+11241880	bartlett pear	3 lb.	$ 1.66 per lb.	4.99		fruit
+11241881	sweet cherries		$ 3.99 per lb.	3.99		fruit
+11241904	organic Pink Lady apples	2 lb.	$ 1.80 per lb.	3.59		fruit
+11241908	gold kiwis	1 lb.	$ 4.99 per lb.	4.99		fruit
+11241910	Bartlett pears		$ 2.09 per lb.	2.09		fruit
+11241918	plumcots	2 lb.	$ 2.15 per lb.	4.29		fruit
+11241924	blueberries, family pack, 18 oz.	18 oz.	$ 0.40 per oz.	7.19	8.39	fruit
+11241928	seasonal apple tote		$ 1.99 per lb.	1.99		fruit
+11241929	green seedless grapes		$ 1.09 per lb.	1.09	1.59	fruit
+11241932	Gala apples, 3 lb.	3 lb.	$ 1.16 per lb.	3.49		fruit
+11241933	papaya		$ 1.29 per lb.	1.29		fruit
+11241934	rambutan	12 oz.	$ 0.41 per oz.	4.95		fruit
+11241938	gold kiwi	1 Piece	$ 1.19 each	1.19		fruit
+11241961	pomegranate	1 Piece	$ 2.49 each	2.49		fruit
+11241963	dragon fruit		$ 4.99 per lb.	4.99		fruit
+11241971	organic limes, 1 lb.	1 lb.	$ 2.99 per lb.	2.99	3.15	fruit
+11242016	Honeydew melon	1 Piece	$ 4.69 each	4.69		fruit
+11242029	avocado	1 Piece	$ 0.65 each	0.65		fruit
+11242032	cranberries	12 oz.	$ 0.07 per oz.	0.79	1.99	fruit
+11242033	organic strawberries	1 lb.	$ 6.15 per lb.	6.15		fruit
+11237374	organic russet potatoes, 3 lb. bag	3 lb.	$ 1.33 per lb.	3.99	4.49	vegetables
+11238005	heirloom pumpkin	1 Piece	$ 2.99 each	2.99	4.69	vegetables
+11238034	gourds	5 Piece	$ 0.30 each	1.49	1.99	vegetables
+11238039	sliced white mushrooms	8 oz.	$ 0.17 per oz.	1.39		vegetables
+11238086	tiger stripe pumpkins	3 Piece	$ 0.50 each	1.49	1.99	vegetables
+11238094	red cabbage		$ 1.35 per lb.	1.35		vegetables
+11238105	cucumber	1 Piece	$ 0.79 each	0.79		vegetables
+11238119	whole baby bella mushrooms	8 oz.	$ 0.19 per oz.	1.49		vegetables
+11238202	white onions	2 lb.	$ 1.40 per lb.	2.79		vegetables
+11239688	ginger		$ 4.29 per lb.	4.29		vegetables
+11239755	French green beans, 1 lb.	1 lb.	$ 3.15 per lb.	3.15	3.65	vegetables
+11239757	carrot chips	16 oz.	$ 0.14 per oz.	2.29		vegetables
+11239760	organic rainbow carrots	2 lb.	$ 1.50 per lb.	2.99		vegetables
+11239762	radishes	1 lb.	$ 1.85 per lb.	1.85		vegetables
+11239764	PEAK HARVEST Peak Harvest shredded carrots	10 oz.	$ 0.20 per oz.	1.99		vegetables
+11239771	eggplant	1 Piece	$ 1.75 each	1.75		vegetables
+11239775	Vidalia onions	3 lb.	$ 1.16 per lb.	3.49		vegetables
+11239778	sweet yellow onions	3 lb.	$ 1.10 per lb.	3.29		vegetables
+11239792	yellow potatoes, 5 lb. bag	5 lb.	$ 0.80 per lb.	3.99	4.09	vegetables
+11239829	THE LITTLE POTATO CO.™ the Little Potato Co.™ golden baby potatoes	1.5 lb.	$ 1.70 per lb.	2.55		vegetables
+11239842	THE LITTLE POTATO CO.™ the Little Potato Co.™ Little Yellows™ fresh potatoes	1.5 lb.	$ 1.83 per lb.	2.75		vegetables
+11239854	sugar snap peas	8 oz.	$ 0.35 per oz.	2.79		vegetables
+11239875	green beans	12 oz.	$ 0.23 per oz.	2.79		vegetables
+11239876	baby spinach	16 oz.	$ 0.35 per oz.	5.55		vegetables
+11239884	peeled garlic	6 oz.	$ 0.53 per oz.	3.15	3.25	vegetables
+11239966	green bell peppers, 3 count	3 Piece	$ 0.93 each	2.79	2.89	vegetables
+11239972	beefsteak tomatoes		$ 3.45 per lb.	3.45		vegetables
+11239974	romaine hearts, 3 pack	3 Piece	$ 1.25 each	3.75		vegetables
+11239980	sliced baby bella mushrooms	8 oz.	$ 0.31 per oz.	2.45		vegetables
+11240113	shallots	1 lb.	$ 2.99 per lb.	2.99		vegetables
+11241272	organic sweet potatoes	3 lb.	$ 1.50 per lb.	4.49		vegetables
+11241854	SWEETPOPS Sweetpops tomatoes, 10 oz.	10 oz.	$ 0.27 per oz.	2.69		vegetables
+11241858	PEAK HARVEST Peak Harvest cherry tomatoes on the vine	9 oz.	$ 0.33 per oz.	2.99		vegetables
+11241872	large carving pumpkin	1 Piece	$ 3.89 each	3.89		vegetables
+11241882	cabbage		$ 0.79 per lb.	0.79		vegetables
+11241889	mini pumpkins	5 Piece	$ 0.30 each	1.49	1.99	vegetables
+11241891	organic grape tomatoes	1 pt.	$ 3.29 per pt.	3.29		vegetables
+11241892	spaghetti squash		$ 0.99 per lb.	0.99		vegetables
+11241897	organic English cucumber	1 Piece	$ 2.29 each	2.29		vegetables
+11241906	heirloom tomatoes	2 Piece	$ 1.50 each	2.99		vegetables
+11241909	husked corn	1 Piece	$ 0.35 each	0.35		vegetables
+11241912	mini cucumbers	14 oz.	$ 0.16 per oz.	2.29		vegetables
+11241923	LOVE BEETS™ Love Beets™, sweet chili	6.5 oz.	$ 0.66 per oz.	4.29		vegetables
+11241926	organic sweet onions	2 lb.	$ 2.25 per lb.	4.49		vegetables
+11241936	carrots	5 lb.	$ 0.80 per lb.	3.99		vegetables
+11241937	long English cucumber	1 Piece	$ 0.95 each	0.95		vegetables
+11241942	organic baby carrots	16 oz.	$ 0.09 per oz.	1.45	1.95	vegetables
+11241958	cocktail tomatoes on the vine, 1 lb.	1 lb.	$ 3.15 per lb.	3.15		vegetables
+11239967	cilantro	1 Piece	$ 0.79 each	0.79		fresh-herbs
+11240110	THAT'S TASTY™ That's Tasty™ herbs	0.5 oz.	$ 3.78 per oz.	1.89		fresh-herbs
+11242421	Italian parsley	1 Piece	$ 0.99 each	0.99		fresh-herbs
+11242653	organic potted basil	1 Piece	$ 3.49 each	3.49		fresh-herbs
+11248263	basil	2 oz.	$ 2.00 per oz.	3.99		fresh-herbs
+11319529	organic potted rosemary	1 Piece	$ 3.49 each	3.49		fresh-herbs
+12324172	basil	1 oz.	$ 1.99 per oz.	1.99		fresh-herbs
+11237166	DULANO Dulano maple breakfast sausage links	12 oz.	$ 0.21 per oz.	2.55		meat-poultry
+11237169	DULANO Dulano pepper coated salami	4 oz.	$ 0.75 per oz.	2.99		meat-poultry
+11237173	DULANO Dulano sopressata salami	7 oz.	$ 0.78 per oz.	5.49		meat-poultry
+11237174	DULANO Dulano Italian dry salami	7 oz.	$ 0.78 per oz.	5.49		meat-poultry
+11237179	premium chunk chicken breast with rib meat in water	12.5 oz.	$ 0.22 per oz.	2.79		meat-poultry
+11237199	LIDL PREFERRED SELECTION Lidl Preferred Selection pepperoni	7 oz.	$ 0.78 per oz.	5.49		meat-poultry
+11237238	DULANO Dulano hardwood smoked original bacon	16 oz.	$ 0.25 per oz.	3.95		meat-poultry
+11237299	DULANO Dulano uncured turkey bacon	12 oz.	$ 0.38 per oz.	4.59		meat-poultry
+11237300	LIDL PREFERRED SELECTION Lidl Preferred Selection prosciutto	4 oz.	$ 1.17 per oz.	4.69		meat-poultry
+11237306	DULANO Dulano Genoa salami slices	4 oz.	$ 0.75 per oz.	2.99	3.49	meat-poultry
+11237317	DULANO Dulano hickory thick cut bacon	24 oz.	$ 0.29 per oz.	6.99		meat-poultry
+11237328	DULANO Dulano Genoa salami	7 oz.	$ 0.78 per oz.	5.49		meat-poultry
+11237382	DULANO Dulano uncured bacon, hickory smoked	12 oz.	$ 0.44 per oz.	5.29		meat-poultry
+11237388	DULANO Dulano chicken sausage, spinach & feta	12 oz.	$ 0.27 per oz.	3.29		meat-poultry
+11237402	DULANO Dulano turkey bacon, hardwood smoked	8 oz.	$ 0.47 per oz.	3.79		meat-poultry
+11237424	DULANO Dulano Black Forest uncured ham ultra thin slices	16 oz.	$ 0.37 per oz.	5.95		meat-poultry
+11237591	MARGEHERITA® Margeherita® sliced genoa salami	5 oz.	$ 0.59 per oz.	2.95		meat-poultry
+11237746	PREMIO™ Premio™ sweet Italian sausage	16 oz.	$ 0.18 per oz.	2.89		meat-poultry
+11237782	HILLSHIRE FARM® Hillshire Farm® beef smoked sausage	12 oz.	$ 0.41 per oz.	4.97		meat-poultry
+11237904	BAR-S® Bar-S® deli style oven roasted turkey breast	28 oz.	$ 0.32 per oz.	8.99		meat-poultry
+11237922	Perdue® Harvestland® organic whole chicken		$ 2.89 per lb.	2.89		meat-poultry
+11237972	DULANO Dulano thick cut hickory smoked bacon	16 oz.	$ 0.26 per oz.	4.19		meat-poultry
+11238020	DULANO Dulano sweet Sopressata salami	4 oz.	$ 0.75 per oz.	2.99		meat-poultry
+11238349	DULANO Dulano original breakfast sausage patties	12 oz.	$ 0.21 per oz.	2.55		meat-poultry
+11238596	OSCAR MAYER® Oscar Mayer® bologna	16 oz.	$ 0.19 per oz.	2.97		meat-poultry
+11238836	SUGARDALE Sugardale center sliced smoked ham		$ 2.79 per lb.	2.79	3.79	meat-poultry
+11238850	DULANO Dulano andouille chicken sausage	12 oz.	$ 0.29 per oz.	3.49	3.99	meat-poultry
+11239016	LIDL PREFERRED SELECTION Lidl Preferred Selection Italian speck	3 oz.	$ 1.18 per oz.	3.55		meat-poultry
+11239080	real bacon bits	2.5 oz.	$ 0.84 per oz.	2.09		meat-poultry
+11239166	JIMMY DEAN® Jimmy Dean® premium pork sausage, regular	16 oz.	$ 0.31 per oz.	4.97		meat-poultry
+11239504	FARMER FOCUS® Farmer Focus® organic thin sliced chicken breast		$ 6.99 per lb.	6.99		meat-poultry
+11239597	FARMER FOCUS® Farmer Focus® organic whole young chicken		$ 2.99 per lb.	2.99		meat-poultry
+11239833	FARMER FOCUS® Farmer Focus® organic chicken tenders		$ 6.49 per lb.	6.49	7.55	meat-poultry
+11239858	OLD NEIGHBORHOOD® Old Neighborhood® beef shaved steak	14 oz.	$ 0.46 per oz.	6.45		meat-poultry
+11239897	BUTTERBALL® Butterball® all natural ground turkey, 85% lean	48 oz.	$ 0.21 per oz.	9.99		meat-poultry
+11239907	BUTTERBALL® Butterball® turkey bacon, lower sodium	12 oz.	$ 0.33 per oz.	3.92		meat-poultry
+11240058	LIDL PREFERRED SELECTION Lidl Preferred Selection Italian coppa slices	3 oz.	$ 1.66 per oz.	4.99		meat-poultry
+11240200	HILLSHIRE FARM® Hillshire Farm® Lit'l Smokies®	28 oz.	$ 0.26 per oz.	7.24		meat-poultry
+11240293	LIDL PREFERRED SELECTION Lidl Preferred Selection jamón serrano dry cured ham	3 oz.	$ 1.66 per oz.	4.99		meat-poultry
+11240463	VEMONDO Vemondo organic extra firm tofu	14 oz.	$ 0.09 per oz.	1.29		meat-poultry
+11240508	DULANO Dulano original breakfast sausage links	12 oz.	$ 0.17 per oz.	1.99	2.55	meat-poultry
+11240578	DULANO Dulano fresh breakfast sausage, original	16 oz.	$ 0.19 per oz.	3.09		meat-poultry
+11240613	LIDL PREFERRED SELECTION Lidl Preferred Selection mortadella with pistachios	4 oz.	$ 1.25 per oz.	4.99		meat-poultry
+11240717	luncheon meat	12 oz.	$ 0.19 per oz.	2.29		meat-poultry
+11240722	DULANO Dulano antipasto trio	6 oz.	$ 1.00 per oz.	5.99		meat-poultry
+11240827	FARMER FOCUS® Farmer Focus® organic boneless skinless chicken thighs		$ 6.79 per lb.	6.79		meat-poultry
+11240899	DULANO Dulano original pepperoni slices	6 oz.	$ 0.48 per oz.	2.85		meat-poultry
+11240965	HILLSHIRE FARM™ Hillshire Farm™ ultra thin honey ham, family size	16 oz.	$ 0.42 per oz.	6.68		meat-poultry
+11237179	premium chunk chicken breast with rib meat in water	12.5 oz.	$ 0.22 per oz.	2.79		poultry
+11237922	Perdue® Harvestland® organic whole chicken		$ 2.89 per lb.	2.89		poultry
+11239504	FARMER FOCUS® Farmer Focus® organic thin sliced chicken breast		$ 6.99 per lb.	6.99		poultry
+11239597	FARMER FOCUS® Farmer Focus® organic whole young chicken		$ 2.99 per lb.	2.99		poultry
+11239833	FARMER FOCUS® Farmer Focus® organic chicken tenders		$ 6.49 per lb.	6.49	7.55	poultry
+11239897	BUTTERBALL® Butterball® all natural ground turkey, 85% lean	48 oz.	$ 0.21 per oz.	9.99		poultry
+11240827	FARMER FOCUS® Farmer Focus® organic boneless skinless chicken thighs		$ 6.79 per lb.	6.79		poultry
+11241869	BUTTERBALL® Butterball® all natural ground turkey, 93% lean	48 oz.	$ 0.27 per oz.	12.99		poultry
+11242243	FARMER FOCUS® Farmer Focus® organic chicken party wings		$ 5.49 per lb.	5.49	5.99	poultry
+11242788	BUTTERBALL® Butterball® all natural ground turkey chub, 85% lean	16 oz.	$ 0.24 per oz.	3.79	4.69	poultry
+11244863	BUTTERBALL® Butterball® all natural ground turkey, 93% lean	16 oz.	$ 0.28 per oz.	4.49		poultry
+11246573	BUTCHER'S SPECIALTY Butcher's Specialty chicken thighs, boneless/skinless		$ 3.89 per lb.	3.89		poultry
+11246577	BUTCHER'S SPECIALTY Butcher's Specialty whole chicken wings, family pack		$ 2.49 per lb.	2.49		poultry
+11246683	GOURMET SPECIALTY FOODS Gourmet Specialty Foods fresh chicken breasts, Italian seasoned		$ 7.99 per lb.	7.99		poultry
+11246789	WINCHESTER FARMS™ Winchester Farms™ marinated chicken thighs, honey Buffalo	24 oz.	$ 0.37 per oz.	8.99		poultry
+11246870	WINCHESTER FARMS™ Winchester Farms™ chicken Cordon bleu		$ 7.99 per lb.	7.99		poultry
+11246939	BUTTERBALL® Butterball® ground turkey, 85% lean	16 oz.	$ 0.25 per oz.	3.99	4.99	poultry
+11246975	BUTCHER'S SPECIALTY Butcher's Specialty whole chicken		$ 1.59 per lb.	1.59		poultry
+11247136	boneless skinless chicken breast, family pack		$ 1.99 per lb.	1.99	2.19	poultry
+11249301	BUTCHER'S SPECIALTY Butcher's Specialty chicken drumsticks		$ 1.95 per lb.	1.95		poultry
+11249469	BUTCHER'S SPECIALTY Butcher's Specialty ground chicken	16 oz.	$ 0.24 per oz.	3.79		poultry
+11249847	BUTTERBALL® Butterball® all natural turkey breast tenderloins, 99% lean	24 oz.	$ 0.42 per oz.	9.99		poultry
+11250540	WINCHESTER FARMS™ Winchester Farms™ chicken wings, garlic Parmesan		$ 6.99 per lb.	6.99		poultry
+11250548	BUTCHER'S SPECIALTY Butcher's Specialty boneless / skinless chicken breast, family size		$ 3.49 per lb.	3.49		poultry
+11251242	BUTCHER'S SPECIALTY Butcher's Specialty bone-in chicken thighs		$ 1.55 per lb.	1.55		poultry
+11251566	BUTCHER'S SPECIALTY Butcher's Specialty chicken drumsticks, family pack		$ 1.09 per lb.	1.09		poultry
+11318760	FARMER FOCUS® Farmer Focus® organic chicken drumsticks		$ 2.99 per lb.	2.99		poultry
+11319858	BUTTERBALL® Butterball® all natural ground turkey breast, 98% lean	16 oz.	$ 0.37 per oz.	5.99	6.99	poultry
+11320449	BUTCHER'S SPECIALTY Butcher's Specialty chicken breasts with rib meat, boneless / skinless		$ 4.49 per lb.	4.49	4.65	poultry
+11320452	BUTCHER'S SPECIALTY Butcher's Specialty boneless / skinless chicken breast, thin sliced		$ 4.29 per lb.	4.29		poultry
+11320454	BUTCHER'S SPECIALTY Butcher's Specialty split chicken breasts, family pack		$ 2.15 per lb.	2.15		poultry
+11320595	FARMER FOCUS® Farmer Focus® organic boneless skinless chicken breast		$ 5.39 per lb.	5.39		poultry
+11320601	FARMER FOCUS® Farmer Focus® organic chicken thighs		$ 4.49 per lb.	4.49	4.99	poultry
+11320896	BUTCHER'S SPECIALTY Butcher's Specialty bone-in chicken thighs		$ 2.29 per lb.	2.29		poultry
+11320914	BUTCHER'S SPECIALTY Butcher's Specialty chicken leg quarters		$ 1.29 per lb.	1.29		poultry
+11320920	BUTCHER'S SPECIALTY Butcher's Specialty boneless/skinless chicken tenderloins		$ 4.29 per lb.	4.29		poultry
+11607561	DULANO Dulano oven roasted chicken breast	9 oz.	$ 0.53 per oz.	4.79		poultry
+11655233	Farmer Focus® organic halal chicken meatballs, Parmesan and herb	12 oz.	$ 0.67 per oz.	7.99		poultry
+11674826	KEVIN'S Kevin's chicken	16 oz.	$ 0.50 per oz.			poultry
+11675216	KEVIN'S Kevin's chicken	16 oz.	$ 0.50 per oz.			poultry
+11812323	NATURE SENSATION boneless skinless chicken cutlet	20 oz.	$ 0.25 per oz.	4.99	6.49	poultry
+11812325	NATURE SENSATION boneless skinless diced chicken	20 oz.	$ 0.25 per oz.	4.99	5.99	poultry
+11812329	NATURE SENSATION boneless skinless chicken strips	20 oz.	$ 0.25 per oz.	4.99	5.99	poultry
+12232654	BUTCHER'S SPECIALTY Butcher's Specialty party wings		$ 3.99 per lb.	3.99		poultry
+12321766	ALLEN HARIM Allen Harim small pack chicken breast, boneless/skinless		$ 2.99 per lb.	2.99	3.29	poultry
+12323966	CHEF'S CORNER Chef's Corner Jamaican jerk chicken thighs	20 oz.	$ 0.26 per oz.	5.19	7.49	poultry
+11239858	OLD NEIGHBORHOOD® Old Neighborhood® beef shaved steak	14 oz.	$ 0.46 per oz.	6.45		beef
+11242533	BALL PARK® Ball Park® bun size beef franks	15 oz.	$ 0.38 per oz.	5.74		beef
+11245017	SABRETT® Sabrett® bigger then the bun beef frank	14 oz.	$ 0.45 per oz.	6.24		beef
+11246802	BUTCHER'S SPECIALTY Butcher's Specialty grass-fed ground beef, 85% lean	16 oz.	$ 0.37 per oz.	5.89		beef
+11246806	BUTCHER'S SPECIALTY Butcher's Specialty strip steak	10 oz.	$ 0.75 per oz.	7.49		beef
+11246823	BUTCHER'S SPECIALTY Butcher's Specialty grass-fed ground beef, 93% lean	16 oz.	$ 0.45 per oz.	7.19		beef
+11247073	BUTCHER'S SPECIALTY Butcher's Specialty grass-fed ribeye steak	10 oz.	$ 0.88 per oz.	8.79		beef
+11247078	BUTCHER'S SPECIALTY Butcher's Specialty beef ribeye steak	10 oz.	$ 0.82 per oz.	8.15		beef
+11247086	BUTCHER'S SPECIALTY Butcher's Specialty boneless beef bottom round steak, thin cut		$ 10.99 per lb.	10.99		beef
+11247087	CHOMPS® CHOMPS® chomplings jalapeño beef sticks	3 oz.	$ 2.55 per oz.	7.65	7.67	beef
+11247092	BUTCHER'S SPECIALTY Butcher's Specialty grass-fed beef strip steak	10 oz.	$ 0.80 per oz.	7.99		beef
+11247110	CHOMPS® CHOMPS® chomplings original beef sticks	3 oz.	$ 2.56 per oz.	7.67		beef
+11247149	BUTCHER'S SPECIALTY Butcher's Specialty boneless beef top round London broil		$ 5.99 per lb.	5.99	8.19	beef
+11247819	BUTCHER'S SPECIALTY Butcher's Specialty wagyu ground beef	16 oz.	$ 0.41 per oz.	6.49		beef
+11248147	BUTCHER'S SPECIALTY Butcher's Specialty beef strip steak, boneless		$ 14.85 per lb.	14.85		beef
+11249436	BUTCHER'S SPECIALTY Butcher's Specialty beef bottom round roast, boneless		$ 9.39 per lb.	9.39		beef
+11249447	BUTCHER'S SPECIALTY Butcher's Specialty ground beef patties, 93% lean	21.3 oz.	$ 0.59 per oz.	12.55		beef
+11249461	BUTCHER'S SPECIALTY Butcher's Specialty boneless beef chuck steak, thin cut		$ 11.99 per lb.	11.99		beef
+11249462	BUTCHER'S SPECIALTY Butcher's Specialty organic grass-fed ground beef, 90% lean	16 oz.	$ 0.50 per oz.	7.99		beef
+11249475	BUTCHER'S SPECIALTY Butcher's Specialty ground beef, 73% lean	32 oz.	$ 0.27 per oz.	8.55		beef
+11249478	BUTCHER'S SPECIALTY Butcher's Specialty beef t-bone steak		$ 14.99 per lb.	14.99		beef
+11249503	BUTCHER'S SPECIALTY Butcher's Specialty top round beef steak, thin sliced		$ 10.99 per lb.	10.99		beef
+11249507	BUTCHER'S SPECIALTY Butcher's Specialty ground beef, 80% lean	32 oz.	$ 0.36 per oz.	11.45		beef
+11250410	WINCHESTER FARMS™ Winchester Farms™ Brazilian style marinated petite sirloin		$ 13.99 per lb.	13.99		beef
+11250551	BUTCHER'S SPECIALTY Butcher's Specialty ground beef, 93% lean	16 oz.	$ 0.50 per oz.	7.95		beef
+11250553	BUTCHER'S SPECIALTY Butcher's Specialty ground beef, 85% lean	32 oz.	$ 0.40 per oz.	12.95		beef
+11251183	WINCHESTER FARMS™ Winchester Farms™ beef burger patties with steakhouse seasoning	18 oz.	$ 0.50 per oz.	8.99		beef
+11251271	BUTCHER'S SPECIALTY Butcher's Specialty ground beef, 96% lean	16 oz.	$ 0.50 per oz.	7.95		beef
+11251280	BUTCHER'S SPECIALTY Butcher's Specialty ground beef, 93% lean	32 oz.	$ 0.49 per oz.	15.79		beef
+11251296	BUTCHER'S SPECIALTY Butcher's Specialty organic ground beef, 85% lean	16 oz.	$ 0.41 per oz.	6.49		beef
+11251308	BUTCHER'S SPECIALTY Butcher's Specialty ground beef patties, 80% lean	21.3 oz.	$ 0.37 per oz.	7.89		beef
+11251619	BUTCHER'S SPECIALTY Butcher's Specialty grass-fed sirloin steak	8 oz.	$ 1.00 per oz.	7.99		beef
+11251642	BUTCHER'S SPECIALTY Butcher's Specialty boneless beef chuck roast		$ 7.89 per lb.	7.89		beef
+11251647	BUTCHER'S SPECIALTY Butcher's Specialty beef fajitas steak strips	16 oz.	$ 0.62 per oz.	9.99		beef
+11251648	BUTCHER'S SPECIALTY Butcher's Specialty beef carne asada, boneless		$ 7.55 per lb.	7.55		beef
+11251654	BUTCHER'S SPECIALTY Butcher's Specialty ground beef, 80% lean	16 oz.	$ 0.46 per oz.	7.29	7.59	beef
+11320577	BUTCHER'S SPECIALTY Butcher's Specialty boneless beef stew meat		$ 7.55 per lb.	7.55	8.29	beef
+11320578	BUTCHER'S SPECIALTY Butcher's Specialty boneless beef tenderloin steak		$ 24.99 per lb.	24.99		beef
+11320579	BUTCHER'S SPECIALTY Butcher's Specialty boneless beef ribeye steak		$ 15.85 per lb.	15.85		beef
+11320818	BUTCHER'S SPECIALTY Butcher's Specialty beef skirt steak		$ 10.99 per lb.	10.99		beef
+12323962	CHEF'S CORNER Chef's Corner choice birria chuck roast		$ 7.55 per lb.	7.55		beef
+12324458	BUTCHER'S SPECIALTY Butcher's Specialty beef tenderloin		$ 14.99 per lb.	14.99		beef
+11237238	DULANO Dulano hardwood smoked original bacon	16 oz.	$ 0.25 per oz.	3.95		pork
+11237317	DULANO Dulano hickory thick cut bacon	24 oz.	$ 0.29 per oz.	6.99		pork
+11237382	DULANO Dulano uncured bacon, hickory smoked	12 oz.	$ 0.44 per oz.	5.29		pork
+11237972	DULANO Dulano thick cut hickory smoked bacon	16 oz.	$ 0.26 per oz.	4.19		pork
+11240717	luncheon meat	12 oz.	$ 0.19 per oz.	2.29		pork
+11241713	BALL PARK® Ball Park® bun size franks	15 oz.	$ 0.22 per oz.	3.26		pork
+11244735	DULANO Dulano applewood thick cut bacon	24 oz.	$ 0.27 per oz.	6.45	6.99	pork
+11244858	DULANO Dulano applewood bacon	16 oz.	$ 0.28 per oz.	4.49		pork
+11244884	DULANO Dulano thick cut bacon, family size	22 oz.	$ 0.25 per oz.	5.59		pork
+11245037	DULANO Dulano naturally hardwood smoked original bacon, family size	22 oz.	$ 0.25 per oz.	5.39		pork
+11246040	SMITHFIELD® Smithfield® half boneless pork loin		$ 2.29 per lb.	2.29		pork
+11246052	SMITHFIELD® Smithfield® pork spareribs		$ 2.49 per lb.	2.49		pork
+11246551	HATFIELD® Hatfield® hardwood smoked pork	24 oz.	$ 0.31 per oz.	7.39		pork
+11246973	SMITHFIELD® Smithfield® fresh boneless pork shoulder picnic roast		$ 3.69 per lb.	3.69		pork
+11246997	SMITHFIELD® Smithfield's® pork spareribs, St. Louis style		$ 2.59 per lb.	2.59	3.99	pork
+11249021	DULANO Dulano jumbo franks	16 oz.	$ 0.10 per oz.	1.59		pork
+11249401	DULANO Dulano low sodium bacon	16 oz.	$ 0.26 per oz.	4.19		pork
+11250080	HATFIELD® Hatfield® hickory ham steak	8 oz.	$ 0.28 per oz.	2.25		pork
+11250332	SMITHFIELD® Smithfield® pork tenderloin, roasted garlic & cracked black pepper	19.2 oz.	$ 0.36 per oz.	6.99		pork
+11251078	SMITHFIELD® Smithfield® bone-in pork shoulder butt roast		$ 1.95 per lb.	1.95	2.35	pork
+11319502	SMITHFIELD® Smithfield® twin pack pork tenderloin		$ 3.55 per lb.	3.55		pork
+11320600	BUTCHER'S SPECIALTY Butcher's Specialty bone-in pork loin assorted thin chops		$ 3.25 per lb.	3.25	3.45	pork
+11320618	BUTCHER'S SPECIALTY Butcher's Specialty rib end chop		$ 3.39 per lb.	3.39		pork
+11320630	BUTCHER'S SPECIALTY Butcher's Specialty ground pork	16 oz.	$ 0.22 per oz.	3.55		pork
+11320631	BUTCHER'S SPECIALTY Butcher's Specialty bone-in sirloin chop		$ 2.99 per lb.	2.99		pork
+11320634	BUTCHER'S SPECIALTY Butcher's Specialty boneless pork loin center cut thin chops		$ 4.65 per lb.	4.65		pork
+11320635	BUTCHER'S SPECIALTY Butcher's Specialty boneless pork loin center cut chop		$ 4.29 per lb.	4.29		pork
+11320639	BUTCHER'S SPECIALTY Butcher's Specialty thick cut bone-in center cut pork chops		$ 3.49 per lb.	3.49		pork
+11320640	BUTCHER'S SPECIALTY Butcher's Specialty boneless country style pork rib chops		$ 3.99 per lb.	3.99	4.19	pork
+11320886	SMITHFIELD® Smithfield® roasted garlic & herb loin filet	23 oz.	$ 0.23 per oz.	5.25	5.95	pork
+11320936	BUTCHER'S SPECIALTY Butcher's Specialty bone-in center cut pork chops		$ 3.55 per lb.	3.55		pork
+12323963	CHEF'S CORNER Chef's Corner BBQ pork burnt ends	16 oz.	$ 0.31 per oz.	4.89	6.99	pork
+12323967	CHEF'S CORNER Chef's Corner hot honey BBQ pork chop	14 oz.	$ 0.30 per oz.	4.19	5.99	pork
+11251303	BUTCHER'S SPECIALTY Butcher's Specialty ground lamb	16 oz.	$ 0.50 per oz.	7.99		lamb
+11237166	DULANO Dulano maple breakfast sausage links	12 oz.	$ 0.21 per oz.	2.55		sausage-cold-cuts
+11237169	DULANO Dulano pepper coated salami	4 oz.	$ 0.75 per oz.	2.99		sausage-cold-cuts
+11237173	DULANO Dulano sopressata salami	7 oz.	$ 0.78 per oz.	5.49		sausage-cold-cuts
+11237174	DULANO Dulano Italian dry salami	7 oz.	$ 0.78 per oz.	5.49		sausage-cold-cuts
+11237199	LIDL PREFERRED SELECTION Lidl Preferred Selection pepperoni	7 oz.	$ 0.78 per oz.	5.49		sausage-cold-cuts
+11237299	DULANO Dulano uncured turkey bacon	12 oz.	$ 0.38 per oz.	4.59		sausage-cold-cuts
+11237300	LIDL PREFERRED SELECTION Lidl Preferred Selection prosciutto	4 oz.	$ 1.17 per oz.	4.69		sausage-cold-cuts
+11237306	DULANO Dulano Genoa salami slices	4 oz.	$ 0.75 per oz.	2.99	3.49	sausage-cold-cuts
+11237328	DULANO Dulano Genoa salami	7 oz.	$ 0.78 per oz.	5.49		sausage-cold-cuts
+11237388	DULANO Dulano chicken sausage, spinach & feta	12 oz.	$ 0.27 per oz.	3.29		sausage-cold-cuts
+11237402	DULANO Dulano turkey bacon, hardwood smoked	8 oz.	$ 0.47 per oz.	3.79		sausage-cold-cuts
+11237424	DULANO Dulano Black Forest uncured ham ultra thin slices	16 oz.	$ 0.37 per oz.	5.95		sausage-cold-cuts
+11237591	MARGEHERITA® Margeherita® sliced genoa salami	5 oz.	$ 0.59 per oz.	2.95		sausage-cold-cuts
+11237746	PREMIO™ Premio™ sweet Italian sausage	16 oz.	$ 0.18 per oz.	2.89		sausage-cold-cuts
+11237782	HILLSHIRE FARM® Hillshire Farm® beef smoked sausage	12 oz.	$ 0.41 per oz.	4.97		sausage-cold-cuts
+11237904	BAR-S® Bar-S® deli style oven roasted turkey breast	28 oz.	$ 0.32 per oz.	8.99		sausage-cold-cuts
+11238020	DULANO Dulano sweet Sopressata salami	4 oz.	$ 0.75 per oz.	2.99		sausage-cold-cuts
+11238349	DULANO Dulano original breakfast sausage patties	12 oz.	$ 0.21 per oz.	2.55		sausage-cold-cuts
+11238596	OSCAR MAYER® Oscar Mayer® bologna	16 oz.	$ 0.19 per oz.	2.97		sausage-cold-cuts
+11238836	SUGARDALE Sugardale center sliced smoked ham		$ 2.79 per lb.	2.79	3.79	sausage-cold-cuts
+11238850	DULANO Dulano andouille chicken sausage	12 oz.	$ 0.29 per oz.	3.49	3.99	sausage-cold-cuts
+11239016	LIDL PREFERRED SELECTION Lidl Preferred Selection Italian speck	3 oz.	$ 1.18 per oz.	3.55		sausage-cold-cuts
+11239080	real bacon bits	2.5 oz.	$ 0.84 per oz.	2.09		sausage-cold-cuts
+11239166	JIMMY DEAN® Jimmy Dean® premium pork sausage, regular	16 oz.	$ 0.31 per oz.	4.97		sausage-cold-cuts
+11239907	BUTTERBALL® Butterball® turkey bacon, lower sodium	12 oz.	$ 0.33 per oz.	3.92		sausage-cold-cuts
+11240058	LIDL PREFERRED SELECTION Lidl Preferred Selection Italian coppa slices	3 oz.	$ 1.66 per oz.	4.99		sausage-cold-cuts
+11240200	HILLSHIRE FARM® Hillshire Farm® Lit'l Smokies®	28 oz.	$ 0.26 per oz.	7.24		sausage-cold-cuts
+11240293	LIDL PREFERRED SELECTION Lidl Preferred Selection jamón serrano dry cured ham	3 oz.	$ 1.66 per oz.	4.99		sausage-cold-cuts
+11240508	DULANO Dulano original breakfast sausage links	12 oz.	$ 0.17 per oz.	1.99	2.55	sausage-cold-cuts
+11240578	DULANO Dulano fresh breakfast sausage, original	16 oz.	$ 0.19 per oz.	3.09		sausage-cold-cuts
+11240613	LIDL PREFERRED SELECTION Lidl Preferred Selection mortadella with pistachios	4 oz.	$ 1.25 per oz.	4.99		sausage-cold-cuts
+11240722	DULANO Dulano antipasto trio	6 oz.	$ 1.00 per oz.	5.99		sausage-cold-cuts
+11240899	DULANO Dulano original pepperoni slices	6 oz.	$ 0.48 per oz.	2.85		sausage-cold-cuts
+11240965	HILLSHIRE FARM™ Hillshire Farm™ ultra thin honey ham, family size	16 oz.	$ 0.42 per oz.	6.68		sausage-cold-cuts
+11240987	Hillshire Farm® ultra thin oven roasted turkey breast	9 oz.	$ 0.50 per oz.	4.48		sausage-cold-cuts
+11240999	HILLSHIRE FARM™ Hillshire Farm™ ultra thin oven roasted turkey breast deli meat	16 oz.	$ 0.42 per oz.	6.68		sausage-cold-cuts
+11241199	BAR-S® Bar-S® deli style smoked ham	32 oz.	$ 0.25 per oz.	7.99		sausage-cold-cuts
+11241216	BAR-S® Bar-S® classic bologna	12 oz.	$ 0.12 per oz.	1.39	1.45	sausage-cold-cuts
+11241445	HILLSHIRE FARM® Hillshire Farm® Polska kielbasa	14 oz.	$ 0.33 per oz.	4.67		sausage-cold-cuts
+11241495	HILLSHIRE FARM® Hillshire Farm® turkey Polska kielbasa	13 oz.	$ 0.36 per oz.	4.67		sausage-cold-cuts
+11241518	PREMIO™ Premio™ hot Italian sausage	16 oz.	$ 0.18 per oz.	2.89		sausage-cold-cuts
+11241693	DULANO Dulano honey uncured ham	16 oz.	$ 0.37 per oz.	5.95		sausage-cold-cuts
+11241732	DULANO Dulano oven roasted turkey breast	16 oz.	$ 0.35 per oz.	5.65		sausage-cold-cuts
+11242739	PREMIO™ Premio™ bratwurst	16 oz.	$ 0.16 per oz.	2.59	2.69	sausage-cold-cuts
+11242807	NATHAN'S® Nathan's® skinless beef franks	12 oz.	$ 0.40 per oz.	4.85		sausage-cold-cuts
+11243153	HILLSHIRE FARM® Hillshire Farm® ultra thin honey roasted turkey breast, mega pack	22 oz.	$ 0.36 per oz.	7.97		sausage-cold-cuts
+11243366	MARGHERITA® Margherita® sliced hard salami	5 oz.	$ 0.60 per oz.	2.99		sausage-cold-cuts
+11243565	DULANO Dulano apple chicken sausage	12 oz.	$ 0.27 per oz.	3.29		sausage-cold-cuts
+11240463	VEMONDO Vemondo organic extra firm tofu	14 oz.	$ 0.09 per oz.	1.29		meat-alternatives
+11237148	organic reduced fat milk, 2%	64 fl.oz.	$ 0.06 per fl.oz.	3.95		cheese-dairy-eggs
+11237158	organic whole milk	64 fl.oz.	$ 0.06 per fl.oz.	3.95		cheese-dairy-eggs
+11237181	LIDL Milbona whole milk	64 fl.oz.	$ 0.03 per fl.oz.	1.97		cheese-dairy-eggs
+11237195	MILBONA Milbona lowfat cultured buttermilk	32 fl.oz.	$ 0.06 per fl.oz.	1.99		cheese-dairy-eggs
+11237207	MILBONA Milbona mozzarella string cheese	12 oz.	$ 0.27 per oz.	3.25		cheese-dairy-eggs
+11237237	MILBONA Milbona heavy whipping cream	16 fl.oz.	$ 0.19 per fl.oz.	2.96		cheese-dairy-eggs
+11237248	plain goat cheese log	4 oz.	$ 0.51 per oz.	2.05		cheese-dairy-eggs
+11237275	MILBONA Milbona Neufchâtel cream cheese block	8 oz.	$ 0.18 per oz.	1.45		cheese-dairy-eggs
+11237281	MILBONA Milbona extra creamy dairy whipped topping	13 oz.	$ 0.21 per oz.	2.75		cheese-dairy-eggs
+11237291	MILBONA Milbona American singles, 2% milk	10.66 oz.	$ 0.17 per oz.	1.85		cheese-dairy-eggs
+11237292	MILBONA Milbona sour cream	16 oz.	$ 0.11 per oz.	1.75		cheese-dairy-eggs
+11237318	MILBONA Milbona tastes like butter	15 oz.	$ 0.22 per oz.	3.35		cheese-dairy-eggs
+11237321	EGGLAND'S BEST® Eggland's Best® grade A large eggs	12 Piece	$ 3.87 per 12 Piece	3.87		cheese-dairy-eggs
+11237345	MILBONA Milbona low-moisture part-skim mozzarella cheese block	8 oz.	$ 0.19 per oz.	1.55	1.59	cheese-dairy-eggs
+11237355	MILBONA Milbona dairy whipped topping, original	13 oz.	$ 0.20 per oz.	2.55		cheese-dairy-eggs
+11237363	MILBONA Milbona 1% lowfat milk	128 fl.oz.	$ 0.03 per fl.oz.	3.39		cheese-dairy-eggs
+11237409	large cage free brown eggs, grade A	12 Piece	$ 2.55 per 12 Piece	2.55	2.59	cheese-dairy-eggs
+11237423	MILBONA Milbona sharp cheddar cheese block	8 oz.	$ 0.19 per oz.	1.55	1.59	cheese-dairy-eggs
+11237427	TWO GOOD® Two Good® vanilla yogurt	21.2 oz.	$ 0.23 per oz.	4.77		cheese-dairy-eggs
+11237449	GREEN VALLEY FARMS Green Valley extra large eggs	12 Piece	$ 1.86 per 12 Piece	1.86		cheese-dairy-eggs
+11237474	LIDL pumpkin spice coffee creamer	32 fl.oz.	$ 0.09 per fl.oz.	2.79		cheese-dairy-eggs
+11237600	MILBONA Milbona shredded mozzarella cheese	8 oz.	$ 0.24 per oz.	1.95		cheese-dairy-eggs
+11237604	CHOBANI® Chobani® nonfat plain Greek yogurt	5.3 oz.	$ 0.24 per oz.	1.27		cheese-dairy-eggs
+11237613	MILBONA Milbona finely shredded Colby Jack cheese	8 oz.	$ 0.24 per oz.	1.95		cheese-dairy-eggs
+11237656	LIDL PREFERRED SELECTION Lidl Preferred Selection mascarpone cheese	8.8 oz.	$ 0.57 per oz.	4.99		cheese-dairy-eggs
+11237947	MILBONA Milbona deli sliced Muenster cheese	8 oz.	$ 0.20 per oz.	1.59		cheese-dairy-eggs
+11237988	fresh mozzarella cheese	8 oz.	$ 0.41 per oz.	3.25		cheese-dairy-eggs
+11238000	MILBONA Milbona Sliced Sharp Cheddar Cheese Slices	8 oz.	$ 0.18 per oz.	1.45		cheese-dairy-eggs
+11238026	MILBONA Milbona nonfat Greek yogurt, plain	32 oz.	$ 0.10 per oz.	3.25		cheese-dairy-eggs
+11238030	LIDL PREFERRED SELECTION Lidl Preferred Selection New York style cheddar cheese, aged 12 months	10 oz.	$ 0.30 per oz.	2.99		cheese-dairy-eggs
+11238038	MILBONA Milbona nonfat Greek yogurt, strawberry	5.3 oz.	$ 0.15 per oz.	0.82		cheese-dairy-eggs
+11238041	sliced fresh mozzarella cheese	8 oz.	$ 0.37 per oz.	2.95	3.15	cheese-dairy-eggs
+11238098	MILBONA Milbona cream cheese, original	8 oz.	$ 0.16 per oz.	1.29		cheese-dairy-eggs
+11238132	MILBONA Milbona American singles	12 oz.	$ 0.14 per oz.	1.65		cheese-dairy-eggs
+11238518	MILBONA Milbona shredded Parmesan cheese	5 oz.	$ 0.54 per oz.	2.69		cheese-dairy-eggs
+11238527	LIDL sea salted spreadable butter with olive oil	15 oz.	$ 0.26 per oz.	3.85		cheese-dairy-eggs
+11238533	Lifeway® kefir, peach	32 fl.oz.	$ 0.11 per fl.oz.	3.66		cheese-dairy-eggs
+11238571	LIFEWAY® Lifeway® kefir, raspberry	32 fl.oz.	$ 0.11 per fl.oz.	3.66		cheese-dairy-eggs
+11238578	BOURSIN® Boursin® cheese, garlic & fine herbs	5.2 oz.	$ 1.05 per oz.	5.45		cheese-dairy-eggs
+11238619	I CAN'T BELIEVE IT'S NOT BUTTER!® I Can't Believe It's Not Butter!® spread, original	15 oz.	$ 0.26 per oz.	3.97		cheese-dairy-eggs
+11238647	DANNON ACTIVIA® Dannon Activia® lowfat probiotic yogurt, vanilla	16 oz.	$ 0.21 per oz.	3.37		cheese-dairy-eggs
+11238681	sweetened condensed milk	14 oz.	$ 0.12 per oz.	1.69		cheese-dairy-eggs
+11238709	YOCRUNCH® YoCrunch® M&M's® lowfat yogurt, vanilla	16 oz.	$ 0.25 per oz.	3.97		cheese-dairy-eggs
+11238714	liquid egg whites	32 oz.	$ 0.15 per oz.	4.79	4.85	cheese-dairy-eggs
+11238724	DANNON® Dannon® Light + Fit® strawberry cheesecake Greek yogurt	21.2 oz.	$ 0.20 per oz.	4.22		cheese-dairy-eggs
+11238730	LAND O'LAKES® Land O'Lakes® half and half	32 fl.oz.	$ 0.11 per fl.oz.	3.57		cheese-dairy-eggs
+11238749	BELGIOIOSO® BelGioioso® fresh mozzarella sliced log	16 oz.	$ 0.47 per oz.	7.45		cheese-dairy-eggs
+11238869	large cage free brown eggs, grade A	18 Piece	$ 2.53 per 12 Piece	3.79		cheese-dairy-eggs
+11237148	organic reduced fat milk, 2%	64 fl.oz.	$ 0.06 per fl.oz.	3.95		milk-cream
+11237158	organic whole milk	64 fl.oz.	$ 0.06 per fl.oz.	3.95		milk-cream
+11237181	LIDL Milbona whole milk	64 fl.oz.	$ 0.03 per fl.oz.	1.97		milk-cream
+11237195	MILBONA Milbona lowfat cultured buttermilk	32 fl.oz.	$ 0.06 per fl.oz.	1.99		milk-cream
+11237237	MILBONA Milbona heavy whipping cream	16 fl.oz.	$ 0.19 per fl.oz.	2.96		milk-cream
+11237281	MILBONA Milbona extra creamy dairy whipped topping	13 oz.	$ 0.21 per oz.	2.75		milk-cream
+11237292	MILBONA Milbona sour cream	16 oz.	$ 0.11 per oz.	1.75		milk-cream
+11237355	MILBONA Milbona dairy whipped topping, original	13 oz.	$ 0.20 per oz.	2.55		milk-cream
+11237363	MILBONA Milbona 1% lowfat milk	128 fl.oz.	$ 0.03 per fl.oz.	3.39		milk-cream
+11237474	LIDL pumpkin spice coffee creamer	32 fl.oz.	$ 0.09 per fl.oz.	2.79		milk-cream
+11238681	sweetened condensed milk	14 oz.	$ 0.12 per oz.	1.69		milk-cream
+11238730	LAND O'LAKES® Land O'Lakes® half and half	32 fl.oz.	$ 0.11 per fl.oz.	3.57		milk-cream
+11238881	NESTLE® CARNATION® Nestlé® Carnation® evaporated milk	12 fl.oz.	$ 0.15 per fl.oz.	1.78		milk-cream
+11238987	FAIRLIFE® Fairlife® 2% reduced fat ultra-filtered milk	52 fl.oz.	$ 0.10 per fl.oz.	5.32		milk-cream
+11239082	MILBONA Milbona half & half	32 fl.oz.	$ 0.07 per fl.oz.	2.35		milk-cream
+11239260	MILBONA Milbona heavy whipping cream	32 fl.oz.	$ 0.10 per fl.oz.	3.29	4.35	milk-cream
+11239273	MILBONA Milbona lactose free whole milk	64 fl.oz.	$ 0.04 per fl.oz.	2.45	2.59	milk-cream
+11239300	MILBONA Milbona almondmilk, chocolate	64 fl.oz.	$ 0.04 per fl.oz.	2.49		milk-cream
+11239313	MILBONA Milbona unsweetened almondmilk, original	64 fl.oz.	$ 0.03 per fl.oz.	2.09		milk-cream
+11239317	MILBONA Milbona unsweetened almondmilk, vanilla	64 fl.oz.	$ 0.03 per fl.oz.	2.09		milk-cream
+11239322	MILBONA Milbona almondmilk, vanilla	64 fl.oz.	$ 0.04 per fl.oz.	2.39		milk-cream
+11239324	MILBONA Milbona light sour cream	16 oz.	$ 0.11 per oz.	1.79		milk-cream
+11239510	DAISY® Daisy® Pure & Natural® sour cream	16 oz.	$ 0.17 per oz.	2.64		milk-cream
+11239722	BELLAROM Bellarom Italian sweet cream coffee creamer	32 fl.oz.	$ 0.09 per fl.oz.	2.79		milk-cream
+11239725	BELLAROM Bellarom French vanilla coffee creamer	32 fl.oz.	$ 0.09 per fl.oz.	2.79		milk-cream
+11239784	DAISY® Daisy® Pure & Natural® sour cream	14 oz.	$ 0.21 per oz.	2.94		milk-cream
+11239863	BELLAROM Bellarom French vanilla coffee creamer, zero sugar	32 fl.oz.	$ 0.09 per fl.oz.	2.79		milk-cream
+11239931	DAISY® Daisy® Pure & Natural® sour cream	24 oz.	$ 0.16 per oz.	3.72		milk-cream
+11240555	MILBONA Milbona lactose free fat free milk	64 fl.oz.	$ 0.05 per fl.oz.	3.05		milk-cream
+11240586	MILBONA Milbona lactose free 2% reduced fat milk	64 fl.oz.	$ 0.04 per fl.oz.	2.45	2.59	milk-cream
+11240740	fat free half & half	32 fl.oz.	$ 0.08 per fl.oz.	2.49		milk-cream
+11240789	evaporated milk	12 fl.oz.	$ 0.07 per fl.oz.	0.79	0.85	milk-cream
+11240969	BELLAROM Bellarom vanilla caramel coffee creamer	32 fl.oz.	$ 0.09 per fl.oz.	2.75	2.99	milk-cream
+11241059	FAIRLIFE® Fairlife fat free ultra-filtered milk	52 fl.oz.	$ 0.10 per fl.oz.	5.32		milk-cream
+11241091	FAIRLIFE® Fairlife® whole ultra-filtered milk	52 fl.oz.	$ 0.10 per fl.oz.	5.32		milk-cream
+11241223	SILK® Silk® almondmilk coffee creamer vanilla	32 fl.oz.	$ 0.16 per fl.oz.	5.24		milk-cream
+11241255	PLANET OAT® Planet Oat® oatmilk, original	52 fl.oz.	$ 0.07 per fl.oz.	3.38		milk-cream
+11241258	HORIZON ORGANIC® Horizon Organic® organic whole milk	64 fl.oz.	$ 0.10 per fl.oz.	6.46		milk-cream
+11242467	MILBONA Milbona organic soymilk, original	64 fl.oz.	$ 0.05 per fl.oz.	2.99	4.19	milk-cream
+11242861	LACTAID® Lactaid® 2% milk	96 fl.oz.	$ 0.07 per fl.oz.	6.57		milk-cream
+11242918	LACTAID® Lactaid® whole milk	96 fl.oz.	$ 0.07 per fl.oz.	6.57		milk-cream
+11243701	Fairlife® strawberry single serve	14 fl.oz.	$ 0.17 per fl.oz.	2.38		milk-cream
+11243905	TRUMOO™ TruMoo™ whole milk, chocolate	64 fl.oz.	$ 0.03 per fl.oz.	2.15		milk-cream
+11243992	CHOBANI® Chobani® coffee creamer, sweet cream	24 fl.oz.	$ 0.22 per fl.oz.	5.26		milk-cream
+11244935	COFFEE MATE® Coffee Mate® vanilla caramel creamer	32 fl.oz.	$ 0.12 per fl.oz.	3.98		milk-cream
+11245009	CALIFIA FARMS® Califia Farms® coconut almond milk blend	48 fl.oz.	$ 0.09 per fl.oz.	4.32		milk-cream
+11245071	TUSCAN® Tuscan® whole milk gallon	128 fl.oz.	$ 0.05 per fl.oz.	5.99		milk-cream
+11245103	CHOBANI® Chobani® coffee creamer, vanilla	24 fl.oz.	$ 0.22 per fl.oz.	5.26		milk-cream
+11237427	TWO GOOD® Two Good® vanilla yogurt	21.2 oz.	$ 0.23 per oz.	4.77		yogurt
+11237604	CHOBANI® Chobani® nonfat plain Greek yogurt	5.3 oz.	$ 0.24 per oz.	1.27		yogurt
+11238026	MILBONA Milbona nonfat Greek yogurt, plain	32 oz.	$ 0.10 per oz.	3.25		yogurt
+11238038	MILBONA Milbona nonfat Greek yogurt, strawberry	5.3 oz.	$ 0.15 per oz.	0.82		yogurt
+11238533	Lifeway® kefir, peach	32 fl.oz.	$ 0.11 per fl.oz.	3.66		yogurt
+11238571	LIFEWAY® Lifeway® kefir, raspberry	32 fl.oz.	$ 0.11 per fl.oz.	3.66		yogurt
+11238647	DANNON ACTIVIA® Dannon Activia® lowfat probiotic yogurt, vanilla	16 oz.	$ 0.21 per oz.	3.37		yogurt
+11238709	YOCRUNCH® YoCrunch® M&M's® lowfat yogurt, vanilla	16 oz.	$ 0.25 per oz.	3.97		yogurt
+11238724	DANNON® Dannon® Light + Fit® strawberry cheesecake Greek yogurt	21.2 oz.	$ 0.20 per oz.	4.22		yogurt
+11238915	MILBONA Milbona lowfat strawberry yogurt	32 oz.	$ 0.08 per oz.	2.59		yogurt
+11239008	CHOBANI® Chobani® Greek yogurt, mocha tiramisu	5.3 oz.	$ 0.25 per oz.	1.32	1.49	yogurt
+11239084	CHOBANI® Chobani® non-fat Greek yogurt, vanilla	32 oz.	$ 0.19 per oz.	5.97		yogurt
+11239103	CHOBANI® Chobani® nonfat Greek yogurt, peach	5.3 oz.	$ 0.24 per oz.	1.27		yogurt
+11239109	CHOBANI® Chobani® Greek yogurt drink, strawberry banana	7 fl.oz.	$ 0.28 per fl.oz.	1.97		yogurt
+11239126	CHOBANI® Chobani® non-fat plain Greek yogurt	32 oz.	$ 0.19 per oz.	5.97		yogurt
+11239622	CHOBANI® Chobani® nonfat Greek yogurt, black cherry on the bottom	5.3 oz.	$ 0.24 per oz.	1.29		yogurt
+11239630	CHOBANI® Chobani® Greek yogurt drink, peach	7 fl.oz.	$ 0.28 per fl.oz.	1.97		yogurt
+11239655	CHOBANI® Chobani® nonfat Greek yogurt, strawberry	5.3 oz.	$ 0.24 per oz.	1.27		yogurt
+11239721	LUPILU® Lupilu® organic apple banana strawberry yogurt, stage 2	4 oz.	$ 0.26 per oz.	1.05		yogurt
+11239804	CHOBANI® Chobani® Greek yogurt drink, mango	7 fl.oz.	$ 0.28 per fl.oz.	1.97		yogurt
+11240390	blended lowfat vanilla yogurt	32 oz.	$ 0.08 per oz.	2.59		yogurt
+11240423	MILBONA Milbona nonfat yogurt, plain	32 oz.	$ 0.06 per oz.	1.99	2.45	yogurt
+11240490	strawberry banana blended yogurt, low fat	6 oz.	$ 0.10 per oz.	0.57		yogurt
+11240690	DANIMALS® Danimals® smoothie, strawberry	18.6 fl.oz.	$ 0.18 per fl.oz.	3.37		yogurt
+11240733	CHOBANI® Chobani® Greek yogurt drink, mixed berry	7 fl.oz.	$ 0.28 per fl.oz.	1.97		yogurt
+11240741	CHOBANI® Chobani® nonfat Greek yogurt, blueberry	5.3 oz.	$ 0.24 per oz.	1.27		yogurt
+11240949	on the go lowfat yogurt tubes, strawberry & vanilla	16 oz.	$ 0.13 per oz.	2.05		yogurt
+11241049	DANIMALS® Danimals® smoothie strawberry banana	18.6 fl.oz.	$ 0.19 per fl.oz.	3.47		yogurt
+11241709	lowfat original yogurt, vanilla	6 oz.	$ 0.09 per oz.	0.53		yogurt
+11243363	lowfat blueberry blended yogurt	6 oz.	$ 0.10 per oz.	0.57		yogurt
+11243451	ACTIVIA® Activia® probiotic dailies, strawberry & blueberry	24.8 fl.oz.	$ 0.24 per fl.oz.	5.86		yogurt
+11243845	DANIMALS® Danimals® Paw Patrol™ smoothies, strawberry & mixed berry	37.2 fl.oz.	$ 0.16 per fl.oz.	5.97		yogurt
+11243891	CHOBANI® Chobani® Flip® Greek yogurt, cookie dough	4.5 oz.	$ 0.35 per oz.	1.58		yogurt
+11243968	CHOBANI® Chobani® Greek yogurt, mixed berry	21.2 oz.	$ 0.22 per oz.	4.67		yogurt
+11243979	MILBONA Milbona light nonfat Greek yogurt, vanilla	5.3 oz.	$ 0.15 per oz.	0.82		yogurt
+11244137	CHOBANI® Chobani® Flip® low-fat Greek yogurt, Almond Coco Loco™	4.5 oz.	$ 0.35 per oz.	1.58		yogurt
+11244250	CHOBANI® Chobani® Flip® low-fat Greek yogurt, key lime	4.5 oz.	$ 0.35 per oz.	1.58		yogurt
+11244837	lowfat yogurt, peach	6 oz.	$ 0.09 per oz.	0.53		yogurt
+11244936	CHOBANI® Chobani® Flip® Greek yogurt, s'mores	4.5 oz.	$ 0.35 per oz.	1.58		yogurt
+11244950	MILBONA Milbona nonfat Greek yogurt, plain	5.3 oz.	$ 0.15 per oz.	0.82		yogurt
+11246560	CHOBANI® Chobani® 20g protein lowfat Greek yogurt, strawberry kiwi	6.7 oz.	$ 0.26 per oz.	1.77		yogurt
+11246566	CHOBANI® Chobani® 20g protein lowfat Greek yogurt, raspberry lemon	6.7 oz.	$ 0.26 per oz.	1.77		yogurt
+11246587	OIKOS PRO® Oikos Pro® yogurt drink, mixed berries	18.6 fl.oz.	$ 0.31 per fl.oz.	5.68		yogurt
+11246590	CHOBANI® Chobani® Greek yogurt, cherry cheesecake	5.3 oz.	$ 0.25 per oz.	1.32	1.49	yogurt
+11246601	CHOBANI® Chobani® Greek yogurt, vanilla mixed berry	5.3 oz.	$ 0.24 per oz.	1.29		yogurt
+11247029	CHOBANI® Chobani® 20g protein lowfat Greek yogurt, cherry berry	6.7 oz.	$ 0.26 per oz.	1.77		yogurt
+11247091	LIFEWAY® Lifeway® organic kefir, blueberry	32 fl.oz.	$ 0.11 per fl.oz.	3.66		yogurt
+11247103	PILLARS® Pillars® yogurt drink, strawberry banana	12 fl.oz.	$ 0.20 per fl.oz.	2.44		yogurt
+11237207	MILBONA Milbona mozzarella string cheese	12 oz.	$ 0.27 per oz.	3.25		cheese
+11237248	plain goat cheese log	4 oz.	$ 0.51 per oz.	2.05		cheese
+11237275	MILBONA Milbona Neufchâtel cream cheese block	8 oz.	$ 0.18 per oz.	1.45		cheese
+11237291	MILBONA Milbona American singles, 2% milk	10.66 oz.	$ 0.17 per oz.	1.85		cheese
+11237345	MILBONA Milbona low-moisture part-skim mozzarella cheese block	8 oz.	$ 0.19 per oz.	1.55	1.59	cheese
+11237423	MILBONA Milbona sharp cheddar cheese block	8 oz.	$ 0.19 per oz.	1.55	1.59	cheese
+11237600	MILBONA Milbona shredded mozzarella cheese	8 oz.	$ 0.24 per oz.	1.95		cheese
+11237613	MILBONA Milbona finely shredded Colby Jack cheese	8 oz.	$ 0.24 per oz.	1.95		cheese
+11237656	LIDL PREFERRED SELECTION Lidl Preferred Selection mascarpone cheese	8.8 oz.	$ 0.57 per oz.	4.99		cheese
+11237947	MILBONA Milbona deli sliced Muenster cheese	8 oz.	$ 0.20 per oz.	1.59		cheese
+11237988	fresh mozzarella cheese	8 oz.	$ 0.41 per oz.	3.25		cheese
+11238000	MILBONA Milbona Sliced Sharp Cheddar Cheese Slices	8 oz.	$ 0.18 per oz.	1.45		cheese
+11238030	LIDL PREFERRED SELECTION Lidl Preferred Selection New York style cheddar cheese, aged 12 months	10 oz.	$ 0.30 per oz.	2.99		cheese
+11238041	sliced fresh mozzarella cheese	8 oz.	$ 0.37 per oz.	2.95	3.15	cheese
+11238098	MILBONA Milbona cream cheese, original	8 oz.	$ 0.16 per oz.	1.29		cheese
+11238132	MILBONA Milbona American singles	12 oz.	$ 0.14 per oz.	1.65		cheese
+11238518	MILBONA Milbona shredded Parmesan cheese	5 oz.	$ 0.54 per oz.	2.69		cheese
+11238578	BOURSIN® Boursin® cheese, garlic & fine herbs	5.2 oz.	$ 1.05 per oz.	5.45		cheese
+11238749	BELGIOIOSO® BelGioioso® fresh mozzarella sliced log	16 oz.	$ 0.47 per oz.	7.45		cheese
+11239068	crumbled goat cheese, original	4 oz.	$ 0.76 per oz.	3.05		cheese
+11239278	MILBONA Milbona mild cheddar cheese block	8 oz.	$ 0.21 per oz.	1.69	1.75	cheese
+11239283	MILBONA Milbona Colby Jack cheese block	8 oz.	$ 0.19 per oz.	1.55	1.59	cheese
+11239292	MILBONA Milbona deli sliced mozzarella cheese	8 oz.	$ 0.18 per oz.	1.45		cheese
+11239296	MILBONA Milbona pepper Jack cheese block	8 oz.	$ 0.19 per oz.	1.55	1.59	cheese
+11239346	MILBONA Milbona Swiss cheese block	8 oz.	$ 0.21 per oz.	1.69	1.75	cheese
+11239356	MILBONA Milbona party tray cheese slices	16 oz.	$ 0.24 per oz.	3.79	4.39	cheese
+11239373	queso fresco	10 oz.	$ 0.27 per oz.	2.65		cheese
+11239385	MILBONA Milbona New York sharp cheddar cheese block	8 oz.	$ 0.21 per oz.	1.69	1.75	cheese
+11239408	MILBONA Milbona colby Jack cheese cubes	8 oz.	$ 0.24 per oz.	1.95		cheese
+11239697	MILBONA Milbona deli sliced smoked provolone cheese	8 oz.	$ 0.25 per oz.	1.99		cheese
+11239956	MILBONA Milbona shaved Parmesan cheese	5 oz.	$ 0.50 per oz.	2.49	2.79	cheese
+11240169	DAISY® Daisy® cottage cheese with blueberries	6 oz.	$ 0.33 per oz.	1.96		cheese
+11240170	DAISY® Daisy® cottage cheese 4%	24 oz.	$ 0.21 per oz.	4.97		cheese
+11240264	LIDL PREFERRED SELECTION Lidl Preferred Selection Greek feta cheese	7 oz.	$ 0.78 per oz.	5.49		cheese
+11240588	MILBONA Milbona Monterey Jack cheese block	8 oz.	$ 0.21 per oz.	1.69	1.75	cheese
+11240617	MILBONA Milbona deli sliced non-smoked provolone cheese	8 oz.	$ 0.20 per oz.	1.59		cheese
+11240792	Milbona shredded sharp cheddar cheese, family size	32 oz.	$ 0.21 per oz.	6.85	6.89	cheese
+11240886	MILBONA Milbona deli sliced Gouda cheese	7 oz.	$ 0.21 per oz.	1.45		cheese
+11240918	MILBONA Milbona colby Jack cheese bars	7.5 oz.	$ 0.28 per oz.	2.09		cheese
+11241265	BELGIOIOSO® BelGioioso® burrata	8 oz.	$ 0.74 per oz.	5.92		cheese
+11241725	MILBONA Milbona camembert cheese	7 oz.	$ 0.56 per oz.	3.95		cheese
+11242823	DAISY® Daisy® cottage cheese with strawberries	6 oz.	$ 0.33 per oz.	1.96		cheese
+11242826	Greek farmer cheese	8.8 oz.	$ 0.49 per oz.	4.35		cheese
+11242834	DAISY® Daisy® cottage cheese with pineapple	6 oz.	$ 0.33 per oz.	1.96		cheese
+11242871	DAISY® Daisy® cottage cheese 2%	24 oz.	$ 0.21 per oz.	4.97		cheese
+11243346	BIAZZO® Biazzo® old fashioned whole milk ricotta cheese	32 oz.	$ 0.16 per oz.	5.19		cheese
+11243678	LIDL PREFERRED SELECTION Lidl Preferred Selection somerset cheddar vintage	7 oz.	$ 0.55 per oz.	3.85		cheese
+11243777	LIDL PREFERRED SELECTION Lidl Preferred Selection Manchego cheese	5.3 oz. / 5.2 oz.	$ 1.11 per oz. / $ 1.13 per oz.	5.89		cheese
+11237318	MILBONA Milbona tastes like butter	15 oz.	$ 0.22 per oz.	3.35		butter
+11238527	LIDL sea salted spreadable butter with olive oil	15 oz.	$ 0.26 per oz.	3.85		butter
+11238619	I CAN'T BELIEVE IT'S NOT BUTTER!® I Can't Believe It's Not Butter!® spread, original	15 oz.	$ 0.26 per oz.	3.97		butter
+11240479	MILBONA Milbona sweet cream butter, unsalted	16 oz.	$ 0.15 per oz.	2.45	2.99	butter
+11240493	MILBONA Milbona sweet cream butter, salted	16 oz.	$ 0.15 per oz.	2.45	2.99	butter
+11243052	LIDL PREFERRED SELECTION Lidl Preferred Selection 100% Irish unsalted butter	8 oz.	$ 0.52 per oz.	4.15		butter
+11243330	LIDL PREFERRED SELECTION Lidl Preferred Selection Irish salted creamery butter	8 oz.	$ 0.52 per oz.	4.15		butter
+11249363	KERRYGOLD™ Kerrygold™ grass-fed Irish unsalted butter	8 oz.	$ 0.59 per oz.	4.68		butter
+11249395	COUNTRY CROCK® Country Crock® plant butter with olive oil	14 oz.	$ 0.33 per oz.	4.63		butter
+11251584	KERRYGOLD™ Kerrygold™ grass-fed pure Irish salted butter	8 oz.	$ 0.59 per oz.	4.68		butter
+11237321	EGGLAND'S BEST® Eggland's Best® grade A large eggs	12 Piece	$ 3.87 per 12 Piece	3.87		eggs
+11237409	large cage free brown eggs, grade A	12 Piece	$ 2.55 per 12 Piece	2.55	2.59	eggs
+11237449	GREEN VALLEY FARMS Green Valley extra large eggs	12 Piece	$ 1.86 per 12 Piece	1.86		eggs
+11238714	liquid egg whites	32 oz.	$ 0.15 per oz.	4.79	4.85	eggs
+11238869	large cage free brown eggs, grade A	18 Piece	$ 2.53 per 12 Piece	3.79		eggs
+11240186	HILLANDALE Hillandale large white eggs, grade A	18 Piece	$ 1.95 per 12 Piece	2.92		eggs
+11240203	SIMPSON Simpson grade A extra large eggs, 12 count	12 Piece	$ 1.86 per 12 Piece	1.86		eggs
+11242972	HILLANDALE Hillandale large white eggs, grade A	12 Piece	$ 1.96 per 12 Piece	1.96		eggs
+11242974	HILLANDALE Hillandale extra large white eggs, grade A	12 Piece	$ 2.22 per 12 Piece	2.22		eggs
+11243126	SIMPSON Simpson grade A large eggs, 12 count	12 Piece	$ 1.66 per 12 Piece	1.66		eggs
+11243154	SIMPSON Simpson grade A large eggs, 18 count	18 Piece	$ 1.64 per 12 Piece	2.46		eggs
+11243582	GREEN VALLEY FARMS Green Valley Farms large white eggs, grade A	12 Piece	$ 1.66 per 12 Piece	1.66		eggs
+11243693	GREEN VALLEY FARMS Green Valley large white eggs, grade A	18 Piece	$ 1.64 per 12 Piece	2.46		eggs
+11245965	PUGLISI EGG FARMS Puglisi's Farms large white eggs, grade A	18 Piece	$ 1.95 per 12 Piece	2.92		eggs
+11248499	NATURAL CHOICE Natural Choice pasture raised large egg grade A, 12 ct.	12 Piece	$ 3.55 per 12 Piece	3.55		eggs
+11248520	NATURAL CHOICE Natural Choice free roaming large brown eggs, grade A	12 Piece	$ 2.59 per 12 Piece	2.59		eggs
+11248553	organic free range large brown eggs, grade A	12 Piece	$ 4.79 per 12 Piece	4.79		eggs
+11248555	NATURAL CHOICE Natural Choice free range large brown eggs, grade A	12 Piece	$ 3.49 per 12 Piece	3.49		eggs
+11249982	PUGLISI EGG FARMS Puglisi's Farm XL white eggs, 12 count	12 Piece	$ 2.22 per 12 Piece	2.22		eggs
+11249994	PUGLISI EGG FARMS Puglisi's Farm large white eggs, 12 count	12 Piece	$ 1.96 per 12 Piece	1.96		eggs
+11250217	EGGLAND'S BEST® Eggland's Best® large white eggs, grade A	18 Piece	$ 3.81 per 12 Piece	5.72		eggs
+11250859	NATURAL CHOICE Natural Choice organic free range large brown eggs, 12 count	12 Piece	$ 4.79 per 12 Piece	4.79		eggs
+11318611	ORGANIC organic cage free large brown eggs, grade A	12 Piece	$ 4.25 per 12 Piece	4.25		eggs
+11319007	NATURAL CHOICE Natural Choice organic large eggs grade A, 12 ct.	12 Piece	$ 3.75 per 12 Piece	3.75		eggs
+11320894	pasture raised large brown eggs, grade A	12 Piece	$ 3.49 per 12 Piece	3.49		eggs
+11808954	organic cage free large brown eggs, grade A	12 Piece	$ 4.25 per 12 Piece	4.25		eggs
+12179274	HILLANDALE FARMS® Hillandale Farms medium brown cage free eggs, grade A	12 Piece	$ 2.99 per 12 Piece	2.99		eggs
+11239333	LIDL PREFERRED SELECTION Lidl Preferred Selection frozen tiramisu	17.6 oz.	$ 0.35 per oz.	6.19		desserts
+11239347	milk & honey snack bars	5.88 oz.	$ 0.51 per oz.	2.99		desserts
+11239531	frozen cheesecake sampler	12 oz.	$ 0.46 per oz.	5.49		desserts
+11239613	frozen cheesecake sampler	40 oz.	$ 0.37 per oz.	14.95		desserts
+11246817	QUEEN Queen chocolate flan	8.8 oz.	$ 0.43 per oz.	3.75		desserts
+11246847	rice pudding	14 oz.	$ 0.16 per oz.	2.29		desserts
+11251190	QUEEN Queen chocolate pudding, high protein	14 oz.	$ 0.21 per oz.	2.99		desserts
+11251491	caramel flan	14 oz.	$ 0.18 per oz.	2.49		desserts
+11251629	QUEEN Queen crème brûlée	7.26 oz.	$ 0.55 per oz.	3.99		desserts
+11237182	jelly-filled donut	1 Piece	$ 0.79 each	0.79		bakery
+11237188	medium flour tortillas	17.5 oz.	$ 0.10 per oz.	1.79		bakery
+11237266	large flour tortillas	20 oz.	$ 0.10 per oz.	2.09		bakery
+11237339	hamburger buns	12 oz.	$ 0.10 per oz.	1.25		bakery
+11237369	100% whole wheat country style sliced bread	24 oz.	$ 0.12 per oz.	2.99		bakery
+11237380	original English muffins	12 oz.	$ 0.09 per oz.	1.09		bakery
+11237389	hot dog buns	12 oz.	$ 0.10 per oz.	1.25		bakery
+11237393	enriched white bread	20 oz.	$ 0.06 per oz.	1.25	1.29	bakery
+11237448	chocolate filled donut	1 Piece	$ 0.99 each	0.99		bakery
+11237737	small fajita flour tortillas	26 oz.	$ 0.09 per oz.	2.39		bakery
+11237854	DAVE'S KILLER BREAD® Dave's Killer Bread® organic bread, 21 whole grains and seeds	27 oz.	$ 0.24 per oz.	6.42		bakery
+11237978	honey wheat bread	20 oz.	$ 0.09 per oz.	1.79	1.99	bakery
+11237994	Italian bread	20 oz.	$ 0.11 per oz.	2.29		bakery
+11238017	crescent rolls	8 oz.	$ 0.24 per oz.	1.95		bakery
+11238027	small corn tortillas	25 oz.	$ 0.08 per oz.	1.95		bakery
+11238033	wheat tortillas, medium soft taco	16 oz.	$ 0.16 per oz.	2.49		bakery
+11238172	12 grain bread	24 oz.	$ 0.12 per oz.	2.85		bakery
+11238185	ciabatta bread	1 Piece	$ 0.99 each	0.99		bakery
+11238266	multigrain seeded bread	1 Piece	$ 3.99 each	3.99		bakery
+11238268	pain au chocolat	1 Piece	$ 0.99 each	0.99		bakery
+11238311	LIDL PREFERRED SELECTION Lidl Preferred Selection mini puff pastry shells	2.82 oz.	$ 0.71 per oz.	1.99		bakery
+11238345	LIDL PREFERRED SELECTION Lidl Preferred Selection Belgian sugar waffles	19.4 oz.	$ 0.26 per oz.	4.99		bakery
+11238356	raisin custard swirl	1 Piece	$ 0.99 each	0.99		bakery
+11238456	cinnamon raisin bread	16 oz.	$ 0.15 per oz.	2.45		bakery
+11239025	OLÉ™ Olé™ Xtreme Wellness!® High Fiber Carb Lean™ tortilla wraps	12.7 oz.	$ 0.36 per oz.	4.57		bakery
+11239114	everything bagels	20 oz.	$ 0.10 per oz.	1.99		bakery
+11239124	cinnamon raisin bagels	20 oz.	$ 0.10 per oz.	1.99		bakery
+11239167	Bakerly® brioche burger buns	7.05 oz.	$ 0.42 per oz.	2.95		bakery
+11239208	cheese pizza bread	1 Piece		2.49		bakery
+11239211	LIDL PREFERRED SELECTION Lidl Preferred Selection croissant with chocolate hazelnut filling	8 oz.	$ 0.25 per oz.	1.99	2.79	bakery
+11239501	SCHMIDT OLD TYME® Schmidt Old Tyme® white bread	18 oz.	$ 0.25 per oz.	4.58		bakery
+11239502	NATURE'S OWN® Nature's Own® honey wheat bread	20 oz.	$ 0.19 per oz.	3.76		bakery
+11239596	NATURE'S OWN® Nature's Own® 100% whole wheat bread	20 oz.	$ 0.19 per oz.	3.76		bakery
+11239612	plain bite size naan	14.1 oz.	$ 0.32 per oz.	4.49	4.99	bakery
+11239734	PILLSBURY® Pillsbury® crescents, original	8 oz.	$ 0.37 per oz.	2.97		bakery
+11239841	tomato olive focaccia bread	1 Piece	$ 0.99 each	0.99	1.99	bakery
+11240030	mini chocolate croissant	1 Piece		0.59		bakery
+11240090	LIDL pumpkin pie	22 oz.	$ 0.23 per oz.	4.99		bakery
+11240258	walnut bread	1 Piece	$ 2.99 each	2.99		bakery
+11240259	chocolate vanilla twist	1 Piece	$ 0.99 each	0.99		bakery
+11240308	rosemary olive oil bread	1 Piece	$ 2.99 each	2.99		bakery
+11240377	French baguette	1 Piece		1.79		bakery
+11240571	German sourdough bread	1 Piece	$ 3.99 each	3.99		bakery
+11240625	lowfat yogurt, strawberry	6 oz.	$ 0.10 per oz.	0.57		bakery
+11240734	plain bagels	20 oz.	$ 0.09 per oz.	1.75	1.79	bakery
+11241022	KING'S HAWAIIAN® King's Hawaiian® original Hawaiian sweet rolls	12 oz.	$ 0.39 per oz.	4.72		bakery
+11241159	MARTIN'S® Martin's® potato bread	18 oz.	$ 0.25 per oz.	4.52		bakery
+11241161	SCHMIDT OLD TYME® Schmidt Old Tyme® 647 Italian bread	18 oz.	$ 0.25 per oz.	4.58		bakery
+11238185	ciabatta bread	1 Piece	$ 0.99 each	0.99		fresh-bread
+11238266	multigrain seeded bread	1 Piece	$ 3.99 each	3.99		fresh-bread
+11240258	walnut bread	1 Piece	$ 2.99 each	2.99		fresh-bread
+11240308	rosemary olive oil bread	1 Piece	$ 2.99 each	2.99		fresh-bread
+11240377	French baguette	1 Piece		1.79		fresh-bread
+11240571	German sourdough bread	1 Piece	$ 3.99 each	3.99		fresh-bread
+11241795	garlic naan bread	17.6 oz.	$ 0.22 per oz.	3.89		fresh-bread
+11245744	seedless rye bread	16 oz.	$ 0.19 per oz.	2.99		fresh-bread
+11245763	LIDL PREFERRED SELECTION Lidl Preferred Selection sourdough round	20 oz.	$ 0.15 per oz.	2.95	3.19	fresh-bread
+11246524	cheese twist	1 Piece	$ 0.99 each	0.99	1.29	fresh-bread
+11246919	San Francisco style sourdough loaf	1 Piece	$ 3.99 each	3.99		fresh-bread
+11247011	Italian bread	1 Piece	$ 1.99 each	1.99		fresh-bread
+11249217	demi baguette	1 Piece	$ 0.99 each	0.99		fresh-bread
+11318763	farmer's bread	1 Piece	$ 3.99 each	3.99		fresh-bread
+11320643	demi baguette	1 Piece	$ 0.99 each	0.99		fresh-bread
+11320644	rustic baguette	1 Piece	$ 1.99 each	1.99		fresh-bread
+11320932	French baguette	1 Piece	$ 1.79 each	1.79		fresh-bread
+11808953	French baguette	1 Piece		1.79		fresh-bread
+12183011	SCHMIDT® Schmidt® 647 multigrain bread	18 oz.	$ 0.25 per oz.	4.58		fresh-bread
+11237339	hamburger buns	12 oz.	$ 0.10 per oz.	1.25		bagels-buns-rolls
+11237389	hot dog buns	12 oz.	$ 0.10 per oz.	1.25		bagels-buns-rolls
+11238017	crescent rolls	8 oz.	$ 0.24 per oz.	1.95		bagels-buns-rolls
+11239114	everything bagels	20 oz.	$ 0.10 per oz.	1.99		bagels-buns-rolls
+11239167	Bakerly® brioche burger buns	7.05 oz.	$ 0.42 per oz.	2.95		bagels-buns-rolls
+11239734	PILLSBURY® Pillsbury® crescents, original	8 oz.	$ 0.37 per oz.	2.97		bagels-buns-rolls
+11240734	plain bagels	20 oz.	$ 0.09 per oz.	1.75	1.79	bagels-buns-rolls
+11241574	MARTIN'S® Martin's® potato rolls, sandwich	15 oz.	$ 0.30 per oz.	4.52		bagels-buns-rolls
+11241600	MARTIN'S® Martin's® potato rolls, long	15 oz.	$ 0.30 per oz.	4.52		bagels-buns-rolls
+11241661	white sub rolls	15 oz.	$ 0.15 per oz.	2.19		bagels-buns-rolls
+11245784	potato sandwich rolls	15 oz.	$ 0.11 per oz.	1.65		bagels-buns-rolls
+11246559	butter croissant	1 Piece	$ 0.49 each	0.49		bagels-buns-rolls
+11246615	plain NY bagel	1 Piece	$ 0.79 each	0.79		bagels-buns-rolls
+11246630	LIDL sesame NY bagel	1 Piece	$ 0.99 each	0.99		bagels-buns-rolls
+11246950	ciabatta rolls	1 Piece	$ 0.69 each	0.69		bagels-buns-rolls
+11248431	King's Hawaiian® savory butter rolls	12 oz.	$ 0.39 per oz.	4.72		bagels-buns-rolls
+11248799	multi-seed croissant	1 Piece	$ 0.99 each	0.99		bagels-buns-rolls
+11248937	Hawaiian sweet rolls	12 oz.	$ 0.19 per oz.	2.29		bagels-buns-rolls
+11248938	LIDL Hawaiian hamburger buns	20 oz.	$ 0.17 per oz.	3.45		bagels-buns-rolls
+11248976	everything NY bagel	1 Piece	$ 0.79 each	0.79		bagels-buns-rolls
+11250876	LIDL mini bagels, plain	18 oz.	$ 0.21 per oz.	3.79		bagels-buns-rolls
+11318610	German pretzel roll	1 Piece		0.75		bagels-buns-rolls
+11318725	German pretzel	1 Piece	$ 0.99 each	0.99		bagels-buns-rolls
+11318754	dinner roll	1 Piece	$ 0.69 each	0.69		bagels-buns-rolls
+11320814	LIDL brioche hamburger buns	10.58 oz.	$ 0.43 per oz.	4.59		bagels-buns-rolls
+11320835	Asiago NY bagel	1 Piece	$ 1.19 each	1.19		bagels-buns-rolls
+11320921	classic baguette	1 Piece	$ 1.99 each	1.99		bagels-buns-rolls
+11808944	German pretzel roll	1 Piece		0.75		bagels-buns-rolls
+11237182	jelly-filled donut	1 Piece	$ 0.79 each	0.79		pastries
+11237448	chocolate filled donut	1 Piece	$ 0.99 each	0.99		pastries
+11238268	pain au chocolat	1 Piece	$ 0.99 each	0.99		pastries
+11238345	LIDL PREFERRED SELECTION Lidl Preferred Selection Belgian sugar waffles	19.4 oz.	$ 0.26 per oz.	4.99		pastries
+11238356	raisin custard swirl	1 Piece	$ 0.99 each	0.99		pastries
+11239211	LIDL PREFERRED SELECTION Lidl Preferred Selection croissant with chocolate hazelnut filling	8 oz.	$ 0.25 per oz.	1.99	2.79	pastries
+11240030	mini chocolate croissant	1 Piece		0.59		pastries
+11240090	LIDL pumpkin pie	22 oz.	$ 0.23 per oz.	4.99		pastries
+11240259	chocolate vanilla twist	1 Piece	$ 0.99 each	0.99		pastries
+11242561	LIDL apple crumb pie	24 oz.	$ 0.25 per oz.	5.99		pastries
+11242784	LIDL pecan pie	22 oz.	$ 0.27 per oz.	5.99		pastries
+11242901	egg waffles, original	8.8 oz.	$ 0.28 per oz.	2.49		pastries
+11243634	croissant donut	1 Piece	$ 0.99 each	0.99		pastries
+11243810	chocolate covered donut	1 Piece	$ 0.99 each	0.99		pastries
+11244683	cream filled cakes	12.6 oz.	$ 0.24 per oz.	2.99		pastries
+11244745	maple pecan pastry	1 Piece	$ 0.99 each	0.99		pastries
+11244795	ENTENMANN'S® Entenmann's® loaf cake	11.5 oz.	$ 0.47 per oz.	5.38		pastries
+11244998	LIDL apple pie	24 oz.	$ 0.21 per oz.	4.99		pastries
+11246101	MUFFIN TOWN® Muffin Town® authentic cornbread	24 oz.	$ 0.27 per oz.	6.59		pastries
+11246553	hazelnut chocolate croissant	1 Piece	$ 0.99 each	0.99		pastries
+11246622	double chocolate muffin	1 Piece	$ 1.29 each	1.29	1.59	pastries
+11246687	blueberry muffin	1 Piece	$ 1.29 each	1.29		pastries
+11246690	glazed yeast donut	1 Piece	$ 0.99 each	0.99		pastries
+11246743	lemon sliced loaf cake	14 oz.	$ 0.32 per oz.	4.49		pastries
+11246745	glazed cake donut	1 Piece	$ 0.99 each	0.99		pastries
+11247106	UNCLE WALLY'S® Uncle Wally's® chocolate chip muffins	16 oz.	$ 0.28 per oz.	4.49		pastries
+11247129	chocolate donut	1 Piece	$ 0.99 each	0.99		pastries
+11247132	UNCLE WALLY'S® Uncle Wally's® wild blueberry muffins	16 oz.	$ 0.28 per oz.	4.49		pastries
+11247814	birthday cake pops	1 Piece	$ 1.19 each	1.19		pastries
+11248952	marble cake	4.76 oz.	$ 0.31 per oz.	1.49		pastries
+11249048	apple fritter	1 Piece	$ 0.99 each	0.99		pastries
+11250073	J. SKINNER® J. Skinner® strip Danish, raspberry	14 oz.	$ 0.25 per oz.	3.49		pastries
+11250843	J. SKINNER® J. Skinner® XXL cinnamon rolls	22 oz.	$ 0.20 per oz.	4.29		pastries
+11250896	J. SKINNER® J. Skinner® strip Danish, strawberry cheese	14 oz.	$ 0.27 per oz.	3.79		pastries
+11250914	apple turnover	1 Piece	$ 0.99 each	0.99		pastries
+11250982	cinnamon roll	1 Piece	$ 1.49 each	1.49		pastries
+11251094	cinnamon roll donut	1 Piece	$ 0.99 each	0.99		pastries
+11251612	UNCLE WALLY'S® Uncle Wally's® banana nut muffins	16 oz.	$ 0.28 per oz.	4.49		pastries
+11318604	pastel de nata egg custard tart	1 Piece	$ 0.89 each	0.89		pastries
+11319560	LIDL PREFERRED SELECTION Lidl Preferred Selection brioche loaf with chocolate chips	17.64 oz.	$ 0.34 per oz.	5.99		pastries
+11320636	strawberry cream cheese Danish	1 Piece	$ 0.99 each	0.99		pastries
+11320641	garlic bread	10 oz.	$ 0.39 per oz.	3.85		pastries
+11320655	ENTENMANN'S® Entenmann's® classic variety pack donuts	15 oz.	$ 0.33 per oz.	4.97		pastries
+11320657	ENTENMANN'S® Entenmann's® frosted donuts	15 oz.	$ 0.33 per oz.	4.97		pastries
+11320668	ENTENMANN'S® Entenmann's® Little Bites® party cake muffins	7.5 oz.	$ 0.53 per oz.	3.98		pastries
+11320675	ENTENMANN'S® Entenmann's® Little Bites® chocolate chip muffins	7.5 oz.	$ 0.53 per oz.	3.98		pastries
+11320718	butter everything croissant	1 Piece	$ 0.99 each	0.99		pastries
+11320734	butter almond flip croissant	1 Piece	$ 1.29 each	1.29		pastries
+11238311	LIDL PREFERRED SELECTION Lidl Preferred Selection mini puff pastry shells	2.82 oz.	$ 0.71 per oz.	1.99		savory-pastries
+11239208	cheese pizza bread	1 Piece		2.49		savory-pastries
+11239841	tomato olive focaccia bread	1 Piece	$ 0.99 each	0.99	1.99	savory-pastries
+11246999	take and bake Buffalo style chicken flatbread	11.7 oz.	$ 0.47 per oz.	5.49		savory-pastries
+11249162	take and bake pepperoni & mozzarella flatbread	12.7 oz.	$ 0.39 per oz.	4.89		savory-pastries
+11251405	pizza margherita flatbread	1 Piece	$ 1.49 each	1.49		savory-pastries
+12181329	LIDL PREFERRED SELECTION Lidl Preferred Selection puff pastry crackers	2.29 oz.	$ 0.87 per oz.	1.99		savory-pastries
+11237188	medium flour tortillas	17.5 oz.	$ 0.10 per oz.	1.79		loaves-wraps
+11237266	large flour tortillas	20 oz.	$ 0.10 per oz.	2.09		loaves-wraps
+11237369	100% whole wheat country style sliced bread	24 oz.	$ 0.12 per oz.	2.99		loaves-wraps
+11237380	original English muffins	12 oz.	$ 0.09 per oz.	1.09		loaves-wraps
+11237393	enriched white bread	20 oz.	$ 0.06 per oz.	1.25	1.29	loaves-wraps
+11237737	small fajita flour tortillas	26 oz.	$ 0.09 per oz.	2.39		loaves-wraps
+11237854	DAVE'S KILLER BREAD® Dave's Killer Bread® organic bread, 21 whole grains and seeds	27 oz.	$ 0.24 per oz.	6.42		loaves-wraps
+11237978	honey wheat bread	20 oz.	$ 0.09 per oz.	1.79	1.99	loaves-wraps
+11237994	Italian bread	20 oz.	$ 0.11 per oz.	2.29		loaves-wraps
+11238027	small corn tortillas	25 oz.	$ 0.08 per oz.	1.95		loaves-wraps
+11238033	wheat tortillas, medium soft taco	16 oz.	$ 0.16 per oz.	2.49		loaves-wraps
+11238172	12 grain bread	24 oz.	$ 0.12 per oz.	2.85		loaves-wraps
+11238456	cinnamon raisin bread	16 oz.	$ 0.15 per oz.	2.45		loaves-wraps
+11239025	OLÉ™ Olé™ Xtreme Wellness!® High Fiber Carb Lean™ tortilla wraps	12.7 oz.	$ 0.36 per oz.	4.57		loaves-wraps
+11239124	cinnamon raisin bagels	20 oz.	$ 0.10 per oz.	1.99		loaves-wraps
+11239501	SCHMIDT OLD TYME® Schmidt Old Tyme® white bread	18 oz.	$ 0.25 per oz.	4.58		loaves-wraps
+11239502	NATURE'S OWN® Nature's Own® honey wheat bread	20 oz.	$ 0.19 per oz.	3.76		loaves-wraps
+11239596	NATURE'S OWN® Nature's Own® 100% whole wheat bread	20 oz.	$ 0.19 per oz.	3.76		loaves-wraps
+11239612	plain bite size naan	14.1 oz.	$ 0.32 per oz.	4.49	4.99	loaves-wraps
+11240625	lowfat yogurt, strawberry	6 oz.	$ 0.10 per oz.	0.57		loaves-wraps
+11241022	KING'S HAWAIIAN® King's Hawaiian® original Hawaiian sweet rolls	12 oz.	$ 0.39 per oz.	4.72		loaves-wraps
+11241159	MARTIN'S® Martin's® potato bread	18 oz.	$ 0.25 per oz.	4.52		loaves-wraps
+11241161	SCHMIDT OLD TYME® Schmidt Old Tyme® 647 Italian bread	18 oz.	$ 0.25 per oz.	4.58		loaves-wraps
+11241290	LA BANDERITA® La Banderita® Carb Counter™ tortillas	11.9 oz.	$ 0.37 per oz.	4.37		loaves-wraps
+11241296	OLÉ® Olé® corn tostadas	12.4 oz.	$ 0.17 per oz.	2.09		loaves-wraps
+11241339	LA BANDERITA® La Banderita® flour tortillas, soft taco	16 oz.	$ 0.17 per oz.	2.73		loaves-wraps
+11241355	potato bread	22 oz.	$ 0.10 per oz.	2.29		loaves-wraps
+11241696	NATURE'S OWN® Nature's Own® butterbread	20 oz.	$ 0.19 per oz.	3.76		loaves-wraps
+11241765	split top wheat bread	20 oz.	$ 0.07 per oz.	1.49		loaves-wraps
+11241785	plain naan bread	17.6 oz.	$ 0.22 per oz.	3.89		loaves-wraps
+11244445	DAVE'S KILLER BREAD® Dave's Killer Bread® 21 whole grain & seeds	20.5 oz.	$ 0.28 per oz.	5.78		loaves-wraps
+11244611	butter bread	20 oz.	$ 0.11 per oz.	2.29		loaves-wraps
+11245014	WONDER® Wonder® white bread	20 oz.	$ 0.12 per oz.	2.47		loaves-wraps
+11246030	LA BANDERITA® La Banderita® yellow corn tortillas	24.9 oz.	$ 0.10 per oz.	2.44		loaves-wraps
+11246078	OLE MEXICAN LA BANDERITA® Ole Mexican La Banderita® burrito grande	20 oz.	$ 0.17 per oz.	3.38		loaves-wraps
+11248633	JOSEPH'S™ Joseph's™ original pita bread	11 oz.	$ 0.24 per oz.	2.68		loaves-wraps
+11248963	LIDL PREFERRED SELECTION Lidl Preferred Selection sourdough loaf	20 oz.	$ 0.17 per oz.	3.35		loaves-wraps
+11250017	LIDL mini bagels, cinnamon raisin	18 oz.	$ 0.21 per oz.	3.79		loaves-wraps
+11250916	LIDL PREFERRED SELECTION Lidl Preferred Selection brioche loaf, original	17.6 oz.	$ 0.34 per oz.	5.99		loaves-wraps
+11250920	Artisan white bread	20 oz.	$ 0.19 per oz.	3.79		loaves-wraps
+11251108	OLD EL PASO® Old El Paso® crunchy taco shells	4.6 oz.	$ 0.43 per oz.	2		loaves-wraps
+11319588	whole wheat naan flatbread	17.6 oz.	$ 0.22 per oz.	3.79		loaves-wraps
+11320642	THOMAS® Thomas® everything bagels	18 oz.	$ 0.24 per oz.	4.26		loaves-wraps
+11320672	THOMAS® Thomas® plain bagels	18 oz.	$ 0.24 per oz.	4.26		loaves-wraps
+11320856	THOMAS® Thomas® original English muffins	13 oz.	$ 0.31 per oz.	3.97		loaves-wraps
+11320884	LIDL PREFERRED SELECTION Lidl Preferred Selection sliced brioche loaf	17.6 oz.	$ 0.28 per oz.	4.95		loaves-wraps
+12325061	LIDL protein white bread	22 oz.	$ 0.23 per oz.	4.99		loaves-wraps
+11237144	California style pitted black olives	5.9 oz.	$ 0.35 per oz.	2.09		pantry-staples
+11237210	chicken broth	32 oz.	$ 0.04 per oz.	1.15	1.39	pantry-staples
+11237222	pie crusts	15 oz.	$ 0.13 per oz.	1.88	1.95	pantry-staples
+11237250	pork and beans	16 oz.	$ 0.06 per oz.	0.99		pantry-staples
+11237251	LIDL capers	3.7 oz.	$ 0.54 per oz.	1.99		pantry-staples
+11237256	LIDL mushroom pieces and stems	8.1 oz.	$ 0.36 per oz.	2.89		pantry-staples
+11237258	taco dinner kit	10.4 oz.	$ 0.24 per oz.	2.49		pantry-staples
+11237267	vegetable cooking stock	32 oz.	$ 0.05 per oz.	1.49		pantry-staples
+11237287	pineapple chunks in juice	20 oz.	$ 0.08 per oz.	1.65		pantry-staples
+11237288	CHERRYMAN® CherryMan® maraschino cherries	10 oz.	$ 0.25 per oz.	2.45	2.98	pantry-staples
+11237314	chicken cooking stock	32 oz.	$ 0.05 per oz.	1.49		pantry-staples
+11237320	Spanish manzanilla olives	5.7 oz.	$ 0.29 per oz.	1.65	1.75	pantry-staples
+11237331	crushed tomatoes	28 oz.	$ 0.06 per oz.	1.55		pantry-staples
+11237351	whole wheat flour	80 oz.	$ 0.04 per oz.	2.99		pantry-staples
+11237362	organic vegetable broth	32 oz.	$ 0.06 per oz.	1.95		pantry-staples
+11237366	unsweetened applesauce	46 oz.	$ 0.08 per oz.	3.59		pantry-staples
+11237377	diced tomatoes, Italian style	14.5 oz.	$ 0.07 per oz.	0.96		pantry-staples
+11237408	organic unsweetened apple sauce	23 oz.	$ 0.17 per oz.	3.99		pantry-staples
+11237438	GOYA® Goya® Masarica®	64 oz.	$ 0.06 per oz.	3.69		pantry-staples
+11237456	organic low sodium chicken broth	32 oz.	$ 0.06 per oz.	1.95		pantry-staples
+11237486	RAO'S HOMEMADE® Rao's Homemade® marinara	24 oz.	$ 0.29 per oz.	6.98		pantry-staples
+11237496	HORMEL® Hormel® Mary Kitchen® corned beef hash	14 oz.	$ 0.29 per oz.	4.08		pantry-staples
+11237503	SWANSON® Swanson® beef broth	32 oz.	$ 0.08 per oz.	2.52		pantry-staples
+11237513	CAMPBELL'S® Campbell's® condensed chicken noodle soup	10.75 oz.	$ 0.10 per oz.	1.07		pantry-staples
+11237541	BEN'S ORIGINAL™ Ben's Original™ Ready Rice™ basmati	8.5 oz.	$ 0.26 per oz.	2.24		pantry-staples
+11237557	LIPTON® Lipton® instant soup mix, extra noodle	4.9 oz.	$ 0.44 per oz.	2.18		pantry-staples
+11237588	Pearl Milling Company™ complete original mix	32 oz.	$ 0.10 per oz.	3.28		pantry-staples
+11237661	baking cocoa	8.8 oz.	$ 0.60 per oz.	5.29		pantry-staples
+11237701	LIDL whole artichoke hearts	13.7 oz.	$ 0.18 per oz.	2.49		pantry-staples
+11237710	LIDL PREFERRED SELECTION Lidl Preferred Selection anchovy fillets in olive oil	8.1 oz.	$ 0.99 per oz.	7.99		pantry-staples
+11237755	GOYA® Goya® green split peas	16 oz.	$ 0.14 per oz.	2.28		pantry-staples
+11237838	marinara pasta sauce	24 oz.	$ 0.09 per oz.	2.19	2.29	pantry-staples
+11237853	French style green beans	14.5 oz.	$ 0.06 per oz.	0.89		pantry-staples
+11237865	garbanzo beans chick peas	15.5 oz.	$ 0.06 per oz.	0.92		pantry-staples
+11237891	LIDL PREFERRED SELECTION Lidl Preferred Selection sliced pickled beets	23.6 oz.	$ 0.11 per oz.	2.49		pantry-staples
+11237919	cut green beans, no salt added	14.5 oz.	$ 0.06 per oz.	0.82		pantry-staples
+11237953	pineapple slices in juice	20 oz.	$ 0.08 per oz.	1.65		pantry-staples
+11237955	crunchy gherkins	22.6 fl.oz.	$ 0.16 per fl.oz.	3.55		pantry-staples
+11237985	dark red kidney beans	15.5 oz.	$ 0.06 per oz.	0.94		pantry-staples
+11237987	whole kernel super sweet corn, no salt added	15.25 oz.	$ 0.06 per oz.	0.87		pantry-staples
+11237992	SPAM® SPAM® luncheon meat	12 oz.	$ 0.35 per oz.	4.14		pantry-staples
+11238019	cream style sweet corn	14.75 oz.	$ 0.06 per oz.	0.87		pantry-staples
+11238028	whole kernel sweet corn	15.25 oz.	$ 0.03 per oz.	0.5	0.75	pantry-staples
+11238045	cut green beans	14.5 oz.	$ 0.06 per oz.	0.82		pantry-staples
+11238062	tomato sauce	8 oz.	$ 0.07 per oz.	0.53		pantry-staples
+11238079	LIDL PREFERRED SELECTION Lidl Preferred Selection pitted Kalamata olives in brine	5.6 oz.	$ 0.42 per oz.	2.35		pantry-staples
+11238084	all purpose flour	80 oz.	$ 0.02 per oz.	1.79		pantry-staples
+11238095	complete pancake & waffle mix, buttermilk	32 oz.	$ 0.06 per oz.	2.05		pantry-staples
+11237250	pork and beans	16 oz.	$ 0.06 per oz.	0.99		rice-pasta-legumes
+11237541	BEN'S ORIGINAL™ Ben's Original™ Ready Rice™ basmati	8.5 oz.	$ 0.26 per oz.	2.24		rice-pasta-legumes
+11237755	GOYA® Goya® green split peas	16 oz.	$ 0.14 per oz.	2.28		rice-pasta-legumes
+11237865	garbanzo beans chick peas	15.5 oz.	$ 0.06 per oz.	0.92		rice-pasta-legumes
+11237985	dark red kidney beans	15.5 oz.	$ 0.06 per oz.	0.94		rice-pasta-legumes
+11238167	homestyle baked beans	28 oz.	$ 0.08 per oz.	2.29		rice-pasta-legumes
+11238179	cannellini beans	15.5 oz.	$ 0.06 per oz.	0.94		rice-pasta-legumes
+11238196	original baked beans	28 oz.	$ 0.08 per oz.	2.29		rice-pasta-legumes
+11238299	mashed potatoes	17.6 oz.	$ 0.14 per oz.	2.45		rice-pasta-legumes
+11238611	KNORR® Knorr® Fiesta Sides™ Spanish rice	5.6 oz.	$ 0.24 per oz.	1.34		rice-pasta-legumes
+11238631	KNORR® Knorr® Asian sides chicken flavor fried rice	5.7 oz.	$ 0.24 per oz.	1.34		rice-pasta-legumes
+11238635	KNORR® Knorr® Rice Sides™ chicken flavor	5.6 oz.	$ 0.24 per oz.	1.34		rice-pasta-legumes
+11238640	KNORR® Knorr® Rice Sides™ cheddar broccoli	5.7 oz.	$ 0.24 per oz.	1.34		rice-pasta-legumes
+11238995	KNORR® Knorr® Pasta Sides™, chicken flavor	4.3 oz.	$ 0.31 per oz.	1.34		rice-pasta-legumes
+11239023	organic black beans	15.5 oz.	$ 0.07 per oz.	1.15		rice-pasta-legumes
+11239033	great northern beans	15.5 oz.	$ 0.06 per oz.	0.92		rice-pasta-legumes
+11239050	KNORR® Knorr® Rice Sides™ cheddar broccoli	4.3 oz.	$ 0.31 per oz.	1.34		rice-pasta-legumes
+11239097	LIDL PREFERRED SELECTION Lidl Preferred Selection traditional soup noodles	17.6 oz.	$ 0.17 per oz.	2.99		rice-pasta-legumes
+11239130	COMBINO farfalle	12 oz.	$ 0.10 per oz.	1.19		rice-pasta-legumes
+11239153	GOYA® Goya® Prime Premium® pinto beans	15.5 oz.	$ 0.14 per oz.	2.18		rice-pasta-legumes
+11239203	macaroni & cheese	8.2 oz.	$ 0.46 per oz.	3.75		rice-pasta-legumes
+11239287	quick cook grits	28 oz.	$ 0.09 per oz.	2.59		rice-pasta-legumes
+11239801	black eyed peas	15.5 oz.	$ 0.08 per oz.	1.19		rice-pasta-legumes
+11240248	LIDL PREFERRED SELECTION Lidl Preferred Selection bronze cut spaghetti	16 oz.	$ 0.14 per oz.	2.19		rice-pasta-legumes
+11240371	LIDL PREFERRED SELECTION Lidl Preferred Selection bronze cut linguine	16 oz.	$ 0.14 per oz.	2.19		rice-pasta-legumes
+11240375	chili pinto beans, mild sauce	15.5 oz.	$ 0.06 per oz.	0.98	0.99	rice-pasta-legumes
+11240435	country style baked beans	28 oz.	$ 0.08 per oz.	2.29		rice-pasta-legumes
+11240496	traditional refried beans	16 oz.	$ 0.06 per oz.	0.99	1.15	rice-pasta-legumes
+11240520	organic sweet peas with sea salt	15 oz.	$ 0.12 per oz.	1.79		rice-pasta-legumes
+11240739	LIDL PREFERRED SELECTION Lidl Preferred Selection wide egg pasta	17.6 oz.	$ 0.17 per oz.	2.99		rice-pasta-legumes
+11240884	GOYA® Goya® black beans	16 oz.	$ 0.10 per oz.	1.58		rice-pasta-legumes
+11240919	GOYA CANILLA® Goya Canilla® enriched rice	80 oz.	$ 0.06 per oz.	4.52		rice-pasta-legumes
+11240985	GOYA® Goya® pinto beans	16 oz.	$ 0.10 per oz.	1.58		rice-pasta-legumes
+11241002	GOYA® Goya® black beans	15.5 oz.	$ 0.09 per oz.	1.42		rice-pasta-legumes
+11241016	GOYA® Goya® lentils	16 oz.	$ 0.12 per oz.	1.96		rice-pasta-legumes
+11241100	GOYA® Goya® chick peas	15.5 oz.	$ 0.10 per oz.	1.62		rice-pasta-legumes
+11241197	black beans, no salt added	15.5 oz.	$ 0.06 per oz.	0.94		rice-pasta-legumes
+11241232	organic dark red kidney beans with sea salt	15.5 oz.	$ 0.07 per oz.	1.15		rice-pasta-legumes
+11241252	macaroni & cheese, original	7.25 oz.	$ 0.08 per oz.	0.59	0.64	rice-pasta-legumes
+11241264	green lima beans	15 oz.	$ 0.11 per oz.	1.59		rice-pasta-legumes
+11241314	organic pinto beans	15.5 oz.	$ 0.07 per oz.	1.15		rice-pasta-legumes
+11241316	organic garbanzo beans	15.5 oz.	$ 0.05 per oz.	0.79	1.15	rice-pasta-legumes
+11241317	LIDL light red kidney beans	15.5 oz.	$ 0.06 per oz.	0.92		rice-pasta-legumes
+11241321	GOYA® Goya® Jasmine rice	80 oz.	$ 0.14 per oz.	11.52		rice-pasta-legumes
+11241326	LIDL black beans	15.5 oz.	$ 0.06 per oz.	0.94		rice-pasta-legumes
+11241333	GOYA® Goya® Prime Premium® red kidney beans	15.5 oz.	$ 0.09 per oz.	1.36	1.42	rice-pasta-legumes
+11241368	KNORR® Knorr® Pasta Sides™ Alfredo	4.4 oz.	$ 0.30 per oz.	1.34		rice-pasta-legumes
+11241412	GOYA® Goya® chick peas	16 oz.	$ 0.10 per oz.	1.62		rice-pasta-legumes
+11237210	chicken broth	32 oz.	$ 0.04 per oz.	1.15	1.39	soups-sauces
+11237258	taco dinner kit	10.4 oz.	$ 0.24 per oz.	2.49		soups-sauces
+11237267	vegetable cooking stock	32 oz.	$ 0.05 per oz.	1.49		soups-sauces
+11237314	chicken cooking stock	32 oz.	$ 0.05 per oz.	1.49		soups-sauces
+11237331	crushed tomatoes	28 oz.	$ 0.06 per oz.	1.55		soups-sauces
+11237362	organic vegetable broth	32 oz.	$ 0.06 per oz.	1.95		soups-sauces
+11237456	organic low sodium chicken broth	32 oz.	$ 0.06 per oz.	1.95		soups-sauces
+11237486	RAO'S HOMEMADE® Rao's Homemade® marinara	24 oz.	$ 0.29 per oz.	6.98		soups-sauces
+11237503	SWANSON® Swanson® beef broth	32 oz.	$ 0.08 per oz.	2.52		soups-sauces
+11237513	CAMPBELL'S® Campbell's® condensed chicken noodle soup	10.75 oz.	$ 0.10 per oz.	1.07		soups-sauces
+11237557	LIPTON® Lipton® instant soup mix, extra noodle	4.9 oz.	$ 0.44 per oz.	2.18		soups-sauces
+11237838	marinara pasta sauce	24 oz.	$ 0.09 per oz.	2.19	2.29	soups-sauces
+11238062	tomato sauce	8 oz.	$ 0.07 per oz.	0.53		soups-sauces
+11238150	reduced sodium chicken broth	32 oz.	$ 0.05 per oz.	1.49		soups-sauces
+11238151	beef broth	32 oz.	$ 0.04 per oz.	1.35	1.49	soups-sauces
+11238226	ITALIAMO Italiamo cherry tomato sauce	11.6 oz.	$ 0.17 per oz.	1.99		soups-sauces
+11238387	ITALIAMO Italiamo crushed tomatoes chunky passata	24.6 oz.	$ 0.12 per oz.	2.99		soups-sauces
+11238750	classic tomato sauce	15 oz.	$ 0.06 per oz.	0.96		soups-sauces
+11238808	LIDL marinara pasta sauce	24 oz.	$ 0.09 per oz.	2.15		soups-sauces
+11238834	condensed cream of mushroom soup	10.5 oz.	$ 0.08 per oz.	0.79		soups-sauces
+11239411	CAMPBELL'S® Campbell's® condensed cream of mushroom soup	10.5 oz.	$ 0.10 per oz.	1	1.24	soups-sauces
+11240003	LIDL PREFERRED SELECTION Lidl Preferred Selection passata	24.6 oz.	$ 0.12 per oz.	2.99		soups-sauces
+11240047	PANERA BREAD® Panera Bread® broccoli cheddar soup	16 oz.	$ 0.28 per oz.	4.55	4.59	soups-sauces
+11240321	tomato condensed soup	10.75 oz.	$ 0.08 per oz.	0.86		soups-sauces
+11240438	classic cream of chicken condensed soup	10.5 oz.	$ 0.08 per oz.	0.79	0.86	soups-sauces
+11240459	condensed chicken noodle soup	10.5 oz.	$ 0.08 per oz.	0.86		soups-sauces
+11240462	organic free range chicken broth	32 oz.	$ 0.06 per oz.	1.95		soups-sauces
+11240829	classic tomato sauce	29 oz.	$ 0.06 per oz.	1.65		soups-sauces
+11240944	KNORR® Knorr® Italian Sides™ creamy garlic shells	4.4 oz.	$ 0.30 per oz.	1.34		soups-sauces
+11240997	Tuttorosso® tomato sauce	28 oz.	$ 0.07 per oz.	1.84		soups-sauces
+11241111	organic beef broth	32 oz.	$ 0.07 per oz.	2.19		soups-sauces
+11243315	RAO'S HOMEMADE® Rao's Homemade® tomato basil	24 oz.	$ 0.31 per oz.	7.35		soups-sauces
+11243600	LIPTOP® Lipton® onion soup & dip mix	2 oz.	$ 1.09 per oz.	2.18		soups-sauces
+11243614	CAMPBELL'S® Campbell's® condensed tomato soup	10.75 oz.	$ 0.10 per oz.	1.07		soups-sauces
+11243910	beef cooking stock	32 oz.	$ 0.05 per oz.	1.49		soups-sauces
+11243974	tomato, basil & garlic pasta sauce	24 oz.	$ 0.08 per oz.	1.95		soups-sauces
+11244074	Swanson® chicken broth	32 oz.	$ 0.08 per oz.	2.52		soups-sauces
+11244123	meat pasta sauce	24 oz.	$ 0.08 per oz.	1.95		soups-sauces
+11244161	CAMPBELL'S® Campbell's® condensed cream of chicken soup	10.5 oz.	$ 0.10 per oz.	1	1.24	soups-sauces
+11244749	MARUCHAN® Maruchan® ramen bowl, hot & spicy chicken	3.32 oz.	$ 0.33 per oz.	1.09		soups-sauces
+11245030	LIDL country gravy mix	1.31 oz.	$ 0.53 per oz.	0.69		soups-sauces
+11245054	mushroom pasta sauce	24 oz.	$ 0.09 per oz.	2.09		soups-sauces
+11245076	traditional pasta sauce	24 oz.	$ 0.09 per oz.	2.09		soups-sauces
+11245209	CAMPBELL'S® Campbell's® Chunky® classic chicken noodle soup	18.6 oz.	$ 0.11 per oz.	2.09	2.48	soups-sauces
+11245808	LIDL whole berry cranberry sauce	14 oz.	$ 0.13 per oz.	1.79		soups-sauces
+11246046	PANERA BREAD® Panera Bread® chicken noodle soup	16 oz.	$ 0.28 per oz.	4.55	5.94	soups-sauces
+11246661	CLAM SHACK Clam Shack New England clam chowder	24 oz.	$ 0.37 per oz.	8.94		soups-sauces
+11246966	CLAM SHACK Clam Shack lobster bisque	24 oz.	$ 0.37 per oz.	8.94		soups-sauces
+11237222	pie crusts	15 oz.	$ 0.13 per oz.	1.88	1.95	baking-ingredients
+11237351	whole wheat flour	80 oz.	$ 0.04 per oz.	2.99		baking-ingredients
+11237438	GOYA® Goya® Masarica®	64 oz.	$ 0.06 per oz.	3.69		baking-ingredients
+11237588	Pearl Milling Company™ complete original mix	32 oz.	$ 0.10 per oz.	3.28		baking-ingredients
+11237661	baking cocoa	8.8 oz.	$ 0.60 per oz.	5.29		baking-ingredients
+11238084	all purpose flour	80 oz.	$ 0.02 per oz.	1.79		baking-ingredients
+11238095	complete pancake & waffle mix, buttermilk	32 oz.	$ 0.06 per oz.	2.05		baking-ingredients
+11238101	semi-sweet chocolate morsels	12 oz.	$ 0.32 per oz.	3.85		baking-ingredients
+11238988	bread crumbs, plain	15 oz.	$ 0.08 per oz.	1.25		baking-ingredients
+11239078	JIFFY® Jiffy® corn muffin mix	8.5 oz.	$ 0.06 per oz.	0.5	0.67	baking-ingredients
+11239444	dark brown sugar	32 oz.	$ 0.06 per oz.	1.99		baking-ingredients
+11239451	sweetened coconut flakes	14 oz.	$ 0.23 per oz.	3.25		baking-ingredients
+11239518	pancake & waffle mix	32 oz.	$ 0.06 per oz.	2.05		baking-ingredients
+11240272	pure baking soda	16 oz.	$ 0.06 per oz.	0.97	0.98	baking-ingredients
+11240446	granulated sugar	64 oz.	$ 0.04 per oz.	2.69		baking-ingredients
+11240494	light brown sugar	32 oz.	$ 0.06 per oz.	1.85		baking-ingredients
+11240536	confectioners sugar	32 oz.	$ 0.06 per oz.	1.85		baking-ingredients
+11240545	organic pure cane sugar	32 oz.	$ 0.10 per oz.	3.15		baking-ingredients
+11240606	pure vanilla extract	2 fl.oz.	$ 2.00 per fl.oz.	3.99		baking-ingredients
+11240777	NESTLÉ® Nestlé® Toll House® semi-sweet morsels	12 oz.	$ 0.41 per oz.	4.96		baking-ingredients
+11240814	all purpose flour	32 oz.	$ 0.05 per oz.	1.45		baking-ingredients
+11240815	100% pure corn starch	16 oz.	$ 0.12 per oz.	1.95		baking-ingredients
+11241528	GOYA® Goya® coconut milk	13.5 fl.oz.	$ 0.23 per fl.oz.	3.08		baking-ingredients
+11246138	BETTY CROCKER™ Betty Crocker™ white cake mix	14.25 oz.	$ 0.12 per oz.	1.77		baking-ingredients
+11246867	DUNCAN HINES® Duncan Hines® frosting, vanilla	16 oz.	$ 0.12 per oz.	1.96		baking-ingredients
+11246901	DUNCAN HINES® Duncan Hines® brownie mix, milk chocolate	18 oz.	$ 0.10 per oz.	1.78		baking-ingredients
+11247081	BETTY CROCKER™ Betty Crocker™ muffin mix, blueberry	6.5 oz.	$ 0.19 per oz.	1.25		baking-ingredients
+11247133	BETTY CROCKER™ Betty Crocker™ muffin mix, chocolate chip	6.5 oz.	$ 0.22 per oz.	1.45		baking-ingredients
+11247188	BETTY CROCKER™ Betty Crocker™ yellow cake mix	13.25 oz.	$ 0.13 per oz.	1.77		baking-ingredients
+11247471	BETTY CROCKER™ Betty Crocker™ cookie mix, chocolate chip	7.5 oz.	$ 0.17 per oz.	1.29		baking-ingredients
+11248131	PILLSBURY® Pillsbury® pie crusts	14.1 oz.	$ 0.25 per oz.	3.47	4.26	baking-ingredients
+11248640	LIDL instant oatmeal, variety pack	13.5 oz.	$ 0.13 per oz.	1.79		baking-ingredients
+11249272	KRUSTEAZ® Krusteaz® protein pancake mix, buttermilk	20 oz.	$ 0.21 per oz.	4.28		baking-ingredients
+11249407	DUNCAN HINES® Duncan Hines® frosting, creamy chocolate	16 oz.	$ 0.12 per oz.	1.96		baking-ingredients
+11250246	white crème morsels	12 oz.	$ 0.35 per oz.	4.19		baking-ingredients
+11250541	DUNCAN HINES® Duncan Hines® frosting, creamy cream cheese	16 oz.	$ 0.12 per oz.	1.96		baking-ingredients
+11250796	Italian style panko bread crumbs	8 oz.	$ 0.18 per oz.	1.45	1.85	baking-ingredients
+11251225	DUNCAN HINES® Duncan Hines® brownie mix, chewy fudge	18.3 oz.	$ 0.10 per oz.	1.78		baking-ingredients
+11251309	BETTY CROCKER™ Betty Crocker™ cookie mix, peanut butter	7.2 oz.	$ 0.17 per oz.	1.25		baking-ingredients
+11251638	BETTY CROCKER™ Betty Crocker™ cake mix, super moist devil's food	13.25 oz.	$ 0.11 per oz.	1.47	1.94	baking-ingredients
+11251639	Betty Crocker™ cookie mix, sugar cookie	6.25 oz.	$ 0.22 per oz.	1.38		baking-ingredients
+11675050	JELL-O® Jell-O® instant vanilla pudding	3.4 oz.	$ 0.48 per oz.	1.63		baking-ingredients
+11675053	JELL-O® Jell-O® strawberry gelatin	3 oz.	$ 0.49 per oz.	1.48		baking-ingredients
+11675054	JELL-O® Jell-O® orange gelatin	3 oz.	$ 0.49 per oz.	1.48		baking-ingredients
+11676288	JELL-O® Jell-O® instant chocolate pudding	3.9 oz.	$ 0.42 per oz.	1.63		baking-ingredients
+12283544	LIDL PREFERRED SELECTION Lidl Preferred Selection Madagascar Bourbon vanilla beans	0.14 oz.	$ 21.36 per oz.	2.99		baking-ingredients
+12321440	BETTY CROCKER™ Betty Crocker™ soft baked chocolate caramel cookie mix	16.4 oz.	$ 0.18 per oz.	2.97		baking-ingredients
+11237144	California style pitted black olives	5.9 oz.	$ 0.35 per oz.	2.09		canned-fruits-and-vegetables
+11237256	LIDL mushroom pieces and stems	8.1 oz.	$ 0.36 per oz.	2.89		canned-fruits-and-vegetables
+11237287	pineapple chunks in juice	20 oz.	$ 0.08 per oz.	1.65		canned-fruits-and-vegetables
+11237288	CHERRYMAN® CherryMan® maraschino cherries	10 oz.	$ 0.25 per oz.	2.45	2.98	canned-fruits-and-vegetables
+11237366	unsweetened applesauce	46 oz.	$ 0.08 per oz.	3.59		canned-fruits-and-vegetables
+11237377	diced tomatoes, Italian style	14.5 oz.	$ 0.07 per oz.	0.96		canned-fruits-and-vegetables
+11237408	organic unsweetened apple sauce	23 oz.	$ 0.17 per oz.	3.99		canned-fruits-and-vegetables
+11237701	LIDL whole artichoke hearts	13.7 oz.	$ 0.18 per oz.	2.49		canned-fruits-and-vegetables
+11237853	French style green beans	14.5 oz.	$ 0.06 per oz.	0.89		canned-fruits-and-vegetables
+11237919	cut green beans, no salt added	14.5 oz.	$ 0.06 per oz.	0.82		canned-fruits-and-vegetables
+11237953	pineapple slices in juice	20 oz.	$ 0.08 per oz.	1.65		canned-fruits-and-vegetables
+11237987	whole kernel super sweet corn, no salt added	15.25 oz.	$ 0.06 per oz.	0.87		canned-fruits-and-vegetables
+11238019	cream style sweet corn	14.75 oz.	$ 0.06 per oz.	0.87		canned-fruits-and-vegetables
+11238028	whole kernel sweet corn	15.25 oz.	$ 0.03 per oz.	0.5	0.75	canned-fruits-and-vegetables
+11238045	cut green beans	14.5 oz.	$ 0.06 per oz.	0.82		canned-fruits-and-vegetables
+11238126	sweet peas, no added salt	15 oz.	$ 0.06 per oz.	0.87		canned-fruits-and-vegetables
+11238147	crushed pineapple in 100% pineapple juice	20 oz.	$ 0.08 per oz.	1.65		canned-fruits-and-vegetables
+11238165	LIDL original diced tomatoes with green chilies	10 oz.	$ 0.10 per oz.	0.96		canned-fruits-and-vegetables
+11238203	cinnamon applesauce	24 oz.	$ 0.10 per oz.	2.29		canned-fruits-and-vegetables
+11238242	LIDL PREFERRED SELECTION Lidl Preferred Selection cherry tomatoes in tomato juice	14.1 oz.	$ 0.10 per oz.	1.45		canned-fruits-and-vegetables
+11238418	sweet peas	15 oz.	$ 0.06 per oz.	0.87		canned-fruits-and-vegetables
+11238440	cinnamon applesauce	48 oz.	$ 0.07 per oz.	3.59		canned-fruits-and-vegetables
+11238458	original applesauce	48 oz.	$ 0.07 per oz.	3.59		canned-fruits-and-vegetables
+11238797	mandarin oranges in light syrup	15 oz.	$ 0.09 per oz.	1.39		canned-fruits-and-vegetables
+11239979	FRESHONA Freshona red cabbage	23.9 oz.	$ 0.07 per oz.	1.59	1.85	canned-fruits-and-vegetables
+11240160	original applesauce mini cups	24 oz.	$ 0.10 per oz.	2.29		canned-fruits-and-vegetables
+11240292	stewed tomatoes, Italian style	14.5 oz.	$ 0.07 per oz.	0.96		canned-fruits-and-vegetables
+11240334	stewed tomatoes	14.5 oz.	$ 0.07 per oz.	0.96		canned-fruits-and-vegetables
+11240339	baked beans, maple & cured bacon	28 oz.	$ 0.08 per oz.	2.29		canned-fruits-and-vegetables
+11240428	whole peeled plum tomatoes	28 oz.	$ 0.05 per oz.	1.49		canned-fruits-and-vegetables
+11240557	diced tomatoes	28 oz.	$ 0.06 per oz.	1.65		canned-fruits-and-vegetables
+11240590	organic cut green beans with sea salt	14.5 oz.	$ 0.09 per oz.	1.35		canned-fruits-and-vegetables
+11240616	tomato paste	6 oz.	$ 0.15 per oz.	0.92		canned-fruits-and-vegetables
+11240662	French style green beans	14.5 oz.	$ 0.06 per oz.	0.86		canned-fruits-and-vegetables
+11241096	Tuttorosso® crushed tomatoes with basil	28 oz.	$ 0.07 per oz.	1.84		canned-fruits-and-vegetables
+11241202	large butter beans	15 oz.	$ 0.09 per oz.	1.39		canned-fruits-and-vegetables
+11241461	Tuttorosso® tomato puree	28 oz.	$ 0.07 per oz.	1.84		canned-fruits-and-vegetables
+11242948	LIDL double concentrated tomato paste	7 oz.	$ 0.26 per oz.	1.79		canned-fruits-and-vegetables
+11243390	unsweetened apple sauce pouches, family size	38.4 oz.	$ 0.19 per oz.	7.35		canned-fruits-and-vegetables
+11244329	mixed vegetables	15 oz.	$ 0.06 per oz.	0.96		canned-fruits-and-vegetables
+11244823	LIDL 100% pure pumpkin	15 oz.	$ 0.07 per oz.	0.99	1.95	canned-fruits-and-vegetables
+11244984	organic unsweetened applesauce cups	24 oz.	$ 0.18 per oz.	4.29		canned-fruits-and-vegetables
+11245121	peas and carrots	15 oz.	$ 0.08 per oz.	1.25		canned-fruits-and-vegetables
+11245804	diced tomatoes	14.5 oz.	$ 0.06 per oz.	0.85	0.9	canned-fruits-and-vegetables
+11245850	mandarin oranges in light syrup	29 oz.	$ 0.05 per oz.	1.45		canned-fruits-and-vegetables
+11248180	whole kernel sweet corn	8.5 oz.	$ 0.08 per oz.	0.68		canned-fruits-and-vegetables
+11249101	pineapple tidbits	20 oz.	$ 0.08 per oz.	1.65		canned-fruits-and-vegetables
+11249268	peach slices in extra light syrup	14.4 oz.	$ 0.13 per oz.	1.85		canned-fruits-and-vegetables
+11237496	HORMEL® Hormel® Mary Kitchen® corned beef hash	14 oz.	$ 0.29 per oz.	4.08		canned-meat-fish
+11237710	LIDL PREFERRED SELECTION Lidl Preferred Selection anchovy fillets in olive oil	8.1 oz.	$ 0.99 per oz.	7.99		canned-meat-fish
+11237992	SPAM® SPAM® luncheon meat	12 oz.	$ 0.35 per oz.	4.14		canned-meat-fish
+11239222	BUMBLE BEE® Bumble Bee® chunk light tuna	5 oz.	$ 0.24 per oz.	1.18		canned-meat-fish
+11239419	LIDL PREFERRED SELECTION Lidl Preferred Selection yellowfin tuna in extra virgin olive oil	10.5 oz.	$ 0.76 per oz.	7.99		canned-meat-fish
+11240720	corned beef	12 oz.	$ 0.26 per oz.	3.15		canned-meat-fish
+11242926	CHICKEN OF THE SEA® Chicken of the Sea® claw crab meat	16 oz.	$ 1.00 per oz.	15.99		canned-meat-fish
+11242960	NIXE Nixe herring fillets in tomato sauce, family size	21 oz.	$ 0.24 per oz.	4.99		canned-meat-fish
+11243939	STARKIST® StarKist® chunk light tuna in water	20 oz.	$ 0.22 per oz.	4.42		canned-meat-fish
+11244003	HORMEL® Hormel® chili with beans	15 oz.	$ 0.18 per oz.	2.67		canned-meat-fish
+11244159	HORMEL® Hormel® chili, no beans	15 oz.	$ 0.21 per oz.	3.17		canned-meat-fish
+11244532	chicken breast in water	12.5 oz.	$ 0.28 per oz.	3.45		canned-meat-fish
+11244975	StarKist® solid white albacore tuna in water	5 oz.	$ 0.39 per oz.	1.94		canned-meat-fish
+11245109	STARKIST® StarKist® chunk light tuna in water	5 oz.	$ 0.24 per oz.	1.18		canned-meat-fish
+11246050	BUMBLE BEE® Bumble Bee® chunk light tuna	20 oz.	$ 0.23 per oz.	4.68		canned-meat-fish
+11246068	BUMBLE BEE® Bumble Bee® chunk light tuna	50 oz.	$ 0.20 per oz.	9.99		canned-meat-fish
+11246114	NIXE Nixe skipjack chunk light tuna in water	5 oz.	$ 0.20 per oz.	0.99		canned-meat-fish
+11246556	BUMBLE BEE® Bumble Bee® snack on the run, tuna salad and crackers	3.5 oz.	$ 0.52 per oz.	1.83		canned-meat-fish
+11246593	BUMBLE BEE® Bumble Bee® snack on the run, chicken salad and crackers	3.5 oz.	$ 0.52 per oz.	1.83		canned-meat-fish
+11246616	NIXE Nixe sardines in oil, lightly smoked	3.75 oz.	$ 0.37 per oz.	1.39		canned-meat-fish
+11246744	LIBBY'S Libby's vienna sausage	4.6 oz.	$ 0.25 per oz.	1.13		canned-meat-fish
+11246779	NIXE Nixe chunk light tuna in vegetable oil	5 oz.	$ 0.23 per oz.	1.15		canned-meat-fish
+11246907	MERE mere smoked trout in olive oil	3.88 oz.	$ 0.98 per oz.	3.79		canned-meat-fish
+11248093	NIXE Nixe canned pink salmon	14.75 oz.	$ 0.29 per oz.	4.25		canned-meat-fish
+11248992	NIXE Nixe sardines in mustard sauce	3.75 oz.	$ 0.37 per oz.	1.39		canned-meat-fish
+11249001	NIXE Nixe anchovy fillets in olive oil	2.82 oz.	$ 1.06 per oz.	2.99		canned-meat-fish
+11249024	NIXE Nixe chunk light tuna pouch, lemon pepper	2.61 oz.	$ 0.36 per oz.	0.94		canned-meat-fish
+11249028	NIXE Nixe sardines in Louisiana hot sauce	3.75 oz.	$ 0.37 per oz.	1.39		canned-meat-fish
+11249056	NIXE Nixe chunk light tuna pouch, sweet & spicy	2.61 oz.	$ 0.36 per oz.	0.94		canned-meat-fish
+11249298	NIXE Nixe skipjack tuna in sunflower oil	26.4 oz.	$ 0.26 per oz.	6.99		canned-meat-fish
+11249476	SNOW'S™ Snow's™ chopped clams	6.5 oz.	$ 0.39 per oz.	2.52		canned-meat-fish
+11250179	NIXE Nixe solid white albacore tuna	5 oz.	$ 0.30 per oz.	1.49		canned-meat-fish
+11250197	NIXE Nixe chunk light tuna in water, family size	20 oz.	$ 0.19 per oz.	3.79		canned-meat-fish
+11250201	NIXE Nixe chunk light tuna pouch in water	2.61 oz.	$ 0.34 per oz.	0.89		canned-meat-fish
+11250382	NIXE Nixe sardines in water	3.75 oz.	$ 0.37 per oz.	1.39	1.55	canned-meat-fish
+11250496	NIXE Nixe smoked oysters in cottonseed oil	3 oz.	$ 0.63 per oz.	1.89		canned-meat-fish
+11250539	Bumble Bee Prime® yellowfin tuna in olive oil	5 oz.	$ 0.72 per oz.	3.59		canned-meat-fish
+11251434	NIXE Nixe sardines in olive oil	4.41 oz.	$ 0.25 per oz.	1.09		canned-meat-fish
+11251494	NIXE Nixe chunk light tuna in water	5 oz.	$ 0.19 per oz.	0.96		canned-meat-fish
+11251657	SOL&MAR Sol&Mar mussels in sunflower oil and red wine vinegar sauce	8.25 oz.	$ 0.36 per oz.	2.99		canned-meat-fish
+11319228	SOL&MAR Sol&Mar albacore tuna fillets in olive oil	14.6 oz.	$ 1.03 per oz.	14.99		canned-meat-fish
+11320781	NIXE Nixe solid white albacore tuna in water	5 oz.	$ 0.34 per oz.	1.69		canned-meat-fish
+11675046	NIXE Nixe solid white yellowfin tuna in olive oil	5 oz.	$ 0.40 per oz.	1.99		canned-meat-fish
+11808941	STARKIST® StarKist® solid white albacore tuna in water	5 oz.	$ 0.39 per oz.	1.94		canned-meat-fish
+11237251	LIDL capers	3.7 oz.	$ 0.54 per oz.	1.99		pickled
+11237320	Spanish manzanilla olives	5.7 oz.	$ 0.29 per oz.	1.65	1.75	pickled
+11237891	LIDL PREFERRED SELECTION Lidl Preferred Selection sliced pickled beets	23.6 oz.	$ 0.11 per oz.	2.49		pickled
+11237955	crunchy gherkins	22.6 fl.oz.	$ 0.16 per fl.oz.	3.55		pickled
+11238079	LIDL PREFERRED SELECTION Lidl Preferred Selection pitted Kalamata olives in brine	5.6 oz.	$ 0.42 per oz.	2.35		pickled
+11238205	FRESHONA Freshona dill pickles, family size	57.4 fl.oz.	$ 0.05 per fl.oz.	2.99		pickled
+11238206	roasted whole bell peppers	22.9 oz.	$ 0.19 per oz.	4.29		pickled
+11238227	ITALIAMO Italiamo green Cerignola olives	14.8 oz.	$ 0.27 per oz.	3.99	4.55	pickled
+11238316	ERIDANOUS Eridanous vine leaves stuffed with rice	9.8 oz.	$ 0.34 per oz.	3.29		pickled
+11239087	1001 DELIGHTS 1001 delights roasted bell peppers in sunflower oil	22.9 oz.	$ 0.18 per oz.	4.19	4.29	pickled
+11240581	black olives	2.25 oz.	$ 0.82 per oz.	1.85		pickled
+11240756	minced garlic in water	8 oz.	$ 0.32 per oz.	2.55		pickled
+11241448	BARESA Baresa pitted giant green olives in brine, family size	11.2 oz.	$ 0.36 per oz.	3.99		pickled
+11241766	ITALIAMO Italiamo olive taggiasche	33.5 oz.	$ 0.42 per oz.	13.99		pickled
+11243624	NASOYA® Nasoya® spicy kimchi	14 oz.	$ 0.34 per oz.	4.74		pickled
+11243782	kosher dill pickle chips	32 fl.oz.	$ 0.12 per fl.oz.	3.85		pickled
+11244443	sliced Spanish olives with pimentos	5.7 oz.	$ 0.31 per oz.	1.75		pickled
+11246804	Mt. Olive pickles, kosher baby dills	16 fl.oz.	$ 0.12 per fl.oz.	1.99		pickled
+11246858	Mt. Olive pickles, sweet gherkin	16 fl.oz.	$ 0.25 per fl.oz.	3.97		pickled
+11248204	bread and butter pickle chips	24 fl.oz.	$ 0.11 per fl.oz.	2.59		pickled
+11248320	BARESA Baresa pitted giant green olives in brine	19 oz.	$ 0.21 per oz.	3.99		pickled
+11248335	pickled onions	12 oz.	$ 0.39 per oz.	4.69		pickled
+11248402	LIDL PREFERRED SELECTION Lidl Preferred Selection sauerkraut	24 oz.	$ 0.08 per oz.	1.85		pickled
+11248457	sweet gherkin pickles	16 fl.oz.	$ 0.18 per fl.oz.	2.95		pickled
+11248458	kosher dill slices	16 fl.oz.	$ 0.12 per fl.oz.	1.99		pickled
+11248475	kosher dill spears	24 fl.oz.	$ 0.10 per fl.oz.	2.45	2.49	pickled
+11248477	hot jalapeno slices with sea salt	16 fl.oz.	$ 0.17 per fl.oz.	2.75		pickled
+11248534	Spanish manzanilla olives, pimiento stuffed	21 oz.	$ 0.28 per oz.	5.85		pickled
+11248817	LIDL PREFERRED SELECTION Lidl Preferred Selection premium gherkin, extra thin	22.7 fl.oz.	$ 0.22 per fl.oz.	4.99		pickled
+11248821	pickled beets	6.5 oz.	$ 0.58 per oz.	3.79		pickled
+11249813	queen olives, pimiento stuffed	6.3 oz.	$ 0.55 per oz.	3.45		pickled
+11249983	hamburger dill pickle chips	32 fl.oz.	$ 0.09 per fl.oz.	2.89		pickled
+11250002	kosher dill whole pickles	46 fl.oz.	$ 0.09 per fl.oz.	4.05		pickled
+11250183	pickle chips, straight fire	3 oz.	$ 0.33 per oz.	0.99		pickled
+11250747	sliced pickled beets	16 oz.	$ 0.11 per oz.	1.69		pickled
+11250817	dill relish	16 fl.oz.	$ 0.12 per fl.oz.	1.95		pickled
+11250831	sweet relish	16 fl.oz.	$ 0.12 per fl.oz.	1.95		pickled
+11250844	kosher baby dills	16 fl.oz.	$ 0.14 per fl.oz.	2.29		pickled
+11251118	dill pickle chips, garlic	3 oz.	$ 0.25 per oz.	0.75	0.99	pickled
+11319186	SOL&MAR Sol&Mar piparra peppers in vinegar	10.5 oz.	$ 0.30 per oz.	3.19		pickled
+11320056	LIDL white asparagus spears	7 oz.	$ 0.27 per oz.	1.89		pickled
+11320079	LIDL PREFERRED SELECTION Lidl Preferred Selection sour cherries in light syrup	24 oz.	$ 0.21 per oz.	4.99		pickled
+11241063	Goya® cream of coconut	15 oz.	$ 0.17 per oz.	2.58		canned-goods
+11237607	macaroni salad	16 oz.	$ 0.19 per oz.	2.99		salads-fruit-antipasti-to-go
+11238672	classic hummus, family size	20 oz.	$ 0.22 per oz.	4.49		salads-fruit-antipasti-to-go
+11238802	everything hummus	10 oz.	$ 0.29 per oz.	2.85		salads-fruit-antipasti-to-go
+11238807	pine nut hummus	10 oz.	$ 0.29 per oz.	2.85		salads-fruit-antipasti-to-go
+11239106	mustard potato salad	16 oz.	$ 0.17 per oz.	2.65		salads-fruit-antipasti-to-go
+11239393	roasted garlic hummus	10 oz.	$ 0.29 per oz.	2.85		salads-fruit-antipasti-to-go
+11239417	roasted red pepper hummus	10 oz.	$ 0.29 per oz.	2.85		salads-fruit-antipasti-to-go
+11239846	PEAK HARVEST Peak Harvest broccoli coleslaw	12 oz.	$ 0.20 per oz.	2.35		salads-fruit-antipasti-to-go
+11239883	PEAK HARVEST Peak Harvest American blend lettuce	12 oz.	$ 0.25 per oz.	2.99		salads-fruit-antipasti-to-go
+11240429	original hummus	10 oz.	$ 0.29 per oz.	2.85		salads-fruit-antipasti-to-go
+11240607	original potato salad	32 oz.	$ 0.14 per oz.	4.39		salads-fruit-antipasti-to-go
+11241422	roasted red pepper hummus, family size	20 oz.	$ 0.20 per oz.	3.99	4.49	salads-fruit-antipasti-to-go
+11242105	spring mix	11 oz.	$ 0.38 per oz.	4.19		salads-fruit-antipasti-to-go
+11242114	shredded lettuce	8 oz.	$ 0.26 per oz.	2.05		salads-fruit-antipasti-to-go
+11242116	PEAK HARVEST Peak Harvest chopped salad kit, Asian style	12 oz.	$ 0.31 per oz.	3.75		salads-fruit-antipasti-to-go
+11242162	organic spring mix	5 oz.	$ 0.66 per oz.	3.29		salads-fruit-antipasti-to-go
+11242184	PEAK HARVEST Peak Harvest fajita blend vegetables	12 oz.	$ 0.39 per oz.	4.69		salads-fruit-antipasti-to-go
+11242200	PEAK HARVEST Peak Harvest organic half & half baby spring mix + baby spinach	5 oz.	$ 0.60 per oz.	2.99		salads-fruit-antipasti-to-go
+11242234	TAYLOR FARMS® Taylor Farms® chicken Caesar salad bowl	6.25 oz.	$ 0.49 per oz.	3.05		salads-fruit-antipasti-to-go
+11242463	spring mix	16 oz.	$ 0.33 per oz.	5.29		salads-fruit-antipasti-to-go
+11242744	spring mix	5 oz.	$ 0.50 per oz.	2.49		salads-fruit-antipasti-to-go
+11242771	classic coleslaw	14 oz.	$ 0.14 per oz.	1.99		salads-fruit-antipasti-to-go
+11243419	ROJO'S® Rojo's® 5 layer dip	16 oz.	$ 0.31 per oz.	4.99		salads-fruit-antipasti-to-go
+11243985	homestyle coleslaw	15 oz.	$ 0.20 per oz.	2.95		salads-fruit-antipasti-to-go
+11245073	Caesar croutons	5 oz.	$ 0.27 per oz.	1.35		salads-fruit-antipasti-to-go
+11245909	TAYLOR FARMS® Taylor Farms® sunflower crunch salad kit	12.85 oz.	$ 0.29 per oz.	3.75		salads-fruit-antipasti-to-go
+11246747	spinach and artichoke dip	10 oz.	$ 0.33 per oz.	3.29		salads-fruit-antipasti-to-go
+11247980	TAYLOR Taylor Farms® apple walnut salad bowl	5.5 oz.	$ 0.66 per oz.	3.65		salads-fruit-antipasti-to-go
+11248004	TAYLOR Taylor Farms® southwest chopped salad kit	12.6 oz.	$ 0.30 per oz.	3.75		salads-fruit-antipasti-to-go
+11248037	TAYLOR FARMS® Taylor Farms® everything chopped salad kit	11.57 oz.	$ 0.36 per oz.	4.15		salads-fruit-antipasti-to-go
+11248238	PEAK HARVEST Peak Harvest Caesar salad kit	10 oz.	$ 0.36 per oz.	3.59	3.75	salads-fruit-antipasti-to-go
+11248533	SALADS OF THE SEA Salads of the Sea Cajun crab dip	7 oz.	$ 0.57 per oz.	3.99		salads-fruit-antipasti-to-go
+11248701	olive tapenade hummus	10 oz.	$ 0.29 per oz.	2.85		salads-fruit-antipasti-to-go
+11249156	RESER'S FINE FOODS® Reser's Fine Foods® rotisserie chicken salad	12 oz.	$ 0.34 per oz.	4.09		salads-fruit-antipasti-to-go
+11249888	smoky ranch salad kit	11.57 oz.	$ 0.34 per oz.	3.99		salads-fruit-antipasti-to-go
+11250266	RESER'S FINE FOODS® Reser's Fine Foods® seafood salad	12 oz.	$ 0.42 per oz.	4.99		salads-fruit-antipasti-to-go
+11250623	TAYLOR Taylor Farms® Mexican street corn chopped salad kit	11.62 oz.	$ 0.34 per oz.	3.99	4.15	salads-fruit-antipasti-to-go
+11250653	chopped Caesar salad kit	11.15 oz.	$ 0.32 per oz.	3.59	3.75	salads-fruit-antipasti-to-go
+11250656	sweet and crispy lettuce	4 oz.	$ 0.82 per oz.	3.29		salads-fruit-antipasti-to-go
+11250710	TAYLOR FARMS® Taylor Farms® sweet kale chopped salad kit	12 oz.	$ 0.33 per oz.	3.99	4.15	salads-fruit-antipasti-to-go
+11250711	TAYLOR Taylor Farms® Mediterranean crunch chopped kit	11 oz.	$ 0.38 per oz.	4.15		salads-fruit-antipasti-to-go
+11251322	spicy hummus	10 oz.	$ 0.29 per oz.	2.85		salads-fruit-antipasti-to-go
+11319173	NIXE Nixe chicken salad with crackers	3.5 oz.	$ 0.43 per oz.	1.49		salads-fruit-antipasti-to-go
+11319610	TAYLOR FARMS® Taylor Farms® fiesta salad bowl	6.35 oz.	$ 0.49 per oz.	3.09		salads-fruit-antipasti-to-go
+11319907	Caesar salad kit	7.4 oz.	$ 0.54 per oz.	3.99		salads-fruit-antipasti-to-go
+11320873	LITTLE LEAF FARMS® Little Leaf Farms® baby cripsy green leaf	8 oz.	$ 0.66 per oz.	5.29		salads-fruit-antipasti-to-go
+11320874	TAYLOR FARMS® Taylor Farms® chef salad with chicken & ham	6.67 oz.	$ 0.46 per oz.	3.09		salads-fruit-antipasti-to-go
+11661394	maple bourbon bacon chopped salad kit	12.8 oz.	$ 0.31 per oz.	3.99		salads-fruit-antipasti-to-go
+11238085	cinnamon rolls with vanilla icing	12.4 oz.	$ 0.18 per oz.	2.19		fresh-pasta-dough
+11238111	break & bake chocolate chip cookie dough	16 oz.	$ 0.18 per oz.	2.85		fresh-pasta-dough
+11239705	PILLSBURY® Pillsbury® cinnamon rolls, original	12.4 oz.	$ 0.24 per oz.	2.97		fresh-pasta-dough
+11239992	PILLSBURY GRANDS!™ Pillsbury Grands!™ flaky layers	16.3 oz.	$ 0.18 per oz.	2.97		fresh-pasta-dough
+11241259	RANA™ Rana™ five cheese tortellini, family size	20 oz.	$ 0.48 per oz.	9.69		fresh-pasta-dough
+11241262	RANA™ Rana™ mozzarella cheese ravioli, family size	20 oz.	$ 0.48 per oz.	9.69		fresh-pasta-dough
+11243925	RANA™ Rana™ chicken mozzarella tortelloni, family size	20 oz.	$ 0.48 per oz.	9.65		fresh-pasta-dough
+11244644	LIDL PREFERRED SELECTION Lidl Preferred Selection ravioloni, five cheese	8.8 oz.	$ 0.45 per oz.	3.99		fresh-pasta-dough
+11245084	RANA™ Rana™ spinach and cheese tortelloni, family size	20 oz.	$ 0.48 per oz.	9.69		fresh-pasta-dough
+11246109	LIDL PREFERRED SELECTION Lidl Preferred Selection classic gnocchi	17.6 oz.	$ 0.12 per oz.	2.19		fresh-pasta-dough
+11247158	sausage tortelloni	9 oz.	$ 0.36 per oz.	3.25		fresh-pasta-dough
+11248898	LIDL PREFERRED SELECTION Lidl Preferred Selection panzerotti, lobster and lemon	8.8 oz.	$ 0.45 per oz.	3.99		fresh-pasta-dough
+11248903	LIDL PREFERRED SELECTION Lidl Preferred Selection tortellini, spinach and cheese	8.8 oz.	$ 0.34 per oz.	2.99		fresh-pasta-dough
+11248908	LIDL PREFERRED SELECTION Lidl Preferred Selection raviolini, cacio and pepper	8.8 oz.	$ 0.40 per oz.	3.49		fresh-pasta-dough
+11249826	five cheese tortellini, family size	20 oz.	$ 0.33 per oz.	6.59		fresh-pasta-dough
+11250052	LIDL PREFERRED SELECTION Lidl Preferred Selection panzerotti, mushroom and truffle	8.8 oz.	$ 0.40 per oz.	3.49	3.99	fresh-pasta-dough
+11250067	tri-color three cheese tortellini	9 oz.	$ 0.36 per oz.	3.25		fresh-pasta-dough
+11250076	LIDL PREFERRED SELECTION Lidl Preferred Selection ravioli, burrata & roasted tomatoes	8.8 oz.	$ 0.45 per oz.	3.99		fresh-pasta-dough
+11250079	LIDL PREFERRED SELECTION Lidl Preferred Selection tortellini, five cheese	8.8 oz.	$ 0.34 per oz.	2.99	3.49	fresh-pasta-dough
+11250888	chicken tortellini family size	20 oz.	$ 0.33 per oz.	6.59		fresh-pasta-dough
+11251049	LIDL PREFERRED SELECTION Lidl Preferred Selection ravioloni, spinach and mozzarella	8.8 oz.	$ 0.40 per oz.	3.49		fresh-pasta-dough
+11251080	Birrittella's fresh pizza dough	15 oz.	$ 0.12 per oz.	1.85		fresh-pasta-dough
+12181526	PILLSBURY® Pillsbury® Ready to Bake!™ cookie dough, red velvet with Oreo®	14 oz.	$ 0.25 per oz.	3.47		fresh-pasta-dough
+12181547	PILLSBURY® Pillsbury® Ready to Bake!™ Shape™ sugar cookie dough, hearts	9.1 oz.	$ 0.38 per oz.	3.47		fresh-pasta-dough
+12322434	RANA™ Rana™ chicken carbonara ravioli	20 oz.	$ 0.35 per oz.	6.99		fresh-pasta-dough
+12322446	RANA™ Rana™ pepperoni ravioli, family size	20 oz.	$ 0.35 per oz.	6.99		fresh-pasta-dough
+11237175	organic wildflower honey	12 oz.	$ 0.38 per oz.	4.59		cereal-spreads
+11237203	lite syrup	24 fl.oz.	$ 0.10 per fl.oz.	2.39		cereal-spreads
+11237298	quick-1-minute oats	42 oz.	$ 0.10 per oz.	4.15		cereal-spreads
+11237361	oat hoops	12 oz.	$ 0.16 per oz.	1.95		cereal-spreads
+11237492	raisin bran	16.6 oz.	$ 0.15 per oz.	2.49		cereal-spreads
+11237690	LIDL PREFERRED SELECTION Lidl Preferred Selection fruit spread, raspberry	15.8 oz.	$ 0.24 per oz.	3.79		cereal-spreads
+11237699	LIDL PREFERRED SELECTION Lidl Preferred Selection fruit spread, apricot	15.9 oz.	$ 0.24 per oz.	3.79		cereal-spreads
+11237722	LIDL PREFERRED SELECTION Lidl Preferred Selection strawberry fruit spread	15.8 oz.	$ 0.15 per oz.	2.39		cereal-spreads
+11238032	honey nut oat hoops cereal	12.3 oz.	$ 0.16 per oz.	1.95		cereal-spreads
+11238104	old fashioned oats	42 oz.	$ 0.10 per oz.	4.15		cereal-spreads
+11238130	original syrup	24 fl.oz.	$ 0.10 per fl.oz.	2.39		cereal-spreads
+11238181	LIDL PREFERRED SELECTION Lidl Preferred Selection hazelnut cocoa spread	14.1 oz.	$ 0.28 per oz.	3.99		cereal-spreads
+11238218	corn flakes cereal	17.6 oz.	$ 0.12 per oz.	2.19		cereal-spreads
+11238308	bran flakes cereal	17.6 oz.	$ 0.16 per oz.	2.79	3.15	cereal-spreads
+11238431	active flakes cereal, red berries	15 oz.	$ 0.25 per oz.	3.79		cereal-spreads
+11238469	hazelnut spread with cocoa	13 oz.	$ 0.23 per oz.	2.99		cereal-spreads
+11238490	NUTELLA® Nutella® hazelnut spread	13 oz.	$ 0.34 per oz.	4.45	4.75	cereal-spreads
+11238645	WELCH'S® Welch's grape jelly, family size	30 oz.	$ 0.10 per oz.	2.97		cereal-spreads
+11238691	frosted flakes cereal	17.6 oz.	$ 0.14 per oz.	2.55		cereal-spreads
+11238725	KIND® KIND® dark chocolate nuts & sea salt bars	8.4 oz.	$ 0.89 per oz.	7.48		cereal-spreads
+11238938	concord grape jelly	32 oz.	$ 0.09 per oz.	2.95		cereal-spreads
+11239135	kosher dill pickle spears	32 fl.oz.	$ 0.12 per fl.oz.	3.85		cereal-spreads
+11239190	creamy peanut butter	40 oz.	$ 0.09 per oz.	3.45		cereal-spreads
+11239277	honey, family size	40 oz.	$ 0.22 per oz.	8.89	8.99	cereal-spreads
+11239280	organic old fashioned oats	18 oz.	$ 0.14 per oz.	2.49	3.59	cereal-spreads
+11239500	SMUCKER'S® Smucker's® strawberry jam	32 oz.	$ 0.15 per oz.	4.64		cereal-spreads
+11239712	chewy dipped granola bars, chocolate chip	6.5 oz.	$ 0.29 per oz.	1.89		cereal-spreads
+11239766	shredded wheat cereal, original	16.4 oz.	$ 0.16 per oz.	2.69	2.89	cereal-spreads
+11240150	LIDL PREFERRED SELECTION Lidl Preferred Selection fruit spread, tart cherry	15.8 oz.	$ 0.24 per oz.	3.79		cereal-spreads
+11240188	granola, soulful chocolate	21.1 oz.	$ 0.19 per oz.	3.99		cereal-spreads
+11240263	extra crunchy peanut butter	18 oz.	$ 0.10 per oz.	1.85	2.15	cereal-spreads
+11240358	sweet & salty granola bars, peanut	7.4 oz.	$ 0.36 per oz.	2.69		cereal-spreads
+11240470	clover honey	12 oz.	$ 0.28 per oz.	3.39		cereal-spreads
+11240518	honey	24 oz.	$ 0.24 per oz.	5.75		cereal-spreads
+11240563	frosted shredded wheat cereal	18 oz.	$ 0.12 per oz.	2.19	2.55	cereal-spreads
+11240760	steel cut oats, traditional	30 oz.	$ 0.12 per oz.	3.45		cereal-spreads
+11240770	steel cut oats, quick cook	24 oz.	$ 0.14 per oz.	3.29		cereal-spreads
+11241158	LIDL jellied cranberry sauce	14 oz.	$ 0.13 per oz.	1.79		cereal-spreads
+11241342	SMUCKER'S® Smucker's® concord grape jelly	32 oz.	$ 0.12 per oz.	3.92		cereal-spreads
+11241486	Quaker® chewy granola bars, chocolate chip	6.72 oz.	$ 0.44 per oz.	2.97		cereal-spreads
+11241516	Quaker® chewy granola bars, peanut butter chocolate chip	6.7 oz.	$ 0.44 per oz.	2.97		cereal-spreads
+11241914	LIDL organic golden maple syrup, family size	32 fl.oz.	$ 0.41 per fl.oz.	12.99		cereal-spreads
+11242867	LIDL PREFERRED SELECTION Lidl Preferred Selection blackberry fruit spread	15.8 oz.	$ 0.24 per oz.	3.79		cereal-spreads
+11243062	LIDL PREFERRED SELECTION Lidl Preferred Selection aromatic forest honey	17.6 oz.	$ 0.34 per oz.	5.99		cereal-spreads
+11243068	ERIDANOUS Eridanous cretan blossom honey	15.8 oz.	$ 0.38 per oz.	5.99		cereal-spreads
+11243183	cinnamon applesauce, family size	38.4 oz.	$ 0.19 per oz.	7.35		cereal-spreads
+11243219	LIDL PREFERRED SELECTION Lidl Preferred Selection blossom honey with walnuts	15.5 oz.	$ 0.58 per oz.	8.99		cereal-spreads
+11243357	PEARL MILLING COMPANY™ Pearl Milling Company™ original syrup	24 fl.oz.	$ 0.16 per fl.oz.	3.84		cereal-spreads
+11237175	organic wildflower honey	12 oz.	$ 0.38 per oz.	4.59		jams-spreads-honey
+11237203	lite syrup	24 fl.oz.	$ 0.10 per fl.oz.	2.39		jams-spreads-honey
+11237690	LIDL PREFERRED SELECTION Lidl Preferred Selection fruit spread, raspberry	15.8 oz.	$ 0.24 per oz.	3.79		jams-spreads-honey
+11237699	LIDL PREFERRED SELECTION Lidl Preferred Selection fruit spread, apricot	15.9 oz.	$ 0.24 per oz.	3.79		jams-spreads-honey
+11237722	LIDL PREFERRED SELECTION Lidl Preferred Selection strawberry fruit spread	15.8 oz.	$ 0.15 per oz.	2.39		jams-spreads-honey
+11238130	original syrup	24 fl.oz.	$ 0.10 per fl.oz.	2.39		jams-spreads-honey
+11238181	LIDL PREFERRED SELECTION Lidl Preferred Selection hazelnut cocoa spread	14.1 oz.	$ 0.28 per oz.	3.99		jams-spreads-honey
+11238469	hazelnut spread with cocoa	13 oz.	$ 0.23 per oz.	2.99		jams-spreads-honey
+11238490	NUTELLA® Nutella® hazelnut spread	13 oz.	$ 0.34 per oz.	4.45	4.75	jams-spreads-honey
+11238645	WELCH'S® Welch's grape jelly, family size	30 oz.	$ 0.10 per oz.	2.97		jams-spreads-honey
+11238938	concord grape jelly	32 oz.	$ 0.09 per oz.	2.95		jams-spreads-honey
+11239135	kosher dill pickle spears	32 fl.oz.	$ 0.12 per fl.oz.	3.85		jams-spreads-honey
+11239190	creamy peanut butter	40 oz.	$ 0.09 per oz.	3.45		jams-spreads-honey
+11239277	honey, family size	40 oz.	$ 0.22 per oz.	8.89	8.99	jams-spreads-honey
+11239500	SMUCKER'S® Smucker's® strawberry jam	32 oz.	$ 0.15 per oz.	4.64		jams-spreads-honey
+11240150	LIDL PREFERRED SELECTION Lidl Preferred Selection fruit spread, tart cherry	15.8 oz.	$ 0.24 per oz.	3.79		jams-spreads-honey
+11240263	extra crunchy peanut butter	18 oz.	$ 0.10 per oz.	1.85	2.15	jams-spreads-honey
+11240470	clover honey	12 oz.	$ 0.28 per oz.	3.39		jams-spreads-honey
+11240518	honey	24 oz.	$ 0.24 per oz.	5.75		jams-spreads-honey
+11241158	LIDL jellied cranberry sauce	14 oz.	$ 0.13 per oz.	1.79		jams-spreads-honey
+11241342	SMUCKER'S® Smucker's® concord grape jelly	32 oz.	$ 0.12 per oz.	3.92		jams-spreads-honey
+11241914	LIDL organic golden maple syrup, family size	32 fl.oz.	$ 0.41 per fl.oz.	12.99		jams-spreads-honey
+11242867	LIDL PREFERRED SELECTION Lidl Preferred Selection blackberry fruit spread	15.8 oz.	$ 0.24 per oz.	3.79		jams-spreads-honey
+11243062	LIDL PREFERRED SELECTION Lidl Preferred Selection aromatic forest honey	17.6 oz.	$ 0.34 per oz.	5.99		jams-spreads-honey
+11243068	ERIDANOUS Eridanous cretan blossom honey	15.8 oz.	$ 0.38 per oz.	5.99		jams-spreads-honey
+11243219	LIDL PREFERRED SELECTION Lidl Preferred Selection blossom honey with walnuts	15.5 oz.	$ 0.58 per oz.	8.99		jams-spreads-honey
+11243357	PEARL MILLING COMPANY™ Pearl Milling Company™ original syrup	24 fl.oz.	$ 0.16 per fl.oz.	3.84		jams-spreads-honey
+11244094	SKIPPY® Skippy® creamy peanut butter	16.3 oz.	$ 0.18 per oz.	2.98		jams-spreads-honey
+11246073	LIDL PREFERRED SELECTION Lidl Preferred Selection dark maple syrup	8.5 fl.oz.	$ 0.53 per fl.oz.	4.49	4.99	jams-spreads-honey
+11246602	LIDL PREFERRED SELECTION Lidl Preferred Selection raw honey	32 oz.	$ 0.30 per oz.	9.65		jams-spreads-honey
+11248762	LIDL PREFERRED SELECTION Lidl Preferred Selection amber maple syrup, family size	32 fl.oz.	$ 0.44 per fl.oz.	13.99		jams-spreads-honey
+11249241	LIDL PREFERRED SELECTION Lidl Preferred Selection golden maple syrup	8.5 fl.oz.	$ 0.56 per fl.oz.	4.79		jams-spreads-honey
+11250320	organic creamy peanut butter	16 oz.	$ 0.19 per oz.	2.99	4.25	jams-spreads-honey
+11250349	SKIPPY® Skippy® SuperChunk® extra crunchy peanut butter	16.3 oz.	$ 0.18 per oz.	2.98		jams-spreads-honey
+11250385	crunchy peanut butter, family size	40 oz.	$ 0.10 per oz.	3.95		jams-spreads-honey
+11251279	NATURE NATE'S® Nature Nate's® hot honey	8 oz.	$ 0.57 per oz.	4.59		jams-spreads-honey
+11251378	LIDL PREFERRED SELECTION Lidl Preferred Selection amber maple syrup	12 fl.oz.	$ 0.49 per fl.oz.	5.85		jams-spreads-honey
+11251397	natural creamy peanut butter, no stir	16 oz.	$ 0.09 per oz.	1.49	1.95	jams-spreads-honey
+11318620	JIF® Jif® creamy peanut butter	16 oz.	$ 0.19 per oz.	2.98		jams-spreads-honey
+11318713	hazelnut cocoa spread with breadsticks	5.8 oz.	$ 0.57 per oz.	3.29		jams-spreads-honey
+11320559	LIDL PREFERRED SELECTION Lidl Preferred Selection four fruit fruit spread	15.8 oz.	$ 0.25 per oz.	3.99		jams-spreads-honey
+11320638	PETER PAN® Peter Pan® creamy peanut butter	16.3 oz.	$ 0.15 per oz.	2.47		jams-spreads-honey
+11919067	SMUCKER'S® Smucker's® strawberry jam	30 oz.	$ 0.16 per oz.	4.66		jams-spreads-honey
+12180292	MARIBEL Maribel strawberry fruit spread, family size	22.9 oz.	$ 0.11 per oz.	2.49		jams-spreads-honey
+12181634	organic raw honey	16 oz.	$ 0.39 per oz.	6.25		jams-spreads-honey
+12282829	OCEAN SPRAY® Ocean Spray® jellied cranberry sauce	14 oz.	$ 0.18 per oz.	2.47		jams-spreads-honey
+12283033	LIDL PREFERRED SELECTION Lidl Preferred Selection fruit spread	7.9 oz.	$ 0.38 per oz.	2.99		jams-spreads-honey
+12283520	LIDL PREFERRED SELECTION Lidl Preferred Selection honey sampler	8.4 oz.	$ 1.19 per oz.	9.99		jams-spreads-honey
+11237395	sliced carrots	15 oz.	$ 0.07 per oz.	0.99		frozen-meals
+11237401	PEAK HARVEST Peak Harvest frozen rosemary garlic potato & vegetable blend	12 oz.	$ 0.32 per oz.	3.79		frozen-meals
+11237606	frozen buttermilk pancakes	33 oz.	$ 0.12 per oz.	3.95		frozen-meals
+11238036	frozen palak paneer	10 oz.	$ 0.40 per oz.	3.99		frozen-meals
+11238404	BANQUET® Banquet® frozen chicken pot pie	7 oz.	$ 0.14 per oz.	0.99		frozen-meals
+11238936	ERIDANOUS Eridanous frozen gyro sandwich kit	38 oz.	$ 0.40 per oz.	15.15		frozen-meals
+11239138	LIDL frozen beef shepherd's pie	30 oz.	$ 0.25 per oz.	7.35	7.69	frozen-meals
+11239184	frozen steak cut French fried potatoes	32 oz.	$ 0.10 per oz.	3.29		frozen-meals
+11239377	BOSTON MARKET® Boston Market® frozen chicken Parmesan	13.1 oz.	$ 0.30 per oz.	3.99		frozen-meals
+11239410	BOSTON MARKET® Boston Market® frozen Salisbury steak	14.5 oz.	$ 0.28 per oz.	3.99		frozen-meals
+11239415	BOSTON MARKET® Boston Market® frozen chicken pot pie	16 oz.	$ 0.25 per oz.	3.99		frozen-meals
+11239449	JIMMY DEAN® Jimmy Dean® frozen bacon breakfast bowl	7 oz.	$ 0.42 per oz.	2.97		frozen-meals
+11239574	frozen General Tso's chicken	26 oz.	$ 0.31 per oz.	7.99		frozen-meals
+11239665	BIBIGO bibigo frozen steamed dumplings, pork & vegetable	6.6 oz.	$ 0.60 per oz.	3.97		frozen-meals
+11239921	BIBIGO Bibigo frozen mini wontons, chicken & vegetables	24 oz.	$ 0.25 per oz.	5.97		frozen-meals
+11240487	VEMONDO Vemondo frozen California veggie burger	10 oz.	$ 0.30 per oz.	2.99		frozen-meals
+11240615	frozen chana masala	10 oz.	$ 0.30 per oz.	2.99		frozen-meals
+11240828	frozen sweet & sour chicken	26 oz.	$ 0.31 per oz.	7.99		frozen-meals
+11240852	frozen breakfast bowl, meat lovers	7 oz.	$ 0.31 per oz.	2.19		frozen-meals
+11240876	BIBIGO bibigo frozen steamed dumplings, chicken & vegetable	6.6 oz.	$ 0.60 per oz.	3.97		frozen-meals
+11241129	frozen butter chicken with basmati rice	12.5 oz.	$ 0.40 per oz.	4.99		frozen-meals
+11241519	frozen pierogies, potato and cheddar	16 oz.	$ 0.16 per oz.	2.55		frozen-meals
+11241613	frozen chicken tikka masala with basmati rice	12.5 oz.	$ 0.40 per oz.	4.99		frozen-meals
+11241622	frozen chicken biryani with basmati rice	12.5 oz.	$ 0.40 per oz.	4.99		frozen-meals
+11241712	frozen honey chicken	26 oz.	$ 0.35 per oz.	8.99		frozen-meals
+11243175	frozen potstickers, pork and vegetable	19 oz.	$ 0.27 per oz.	5.19		frozen-meals
+11243338	frozen potstickers, chicken and vegetable	19 oz.	$ 0.27 per oz.	5.19		frozen-meals
+11243486	frozen fiery chicken curry	12.5 oz.	$ 0.40 per oz.	4.99		frozen-meals
+11243975	frozen meat lasagna	38 oz.	$ 0.17 per oz.	6.59	7.15	frozen-meals
+11244021	EL MONTEREY® El Monterey™ frozen beef and bean burritos, family size	32 oz.	$ 0.17 per oz.	5.47		frozen-meals
+11244036	frozen veggie lasagna	32 oz.	$ 0.25 per oz.	7.89		frozen-meals
+11244646	GABILA'S™ Gabila's™ zucchini pancakes	12 oz.	$ 0.62 per oz.	7.49		frozen-meals
+11245058	ITALIAN FEAST® Italian Feast® frozen square ravioli with cheese	13 oz.	$ 0.23 per oz.	2.99		frozen-meals
+11245210	ITALIAN FEAST® Italian Feast® frozen tortellini with cheese	13 oz.	$ 0.23 per oz.	2.99		frozen-meals
+11245214	frozen pork egg rolls	13 oz.	$ 0.28 per oz.	3.59		frozen-meals
+11246074	frozen lamb vindaloo	9.5 oz.	$ 0.63 per oz.	5.99		frozen-meals
+11246194	frozen vegetable biryani	10 oz.	$ 0.30 per oz.	2.99		frozen-meals
+11246932	MURRY'S® Murry's® frozen protein French toast sticks, cinnamon	16 oz.	$ 0.31 per oz.	4.89	4.95	frozen-meals
+11247042	LIDL PREFERRED SELECTION Lidl Preferred Selection frozen cream cheese wontons with Thai chili sauce	6.7 oz.	$ 0.89 per oz.	5.99		frozen-meals
+11247062	COUNTER Counter frozen high protein jalapeño popper mac & cheese	10 oz.	$ 0.60 per oz.	5.99		frozen-meals
+11247070	COUNTER Counter frozen high protein taco mac & cheese	10 oz.	$ 0.60 per oz.	5.99		frozen-meals
+11248119	frozen riced cauliflower stir fry	16 oz.	$ 0.25 per oz.	3.99		frozen-meals
+11248460	BIBIGO bibigo frozen pork & vegetable dumplings, mini wontons	24 oz.	$ 0.25 per oz.	5.97		frozen-meals
+11248518	frozen Malabari paratha	11.2 oz.	$ 0.27 per oz.	2.99		frozen-meals
+11248729	JIMMY DEAN® Jimmy Dean® frozen pancakes & sausage on a stick	30 oz.	$ 0.33 per oz.	9.96	10.42	frozen-meals
+11248749	frozen paneer tikka masala	9 oz.	$ 0.44 per oz.	3.99		frozen-meals
+11249161	BOSTON MARKET® Boston Market® frozen meatloaf	14 oz.	$ 0.26 per oz.	3.59		frozen-meals
+11249746	CHEF SELECT Chef Select frozen fitness bowl	14.1 oz.	$ 0.25 per oz.	3.49		frozen-meals
+11237162	OCEAN SEA Ocean Sea frozen wild caught pink salmon	32 oz.	$ 0.47 per oz.	14.99		frozen-fish-seafood
+11237193	LIDL PREFERRED SELECTION Lidl Preferred Selection frozen wild Alaska sockeye salmon fillets	12 oz.	$ 0.75 per oz.	8.99	12.95	frozen-fish-seafood
+11237202	LIDL PREFERRED SELECTION Lidl Preferred Selection frozen cooked shrimp ring tray with cocktail sauce	16 oz.	$ 0.62 per oz.	9.95	12.99	frozen-fish-seafood
+11237465	OCEAN SEA Ocean Sea frozen Atlantic salmon skinless fillet portions, family size	21.1 oz.	$ 0.62 per oz.	12.99		frozen-fish-seafood
+11238102	OCEAN SEA Ocean Sea frozen large raw shrimp, 31-40	12 oz.	$ 0.58 per oz.	6.99		frozen-fish-seafood
+11238201	OCEAN SEA Ocean Sea frozen breaded fish sticks, family size	31.7 oz.	$ 0.22 per oz.	6.99		frozen-fish-seafood
+11238935	OCEAN SEA Ocean Sea frozen battered Alaskan pollock fish fillets	18.5 oz.	$ 0.31 per oz.	5.69		frozen-fish-seafood
+11239055	LIDL PREFERRED SELECTION Lidl Preferred Selection frozen mussels in garlic butter sauce	16 oz.	$ 0.18 per oz.	2.85		frozen-fish-seafood
+11239619	frozen fish sticks	15.8 oz.	$ 0.25 per oz.	3.99		frozen-fish-seafood
+11240028	OCEAN SEA Ocean Sea frozen colossal raw shrimp, 15/20	16 oz.	$ 0.66 per oz.	10.49		frozen-fish-seafood
+11240285	LIDL PREFERRED SELECTION Lidl Preferred Selection frozen jumbo wild caught sea scallops	12 oz.	$ 1.42 per oz.	16.99		frozen-fish-seafood
+11240443	OCEAN SEA Ocean Sea frozen jumbo cooked shrimp, 26-30	12 oz.	$ 0.66 per oz.	7.95		frozen-fish-seafood
+11240495	frozen medium cooked shrimp, 71-90	12 oz.	$ 0.58 per oz.	6.95		frozen-fish-seafood
+11240531	OCEAN SEA Ocean Sea frozen large cooked shrimp, 31-40	12 oz.	$ 0.65 per oz.	7.85		frozen-fish-seafood
+11240589	frozen skinless tilapia fillets	32 oz.	$ 0.30 per oz.	9.75		frozen-fish-seafood
+11240629	SOL&MAR Sol&Mar frozen battered calamari rings	17.6 oz.	$ 0.23 per oz.	3.99		frozen-fish-seafood
+11240639	LIDL PREFERRED SELECTION Lidl Preferred Selection frozen large escargots, with butter, garlic and parsley	3.14 oz.	$ 1.75 per oz.	5.49	5.99	frozen-fish-seafood
+11240647	LIDL PREFERRED SELECTION Lidl Preferred Selection frozen scallops	5.2 oz.	$ 1.54 per oz.	7.99		frozen-fish-seafood
+11240896	LIDL PREFERRED SELECTION Lidl Preferred Selection frozen seafood paella	16 oz.	$ 0.31 per oz.	4.99		frozen-fish-seafood
+11241143	OCEAN SEA Ocean Sea frozen breaded butterfly shrimp	16 oz.	$ 0.45 per oz.	7.25		frozen-fish-seafood
+11241213	OCEAN SEA Ocean Sea frozen popcorn shrimp	16 oz.	$ 0.37 per oz.	5.85		frozen-fish-seafood
+11241497	frozen salad shrimp, 150-250	12 oz.	$ 0.67 per oz.	7.99		frozen-fish-seafood
+11242828	OCEAN SEA Ocean Sea frozen Alaskan pollock fillets, family size	33.8 oz.	$ 0.24 per oz.	7.99		frozen-fish-seafood
+11242938	FISH MARKET Fish Market wild caught skinless pacific cod fillets		$ 11.99 per lb.	11.99		frozen-fish-seafood
+11243448	SOL&MAR Sol&Mar frozen sardines	35.2 oz.	$ 0.20 per oz.	6.99		frozen-fish-seafood
+11243969	frozen wild Pacific cod fillets, family size	32 oz.	$ 0.62 per oz.	19.99		frozen-fish-seafood
+11244148	OCEAN SEA Ocean Sea frozen bay scallops	16 oz.	$ 0.53 per oz.	8.49		frozen-fish-seafood
+11245213	SOL&MAR Sol&Mar frozen wild caught jumbo squid tentacles	28.2 oz.	$ 0.32 per oz.	8.99		frozen-fish-seafood
+11245648	FISH MARKET Fish Market wild caught sockeye salmon skin on fillet		$ 15.99 per lb.	15.99		frozen-fish-seafood
+11245793	OCEAN SEA Ocean Sea frozen mahi mahi boneless skinless loins	12 oz.	$ 0.91 per oz.	10.95		frozen-fish-seafood
+11245922	OCEAN SEA Ocean Sea frozen mussel meat	8 oz.	$ 0.62 per oz.	4.99		frozen-fish-seafood
+11246045	OCEAN SEA Ocean Sea frozen battered boom boom shrimp with sweet Thai chili sauce	10 oz.	$ 0.70 per oz.	6.99		frozen-fish-seafood
+11246124	OCEAN SEA Ocean Sea frozen Atlantic salmon, skinless center cut portion	32 oz.	$ 0.78 per oz.	24.99		frozen-fish-seafood
+11246134	OCEAN SEA Ocean Sea frozen breaded Alaskan pollock fish fillets	18.5 oz.	$ 0.31 per oz.	5.65		frozen-fish-seafood
+11246530	OCEAN SEA Ocean Sea frozen breaded tilapia fillets	16 oz.	$ 0.44 per oz.	6.99		frozen-fish-seafood
+11246562	OCEAN SEA Ocean Sea frozen beer battered haddock	14.5 oz.	$ 0.55 per oz.	7.99		frozen-fish-seafood
+11246786	FISH MARKET Fish Market jumbo shrimp, peeled & deveined		$ 9.99 per lb.	9.99		frozen-fish-seafood
+11247003	LIDL PREFERRED SELECTION Lidl Preferred Selection frozen crab dip	7 oz.	$ 0.86 per oz.	5.99		frozen-fish-seafood
+11247048	HATHERWOOD Hatherwood frozen British style fish & chips	38.8 oz.	$ 0.23 per oz.	8.99		frozen-fish-seafood
+11247113	OCEAN SEA Ocean Sea frozen Atlantic salmon, skin-on	12 oz.	$ 0.83 per oz.	9.99		frozen-fish-seafood
+11248492	OCEAN SEA Ocean Sea frozen wild caught headless shrimp	16 oz.	$ 0.75 per oz.	11.99		frozen-fish-seafood
+11248537	OCEAN SEA Ocean Sea frozen large raw wild caught gulf shrimp, 31/40	16 oz.	$ 0.50 per oz.	7.99	10.45	frozen-fish-seafood
+11248758	OCEAN SEA Ocean Sea frozen jumbo raw shrimp	12 oz.	$ 0.60 per oz.	7.15		frozen-fish-seafood
+11248783	OCEAN SEA Ocean Sea frozen shrimp tempura with sweet chili dip	16 oz.	$ 0.49 per oz.	7.79		frozen-fish-seafood
+11248865	FISH MARKET Fish Market Chilean Atlantic salmon skin on fillet portions	12 oz.	$ 0.87 per oz.	10.49		frozen-fish-seafood
+11249047	LIDL PREFERRED SELECTION Lidl Preferred Selection frozen Maryland style crab cakes	6 oz.	$ 1.23 per oz.	7.39		frozen-fish-seafood
+11249131	DELTA PRIDE Delta Pride frozen Southern style catfish breaded nuggets	32 oz.	$ 0.19 per oz.	5.99		frozen-fish-seafood
+11249132	LIDL PREFERRED SELECTION Lidl Preferred Selection frozen black tiger shrimp	16 oz.	$ 0.82 per oz.	13.19		frozen-fish-seafood
+11237245	PEAK HARVEST Peak Harvest frozen whole strawberries	16 oz.	$ 0.12 per oz.	1.99	2.95	frozen-fruit-vegetables
+11237290	PEAK HARVEST Peak Harvest frozen mixed fruit	16 oz.	$ 0.12 per oz.	1.99	2.95	frozen-fruit-vegetables
+11237334	PEAK HARVEST Peak Harvest frozen broccoli cuts	12 oz.	$ 0.08 per oz.	0.94		frozen-fruit-vegetables
+11237979	PEAK HARVEST Peak Harvest frozen steamable petite peas	12 oz.	$ 0.17 per oz.	1.99		frozen-fruit-vegetables
+11238046	PEAK HARVEST Peak Harvest frozen steamable mixed vegetables	12 oz.	$ 0.08 per oz.	0.98		frozen-fruit-vegetables
+11238048	FRESHONA Freshona frozen super sweet corn	12 oz.	$ 0.07 per oz.	0.86		frozen-fruit-vegetables
+11238071	PEAK HARVEST Peak Harvest frozen mango chunks	16 oz.	$ 0.12 per oz.	1.99	3.09	frozen-fruit-vegetables
+11238162	PEAK HARVEST Peak Harvest frozen edamame with shell	12 oz.	$ 0.16 per oz.	1.89		frozen-fruit-vegetables
+11238173	FRESHONA Freshona frozen cut green beans	12 oz.	$ 0.08 per oz.	0.98		frozen-fruit-vegetables
+11238394	PEAK HARVEST Peak Harvest frozen sweet peas	12 oz.	$ 0.08 per oz.	0.98		frozen-fruit-vegetables
+11239198	PEAK HARVEST Peak Harvest frozen pineapple chunks	16 oz.	$ 0.17 per oz.	2.79		frozen-fruit-vegetables
+11239554	frozen rustic potatoes	16 oz.	$ 0.31 per oz.	4.99		frozen-fruit-vegetables
+11239877	broccoli medley	12 oz.	$ 0.23 per oz.	2.79		frozen-fruit-vegetables
+11240117	broccoli florets	12 oz.	$ 0.23 per oz.	2.79		frozen-fruit-vegetables
+11240666	PEAK HARVEST Peak Harvest frozen broccoli florets	12 oz.	$ 0.09 per oz.	1.09		frozen-fruit-vegetables
+11241019	PEAK HARVEST Peak Harvest frozen blueberries	16 oz.	$ 0.17 per oz.	2.79		frozen-fruit-vegetables
+11241035	PEAK HARVEST Peak Harvest frozen sliced peaches	16 oz.	$ 0.18 per oz.	2.85		frozen-fruit-vegetables
+11242181	PEAK HARVEST Peak Harvest kale greens	16 oz.	$ 0.22 per oz.	3.55		frozen-fruit-vegetables
+11242738	broccoli florets	2 lb.	$ 3.15 per lb.	6.29		frozen-fruit-vegetables
+11243804	PEAK HARVEST Peak Harvest frozen mini sweet corn on the cob	12 Piece	$ 0.30 each	3.59		frozen-fruit-vegetables
+11244379	PEAK HARVEST Peak Harvest frozen broccoli florets, family size	32 oz.	$ 0.09 per oz.	2.89		frozen-fruit-vegetables
+11244383	PEAK HARVEST Peak Harvest frozen super sweet corn, family size	32 oz.	$ 0.07 per oz.	2.25	2.45	frozen-fruit-vegetables
+11244656	frozen vegetable fried rice	16 oz.	$ 0.25 per oz.	3.99		frozen-fruit-vegetables
+11244742	PEAK HARVEST Peak Harvest frozen organic steamable butternut squash	10 oz.	$ 0.10 per oz.	1	1.95	frozen-fruit-vegetables
+11244802	PEAK HARVEST Peak Harvest frozen mixed vegetables, family size	32 oz.	$ 0.08 per oz.	2.55		frozen-fruit-vegetables
+11245110	TRÜ FRÜ® Trü Frü® frozen strawberries, white & milk chocolate	8 oz.	$ 0.91 per oz.	7.27		frozen-fruit-vegetables
+11245187	TRÜ FRÜ® Trü Frü® frozen raspberries, white & dark chocolate	8 oz.	$ 0.91 per oz.	7.27		frozen-fruit-vegetables
+11246523	FRESHONA Freshona frozen broccoli and cauliflower	12 oz.	$ 0.10 per oz.	1.19		frozen-fruit-vegetables
+11246534	PEAK HARVEST Peak Harvest frozen diced avocados	10 oz.	$ 0.32 per oz.	3.19		frozen-fruit-vegetables
+11246544	FRESHONA Freshona frozen dragon fruit	12 oz.	$ 0.32 per oz.	3.85	3.99	frozen-fruit-vegetables
+11246547	FRESHONA Freshona frozen blueberries, family size	48 oz.	$ 0.17 per oz.	7.95		frozen-fruit-vegetables
+11246565	PEAK HARVEST Peak Harvest frozen kale spinach smoothie blend	16 oz.	$ 0.25 per oz.	3.99		frozen-fruit-vegetables
+11248572	WYMAN'S® Wyman's® frozen wild blueberries	48 oz.	$ 0.27 per oz.	12.86		frozen-fruit-vegetables
+11248591	PEAK HARVEST Peak Harvest frozen organic sweet peas	10 oz.	$ 0.16 per oz.	1.59		frozen-fruit-vegetables
+11248621	PEAK HARVEST Peak Harvest frozen organic mixed vegetables	10 oz.	$ 0.17 per oz.	1.69		frozen-fruit-vegetables
+11248647	WYMAN'S® Wyman's® frozen triple berry	48 oz.	$ 0.27 per oz.	12.86		frozen-fruit-vegetables
+11248873	FRESHONA Freshona frozen stir-fry broccoli mix	12 oz.	$ 0.22 per oz.	2.59		frozen-fruit-vegetables
+11248877	PEAK HARVEST Peak Harvest frozen prince Edward medley	16 oz.	$ 0.20 per oz.	3.15		frozen-fruit-vegetables
+11248892	PEAK HARVEST Peak Harvest frozen Brussels sprouts	12 oz.	$ 0.12 per oz.	1.49		frozen-fruit-vegetables
+11248893	PEAK HARVEST Peak Harvest frozen organic cut green beans	10 oz.	$ 0.19 per oz.	1.89		frozen-fruit-vegetables
+11248904	PEAK HARVEST Peak Harvest frozen wild blueberries	48 oz.	$ 0.21 per oz.	9.89		frozen-fruit-vegetables
+11249332	PEAK HARVEST Peak Harvest frozen riced cauliflower, garlic & herb	12 oz.	$ 0.17 per oz.	1.99		frozen-fruit-vegetables
+11249948	NATURE'S GREENS® Natures Green organic kale	12 oz.	$ 0.30 per oz.	3.65	3.75	frozen-fruit-vegetables
+11249989	PEAK HARVEST Peak Harvest frozen strawberry banana blend, family size	48 oz.	$ 0.14 per oz.	6.85		frozen-fruit-vegetables
+11250050	PEAK HARVEST Peak Harvest frozen organic whole kernel sweet corn	10 oz.	$ 0.16 per oz.	1.59		frozen-fruit-vegetables
+11250059	PEAK HARVEST Peak Harvest frozen broccoli florets	10 oz.	$ 0.20 per oz.	1.95		frozen-fruit-vegetables
+11250081	PEAK HARVEST Peak Harvest frozen organic blueberries	10 oz.	$ 0.32 per oz.	3.19		frozen-fruit-vegetables
+11250101	PEAK HARVEST Peak Harvest frozen steamable extra whole green beans	16 oz.	$ 0.15 per oz.	2.45	2.49	frozen-fruit-vegetables
+11237209	Main Dish baby back pork ribs with barbecue sauce	24 oz.	$ 0.41 per oz.	9.89		frozen-meat-poultry
+11238941	SMITHFIELD® Smithfield® baby back ribs		$ 3.99 per lb.	3.99		frozen-meat-poultry
+11239224	LIDL frozen seasoned Angus beef patties, original	32 oz.	$ 0.40 per oz.	12.95		frozen-meat-poultry
+11239516	frozen beef and broccoli	22 oz.	$ 0.34 per oz.	7.49		frozen-meat-poultry
+11239579	frozen orange chicken	26 oz.	$ 0.31 per oz.	7.99		frozen-meat-poultry
+11239929	BUTTERBALL® Butterball® frozen original seasoned turkey burgers	32 oz.	$ 0.31 per oz.	9.95		frozen-meat-poultry
+11239949	BUBBA BURGER® Bubba burger® frozen beef burgers, original	32 oz.	$ 0.52 per oz.	16.48		frozen-meat-poultry
+11239981	BUBBA BURGER® Bubba burger® frozen Angus beef burgers	32 oz.	$ 0.51 per oz.	16.45		frozen-meat-poultry
+11240917	PHILLY GOURMET® Philly Gourmet® frozen 100% pure beef sliced steaks	21 oz.	$ 0.32 per oz.	6.65		frozen-meat-poultry
+11241005	TYSON® Tyson Any'tizers® frozen hot wings, Buffalo style	22 oz.	$ 0.40 per oz.	8.72		frozen-meat-poultry
+11241410	BUBBA BURGER® Bubba burger® frozen turkey burgers	32 oz.	$ 0.31 per oz.	9.94		frozen-meat-poultry
+11241873	IMPOSSIBLE® Impossible® frozen ground beef	12 oz.	$ 0.57 per oz.	6.78		frozen-meat-poultry
+11243035	LIDL frozen Angus beef burgers, bacon & cheddar	32 oz.	$ 0.35 per oz.	11.35		frozen-meat-poultry
+11243145	TYSON® Tyson® frozen premium Cornish hen	18 oz.	$ 0.19 per oz.	3.49	3.99	frozen-meat-poultry
+11243350	LIDL frozen 100% Angus sweet onion burger	32 oz.	$ 0.40 per oz.	12.95		frozen-meat-poultry
+11243892	IMPOSSIBLE® Impossible® frozen sausage, savory	14 oz.	$ 0.43 per oz.	5.99		frozen-meat-poultry
+11244189	frozen chicken egg rolls	13 oz.	$ 0.28 per oz.	3.59		frozen-meat-poultry
+11245132	IMPOSSIBLE® Impossible® frozen chicken nuggets	13.5 oz.	$ 0.51 per oz.	6.87		frozen-meat-poultry
+11245862	LIDL frozen crispy chicken strips	25 oz.	$ 0.29 per oz.	7.35	7.69	frozen-meat-poultry
+11245880	frozen chicken fries	24 oz.	$ 0.22 per oz.	5.19	5.45	frozen-meat-poultry
+11245891	LIDL frozen Buffalo chicken strips	25 oz.	$ 0.28 per oz.	6.99		frozen-meat-poultry
+11245941	TYSON® Tyson® frozen chicken breast sliders, original	20.8 oz.	$ 0.38 per oz.	7.99		frozen-meat-poultry
+11246031	FOSTER FARMS® Foster Farms® frozen corn dogs, honey crunchy	42.72 oz.	$ 0.23 per oz.	9.95		frozen-meat-poultry
+11246834	WINCHESTER FARMS™ Winchester Farms™ chicken breasts, broccoli cheddar		$ 7.99 per lb.	7.99		frozen-meat-poultry
+11246910	PERDUE® Perdue® Air Fryer Ready™ frozen crispy wings, hot 'n spicy	22 oz.	$ 0.41 per oz.	8.99		frozen-meat-poultry
+11246944	BANQUET® Banquet® Brown 'N Serve™ frozen turkey sausage links	6.4 oz.	$ 0.31 per oz.	1.97		frozen-meat-poultry
+11247053	PERDUE® Perdue® Air Fryer Ready™ frozen crispy wings, lemon pepper	22 oz.	$ 0.41 per oz.	8.99		frozen-meat-poultry
+11248032	TYSON® Tyson Any'tizers® frozen seasoned wings, honey BBQ	22 oz.	$ 0.41 per oz.	8.96		frozen-meat-poultry
+11248083	frozen turkey meatballs	20 oz.	$ 0.37 per oz.	7.39		frozen-meat-poultry
+11248282	CULVER DUCK Culver Duck frozen whole duck with orange sauce		$ 3.99 per lb.	3.99		frozen-meat-poultry
+11248309	TYSON® Tyson® frozen crispy chicken strips, family pack	40 oz.	$ 0.33 per oz.	13.34		frozen-meat-poultry
+11248358	frozen homestyle meatballs	28 oz.	$ 0.26 per oz.	7.19		frozen-meat-poultry
+11248367	TYSON® Tyson® frozen Buffalo style chicken strips	25 oz.	$ 0.36 per oz.	8.96		frozen-meat-poultry
+11248401	frozen sausage patties, original	24 oz.	$ 0.29 per oz.	6.99		frozen-meat-poultry
+11248433	frozen sausage links, original	24 oz.	$ 0.25 per oz.	5.99	8.79	frozen-meat-poultry
+11248583	House of Raeford® frozen boneless skinless chicken breasts	40 oz.	$ 0.15 per oz.	5.99		frozen-meat-poultry
+11248725	frozen chicken nuggets	29 oz.	$ 0.19 per oz.	5.39		frozen-meat-poultry
+11249205	El Monterey® frozen chicken enchiladas	10.25 oz.	$ 0.43 per oz.	4.37		frozen-meat-poultry
+11249313	frozen crispy breaded chicken nuggets, family size	70 oz.	$ 0.15 per oz.	10.69	10.99	frozen-meat-poultry
+11249328	LIDL frozen crispy breaded dino nuggets	29 oz.	$ 0.21 per oz.	5.99		frozen-meat-poultry
+11249426	BANQUET® Banquet® Brown 'N Serve™ frozen Vermont maple sausage links	6.4 oz.	$ 0.29 per oz.	1.88		frozen-meat-poultry
+11249440	PERDUE® Perdue® Air Fryer Ready® frozen crispy wings, roasted	22 oz.	$ 0.41 per oz.	8.99		frozen-meat-poultry
+11249909	TYSON® Tyson® frozen honey breast tenders	25.5 oz.	$ 0.27 per oz.	6.97		frozen-meat-poultry
+11249968	frozen Italian style meatballs	26 oz.	$ 0.26 per oz.	6.69		frozen-meat-poultry
+11250302	TYSON® Tyson® frozen chicken nuggets	29 oz.	$ 0.20 per oz.	5.87		frozen-meat-poultry
+11250522	TYSON® Tyson® frozen chicken wing sections	40 oz.	$ 0.23 per oz.	9.28		frozen-meat-poultry
+11251072	LIDL frozen honey BBQ seasoned chicken wings	22 oz.	$ 0.38 per oz.	8.29		frozen-meat-poultry
+11251238	BANQUET® Banquet® Brown 'N Serve™ frozen original sausage links	6.4 oz.	$ 0.31 per oz.	1.97		frozen-meat-poultry
+11237265	ALESTO Alesto mountain trail mix	26 oz.	$ 0.26 per oz.	6.65		dried-fruit-nuts
+11237909	ALESTO Alesto unsalted dry roasted Italian hazelnuts	8 oz.	$ 0.62 per oz.	4.99		dried-fruit-nuts
+11237944	ALESTO Alesto pitted prunes	18 oz.	$ 0.37 per oz.	6.69		dried-fruit-nuts
+11237964	ALESTO Alesto dry roasted pistachios, lightly salted	6 oz.	$ 0.95 per oz.	5.69	6.65	dried-fruit-nuts
+11238066	ALESTO Alesto unsalted dry roasted pistachios	12 oz.	$ 0.56 per oz.	6.75		dried-fruit-nuts
+11238072	ALESTO Alesto salted roasted almonds	14 oz.	$ 0.44 per oz.	6.09	6.45	dried-fruit-nuts
+11238073	ALESTO Alesto cocktail peanuts	16 oz.	$ 0.15 per oz.	2.35	2.55	dried-fruit-nuts
+11238112	ALESTO Alesto organic banana chips	8 oz.	$ 0.34 per oz.	2.69		dried-fruit-nuts
+11238138	ALESTO Alesto lightly salted roasted almonds	14 oz.	$ 0.44 per oz.	6.09	6.45	dried-fruit-nuts
+11238383	ALESTO Alesto unsweetened semi-dried figs	7 oz.	$ 0.54 per oz.	3.79		dried-fruit-nuts
+11238738	ALESTO Alesto California golden raisins	15 oz.	$ 0.26 per oz.	3.95		dried-fruit-nuts
+11238740	KIND® KIND® breakfast protein bars, dark chocolate cocoa	7.04 oz.	$ 0.52 per oz.	3.65		dried-fruit-nuts
+11239125	ALESTO Alesto dry roasted almonds, sea salt	14 oz.	$ 0.49 per oz.	6.89		dried-fruit-nuts
+11239443	ALESTO Alesto dry roasted peanuts, lightly salted	16 oz.	$ 0.15 per oz.	2.35		dried-fruit-nuts
+11239466	ALESTO Alesto indulgent trail mix	26 oz.	$ 0.26 per oz.	6.65		dried-fruit-nuts
+11239472	WONDERFUL® Wonderful® roasted & salted pistachios	6 oz.	$ 1.44 per oz.	8.66		dried-fruit-nuts
+11239576	ALESTO Alesto deluxe salted roasted whole cashews	30 oz.	$ 0.39 per oz.	11.55		dried-fruit-nuts
+11239616	ALESTO Alesto mixed nuts	14.75 oz.	$ 0.37 per oz.	5.39		dried-fruit-nuts
+11239657	ALESTO Alesto dried mango slices	6 oz.	$ 0.73 per oz.	4.35		dried-fruit-nuts
+11239889	organic coconut chunks	4 oz.	$ 0.87 per oz.	3.49		dried-fruit-nuts
+11239891	ALESTO Alesto dried banana chips	12 oz.	$ 0.30 per oz.	3.65		dried-fruit-nuts
+11240051	ALESTO Alesto cocoa dusted almonds	14 oz.	$ 0.44 per oz.	6.09	6.45	dried-fruit-nuts
+11240456	ALESTO Alesto dry honey roasted peanuts	16 oz.	$ 0.15 per oz.	2.35		dried-fruit-nuts
+11240472	fig bars	14 oz.	$ 0.21 per oz.	2.95		dried-fruit-nuts
+11240482	ALESTO Alesto seedless California raisins	6 oz.	$ 0.36 per oz.	2.15		dried-fruit-nuts
+11240568	fruit & nut granola bars, trail mix	7.4 oz.	$ 0.30 per oz.	2.19		dried-fruit-nuts
+11240594	ALESTO Alesto sea salt dry roasted pistachios	6 oz.	$ 1.00 per oz.	5.99	6.59	dried-fruit-nuts
+11240599	ALESTO Alesto California seedless raisins	20 oz.	$ 0.22 per oz.	4.35		dried-fruit-nuts
+11240619	ALESTO Alesto dry roasted peanuts, sea salt	16 oz.	$ 0.15 per oz.	2.35	2.55	dried-fruit-nuts
+11240621	ALESTO Alesto dry roasted peanuts, unsalted	16 oz.	$ 0.14 per oz.	2.29		dried-fruit-nuts
+11240771	ALESTO Alesto raw almonds	14 oz.	$ 0.44 per oz.	6.09		dried-fruit-nuts
+11240820	ALESTO Alesto sweet & spicy Cajun trail mix	27 oz.	$ 0.24 per oz.	6.39		dried-fruit-nuts
+11240967	ALESTO Alesto dried Mediterranean apricots	7 oz.	$ 0.63 per oz.	4.39		dried-fruit-nuts
+11240989	ALESTO Alesto toasted coconut cashews	10 oz.	$ 0.60 per oz.	5.99		dried-fruit-nuts
+11241068	ALESTO Alesto hickory smoke almonds	14 oz.	$ 0.44 per oz.	6.09	6.45	dried-fruit-nuts
+11241214	ALESTO Alesto dry roasted pistachios, lightly salted	12 oz.	$ 0.57 per oz.	6.79		dried-fruit-nuts
+11241226	Kind® breakfast bars, peanut butter	7.04 oz.	$ 0.42 per oz.	2.99		dried-fruit-nuts
+11241493	ALESTO Alesto raw cashews	10 oz.	$ 0.60 per oz.	5.99		dried-fruit-nuts
+11241572	ALESTO Alesto raw mixed nuts	8 oz.	$ 0.75 per oz.	5.99		dried-fruit-nuts
+11241575	ALESTO Alesto organic raw cashews	14 oz.	$ 0.61 per oz.	8.59		dried-fruit-nuts
+11241576	ALESTO Alesto dry roasted almonds, unsalted	14 oz.	$ 0.50 per oz.	6.99		dried-fruit-nuts
+11241648	HAMPTON FARMS® Hampton Farms® jumbo salted roasted peanuts	16 oz.	$ 0.17 per oz.	2.79		dried-fruit-nuts
+11241883	ALESTO Alesto organic unsweetened dried mango	5 oz.	$ 0.99 per oz.	4.95		dried-fruit-nuts
+11241976	pitted medjool dates	12 oz.	$ 0.58 per oz.	6.99		dried-fruit-nuts
+11242235	ALESTO Alesto unsweetened dried apple rings	4 oz.	$ 0.75 per oz.	2.99		dried-fruit-nuts
+11242246	ALESTO Alesto dried tropical fruit medley	7.5 oz.	$ 0.45 per oz.	3.35		dried-fruit-nuts
+11242475	ALESTO Alesto dried pineapple	6 oz.	$ 0.49 per oz.	2.95		dried-fruit-nuts
+11242628	PURE PALM® Pure Palm® medjool dates	1 lb.	$ 5.49 per lb.	5.49		dried-fruit-nuts

@@ -1,0 +1,103 @@
+# www.lidl.at 1139 44
+# {"currencyCode":"EUR","currencyCodeSecond":"","currencySymbol":"€","currencySymbolSecond":"","discount":{"absoluteDiscount":0.78,"deletedPrice":2.37,"discountHasStar":false,"fromRecommendedPrice":false,"hideBargainHint":false,"bargainHintEnabled":false,"bargainHintText":"Mega Schnäppchen","percentageDiscount":32,"showDiscount":true,"showFrom":false,"showPercentage":true,"showUpTo":false},"displayedCurrency":"€","hasStar":true,"hasVat":false,"oldPrice":2.37,"price":1.59,"priceTheme":"white_red","specialTaxes":[],"superscript":"*","variantsHaveDifferentPrices":false}
+# ageRestriction,hasColors,awards,brand,canonicalPath,canonicalUrl,category,cutoutimageV2,dealOfDay,designTheme,disclaimers,displayFreeDelivery,energyLabels,erpNumber,flashSales,fullTitle,gs1Attributes,guaranteeLabels,havingPrice,havingThreesixty,havingVideos,highlightedSeals,ians,image,image_V1,isLidlGiftCard,isUsedProduct,itemId,imageList,imageList_V1,imageList_V2,keyfacts,lidlPlus,multipack,nat,online,preventSelling,price,productId,productType,productOrigin,quickAddToCart,regions,regionsV2,regionsPrices,ribbons,renderedTs,seals,stockAvailability,store,storeStartDate,storeEndDate,title,timezoneId,zones,relevancyScore,keywordScore,semanticScore,keywordScoreRaw,ratingScore,freshnessScore,searchHubImpressions,searchHubClicks,searchHubCarts,businessRuleFactor,position,origPos,simi,list,listId,listName,hashParams
+11029590	BIO ORGANIC Bio Porree aus Österreich			1.59	2.37	obst-gemuese
+# {"currencyCode":"EUR","currencyCodeSecond":"","currencySymbol":"€","currencySymbolSecond":"","discount":{"absoluteDiscount":1.2,"deletedPrice":2.99,"discountHasStar":false,"fromRecommendedPrice":false,"hideBargainHint":false,"bargainHintEnabled":false,"bargainHintText":"Mega Schnäppchen","percentageDiscount":40,"showDiscount":true,"showFrom":false,"showPercentage":true,"showUpTo":false},"displayedCurrency":"€","hasStar":true,"hasVat":false,"oldPrice":2.99,"price":1.79,"priceTheme":"white_red","specialTaxes":[],"superscript":"*","variantsHaveDifferentPrices":false}
+# ageRestriction,hasColors,awards,canonicalPath,canonicalUrl,category,cutoutimageV2,dealOfDay,designTheme,disclaimers,displayFreeDelivery,energyLabels,erpNumber,flashSales,fullTitle,gs1Attributes,guaranteeLabels,havingPrice,havingThreesixty,havingVideos,highlightedSeals,ians,image,image_V1,isLidlGiftCard,isUsedProduct,itemId,imageList,imageList_V1,imageList_V2,keyfacts,lidlPlus,multipack,nat,online,preventSelling,price,productId,productType,productOrigin,quickAddToCart,regions,regionsV2,regionsPrices,ribbons,renderedTs,seals,stockAvailability,store,storeStartDate,storeEndDate,title,timezoneId,zones,relevancyScore,keywordScore,semanticScore,keywordScoreRaw,ratingScore,freshnessScore,searchHubImpressions,searchHubClicks,searchHubCarts,businessRuleFactor,position,origPos,simi,list,listId,listName,hashParams
+11029713	Paprika spitz Mix			1.79	2.99	obst-gemuese
+11029790	Cherrytomaten			1		obst-gemuese
+11029881	Salatherzen					obst-gemuese
+11029891	Litschi					obst-gemuese
+11030041	Grapefruit			0.39	0.79	obst-gemuese
+11150766	Bananen					obst-gemuese
+11150789	Orangen					obst-gemuese
+11150900	Honigmelone			1.39	2.19	obst-gemuese
+11150914	Avocado vorgereift					obst-gemuese
+11214532	RYNECZEK LIDLA Fairtrade Passionsfrüchte					obst-gemuese
+11492532	Feldgurke			0.39	0.79	obst-gemuese
+11029891	Litschi					obst
+11030041	Grapefruit			0.39	0.79	obst
+11150766	Bananen					obst
+11150789	Orangen					obst
+11150900	Honigmelone			1.39	2.19	obst
+11150914	Avocado vorgereift					obst
+11214532	RYNECZEK LIDLA Fairtrade Passionsfrüchte					obst
+11029590	BIO ORGANIC Bio Porree aus Österreich			1.59	2.37	gemuese
+11029713	Paprika spitz Mix			1.79	2.99	gemuese
+11029790	Cherrytomaten			1		gemuese
+11029881	Salatherzen					gemuese
+11492532	Feldgurke			0.39	0.79	gemuese
+11007539	VEMONDO Aufschnitt Lachsschinken-Art	Je 80 g	1 kg = 21.13	1.69		fleisch-gefluegel
+11115653	VEMONDO Tortilla	Je 500 g	1 kg = 5.98	2.99		fleisch-gefluegel
+11214696	POLI Hendl Extrawurst	Je 500 g	1 kg = 9.58	4.79		fleisch-gefluegel
+11263442	PIVAC Coppa	Je 100 g	1 kg = 19.90	1.99		fleisch-gefluegel
+11370260	WIESENTALER Pustzawürstel	Je 800 g	1 kg = 8.74	6.99		fleisch-gefluegel
+11370262	WIESENTALER Toastschinken	Je 200 g	1 kg = 9.95	1.99	2.49	fleisch-gefluegel
+11370279	ALPENFEST Fasslspeck	Z.B.: je 300 g	1 kg = 13.-	3.9		fleisch-gefluegel
+11370824	Frisches Faschiertes gemischt	Je 1 kg		6.49	8.49	fleisch-gefluegel
+11375204	WIESENTALER Frische Rindsschnitzel	Je kg	Ca. 1 kg = 15.99	15.99		fleisch-gefluegel
+11375831	WIESENTALER 3-fach Aufschnitt	Je 550 g	1 kg = 7.25	3.99		fleisch-gefluegel
+11692139	Frische Karree- oder Schopfsteaks mariniert					fleisch-gefluegel
+11692417	WIESENTALER Schwarzwälder oder leichte Kalbspariser	Je 200 g	1 kg = 10.95	2.19		fleisch-gefluegel
+11713522	DULANO Leberwurst	Je 400 g	1 kg = 4.48	1.79		fleisch-gefluegel
+11370824	Frisches Faschiertes gemischt	Je 1 kg		6.49	8.49	rindfleisch
+11375204	WIESENTALER Frische Rindsschnitzel	Je kg	Ca. 1 kg = 15.99	15.99		rindfleisch
+11692139	Frische Karree- oder Schopfsteaks mariniert					schweinefleisch
+11214696	POLI Hendl Extrawurst	Je 500 g	1 kg = 9.58	4.79		wurst-aufschnitt
+11263442	PIVAC Coppa	Je 100 g	1 kg = 19.90	1.99		wurst-aufschnitt
+11370260	WIESENTALER Pustzawürstel	Je 800 g	1 kg = 8.74	6.99		wurst-aufschnitt
+11370262	WIESENTALER Toastschinken	Je 200 g	1 kg = 9.95	1.99	2.49	wurst-aufschnitt
+11370279	ALPENFEST Fasslspeck	Z.B.: je 300 g	1 kg = 13.-	3.9		wurst-aufschnitt
+11375831	WIESENTALER 3-fach Aufschnitt	Je 550 g	1 kg = 7.25	3.99		wurst-aufschnitt
+11692417	WIESENTALER Schwarzwälder oder leichte Kalbspariser	Je 200 g	1 kg = 10.95	2.19		wurst-aufschnitt
+11713522	DULANO Leberwurst	Je 400 g	1 kg = 4.48	1.79		wurst-aufschnitt
+11007539	VEMONDO Aufschnitt Lachsschinken-Art	Je 80 g	1 kg = 21.13	1.69		fleischalternativen
+11115653	VEMONDO Tortilla	Je 500 g	1 kg = 5.98	2.99		fleischalternativen
+11001427	LOVILIO Mozzarella light	Ab 3 Stk. je 125 g (Einzeln = 0.75)	1 kg = 5.20	0.65	0.75	kaese-milchprodukte-eier
+11001805	MILBONA Käse Aufschnitt					kaese-milchprodukte-eier
+11003008	MILBONA Skyr					kaese-milchprodukte-eier
+11006477	MILBONA High Protein Milchreis	Bei 3 Stk. je 200 g (Einzeln = 0.99)	1 kg = 3.30	0.66		kaese-milchprodukte-eier
+11006571	MILBONA Fettarme H-Milch	Je 1 l		0.79		kaese-milchprodukte-eier
+11006572	MILBONA H-Vollmilch	Je 1 l		0.79		kaese-milchprodukte-eier
+11039014	MILBONA Kaffeegetränk	Bei 4 Stk. je 250 ml (Einzeln = 0.95)	1 l = 2.84	0.71		kaese-milchprodukte-eier
+11150047	MILBONA High Protein Joghurt	Je 2x 170 g	1 kg = 5.56	1.89		kaese-milchprodukte-eier
+11252726	MILBONA Mozzarella	Ab 3 Stk. je 125 g (Einzeln = 0.75)	1 kg = 5.20	0.65	0.75	kaese-milchprodukte-eier
+11255043	MÜLLER Müllermich	Je 400 ml	1 l = 2.98	1.19		kaese-milchprodukte-eier
+11338582	MILBONA Naturjoghurt	Je 4x 150 g	1 kg = 1.48	0.89	1.13	kaese-milchprodukte-eier
+11370322	ALPENGUT Schlagobers	Je 1 l		3.99		kaese-milchprodukte-eier
+11372144	ALPENGUT Butterkäse in Scheiben	Je 800 g	1 kg = 7.49	5.99		kaese-milchprodukte-eier
+11372274	Alt Wiener Speisetopfen	Je 500 g	1 kg = 4.58	2.29		kaese-milchprodukte-eier
+11372873	ALPENGUT Toastkäse in Scheiben	Je 800 g	1 kg = 7.49	5.99		kaese-milchprodukte-eier
+11376680	Protein Traum	Je 750 g	1 kg = 1.59	1.19		kaese-milchprodukte-eier
+11712065	Good Milk Active Drink	Je 12x 100 g	1 kg = 2.41	2.89		kaese-milchprodukte-eier
+11712473	Frischkäse	Je 200 g	1 kg = 6.95	1.39		kaese-milchprodukte-eier
+11713248	VEMONDO Pflanzliches Tofu Dessert	Je 40 g	1 kg = 17.25	0.69		kaese-milchprodukte-eier
+11006571	MILBONA Fettarme H-Milch	Je 1 l		0.79		milch-sahne
+11006572	MILBONA H-Vollmilch	Je 1 l		0.79		milch-sahne
+11039014	MILBONA Kaffeegetränk	Bei 4 Stk. je 250 ml (Einzeln = 0.95)	1 l = 2.84	0.71		milch-sahne
+11255043	MÜLLER Müllermich	Je 400 ml	1 l = 2.98	1.19		milch-sahne
+11370322	ALPENGUT Schlagobers	Je 1 l		3.99		milch-sahne
+11376680	Protein Traum	Je 750 g	1 kg = 1.59	1.19		milch-sahne
+11712065	Good Milk Active Drink	Je 12x 100 g	1 kg = 2.41	2.89		milch-sahne
+11003008	MILBONA Skyr					joghurt
+11150047	MILBONA High Protein Joghurt	Je 2x 170 g	1 kg = 5.56	1.89		joghurt
+11338582	MILBONA Naturjoghurt	Je 4x 150 g	1 kg = 1.48	0.89	1.13	joghurt
+11372274	Alt Wiener Speisetopfen	Je 500 g	1 kg = 4.58	2.29		joghurt
+11001427	LOVILIO Mozzarella light	Ab 3 Stk. je 125 g (Einzeln = 0.75)	1 kg = 5.20	0.65	0.75	kaese
+11001805	MILBONA Käse Aufschnitt					kaese
+11252726	MILBONA Mozzarella	Ab 3 Stk. je 125 g (Einzeln = 0.75)	1 kg = 5.20	0.65	0.75	kaese
+11372144	ALPENGUT Butterkäse in Scheiben	Je 800 g	1 kg = 7.49	5.99		kaese
+11372873	ALPENGUT Toastkäse in Scheiben	Je 800 g	1 kg = 7.49	5.99		kaese
+11712473	Frischkäse	Je 200 g	1 kg = 6.95	1.39		kaese
+11006477	MILBONA High Protein Milchreis	Bei 3 Stk. je 200 g (Einzeln = 0.99)	1 kg = 3.30	0.66		desserts
+11713248	VEMONDO Pflanzliches Tofu Dessert	Je 40 g	1 kg = 17.25	0.69		desserts
+11345889	Spritzkuchen mit weißer Glasur	Je Stück		0.59		backwaren
+11375952	ÖLZ Butter Toast	Je 500 g	1 kg = 4.38	2.19		backwaren
+11345889	Spritzkuchen mit weißer Glasur	Je Stück		0.59		suessgebaeck
+11375952	ÖLZ Butter Toast	Je 500 g	1 kg = 4.38	2.19		toast-haltbare-backwaren
+11206093	NISSIN Cup Noodles	Je 90/93 g	1 kg = 21.40/21.63	1.99		lebensmittelvorrat
+11255573	DR. OETKER High Protein Pudding	Je 400 g	1 kg = 4.23	1.69		lebensmittelvorrat
+11687795	Bouillon	Je 120 g	1 kg = 9.92	1.19		lebensmittelvorrat
+11206093	NISSIN Cup Noodles	Je 90/93 g	1 kg = 21.40/21.63	1.99		suppen-saucen
+11687795	Bouillon	Je 120 g	1 kg = 9.92	1.19		suppen-saucen
+11255573	DR. OETKER High Protein Pudding	Je 400 g	1 kg = 4.23	1.69		backzutaten

@@ -1,0 +1,1009 @@
+/shop/p/11er-11-minuten-pommes-810516	11 Minuten Pommes		5,82 € /kg	3.49	
+/shop/p/11er-backofen-pommes-806788	Backofen Pommes		5,32 € /kg	3.99	
+/shop/p/11er-frischkaese-taschen-812003	Frischkäse Taschen		7,38 € /kg	3.69	
+/shop/p/11er-spinat-mozzarella-taschen-812004	Spinat Mozzarella Taschen		7,38 € /kg	3.69	
+/shop/p/11er-unsere-besten-pommes-frites-811827	Unsere Besten Pommes Frites		6,98 € /kg	3.49	
+/shop/p/active-o2-active-o2-apfel-kiwi-8x075l-pet-ew-106557	Active O2 Apfel Kiwi 8x0,75l PET EW		16,65 € /l	12.49	
+/shop/p/active-o2-apfel-kiwi-075-liter-106556	Apfel Kiwi 0,75 Liter		1,99 € /l	1.49	
+/shop/p/aepfel-suedtirol-503303	Äpfel Südtirol			2.85	
+/shop/p/aia-aia-putenschnitzel-egal-745004	AIA Putenschnitzel egal.		14,42 € /kg	6.49	
+/shop/p/aia-huehner-brustfilet-stock-738032	Hühner-Brustfilet Stock		Per kg	8.99	
+/shop/p/aia-huehner-unterkeule-xl-packung-746975	Hühner Unterkeule XL Packung		Per kg	7.49	
+/shop/p/aia-putenbrustfilet-stock-738063	Putenbrustfilet Stock		Per kg	10.49	
+/shop/p/aia-putenschnitzel-xl-packung-746968	Putenschnitzel XL Packung        (*)		Per kg	11.99	
+/shop/p/aichenbergkellerei-gruener-veltliner-115000	Grüner Veltliner		2,99 € /l	2.99	
+/shop/p/albatros-senf-ragout-154080	Senf Ragout		9,96 € /kg	2.49	
+/shop/p/allgroo-udon-nudeln-meeresfruechte-186411	Udon Nudeln Meeresfrüchte		8,68 € /kg	5.99	
+/shop/p/allgroo-udon-nudeln-miso-186407	Udon Nudeln Miso		8,68 € /kg	5.99	
+/shop/p/allgroo-udon-nudeln-tofu-und-pilze-186408	Udon Nudeln Tofu und Pilze		8,68 € /kg	5.99	
+/shop/p/almbua-bayerische-butter-237964	Bayerische Butter		5,56 € /kg	1.39	
+/shop/p/almette-frischkaese-sahne-natur-694875	Frischkäse Sahne Natur		11,93 € /kg	1.79	
+/shop/p/alnatura-bauernhof-nudeln-366191	Bauernhof Nudeln		5,68 € /kg	1.42	
+/shop/p/alnatura-berglinse-tomate-balsamico-aufstrich-366398	Berglinse-Tomate-Balsamico Aufstrich		15,64 € /kg	2.19	
+/shop/p/alnatura-bio-apfelmark-365282	Bio Apfelmark		3,84 € /kg	2.69	
+/shop/p/alnatura-bio-apfelmark-365624	Bio Apfelmark		4,31 € /kg	1.55	
+/shop/p/alnatura-bio-backhefe-365108	Bio Backhefe		98,57 € /kg	0.69	
+/shop/p/alnatura-bio-backpulver-reinweinstein-4er-packung-365117	Bio Backpulver Reinweinstein 4er-Packung		12,36 € /kg	0.89	
+/shop/p/alnatura-bio-berglinsen-365247	Bio Berglinsen		5,98 € /kg	2.39	
+/shop/p/alnatura-bio-brokkoli-366106	Bio Brokkoli		11,07 € /kg	3.32	
+/shop/p/alnatura-bio-bulgur-365217	Bio Bulgur		3,98 € /kg	1.99	
+/shop/p/alnatura-bio-chiasamen-366149	Bio Chiasamen		9,98 € /kg	4.99	
+/shop/p/alnatura-bio-couscous-365218	Bio Couscous		4,98 € /kg	2.49	
+/shop/p/alnatura-bio-curry-gewuerzmischung-365503	Bio Curry Gewürzmischung		58,17 € /kg	3.49	
+/shop/p/alnatura-bio-curry-mild-366130	Bio Curry mild		58,17 € /kg	3.49	
+/shop/p/alnatura-bio-datteln-entsteint-365329	Bio Datteln entsteint		12,45 € /kg	2.49	
+/shop/p/alnatura-bio-dillspitzen-geschnitten-365504	Bio Dillspitzen geschnitten		132,67 € /kg	1.99	
+/shop/p/alnatura-bio-dinkel-couscous-366201	Bio Dinkel Couscous		8,23 € /kg	3.29	
+/shop/p/alnatura-bio-dinkel-griess-365220	Bio Dinkel Grieß		6,38 € /kg	3.19	
+/shop/p/alnatura-bio-dinkel-semmelbroesel-366226	Bio Dinkel-Semmelbrösel		9,50 € /kg	1.9	
+/shop/p/alnatura-bio-erdnussmus-365144	Bio Erdnussmus		13,16 € /kg	3.29	
+/shop/p/alnatura-bio-erdnussmus-crunchy-365761	Bio Erdnussmus crunchy		11,96 € /kg	2.99	
+/shop/p/alnatura-bio-falafel-366236	Bio Falafel		17,95 € /kg	3.59	
+/shop/p/alnatura-bio-fenchel-anis-kuemmel-tee-365346	Bio Fenchel-Anis-Kümmel Tee			2.29	
+/shop/p/alnatura-bio-feta-48-87606	Bio Feta 48%		19,94 € /kg	3.59	
+/shop/p/alnatura-bio-fischstaebchen-366169	Bio Fischstäbchen		19,96 € /kg	4.99	
+/shop/p/alnatura-bio-fruchtschnitte-granatapfel-traube-366277	Bio Fruchtschnitte Granatapfel-Traube		35,33 € /kg	2.65	
+/shop/p/alnatura-bio-gemuese-bouillon-365354	Bio Gemüse Bouillon		14,76 € /kg	3.69	
+/shop/p/alnatura-bio-gemuese-mit-suesskartoffeln-365055	Bio Gemüse mit Süßkartoffeln		5,74 € /kg	1.09	
+/shop/p/alnatura-bio-gemuese-mit-suesskartoffeln-und-huhn-365056	Bio Gemüse mit Süßkartoffeln und Huhn		8,89 € /kg	1.69	
+/shop/p/alnatura-bio-gemuesebouillon-wuerfel-366303	Bio Gemüsebouillon Würfel		20,45 € /kg	1.35	
+/shop/p/alnatura-bio-goldleinsamen-365250	Bio Goldleinsamen		6,50 € /kg	3.25	
+/shop/p/alnatura-bio-goldleinsamen-geschrotet-365251	Bio Goldleinsamen geschrotet		10,95 € /kg	2.19	
+/shop/p/alnatura-bio-hafer-drink-natur-365292	Bio Hafer Drink Natur		2,29 € /l	2.29	
+/shop/p/alnatura-bio-hafer-natur-87617	Bio Hafer Natur		5,73 € /kg	2.29	
+/shop/p/alnatura-bio-hafercreme-cuisine-vegan-365629	Bio Hafercreme Cuisine vegan		5,95 € /l	1.19	
+/shop/p/alnatura-bio-haferflocken-feinblatt-365161	Bio Haferflocken feinblatt		3,38 € /kg	1.69	
+/shop/p/alnatura-bio-haferflocken-feinblatt-366138	Bio Haferflocken feinblatt		3,19 € /kg	3.19	
+/shop/p/alnatura-bio-haferflocken-grossblatt-365162	Bio Haferflocken großblatt		3,38 € /kg	1.69	
+/shop/p/alnatura-bio-hokkaido-kuerbis-aufstrich-365128	Bio Hokkaido Kürbis Aufstrich		15,92 € /kg	1.99	
+/shop/p/alnatura-bio-hummus-classic-84554	Bio Hummus Classic		14,60 € /kg	2.19	
+/shop/p/alnatura-bio-hummus-feige-dattel-365652	Bio Hummus Feige-Dattel		5,56 € /kg	1	
+/shop/p/alnatura-bio-hummus-natur-365653	Bio Hummus Natur		14,39 € /kg	2.59	
+/shop/p/alnatura-bio-joghurt-kokos-natur-87673	Bio Joghurt Kokos Natur		6,73 € /kg	2.69	
+/shop/p/alnatura-bio-kakaobutter-305606	Bio Kakaobutter		69,90 € /kg	6.99	
+/shop/p/alnatura-bio-kichererbsen-365252	Bio Kichererbsen		5,98 € /kg	2.99	
+/shop/p/alnatura-bio-kichererbsen-365811	Bio Kichererbsen		3,25 € /kg	1.3	
+/shop/p/alnatura-bio-kichererbsen-couscous-366200	Bio Kichererbsen Couscous		9,98 € /kg	3.99	
+/shop/p/alnatura-bio-kidney-bohnen-365631	Bio Kidney Bohnen		8,29 € /kg	1.99	
+/shop/p/alnatura-bio-kidney-bohnen-365672	Bio Kidney Bohnen		6,21 € /kg	1.49	
+/shop/p/alnatura-bio-koerniger-frischkaese-366086	Bio Körniger Frischkäse		8,95 € /kg	1.79	
+/shop/p/alnatura-bio-kokos-cuisine-vegan-365724	Bio Kokos Cuisine vegan		7,75 € /kg	1.55	
+/shop/p/alnatura-bio-kokos-mandel-creme-365609	Bio Kokos-Mandel Creme		21,96 € /kg	5.49	
+/shop/p/alnatura-bio-kokosraspeln-365112	Bio Kokosraspeln		12,45 € /kg	2.49	
+/shop/p/alnatura-bio-kuemmel-ganz-365357	Bio Kümmel ganz		43,80 € /kg	2.19	
+/shop/p/alnatura-bio-kuerbis-pur-365078	Bio Kürbis pur		6,32 € /kg	0.79	
+/shop/p/alnatura-bio-kuerbiskerne-366148	Bio Kürbiskerne		19,95 € /kg	3.99	
+/shop/p/alnatura-bio-kurkuma-gemahlen-365616	Bio Kurkuma gemahlen		58,17 € /kg	3.49	
+/shop/p/alnatura-bio-lasagneblaetter-365315	Bio Lasagneblätter		7,56 € /kg	1.89	
+/shop/p/alnatura-bio-leinsamen-365254	Bio Leinsamen		4,38 € /kg	2.19	
+/shop/p/alnatura-bio-leinsamen-geschrotet-365627	Bio Leinsamen geschrotet		4,98 € /kg	1.99	
+/shop/p/alnatura-bio-leinsamen-geschrotet-366144	Bio Leinsamen geschrotet		7,95 € /kg	1.59	
+/shop/p/alnatura-bio-leinsamen-pflaume-und-dattel-366323	Bio Leinsamen Pflaume und Dattel		12,45 € /kg	2.49	
+/shop/p/alnatura-bio-lorbeerblaetter-ganz-365358	Bio Lorbeerblätter ganz		311,25 € /kg	2.49	
+/shop/p/alnatura-bio-maischips-natur-365377	Bio Maischips natur		15,92 € /kg	1.99	
+/shop/p/alnatura-bio-milchreis-365230	Bio Milchreis		4,54 € /kg	2.27	
+/shop/p/alnatura-bio-muskatnuesse-ganz-365359	Bio Muskatnüsse ganz		249,17 € /kg	2.99	
+/shop/p/alnatura-bio-olivenoel-aus-italien-365533	Bio Olivenöl aus Italien		23,98 € /l	11.99	
+/shop/p/alnatura-bio-oregano-gerebelt-365360	Bio Oregano gerebelt		146,00 € /kg	2.19	
+/shop/p/alnatura-bio-paprika-edelsuess-365361	Bio Paprika edelsüß		49,86 € /kg	3.49	
+/shop/p/alnatura-bio-pastinaken-zucchini-blumenkohl-365770	Bio Pastinaken-Zucchini-Blumenkohl		5,74 € /kg	1.09	
+/shop/p/alnatura-bio-penne-365312	Bio Penne		3,40 € /kg	1.7	
+/shop/p/alnatura-bio-polenta-maisgriess-366137	Bio Polenta Maisgrieß		3,98 € /kg	1.99	
+/shop/p/alnatura-bio-quinoa-365234	Bio Quinoa		8,58 € /kg	4.29	
+/shop/p/alnatura-bio-raeucher-tofu-365207	Bio Räucher-Tofu		10,95 € /kg	2.19	
+/shop/p/alnatura-bio-risotto-reis-carnaroli-365236	Bio Risotto Reis Carnaroli		5,98 € /kg	2.99	
+/shop/p/alnatura-bio-roggen-vollkornbrot-365126	Bio Roggen Vollkornbrot		3,38 € /kg	1.69	
+/shop/p/alnatura-bio-rosinen-365333	Bio Rosinen		11,95 € /kg	2.39	
+/shop/p/alnatura-bio-rosinen-365626	Bio Rosinen		7,98 € /kg	3.99	
+/shop/p/alnatura-bio-rosmarin-gerebelt-365509	Bio Rosmarin gerebelt		68,29 € /kg	2.39	
+/shop/p/alnatura-bio-rote-linsen-365255	Bio Rote Linsen		5,48 € /kg	2.19	
+/shop/p/alnatura-bio-rotkohl-366242	Bio Rotkohl		2,93 € /kg	1.99	
+/shop/p/alnatura-bio-sauerkirschen-365286	Bio Sauerkirschen		17,90 € /kg	3.49	
+/shop/p/alnatura-bio-sauerkraut-365280	Bio Sauerkraut		3,10 € /kg	1.55	
+/shop/p/alnatura-bio-sesam-365258	Bio Sesam		10,95 € /kg	2.19	
+/shop/p/alnatura-bio-sesam-ungeschaelt-365259	Bio Sesam ungeschält		6,98 € /kg	2.79	
+/shop/p/alnatura-bio-sojacreme-cuisine-vegan-365303	Bio Sojacreme Cuisine vegan		5,95 € /l	1.19	
+/shop/p/alnatura-bio-sojajoghurt-natur-vegan-87666	Bio Sojajoghurt Natur vegan		4,98 € /kg	1.99	
+/shop/p/alnatura-bio-sonnenblumenkerne-365260	Bio Sonnenblumenkerne		7,18 € /kg	3.59	
+/shop/p/alnatura-bio-sonnenblumenkerne-366146	Bio Sonnenblumenkerne		7,96 € /kg	1.99	
+/shop/p/alnatura-bio-speisestaerke-365120	Bio Speisestärke		7,96 € /kg	1.99	
+/shop/p/alnatura-bio-sticks-thymian-meersalz-365799	Bio Sticks Thymian & Meersalz		20,00 € /kg	2	
+/shop/p/alnatura-bio-thymian-gerebelt-365364	Bio Thymian gerebelt		119,50 € /kg	2.39	
+/shop/p/alnatura-bio-tofu-natur-365208	Bio Tofu natur		8,45 € /kg	1.69	
+/shop/p/alnatura-bio-tomatenmark-365185	Bio Tomatenmark		12,95 € /kg	2.59	
+/shop/p/alnatura-bio-weisse-bohnen-366251	Bio Weiße Bohnen		6,03 € /kg	1.99	
+/shop/p/alnatura-bio-weisse-bohnen-366252	Bio Weiße Bohnen		3,25 € /kg	1.3	
+/shop/p/alnatura-bio-weizengriess-365239	Bio Weizengrieß		3,78 € /kg	1.89	
+/shop/p/alnatura-bio-wildpreiselbeere-365287	Bio Wildpreiselbeere		9,05 € /kg	1.99	
+/shop/p/alnatura-birne-mit-marille-365040	Birne mit Marille		6,79 € /kg	1.29	
+/shop/p/alnatura-blattspinat-366399	Blattspinat		7,38 € /kg	3.32	
+/shop/p/alnatura-datteln-entsteint-365907	Datteln Entsteint		9,48 € /kg	3.79	
+/shop/p/alnatura-erdnussbutter-crunchy-365143	Erdnussbutter Crunchy		12,76 € /kg	3.19	
+/shop/p/alnatura-feine-schinkenwurst-365905	Feine Schinkenwurst		18,95 € /kg	3.79	
+/shop/p/alnatura-gemueseaufstrich-aubergine-bergkaese-365877	Gemüseaufstrich Aubergine Bergkäse		14,74 € /kg	1.99	
+/shop/p/alnatura-hafer-drink-cappuccino-366352	Hafer Drink Cappuccino		6,96 € /l	1.6	
+/shop/p/alnatura-haferflocken-grossblatt-365888	Haferflocken Großblatt		2,69 € /kg	2.69	
+/shop/p/alnatura-himbeer-joghurt-schokoriegel-365915	Himbeer Joghurt Schokoriegel		32,16 € /kg	1.19	
+/shop/p/alnatura-hummus-gegrilltes-gemuese-676782	Hummus gegrilltes Gemüse		14,39 € /kg	2.59	
+/shop/p/alnatura-ingwersaft-681610	Ingwersaft		22,45 € /l	4.49	
+/shop/p/alnatura-kapern-366243	Kapern		21,93 € /kg	3.29	
+/shop/p/alnatura-karotten-brokkoli-tomaten-dinkelnudeln-365072	Karotten-Brokkoli-Tomaten-Dinkelnudeln		6,32 € /kg	1.39	
+/shop/p/alnatura-karotten-cracker-366231	Karotten Cracker		29,20 € /kg	2.19	
+/shop/p/alnatura-karotten-kartoffeln-rind-365071	Karotten-Kartoffeln-Rind		6,76 € /kg	1.69	
+/shop/p/alnatura-kichererbsen-365854	Kichererbsen		9,05 € /kg	1.99	
+/shop/p/alnatura-kichererbsenwaffeln-365913	Kichererbsenwaffeln		14,90 € /kg	1.49	
+/shop/p/alnatura-kreuzkuemmel-gemahlen-365615	Kreuzkümmel gemahlen		74,75 € /kg	2.99	
+/shop/p/alnatura-origin-mezzi-rigatoni-365927	Origin Mezzi Rigatoni		3,40 € /kg	1.7	
+/shop/p/alnatura-origin-passata-die-datterini-365948	Origin Passata die Datterini		6,26 € /kg	2.19	
+/shop/p/alnatura-passierte-tomaten-365895	Passierte Tomaten		2,58 € /kg	1.29	
+/shop/p/alnatura-pesto-alla-genovese-366291	Pesto alla Genovese		29,08 € /kg	3.49	
+/shop/p/alnatura-raeucher-tofu-366313	Räucher Tofu		11,37 € /kg	1.99	
+/shop/p/alnatura-soft-tomaten-366244	Soft Tomaten		29,90 € /kg	2.99	
+/shop/p/alnatura-tofu-basilikum-366413	Tofu Basilikum		14,80 € /kg	2.59	
+/shop/p/alnatura-tofu-hack-vegan-366414	Tofu Hack vegan		15,50 € /kg	2.79	
+/shop/p/alnatura-tofu-natur-366315	Tofu Natur		9,95 € /kg	1.99	
+/shop/p/alnatura-tofu-natur-doppelpack-366314	Tofu Natur Doppelpack		6,73 € /kg	2.69	
+/shop/p/alnatura-tofu-tomate-366415	Tofu Tomate		14,80 € /kg	2.59	
+/shop/p/alnatura-tortellini-gemuese-366198	Tortellini Gemüse		11,96 € /kg	2.99	
+/shop/p/alnavit-bio-haferflocken-kleinblatt-365705	Bio Haferflocken Kleinblatt		6,64 € /kg	2.99	
+/shop/p/alpenbitter-32-123487	Alpenbitter 32%		19,99 € /l	19.99	
+/shop/p/alpenhain-back-gouda-taler-239261	Back Gouda Taler		17,95 € /kg	3.59	
+/shop/p/alpenhain-camembert-creme-kraeuter-239262	Camembert Creme Kräuter		21,52 € /kg	2.69	
+/shop/p/alpenmetzgerei-frankfurter-737401	Frankfurter			2.9	
+/shop/p/alpro-joghurt-soja-natur-ungesuesst-867341	Joghurt Soja Natur ungesüßt		4,98 € /kg	1.99	
+/shop/p/alpro-skyr-alternative-ohne-zucker-867349	Skyr Alternative ohne Zucker		4,98 € /kg	1.99	
+/shop/p/apostel-zaziki-nach-griechischer-art-242357	Zaziki nach griechischer Art		7,55 € /kg	1.51	
+/shop/p/appenzeller-mild-wuerzig-48-695302	Appenzeller mild-würzig 48%			3.79	
+/shop/p/arctic-fish-lachsfilet-611454	Lachsfilet		23,30 € /kg	6.99	
+/shop/p/argeta-thunfischaufstrich-211954	Thunfischaufstrich		17,79 € /kg	1.69	
+/shop/p/arla-buko-mit-skyr-243264	Buko mit Skyr		5,95 € /kg	1.19	
+/shop/p/arla-himbeere-cranberry-243244	Himbeere-Cranberry		4,42 € /kg	1.99	
+/shop/p/arla-hirtenkaese-243237	Hirtenkäse		11,93 € /kg	1.79	
+/shop/p/arla-skyr-natur-243246	Skyr Natur		5,56 € /kg	1.39	
+/shop/p/armando-gnocchi-845113	Gnocchi		3,98 € /kg	1.99	
+/shop/p/aromax-gewuerzmischung-gelbes-curry-186158	Gewürzmischung gelbes Curry		38,83 € /kg	2.99	
+/shop/p/aromax-gewuerzmischung-rotes-curry-186157	Gewürzmischung rotes Curry		38,83 € /kg	2.99	
+/shop/p/artisan-dessert-himbeere-813169	Dessert Himbeere		81,13 € /kg	6.49	
+/shop/p/auinger-gemuesesalz-259428	Gemüsesalz		35,16 € /kg	8.79	
+/shop/p/auinger-knoblauchpfeffer-259429	Knoblauchpfeffer		43,95 € /kg	8.79	
+/shop/p/auinger-roestzwiebel-259431	Röstzwiebel		23,16 € /kg	5.79	
+/shop/p/avocados-essreif-520111	Avocados essreif			2.58	
+/shop/p/bacardi-breezer-orange-118932	Breezer Orange		7,24 € /l	1.99	
+/shop/p/baeckersemmel-10er-packung-842125	Bäckersemmel 10er-Packung		3,09 € /kg	1.42	
+/shop/p/bahlsen-akora-vollmilch-710047	Akora Vollmilch		7,60 € /kg	1.14	
+/shop/p/bahlsen-messino-vollmilch-710373	Messino Vollmilch		25,52 € /kg	3.19	
+/shop/p/barilla-albronzo-spaghetti-606565	Al'bronzo Spaghetti		4,74 € /kg	2.37	
+/shop/p/barilla-barilla-fusilli-606171	Barilla Fusilli		3,05 € /kg	15.24	
+/shop/p/barilla-barilla-spaghettini-606177	Barilla Spaghettini                  (*)		3,05 € /kg	15.24	
+/shop/p/barilla-collezione-lasagne-blaetter-606103	Collezione Lasagne-Blätter		6,80 € /kg	1.7	
+/shop/p/barilla-collezione-tagliatelle-606097	Collezione Tagliatelle		4,74 € /kg	2.37	
+/shop/p/barilla-gnocchi-nr-85-606437	Gnocchi Nr. 85		3,78 € /kg	1.89	
+/shop/p/barilla-pesto-alla-genovese-606146	Pesto alla Genovese		19,42 € /kg	3.69	
+/shop/p/barilla-pesto-basilico-limone-606080	Pesto Basilico Limone		19,42 € /kg	3.69	
+/shop/p/barilla-pesto-basilico-pistacchio-606225	Pesto Basilico Pistacchio		19,42 € /kg	3.69	
+/shop/p/barilla-rigatoni-89-606492	Rigatoni #89		3,78 € /kg	1.89	
+/shop/p/bauernland-bauernland-pommes-frites-10mm-140109	Bauernland Pommes Frites 10mm		3,60 € /kg	8.99	
+/shop/p/bauernland-griessnockerl-810111	Grießnockerl		9,97 € /kg	3.29	
+/shop/p/bebivita-maisflips-kakao-banane-819420	Maisflips Kakao-Banane		33,00 € /kg	0.99	
+/shop/p/beeren-mix-510099	Beeren-Mix		26,60 € /kg	3.99	
+/shop/p/belsun-ananas-scheiben-gezuckert-156530	Ananas Scheiben gezuckert		2,79 € /kg	2.29	
+/shop/p/bens-original-express-risotto-296774	Express Risotto		11,96 € /kg	2.99	
+/shop/p/berger-backofenschinken-381076	Backofenschinken		24,93 € /kg	3.49	
+/shop/p/berger-kaese-leberkaese-36128	Käse-Leberkäse			2.09	
+/shop/p/berger-knusperschinken-70307	Knusperschinken		19,27 € /kg	2.89	
+/shop/p/berger-krenschinken-36173	Krenschinken			1.99	
+/shop/p/berger-leberkaese-756753	Leberkäse		Per kg	6.99	
+/shop/p/berger-leberkaese-scheiben-2er-packung-70162	Leberkäse Scheiben 2er-Packung			3.99	
+/shop/p/berger-leichtschinken-758158	Leichtschinken			2.49	
+/shop/p/berger-saunaschinken-36046	Saunaschinken			1.59	
+/shop/p/berger-schweinsbraten-381073	Schweinsbraten		27,07 € /kg	3.79	
+/shop/p/berggold-premium-camembert-239210	Premium Camembert		15,56 € /kg	3.89	
+/shop/p/bertagni-tortellini-funghi-611309	Tortellini Funghi		13,96 € /kg	3.49	
+/shop/p/bimi-broccolini-540777	Bimi Broccolini			2.85	
+/shop/p/bio-bananen-fairtrade-500106	Bio Bananen Fairtrade		Per kg	2.29	
+/shop/p/bio-datteln-medjoul-522025	BIO Datteln Medjoul		24,95 € /kg	4.99	
+/shop/p/bio-knusperbrezel-211034	Bio Knusperbrezel		11,37 € /kg	1.99	
+/shop/p/bio-rotkohl-gekocht-305123	BIO Rotkohl gekocht		3,73 € /kg	1.49	
+/shop/p/bio-steinchampignons-582061	Bio Steinchampignons		14,25 € /kg	2.85	
+/shop/p/bio-vom-berg-bio-basilikum-topf-585428	Bio Basilikum Topf			2.49	
+/shop/p/bio-vom-berg-bio-kuerbis-hokkaido-ca-1-stueck-546013	Bio Kürbis Hokkaido ca. 1 Stück		Per kg	2.29	
+/shop/p/bio-vom-berg-bio-speckwuerfel-242571	Bio-Speckwürfel			4.19	
+/shop/p/bio-vom-berg-bio-thymian-585420	Bio Thymian			2.49	
+/shop/p/bio-vom-berg-minutensteak-vom-schwein-karree-730940	Minutensteak vom Schwein Karree		Per kg	27.99	
+/shop/p/bio-vom-berg-tiroler-jungrind-faschiertes-750480	Tiroler Jungrind Faschiertes		21,18 € /kg	6.99	
+/shop/p/bio-weisskraut-fermentiert-305124	BIO Weißkraut fermentiert		3,73 € /kg	1.49	
+/shop/p/bioasia-bio-glasnudeln-186372	Bio Glasnudeln		14,90 € /kg	1.49	
+/shop/p/blasko-backhendlfilet-80362	Backhendlfilet		14,38 € /kg	8.99	
+/shop/p/blasko-putenschnitzel-gebacken-80354	Putenschnitzel gebacken		18,32 € /kg	10.99	
+/shop/p/blatand-preiselbeeren-65-frucht-250517	Preiselbeeren 65% Frucht		14,99 € /kg	14.99	
+/shop/p/bluetenhonig-799994	Blütenhonig		29,98 € /kg	14.99	
+/shop/p/bluetenhonig-799996	Blütenhonig		35,96 € /kg	8.99	
+/shop/p/bonduelle-bio-kidney-bohnen-220447	Bio Kidney Bohnen		11,16 € /l	2.79	
+/shop/p/bonduelle-bio-linsen-220440	Bio Linsen		10,53 € /kg	2.79	
+/shop/p/bonduelle-bio-weisse-bohnen-220448	Bio Weiße Bohnen		11,16 € /kg	2.79	
+/shop/p/bonduelle-champignons-ganz-291507	Champignons ganz		12,13 € /kg	2.79	
+/shop/p/bonduelle-gartenerbsen-220414	Gartenerbsen		7,82 € /kg	2.19	
+/shop/p/bonduelle-goldmais-219100	Goldmais		3,63 € /kg	1.09	
+/shop/p/bonduelle-goldmais-219115	Goldmais		10,64 € /kg	1.49	
+/shop/p/bonduelle-kichererbsen-220427	Kichererbsen		9,00 € /kg	2.79	
+/shop/p/bonduelle-kidney-bohnen-220413	Kidney Bohnen		2,73 € /kg	1.09	
+/shop/p/bonduelle-linsen-220425	Linsen		2,73 € /kg	1.09	
+/shop/p/bonduelle-weisse-bohnen-220450	Weiße Bohnen		2,73 € /kg	1.09	
+/shop/p/boschetti-marmelade-aprikose-845080	Marmelade Aprikose		14,97 € /kg	4.79	
+/shop/p/bratwuerstel-4er-packung-32597	Bratwürstel 4er-Packung		13,98 € /kg	6.99	
+/shop/p/bresso-feiner-knoblauch-602217	Feiner Knoblauch		12,60 € /kg	1.89	
+/shop/p/bresso-kraeuter-der-provence-602210	Kräuter der Provence		12,60 € /kg	1.89	
+/shop/p/bresso-kren-602215	Kren		12,60 € /kg	1.89	
+/shop/p/brilliance-brillance-dunkelbraun-605417	Brillance Dunkelbraun			8.99	
+/shop/p/brilliance-brillance-schwarz-605422	Brillance Schwarz			8.99	
+/shop/p/brilliance-brillance-schwarzrot-605431	Brillance Schwarzrot			8.99	
+/shop/p/brimi-mozzarella-45-818951	Mozzarella 45%		17,52 € /kg	2.19	
+/shop/p/brombeeren-510005	Brombeeren		27,92 € /kg	3.49	
+/shop/p/brunch-paprika-peperoni-864872	Paprika-Peperoni		14,00 € /kg	2.59	
+/shop/p/buttercroissant-846145	Buttercroissant		10,62 € /kg	0.69	
+/shop/p/buttercroissant-846158	Buttercroissant		26,53 € /kg	1.99	
+/shop/p/buttercroissant-marille-23521	Buttercroissant Marille		34,88 € /kg	2.79	
+/shop/p/buttercroissant-mit-crema-23546	Buttercroissant mit Crema		34,88 € /kg	2.79	
+/shop/p/callipo-thunfisch-getrocknete-tomaten-845110	Thunfisch getrocknete Tomaten		29,95 € /kg	5.99	
+/shop/p/callipo-thunfisch-zwiebel-145160	Thunfisch Zwiebel		29,95 € /kg	5.99	
+/shop/p/capricci-tortelloni-formaggi-602996	Tortelloni Formaggi		6,36 € /kg	1.59	
+/shop/p/caputo-pizzeria-mehl-211712	Pizzeria Mehl		2,66 € /kg	2.66	
+/shop/p/caputo-semola-mehl-211735	Semola Mehl		3,32 € /kg	3.32	
+/shop/p/castellino-getrocknete-tomaten-845067	Getrocknete Tomaten		22,17 € /kg	3.99	
+/shop/p/cedevita-go-orange-386985	Go Orange		4,38 € /l	1.49	
+/shop/p/cereola-der-kernige-206201	Cereola Der Kernige		19,93 € /kg	2.99	
+/shop/p/champignons-582014	Champignons		3,98 € /kg	1.99	
+/shop/p/cherrytomate-fruchtige-frieda-544116	Cherrytomate Fruchtige Frieda		15,96 € /kg	3.99	
+/shop/p/chio-tortilla-chips-salz-211182	Tortilla Chips Salz		11,27 € /kg	1.24	
+/shop/p/chiquita-banane-500104	Banane		Per kg	2.49	
+/shop/p/coca-cola-cherry-106293	Cherry		3,50 € /l	1.75	
+/shop/p/collini-spaetzlehobel-edelstahl-348353	Spätzlehobel Edelstahl			9.99	
+/shop/p/conte-de-cesare-balsamico-senf-163604	Balsamico Senf		9,95 € /kg	1.99	
+/shop/p/coppenrath-butter-spekulatius-178584	Butter Spekulatius		6,20 € /kg	1.24	
+/shop/p/costa-3-lachsfilets-850312	3 Lachsfilets		33,31 € /kg	13.99	
+/shop/p/costa-asc-pacific-prawns-classic-850314	ASC Pacific Prawns Classic		46,47 € /kg	9.99	
+/shop/p/costa-wildlachsfilets-msc-850316	Wildlachsfilets MSC		39,95 € /kg	7.99	
+/shop/p/cottage-cheese-20-fit-241747	Cottage Cheese 20% FiT		5,96 € /kg	1.49	
+/shop/p/couscous-184041	Couscous		4,58 € /kg	2.29	
+/shop/p/cremehonig-799992	Cremehonig		29,98 € /kg	14.99	
+/shop/p/cremehonig-799995	Cremehonig		35,96 € /kg	8.99	
+/shop/p/cremonini-aceto-balsamico-puro-modena-264502	Aceto Balsamico Puro Modena		33,96 € /l	8.49	
+/shop/p/dalcolle-cioccolato-croissant-5-stk-163079	Cioccolato Croissant 5 Stk.		11,07 € /kg	2.49	
+/shop/p/dalla-vecchia-123764	Dalla Vecchia		7,13 € /l	4.99	
+/shop/p/danone-actimel-granatapfel-87040	Actimel Granatapfel		2,48 € /kg	1.49	
+/shop/p/darbo-darbo-marillenkonfituere-250302	Darbo Marillenkonfitüre              (*)		5,00 € /kg	9.99	
+/shop/p/darbo-naturrein-gartenerdbeere-extra-250620	Naturrein Gartenerdbeere Extra		13,29 € /kg	2.99	
+/shop/p/darbo-naturrein-wildpreiselbeere-251801	Naturrein Wildpreiselbeere		9,98 € /kg	4.49	
+/shop/p/darbo-wildpreiselbeere-dekorglas-261101	Wildpreiselbeere Dekorglas		6,67 € /kg	4	
+/shop/p/darbo-zuckerreduziert-himbeere-252884	Zuckerreduziert Himbeere		14,76 € /kg	3.69	
+/shop/p/de-cecco-pesto-genovese-145715	Pesto Genovese		23,63 € /kg	4.49	
+/shop/p/deno-olivenoel-extra-vergine-145109	Olivenöl Extra Vergine		29,98 € /l	14.99	
+/shop/p/develey-knoblauch-sesam-sauce-325152	Knoblauch Sesam Sauce		8,89 € /l	2	
+/shop/p/develey-pesto-creme-sauce-325151	Pesto Creme Sauce		8,89 € /l	2	
+/shop/p/develey-sesam-sauce-325169	Sesam Sauce		6,67 € /l	2	
+/shop/p/diamond-glasnudeln-lungkou-vermicelli-186193	Glasnudeln Lungkou Vermicelli		9,90 € /kg	0.99	
+/shop/p/diamond-mie-nudeln-186190	Mie Nudeln		7,16 € /kg	1.79	
+/shop/p/die-kaesemacher-schafkaesehaeppchen-wuerzig-pikant-242143	Schafkäsehäppchen würzig pikant		22,17 € /kg	3.99	
+/shop/p/dinkel-emmervollkornbrot-23447	Dinkel-Emmervollkornbrot		5,86 € /kg	4.1	
+/shop/p/divella-divella-fusilli-145899	Divella Fusilli		1,90 € /kg	9.52	
+/shop/p/divella-divella-spaghetti-145898	Divella Spaghetti		1,90 € /kg	9.52	
+/shop/p/divella-fusilli-145874	Fusilli		1,90 € /kg	1.9	
+/shop/p/divella-penne-rigate-145872	Penne Rigate		1,90 € /kg	1.9	
+/shop/p/divella-spaghetti-145873	Spaghetti		1,90 € /kg	1.9	
+/shop/p/dodoni-griechischer-feta-schafskaese-dop-242399	Griechischer Feta Schafskäse DOP		19,93 € /kg	2.99	
+/shop/p/dodoni-griechischer-sahnejoghurt-10-869742	Griechischer Sahnejoghurt 10%		6,30 € /kg	1.89	
+/shop/p/dodoni-joghurt-10-fett-griechisch-869743	Joghurt 10% Fett Griechisch		4,43 € /kg	3.32	
+/shop/p/dodoni-joghurt-2-fett-griechische-869744	Joghurt 2% Fett Griechische		4,43 € /kg	3.32	
+/shop/p/dole-ananasscheiben-in-saft-236-ml-223446	Ananasscheiben in Saft 236 ml		12,88 € /kg	1.79	
+/shop/p/dole-ananasscheiben-in-saft-580-ml-223447	Ananasscheiben in Saft 580 ml		9,38 € /kg	3.19	
+/shop/p/dole-ananasstuecke-in-saft-223445	Ananasstücke in Saft		9,38 € /kg	3.19	
+/shop/p/dole-ananasstuecke-in-saft-236-ml-223444	Ananasstücke in Saft 236 ml		12,88 € /kg	1.79	
+/shop/p/dolomiti-kirschen-edelbrand-40-800784	Kirschen-Edelbrand 40%		29,98 € /l	14.99	
+/shop/p/dr-oetker-backpulver-3er-packung-160313	Backpulver 3er-Packung		11,46 € /kg	0.55	
+/shop/p/dr-oetker-droetker-backpulver-1kg-179471	Dr.Oetker Backpulver 1kg             (*)		7,49 € /kg	7.49	
+/shop/p/dr-oetker-germ-3er-packung-186101	Germ 3er-Packung		47,14 € /kg	0.99	
+/shop/p/dr-oetker-milchreis-klassisch-186930	Milchreis Klassisch		15,92 € /kg	1.99	
+/shop/p/dr-oetker-pistazien-gehackt-185279	Pistazien gehackt		119,60 € /kg	2.99	
+/shop/p/dr-oetker-topfenauflauf-179901	Topfenauflauf		15,90 € /kg	1.59	
+/shop/p/due-vittorie-balsamico-modena-675019	Balsamico Modena		35,96 € /l	8.99	
+/shop/p/ebly-10-min-zartweizen-297416	10 Min. Zartweizen		5,98 € /kg	2.99	
+/shop/p/efko-apfelmus-225353	Apfelmus		5,27 € /kg	3.69	
+/shop/p/efko-apfelmus-pur-ohne-zucker-225343	Apfelmus pur ohne Zucker		7,11 € /kg	2.49	
+/shop/p/efko-bio-sauerkraut-alu-222971	Bio Sauerkraut Alu		4,42 € /kg	1.99	
+/shop/p/efko-bratwuerstel-sauerkraut-217092	Bratwürstel Sauerkraut		9,65 € /kg	2.99	
+/shop/p/efko-delikatess-gurken-222068	Delikatess Gurken		5,21 € /kg	11.99	
+/shop/p/efko-delikatess-gurken-222930	Delikatess Gurken		16,61 € /kg	2.99	
+/shop/p/efko-delikatess-gurken-222941	Delikatess Gurken		4,56 € /kg	1.64	
+/shop/p/efko-delissa-sauerkraut-222962	Delissa Sauerkraut		4,40 € /kg	1.98	
+/shop/p/efko-gurken-stixx-222960	Gurken Stixx		9,14 € /kg	3.29	
+/shop/p/efko-kirschen-ohne-stein-225381	Kirschen ohne Stein		19,42 € /kg	3.69	
+/shop/p/efko-pfandlkraut-zu-bratl-knoedel-217132	Pfandlkraut zu Bratl & Knödel		8,54 € /kg	2.99	
+/shop/p/efko-riesenbohnensalat-222904	Riesenbohnensalat		7,27 € /kg	3.49	
+/shop/p/efko-rote-rueben-216041	Rote Rüben		7,65 € /kg	3.29	
+/shop/p/efko-rote-rueben-streifen-222974	Rote Rüben Streifen		3,98 € /kg	1.99	
+/shop/p/eier-bodenhaltung-l-70337	Eier Bodenhaltung L			3.8	
+/shop/p/eier-l-500194	Eier L			4.09	
+/shop/p/elpozo-salami-fuetec-765002	Salami Fuetec		23,47 € /kg	3.99	
+/shop/p/elstar-apfel-503416	Elstar Apfel		Per kg	2.85	
+/shop/p/erdaepfelgulasch-140062	Erdäpfelgulasch		6,86 € /kg	5.49	
+/shop/p/erdal-pflegeglanz-schwarz-313862	Pflegeglanz schwarz		39,87 € /l	2.99	
+/shop/p/erdbeeren-tasse-526000	Erdbeeren Tasse		9,96 € /kg	2.49	
+/shop/p/erdnuesse-geroestet-525021	Erdnüsse geröstet		4,92 € /kg	3.69	
+/shop/p/erlebnissennerei-zillertal-holunder-limette-joghurt-aus-heumilch-812908	Holunder-Limette-Joghurt aus Heumilch		4,17 € /kg	0.75	
+/shop/p/escal-king-prawns-roh-geschaelt-601846	King Prawns roh geschält		39,94 € /kg	6.99	
+/shop/p/escal-pazifische-rotbarsch-filets-813753	Pazifische Rotbarsch-Filets		21,23 € /kg	8.49	
+/shop/p/eskimo-cremissimo-walnuss-809188	Cremissimo Walnuss		7,26 € /l	5.99	
+/shop/p/eskimo-cremissimo-walnussheidelbeerbutterkeks-813736	Cremissimo Walnuss/Heidelbeer/Butterkeks		4,99 € /l	4.99	
+/shop/p/eskimo-magnum-mandel-806236	Magnum Mandel		18,08 € /l	2.17	
+/shop/p/estermann-frittieroel-204407	Frittieröl		3,25 € /l	6.49	
+/shop/p/excelencia-kapern-in-essig-262640	Kapern in Essig		21,50 € /kg	1.29	
+/shop/p/exotic-food-ingwer-gehackt-186164	Ingwer gehackt		29,90 € /kg	2.99	
+/shop/p/exotic-food-kokosmilch-186171	Kokosmilch		6,23 € /l	2.49	
+/shop/p/exotic-food-kokosmilch-186172	Kokosmilch		9,31 € /l	1.49	
+/shop/p/exotic-food-koriander-gehackt-186163	Koriander gehackt		29,90 € /kg	2.99	
+/shop/p/exotic-food-reisnudeln-186375	Reisnudeln		9,56 € /kg	2.39	
+/shop/p/exotic-food-reisnudeln-pad-thai-186376	Reisnudeln Pad Thai		14,97 € /kg	4.49	
+/shop/p/exotic-food-thai-basilikum-gehackt-186166	Thai Basilikum gehackt		29,90 € /kg	2.99	
+/shop/p/exquisa-koerniger-frischkaese-natur-694905	Körniger Frischkäse Natur		11,95 € /kg	2.39	
+/shop/p/exquisa-skyr-natur-86356	Skyr Natur		4,98 € /kg	1.99	
+/shop/p/fairy-spuelmittel-zitrone-436013	Spülmittel Zitrone		2,76 € /l	1.24	
+/shop/p/fanta-orange-106183	Orange		1,66 € /l	2.49	
+/shop/p/farchioni-casolare-olivenoel-204353	Casolare Olivenöl		12,00 € /l	12	
+/shop/p/farina-goldgriess-400870	Goldgrieß		2,46 € /kg	1.23	
+/shop/p/farmers-country-cashewkerne-250656	Cashewkerne		19,95 € /kg	3.99	
+/shop/p/farmers-country-rosinen-269442	Rosinen		4,98 € /kg	2.49	
+/shop/p/farmers-country-spezial-rosinen-269441	Spezial Rosinen		7,96 € /kg	1.99	
+/shop/p/faschiertes-gemischt-736007	Faschiertes gemischt		8,49 € /kg	8.49	
+/shop/p/felix-erdaepfelgulasch-158321	Erdäpfelgulasch		4,05 € /kg	3.24	
+/shop/p/felix-erdaepfelgulasch-ds-227530	Erdäpfelgulasch DS		8,73 € /kg	3.49	
+/shop/p/felix-gefuellte-paprika-226902	Gefüllte Paprika		4,05 € /kg	3.24	
+/shop/p/felix-ketchup-hoellenfeuer-157915	Ketchup Höllenfeuer		7,76 € /kg	3.49	
+/shop/p/felix-ketchup-mild-157900	Ketchup mild		7,76 € /kg	3.49	
+/shop/p/felix-kleine-feine-gurken-222702	Kleine feine Gurken		6,19 € /l	3.59	
+/shop/p/felix-mayonnaise-80-159562	Mayonnaise 80%		11,96 € /l	2.99	
+/shop/p/felix-sugo-basilikum-158182	Sugo Basilikum		8,60 € /kg	4.99	
+/shop/p/felix-sugo-basilikum-ohne-zuckerzusatz-158161	Sugo Basilikum ohne Zuckerzusatz		9,69 € /kg	3.49	
+/shop/p/finish-spezial-salz-302804	Spezial-Salz		1,67 € /kg	2	
+/shop/p/finkensteiner-nockerlgriess-85024	Nockerlgriess		9,38 € /kg	0.75	
+/shop/p/finncrisp-knaeckebrot-roggenvollkorn-210924	Knäckebrot Roggenvollkorn		11,45 € /kg	2.29	
+/shop/p/fjordgold-raeucherlachs-611460	Räucherlachs		24,95 € /kg	4.99	
+/shop/p/followfood-wildlachs-filets-804216	Wildlachs Filets		24,95 € /kg	4.99	
+/shop/p/fontaneto-ravioli-ricottaspinat-380997	Ravioli Ricotta/Spinat		19,96 € /kg	4.99	
+/shop/p/frankfurter-384787	Frankfurter			1.33	
+/shop/p/frivissa-frittieroel-104220	Frittieröl		2,50 € /l	5	
+/shop/p/frosch-scheuermilch-classic-309727	Scheuermilch Classic		4,98 € /l	2.49	
+/shop/p/frosch-scheuermilch-zitrone-309733	Scheuermilch Zitrone		4,98 € /l	2.49	
+/shop/p/frosta-wildlachs-garnelen-mscasc-814502	Wildlachs & Garnelen MSC/ASC		13,31 € /kg	5.99	
+/shop/p/gala-apfel-503140	Gala Apfel		Per kg	2.85	
+/shop/p/galbani-mozzarella-237910	Mozzarella		18,32 € /kg	2.29	
+/shop/p/galbani-mozzarella-maxi-237924	Mozzarella Maxi		17,45 € /kg	3.49	
+/shop/p/gazi-halloumi-kaese-natur-43-fit-242813	Halloumi Käse Natur 43% FiT		14,62 € /kg	3.29	
+/shop/p/gazi-hirtenkaese-classic-242748	Hirtenkäse Classic		12,72 € /kg	2.29	
+/shop/p/giuseppe-cocco-fusilli-845060	Fusilli		6,98 € /kg	3.49	
+/shop/p/giuseppe-cocco-rigatoni-845061	Rigatoni		6,98 € /kg	3.49	
+/shop/p/glanzer-gold-maisgriess-garantiert-naturbelassen-265200	Maisgriess garantiert naturbelassen		1,99 € /kg	1.99	
+/shop/p/goeral-kuerbiskerne-186990	Kürbiskerne		19,95 € /kg	3.99	
+/shop/p/goldmais-mit-chili-220441	Goldmais mit Chili		7,06 € /kg	2.19	
+/shop/p/goldpack-mandeln-gerieben-250661	Mandeln gerieben		19,95 € /kg	3.99	
+/shop/p/goldpack-walnuesse-gerieben-268012	Walnüsse gerieben		19,95 € /kg	3.99	
+/shop/p/greisinger-bauernbratwurst-3er-packung-36421	Bauernbratwurst 3er-Packung			4.99	
+/shop/p/greisinger-rostbratwuerstl-36087	Rostbratwürstl		11,96 € /kg	2.99	
+/shop/p/greisinger-schweinsbratwuerstel-36437	Schweinsbratwürstel			4.99	
+/shop/p/haas-backpulver-160239	Backpulver		2,00 € /kg	0.5	
+/shop/p/haas-backpulver-3er-packung-160331	Backpulver 3er-Packung		12,29 € /kg	0.59	
+/shop/p/haas-backpulver-mit-bourbon-vanille-3er-160284	Backpulver mit Bourbon-Vanille 3er		7,71 € /kg	0.37	
+/shop/p/haas-bourbon-vanillezucker-160282	Bourbon Vanillezucker		7,50 € /kg	1.5	
+/shop/p/haas-bourbon-vanillezucker-160283	Bourbon Vanillezucker		10,42 € /kg	0.25	
+/shop/p/haas-germ-3er-packung-186200	Germ 3er-Packung		37,62 € /kg	0.79	
+/shop/p/haas-grillsenf-163690	Grillsenf		7,55 € /kg	2.49	
+/shop/p/haas-grillsenf-163700	Grillsenf		9,95 € /kg	1.99	
+/shop/p/haas-kakao-glasur-160280	Kakao Glasur		17,90 € /kg	1.79	
+/shop/p/haas-knoblauchpaste-160902	Knoblauchpaste		14,54 € /kg	2.69	
+/shop/p/haas-krensenf-162810	Krensenf		9,95 € /kg	1.99	
+/shop/p/haas-tafelkren-160903	Tafelkren		14,54 € /kg	2.69	
+/shop/p/haas-vanillezucker-5er-packung-160231	Vanillezucker 5er-Packung		14,75 € /kg	0.59	
+/shop/p/haas-vanillinzucker-160238	Vanillinzucker		7,96 € /kg	1.99	
+/shop/p/haberfellner-weizengriess-type-480-401519	Weizengrieß Type 480		1,42 € /kg	1.42	
+/shop/p/haberfellner-weizenmehl-type-700-401518	 Weizenmehl Type 700		1,42 € /kg	1.42	
+/shop/p/haendlmaiers-grillsenf-234207	Grillsenf		4,65 € /kg	1	
+/shop/p/haendlmaiers-wuerstlsenf-234208	Würstlsenf		4,81 € /kg	1	
+/shop/p/hafervoll-bio-flapjack-chia-pistachio-261321	Bio Flapjack Chia Pistachio		33,17 € /kg	1.99	
+/shop/p/handl-tyrol-feine-baconstreifen-756171	Feine Baconstreifen		43,63 € /kg	3.49	
+/shop/p/handl-tyrol-speckwuerfel-2er-packung-31495	Speckwürfel 2er-Packung			3.99	
+/shop/p/happy-frucht-kuerbiskerne-180387	Kürbiskerne		17,09 € /kg	2.99	
+/shop/p/happy-frucht-sonnenblumenkerne-180384	Sonnenblumenkerne		3,73 € /kg	1.49	
+/shop/p/haribo-saure-pommes-176656	Saure Pommes		5,66 € /kg	0.99	
+/shop/p/hass-avocado-520110	Hass Avocado			1.49	
+/shop/p/haussemmel-842003	Haussemmel		8,00 € /kg	0.52	
+/shop/p/heidelbeeren-510105	Heidelbeeren		19,92 € /kg	2.49	
+/shop/p/heidelbeeren-510109	Heidelbeeren		19,97 € /kg	5.99	
+/shop/p/heinz-mayonnaise-163051	Mayonnaise		7,48 € /l	2.99	
+/shop/p/heinz-tomato-ketchup-163057	Tomato Ketchup		4,69 € /l	5.49	
+/shop/p/heinz-tomato-ketchup-163065	Tomato Ketchup		7,48 € /l	2.99	
+/shop/p/hellmanns-original-mayonnaise-158433	Original Mayonnaise		12,00 € /l	3	
+/shop/p/hendl-keulen-mit-rueckenstueck-748054	Hendl Keulen mit Rückenstück		5,00 € /kg	9.99	
+/shop/p/henglein-eierspaetzle-knoepfle-811410	Eierspätzle Knöpfle		5,00 € /kg	2	
+/shop/p/henglein-frischer-pizzateig-xxl-243504	Frischer Pizzateig XXL		4,89 € /kg	2.69	
+/shop/p/henglein-schupfnudeln-pfannenfertig-811192	Schupfnudeln Pfannenfertig		6,38 € /kg	3.19	
+/shop/p/hengstenberg-aceto-balsamico-di-modena-152600	Aceto Balsamico di Modena		7,18 € /l	3.59	
+/shop/p/hengstenberg-apfel-balsamessig-152605	Apfel-Balsamessig		7,18 € /l	3.59	
+/shop/p/hengstenberg-apfelessig-naturtrueb-152610	Apfelessig naturtrüb		7,18 € /l	3.59	
+/shop/p/hengstenberg-cornichons-305070	Cornichons		14,16 € /kg	2.69	
+/shop/p/hengstenberg-kapern-266901	Kapern		28,67 € /kg	1.29	
+/shop/p/hengstenberg-mildessa-apfelrotkraut-305108	Mildessa Apfelrotkraut		3,73 € /kg	1.49	
+/shop/p/hengstenberg-mildessa-sauerkraut-mild-305107	Mildessa Sauerkraut mild		4,26 € /kg	1.49	
+/shop/p/hengstenberg-mildessa-weinsauerkraut-599949	Mildessa Weinsauerkraut		3,51 € /kg	1.49	
+/shop/p/hengstenberg-oberskren-305104	Oberskren		10,28 € /kg	1.49	
+/shop/p/hengstenberg-rotweinessig-152630	Rotweinessig		4,58 € /l	2.29	
+/shop/p/hengstenberg-senfgurken-600066	Senfgurken		8,15 € /kg	2.69	
+/shop/p/hengstenberg-weissweinessig-152640	Weißweinessig		4,58 € /l	2.29	
+/shop/p/hipp-aepfel-mit-bananen-919030	Äpfel mit Bananen		8,37 € /kg	1.59	
+/shop/p/hipp-apfel-bananen-mueesli-819180	Apfel-Bananen-Müesli		8,37 € /kg	1.59	
+/shop/p/hipp-apfel-birne-banane-819208	Apfel Birne Banane		14,90 € /kg	1.49	
+/shop/p/hipp-bircher-mueesli-919112	Bircher Müesli			1.49	
+/shop/p/hipp-feines-birchermuesli-819083	Feines Birchermüsli		8,37 € /kg	1.59	
+/shop/p/hipp-gute-nacht-milchreis-pur-919082	Gute Nacht Milchreis pur		10,47 € /kg	1.99	
+/shop/p/hipp-kaiserschmarrn-in-apfelmus-819135	Kaiserschmarrn in Apfelmus		9,45 € /kg	1.89	
+/shop/p/hipp-kiwi-in-birne-banane-819321	Kiwi in Birne Banane		14,90 € /kg	1.49	
+/shop/p/hipp-knabber-sternchen-819413	Knabber Sternchen		49,67 € /kg	1.49	
+/shop/p/hipp-mango-bananen-griess-819316	Mango-Bananen-Grieß		8,37 € /kg	1.59	
+/shop/p/hipp-pflaume-mit-birne-819189	Pflaume mit Birne		9,94 € /kg	1.59	
+/shop/p/hipp-reine-bio-karotten-819202	Reine Bio Karotten		11,92 € /kg	1.49	
+/shop/p/hoellinger-bio-rote-trauben-02-liter-104996	Bio Rote Trauben 0,2 Liter		4,82 € /l	2.89	
+/shop/p/hoermann-freilandeier-l-500023	Freilandeier L			4.47	
+/shop/p/hoermann-freilandeier-m-500187	Freilandeier M			3.32	
+/shop/p/hoertnagl-extrawurst-32140	Extrawurst			2.19	
+/shop/p/hoertnagl-extrawurst-757469	Extrawurst		Per kg	13.99	
+/shop/p/hoertnagl-schinkengelee-champignon-31928	Schinkengelee Champignon			2.35	
+/shop/p/hoertnagl-schinkenwurst-32130	Schinkenwurst			2.95	
+/shop/p/hoertnagl-toastschinken-757456	Toastschinken			3.79	
+/shop/p/hoertnagl-wiener-31960	Wiener			2.79	
+/shop/p/hoertnagl-wiener-757472	Wiener		Per kg	16.99	
+/shop/p/hohes-c-zitrone-limette-116131	Zitrone-Limette		3,78 € /l	1.89	
+/shop/p/holzmann-fadennudeln-259393	Fadennudeln		5,70 € /kg	2.85	
+/shop/p/holzmann-gewellte-bandnudeln-259387	Gewellte Bandnudeln		5,70 € /kg	2.85	
+/shop/p/holzmann-spaghetti-259390	Spaghetti		5,70 € /kg	2.85	
+/shop/p/holzmann-spiralen-259388	Spiralen		5,70 € /kg	2.85	
+/shop/p/hubers-bio-hendl-keulen-746945	Bio Hendl-Keulen		Per kg	16.99	
+/shop/p/iglo-backfischstaebchen-msc-26er-packung-850411	Backfischstäbchen MSC 26er-Packung		12,07 € /kg	8.79	
+/shop/p/iglo-backfischstaebchen-msc-809317	Backfischstäbchen MSC		21,40 € /kg	7.79	
+/shop/p/iglo-blattspinat-mit-schafskaese-809006	Blattspinat mit Schafskäse		9,98 € /kg	3.99	
+/shop/p/iglo-blattspinat-zwutschgerl-807010	Blattspinat Zwutschgerl		9,50 € /kg	3.8	
+/shop/p/iglo-blattspinat-zwutschgerl-811844	Blattspinat Zwutschgerl		6,51 € /kg	4.56	
+/shop/p/iglo-brezel-fischstaebchen-807037	Brezel Fischstäbchen		21,40 € /kg	7.79	
+/shop/p/iglo-broccoli-805531	Broccoli		9,50 € /kg	3.8	
+/shop/p/iglo-broccoli-809133	Broccoli		7,60 € /kg	4.56	
+/shop/p/iglo-fischstaebchen-msc-15er-packung-804347	Fischstäbchen MSC 15er-Packung		17,31 € /kg	7.79	
+/shop/p/iglo-fruehlingserbsen-805532	Frühlingserbsen		8,44 € /kg	3.8	
+/shop/p/iglo-gebackene-champignons-805259	Gebackene Champignons		9,58 € /kg	4.79	
+/shop/p/iglo-green-cuisine-falafel-baellchen-850428	Green Cuisine Falafel Bällchen		13,86 € /kg	4.99	
+/shop/p/iglo-griessnockerl-806474	Grießnockerl		15,10 € /kg	2.99	
+/shop/p/iglo-hausmannskost-rindsgulasch-805850	Hausmannskost Rindsgulasch		15,53 € /kg	6.99	
+/shop/p/iglo-italienische-kraeuter-814405	Italienische Kräuter		37,80 € /kg	1.89	
+/shop/p/iglo-junge-erbsen-805140	Junge Erbsen		15,13 € /kg	2.27	
+/shop/p/iglo-junge-erbsen-810457	Junge Erbsen		6,51 € /kg	4.56	
+/shop/p/iglo-kabeljau-naturfilets-msc-809139	Kabeljau Naturfilets MSC		67,96 € /kg	16.99	
+/shop/p/iglo-koenigsgarnelen-asc-850212	Königsgarnelen ASC		27,96 € /kg	6.99	
+/shop/p/iglo-kohlsprossen-805278	Kohlsprossen		9,50 € /kg	3.8	
+/shop/p/iglo-mohnnudeln-806031	Mohnnudeln		6,98 € /kg	3.49	
+/shop/p/iglo-msc-zander-naturfilets-809051	MSC Zander Naturfilets		62,93 € /kg	16.99	
+/shop/p/iglo-pommes-classic-810423	Pommes Classic		4,99 € /kg	4.99	
+/shop/p/iglo-rotkraut-804980	Rotkraut		8,87 € /kg	3.99	
+/shop/p/iglo-rotkraut-804990	Rotkraut		3,73 € /kg	2.24	
+/shop/p/iglo-schnittlauch-streufaehig-fein-gehackt-812402	Schnittlauch streufähig & fein gehackt		47,25 € /kg	1.89	
+/shop/p/iglo-scholle-naturfilets-msc-811847	Scholle Naturfilets MSC		44,40 € /kg	9.99	
+/shop/p/iglo-spinat-passiert-804920	Spinat passiert		7,80 € /kg	3.51	
+/shop/p/imperial-grillhaehnchenbrust-36321	Grillhähnchenbrust			2.39	
+/shop/p/india-gate-basmatireis-186216	Basmatireis		5,71 € /kg	5.71	
+/shop/p/inzersdorfer-erdaepfelgulasch-226503	Erdäpfelgulasch		8,73 € /kg	3.49	
+/shop/p/inzersdorfer-jagdwurst-212702	Jagdwurst		24,88 € /kg	1.99	
+/shop/p/inzersdorfer-jagdwurst-212801	Jagdwurst		20,72 € /kg	2.59	
+/shop/p/inzersdorfer-rindsgulasch-225400	Rindsgulasch		17,48 € /kg	6.99	
+/shop/p/inzersdorfer-rindsgulasch-226502	Rindsgulasch		13,11 € /kg	10.49	
+/shop/p/isi-sahnekapseln-803270	Sahnekapseln			5.99	
+/shop/p/ista-halbgetrocknete-tomaten-233092	halbgetrocknete Tomaten			1.99	
+/shop/p/jahrling-fuer-zwiebelfleisch-200529	Jahrling für Zwiebelfleisch		Per kg	1.1	
+/shop/p/jeden-tag-aceto-balsamico-210075	Aceto Balsamico		3,18 € /l	1.59	
+/shop/p/jeden-tag-alaska-seelachsfilet-natur-msc-803700	Alaska Seelachsfilet natur MSC		6,58 € /kg	6.25	
+/shop/p/jeden-tag-ananas-stuecke-leicht-gezuckert-223705	Ananas-Stücke leicht gezuckert		5,26 € /kg	1.79	
+/shop/p/jeden-tag-apfelmark-255342	Apfelmark		2,24 € /kg	1.59	
+/shop/p/jeden-tag-bio-bio-blattspinat-812063	Bio Blattspinat		5,07 € /kg	3.8	
+/shop/p/jeden-tag-bio-bio-datteln-entsteint-251276	Bio Datteln entsteint		8,95 € /kg	1.79	
+/shop/p/jeden-tag-broccoli-812126	Broccoli		2,75 € /kg	2.75	
+/shop/p/jeden-tag-cashews-211061	Cashews		13,93 € /kg	2.09	
+/shop/p/jeden-tag-emmentaler-gerieben-241727	Emmentaler gerieben		11,16 € /kg	2.79	
+/shop/p/jeden-tag-fadennudeln-83514	Fadennudeln		1,88 € /kg	1.88	
+/shop/p/jeden-tag-fischstaebchen-812042	Fischstäbchen		6,20 € /kg	2.79	
+/shop/p/jeden-tag-frischer-blaetterteig-243547	Frischer Blätterteig		3,60 € /kg	0.99	
+/shop/p/jeden-tag-fruechte-muesli-200079	Früchte Müsli		2,59 € /kg	2.59	
+/shop/p/jeden-tag-gnocchi-110182	Gnocchi		1,98 € /kg	0.99	
+/shop/p/jeden-tag-gouda-gerieben-241674	Gouda gerieben		7,96 € /kg	1.99	
+/shop/p/jeden-tag-herzensternebrezeln-vollmilch-215130	Herzen/Sterne/Brezeln Vollmilch		3,78 € /kg	1.89	
+/shop/p/jeden-tag-himbeeren-809280	Himbeeren		9,98 € /kg	4.99	
+/shop/p/jeden-tag-huehnerbrustfilet-241810	Hühnerbrustfilet		Per kg	13.99	
+/shop/p/jeden-tag-huehnerkeulen-mit-ruecken-241811	Hühnerkeulen mit Rücken		Per kg	7.99	
+/shop/p/jeden-tag-junge-erbsen-811732	Junge Erbsen		1,89 € /kg	1.89	
+/shop/p/jeden-tag-karotten-2-kg-567030	Karotten 2 kg		1,25 € /kg	2.49	
+/shop/p/jeden-tag-kochbeutelreis-296630	Kochbeutelreis		1,88 € /kg	0.94	
+/shop/p/jeden-tag-kokosmilch-224937	Kokosmilch		3,23 € /l	1.29	
+/shop/p/jeden-tag-kokosraspeln-269720	Kokosraspeln		8,95 € /kg	1.79	
+/shop/p/jeden-tag-langkornreis-296636	Langkornreis		1,13 € /kg	1.13	
+/shop/p/jeden-tag-laugenbroetchen-100287	Laugenbrötchen		7,37 € /kg	2.21	
+/shop/p/jeden-tag-linsen-110181	Linsen		2,25 € /kg	1.19	
+/shop/p/jeden-tag-milchreis-296638	Milchreis		2,64 € /kg	1.32	
+/shop/p/jeden-tag-mozzarella-241733	Mozzarella		6,00 € /kg	0.75	
+/shop/p/jeden-tag-mozzarella-gerieben-241728	Mozzarella gerieben		7,96 € /kg	1.99	
+/shop/p/jeden-tag-natives-olivenoel-extra-211329	Natives Olivenöl Extra		9,32 € /l	6.99	
+/shop/p/jeden-tag-penne-145783	Penne		1,28 € /kg	1.28	
+/shop/p/jeden-tag-pflanzencreme-mit-buttergeschmack-241790	Pflanzencreme mit Buttergeschmack		2,98 € /l	1.49	
+/shop/p/jeden-tag-pizzakaese-gerieben-241761	Pizzakäse gerieben		7,96 € /kg	1.99	
+/shop/p/jeden-tag-rapsoel-211068	Rapsöl		1,89 € /l	1.89	
+/shop/p/jeden-tag-riesengarnelenschwaenze-809416	Riesengarnelenschwänze		17,73 € /kg	3.99	
+/shop/p/jeden-tag-rosenkohl-erntefrisch-tiefgefroren-812148	Rosenkohl erntefrisch tiefgefroren		3,13 € /kg	3.13	
+/shop/p/jeden-tag-sauerkirschen-entsteint-100116	Sauerkirschen entsteint		11,40 € /kg	3.99	
+/shop/p/jeden-tag-sauerrahm-15-241726	Sauerrahm 15%		3,96 € /kg	0.99	
+/shop/p/jeden-tag-scheuermilch-306068	Scheuermilch		1,72 € /l	1.29	
+/shop/p/jeden-tag-sonnenblumenoel-211118	Sonnenblumenöl		2,35 € /l	2.35	
+/shop/p/jeden-tag-sonnenmais-217859	Sonnenmais		3,12 € /kg	0.89	
+/shop/p/jeden-tag-speckwuerfel-752259	Speckwürfel		17,45 € /kg	3.49	
+/shop/p/jeden-tag-teebutter-241685	Teebutter		6,80 € /kg	1.7	
+/shop/p/jeden-tag-tomaten-passiert-156502	Tomaten passiert		1,38 € /kg	0.69	
+/shop/p/jeden-tag-tomatenmark-156501	Tomatenmark		4,95 € /kg	0.99	
+/shop/p/jeden-tag-weisse-bohnen-110173	Weiße Bohnen		2,62 € /kg	1.39	
+/shop/p/jeden-tag-weizenmehl-glatt-942013	Weizenmehl glatt		0,71 € /kg	7.1	
+/shop/p/jeden-tag-wildlachsfilet-msc-809038	Wildlachsfilet MSC		15,96 € /kg	3.99	
+/shop/p/jeden-tag-zucker-400057	Zucker		0,99 € /kg	0.99	
+/shop/p/jeden-tag-zwiebel-beutel-599975	Zwiebel Beutel		0,85 € /kg	1.69	
+/shop/p/jomama-marille-hafer-naturjoghurt-243746	Jo'mama Marille Hafer Naturjoghurt		10,50 € /kg	1.89	
+/shop/p/jomo-topfenguglhupf-26878	Topfenguglhupf		6,98 € /kg	3.49	
+/shop/p/joya-bio-hafer-drink-186880	Bio Hafer Drink		2,39 € /l	2.39	
+/shop/p/kaerntnermilch-bio-camembert-45-234443	Bio Camembert 45%		27,90 € /kg	2.79	
+/shop/p/kaerntnermilch-broeseltopfen-20-87530	Bröseltopfen 20%		10,98 € /kg	5.49	
+/shop/p/kaerntnermilch-magertopfen-10-700040	Magertopfen 10%		5,40 € /kg	1.35	
+/shop/p/kaerntnermilch-naturjoghurt-1-700005	Naturjoghurt 1%		3,00 € /kg	0.75	
+/shop/p/kaerntnermilch-naturjoghurt-1-700008	Naturjoghurt 1%		2,18 € /kg	1.09	
+/shop/p/kaerntnermilch-naturjoghurt-36-700006	Naturjoghurt 3,6%		2,38 € /kg	1.19	
+/shop/p/kaerntnermilch-naturjoghurt-36-700007	Naturjoghurt 3,6%		3,00 € /kg	0.75	
+/shop/p/kaerntnermilch-sauerrahm-15-700013	Sauerrahm 15%		5,16 € /kg	1.29	
+/shop/p/kaerntnermilch-sauerrahm-15-808791	Sauerrahm 15%		4,58 € /kg	2.29	
+/shop/p/kaerntnermilch-schlosstilsiter-55-234546	Schlosstilsiter 55%			2.15	
+/shop/p/kaerntnermilch-speisetopfen-20-700042	Speisetopfen 20%		5,80 € /kg	1.45	
+/shop/p/kaerntnermilch-vollmilch-35-700002	Vollmilch 3,5%		1,70 € /l	1.7	
+/shop/p/kapernbeeren-222506	Kapernbeeren		24,96 € /kg	5.99	
+/shop/p/karfiol-541000	Karfiol			2.29	
+/shop/p/karnerta-fiori-allarrabbiata-mit-basilikum-811911	Fiori all'Arrabbiata mit Basilikum		11,96 € /kg	2.99	
+/shop/p/kellys-erdnuesse-gesalzen-811787	Erdnüsse gesalzen		13,29 € /kg	2.99	
+/shop/p/kellys-pombaer-paprika-211476	Pombär Paprika		29,90 € /kg	2.99	
+/shop/p/kellys-riffels-salz-812310	Riffels Salz		23,00 € /kg	2.99	
+/shop/p/kellys-rustikale-rosmarin-211672	Rustikale Rosmarin		13,64 € /kg	1.5	
+/shop/p/kewpie-mayonnaise-186347	Mayonnaise		16,87 € /l	5.99	
+/shop/p/kikkoman-sojasauce-186617	Sojasauce		8,00 € /l	4	
+/shop/p/kikkoman-sojasauce-186672	Sojasauce		5,00 € /l	5	
+/shop/p/kikkoman-sojasauce-standard-186564	Sojasauce Standard		19,96 € /l	4.99	
+/shop/p/kikkoman-sojasauce-sushi-186875	Sojasauce Sushi		19,96 € /l	4.99	
+/shop/p/knabber-nossi-salami-wrap-384765	Salami Wrap			2.19	
+/shop/p/knabber-nossi-salami-wrap-3er-pack-384766	Salami Wrap 3er-Pack			5.49	
+/shop/p/knoblauch-knolle-562030	Knoblauch Knolle		19,27 € /kg	2.89	
+/shop/p/knoblauchpresse-603836	Knoblauchpresse			10.99	
+/shop/p/knoedelbrot-841308	Knödelbrot		1,88 € /kg	0.94	
+/shop/p/knorr-bouillon-pur-gemuese-286841	Bouillon Pur Gemüse		17,77 € /kg	1.99	
+/shop/p/knorr-croutinos-mit-zwiebel-143760	Croutinos mit Zwiebel		79,60 € /kg	1.99	
+/shop/p/knorr-gemuesesuppe-wuerfel-286905	Gemüsesuppe Würfel		15,79 € /kg	1.99	
+/shop/p/knorr-huettenschmaus-kaesespaetzle-292101	Hüttenschmaus Käsespätzle		18,01 € /kg	2.99	
+/shop/p/knorr-knorr-gemuesegold-bouillon-286809	Knorr Gemüsegold Bouillon		14,99 € /kg	14.99	
+/shop/p/knorr-sweety-kaiserschmarrn-mit-rosinen-292134	Sweety Kaiserschmarrn mit Rosinen		14,59 € /kg	2.99	
+/shop/p/knorr-sweety-kaiserschmarrn-ohne-rosinen-292135	Sweety Kaiserschmarrn ohne Rosinen		16,16 € /kg	2.99	
+/shop/p/kochloeffel-holz-701231	Kochlöffel Holz			2.99	
+/shop/p/kohlrabi-545500	Kohlrabi			1.29	
+/shop/p/kotanyi-avocado-love-253056	Avocado Love		83,17 € /kg	4.99	
+/shop/p/kotanyi-bourbon-vanilleschote-ganz-257703	Bourbon Vanilleschote ganz			1.99	
+/shop/p/kotanyi-chili-gemahlen-mit-meersalz-muehle-252918	Chili gemahlen mit Meersalz Mühle		114,00 € /kg	3.99	
+/shop/p/kotanyi-cumin-gemahlen-254099	Cumin gemahlen		69,80 € /kg	3.49	
+/shop/p/kotanyi-curry-252952	Curry		54,45 € /kg	5.99	
+/shop/p/kotanyi-curry-gewuerzmischung-256300	Curry Gewürzmischung		99,67 € /kg	2.99	
+/shop/p/kotanyi-dillspitzen-gerebelt-258400	Dillspitzen gerebelt		249,17 € /kg	2.99	
+/shop/p/kotanyi-faschiertes-gewuerzmischung-258330	Faschiertes Gewürzmischung		110,74 € /kg	2.99	
+/shop/p/kotanyi-korianderblaetter-geschnitten-253670	Korianderblätter geschnitten		317,27 € /kg	3.49	
+/shop/p/kotanyi-kotanyi-kuemmel-ganz-254016	Kotanyi Kümmel ganz		20,17 € /kg	10.99	
+/shop/p/kotanyi-kotanyi-lorbeerblaetter-1200-ccm-254000	Kotanyi Lorbeerblätter 1200 ccm      (*)		133,17 € /kg	7.99	
+/shop/p/kotanyi-kotanyi-oregano-gerebelt-1200ccm-258334	Kotanyi Oregano gerebelt 1200ccm     (*)		62,91 € /kg	7.99	
+/shop/p/kotanyi-kotanyi-paprika-edels-1200ccm-254013	Kotanyi Paprika edels. 1200ccm       (*)		29,29 € /kg	16.99	
+/shop/p/kotanyi-kotanyi-petersilie-getr1200ccm-254026	Kotanyi Petersilie getr.1200ccm      (*)		119,87 € /kg	8.99	
+/shop/p/kotanyi-kotanyi-schnittlauch-getr-1200ccm-254020	Kotanyi Schnittlauch getr. 1200ccm		108,55 € /kg	7.49	
+/shop/p/kotanyi-kotanyi-schweinsbraten-gewzub1200ccm-258345	Kotanyi Schweinsbraten Gew.Zub1200ccm		13,72 € /kg	13.99	
+/shop/p/kotanyi-kuemmel-ganz-256802	Kümmel ganz		29,90 € /kg	2.99	
+/shop/p/kotanyi-kuemmel-ganz-256900	Kümmel ganz		93,44 € /kg	2.99	
+/shop/p/kotanyi-kuemmel-gemahlen-255500	Kümmel gemahlen		103,10 € /kg	2.99	
+/shop/p/kotanyi-lorbeerblaetter-ganz-256600	Lorbeerblätter ganz		598,00 € /kg	2.99	
+/shop/p/kotanyi-majoran-gerebelt-253038	Majoran gerebelt		299,50 € /kg	5.99	
+/shop/p/kotanyi-majoran-gerebelt-253674	Majoran gerebelt		268,46 € /kg	3.49	
+/shop/p/kotanyi-majoran-gerebelt-254460	Majoran gerebelt		69,80 € /kg	3.49	
+/shop/p/kotanyi-majoran-gerebelt-256700	Majoran gerebelt		598,00 € /kg	2.99	
+/shop/p/kotanyi-muskatnuss-ganz-255200	Muskatnuss ganz		332,22 € /kg	2.99	
+/shop/p/kotanyi-muskatnuss-gemahlen-255100	Muskatnuss gemahlen		166,11 € /kg	2.99	
+/shop/p/kotanyi-oregano-gerebelt-252958	Oregano gerebelt		249,58 € /kg	5.99	
+/shop/p/kotanyi-oregano-gerebelt-253570	Oregano gerebelt		373,75 € /kg	2.99	
+/shop/p/kotanyi-oregano-gerebelt-254091	Oregano gerebelt		290,83 € /kg	3.49	
+/shop/p/kotanyi-paprika-edelsuess-253802	Paprika edelsüß		29,90 € /kg	2.99	
+/shop/p/kotanyi-paprika-edelsuess-spezial-253675	Paprika Edelsüß Spezial		69,80 € /kg	3.49	
+/shop/p/kotanyi-paprika-edelsuess-spezial-253900	Paprika edelsüß spezial		25,96 € /kg	6.49	
+/shop/p/kotanyi-paprika-geraeuchert-253726	Paprika geräuchert		42,71 € /kg	2.99	
+/shop/p/kotanyi-paprika-geraeuchert-254610	Paprika geräuchert		119,60 € /kg	2.99	
+/shop/p/kotanyi-peperoncini-chilischoten-geschrotet-252812	Peperoncini Chilischoten geschrotet		67,05 € /kg	9.99	
+/shop/p/kotanyi-pfeffer-bunt-ganz-257598	Pfeffer bunt ganz		49,86 € /kg	3.49	
+/shop/p/kotanyi-pfeffer-schwarz-ganz-254300	Pfeffer schwarz ganz		99,67 € /kg	2.99	
+/shop/p/kotanyi-pfeffer-schwarz-ganz-257599	Pfeffer schwarz ganz		49,86 € /kg	3.49	
+/shop/p/kotanyi-pfeffer-schwarz-gemahlen-254100	Pfeffer schwarz gemahlen		99,67 € /kg	2.99	
+/shop/p/kotanyi-pfeffer-schwarz-gemahlen-254181	Pfeffer schwarz gemahlen		69,80 € /kg	3.49	
+/shop/p/kotanyi-pfeffer-schwarz-gemahlen-257600	Pfeffer schwarz gemahlen		49,86 € /kg	3.49	
+/shop/p/kotanyi-rosmarin-ganz-258200	Rosmarin ganz		119,60 € /kg	2.99	
+/shop/p/kotanyi-thymian-gerebelt-253681	Thymian gerebelt		145,42 € /kg	3.49	
+/shop/p/kotanyi-thymian-gerebelt-255400	Thymian gerebelt		213,57 € /kg	2.99	
+/shop/p/kotanyi-zimt-ganz-252963	Zimt ganz		108,91 € /kg	5.99	
+/shop/p/kotanyi-zimt-ganz-255000	Zimt ganz		249,17 € /kg	2.99	
+/shop/p/kotanyi-zimt-gemahlen-097801-257616	Zimt gemahlen 097801		34,90 € /kg	3.49	
+/shop/p/kotanyi-zimt-gemahlen-252964	Zimt gemahlen		63,05 € /kg	5.99	
+/shop/p/kotanyi-zimt-gemahlen-254595	Zimt gemahlen		77,56 € /kg	3.49	
+/shop/p/kotanyi-zimt-gemahlen-254900	Zimt gemahlen		119,60 € /kg	2.99	
+/shop/p/kren-542600	Kren		Per kg	8.57	
+/shop/p/kressi-kraeuter-weingeistessig-152732	Kräuter-Weingeistessig		3,00 € /l	14.99	
+/shop/p/kronenoel-rapsoel-204114	Rapsöl		5,79 € /l	5.79	
+/shop/p/kronenoel-rapsoel-204150	Rapsöl		5,00 € /l	9.99	
+/shop/p/kuehlmann-bulgursalat-mit-paprika-und-petersilie-770170	Bulgursalat mit Paprika und Petersilie		9,96 € /kg	2.49	
+/shop/p/kuehlmann-suesskartoffelsalat-mit-kichererbsen-233176	Süßkartoffelsalat mit Kichererbsen		Per kg	15.9	
+/shop/p/kuner-mayonnaise-50-158300	Mayonnaise 50%		10,98 € /l	5.49	
+/shop/p/kuner-mayonnaise-50-158432	Mayonnaise 50%		13,56 € /l	3.39	
+/shop/p/land-leben-backerbsen-palmoelfrei-145023	Backerbsen Palmölfrei		9,66 € /kg	1.69	
+/shop/p/land-leben-frittaten-145024	Frittaten		9,09 € /kg	1.59	
+/shop/p/lattella-himbeere-818811	Himbeere		1,34 € /l	0.67	
+/shop/p/laugenbaguette-dorfbaeck-846150	Laugenbaguette Dorfbäck			3.4	
+/shop/p/laugenbreze-gross-842164	Laugenbreze groß		10,94 € /kg	1.39	
+/shop/p/laugenbrezel-22185	Laugenbrezel		5,76 € /kg	0.49	
+/shop/p/laugenstange-23280	Laugenstange		5,76 € /kg	0.49	
+/shop/p/laugenstangerl-846110	Laugenstangerl		14,19 € /kg	1.32	
+/shop/p/lee-kum-kee-sesam-salatdressing-186412	Sesam-Salatdressing		22,42 € /l	2.69	
+/shop/p/leibniz-zoo-30-zucker-710212	Zoo -30% Zucker		19,92 € /kg	2.49	
+/shop/p/leicht-cross-knusperbrot-goldweizen-209302	Knusperbrot Goldweizen		15,12 € /kg	1.89	
+/shop/p/leicht-cross-knusperbrot-roggen-209305	Knusperbrot Roggen		15,12 € /kg	1.89	
+/shop/p/levoni-salami-milano-38863	Salami Milano			3.39	
+/shop/p/levoni-salami-ungherese-38862	Salami Ungherese			3.29	
+/shop/p/lindt-excellence-birne-intense-170467	Excellence Birne Intense		29,90 € /kg	2.99	
+/shop/p/loidl-salami-frisch-33746	Salami frisch		19,98 € /kg	9.99	
+/shop/p/lorenz-erdnuesse-geroestet-gesalzen-710856	Erdnüsse geröstet & gesalzen		8,19 € /kg	8.19	
+/shop/p/m-basmati-reis-297550	Basmati Reis		3,80 € /kg	3.8	
+/shop/p/m-bio-berglinsen-223620	Berglinsen		4,48 € /kg	1.79	
+/shop/p/m-bio-bio-gurken-541601	BIO Gurken			1.39	
+/shop/p/m-bio-bio-karotten-567202	Bio-Karotten			2.08	
+/shop/p/m-bio-bio-kurkuma-500336	BIO Kurkuma		24,90 € /kg	2.49	
+/shop/p/m-bio-bio-limetten-netz-500214	BIO Limetten Netz			1.99	
+/shop/p/m-bio-bio-rispentomaten-546052	BIO Rispentomaten		5,58 € /kg	2.79	
+/shop/p/m-bio-bio-rucola-italien-585338	BIO Rucola Italien		18,90 € /kg	1.89	
+/shop/p/m-bio-bio-suesskartoffel-566205	BIO Süßkartoffel		Per kg	4.99	
+/shop/p/m-bio-bio-vogerlsalat-italien-585339	BIO Vogerlsalat Italien		18,90 € /kg	1.89	
+/shop/p/m-bio-bio-zucchini-546035	BIO Zucchini		Per kg	3.8	
+/shop/p/m-bio-bio-zwiebel-rot-599963	BIO Zwiebel rot		4,45 € /kg	1.69	
+/shop/p/m-bio-haferdrink-barista-108113	Haferdrink Barista		1,79 € /l	1.79	
+/shop/p/m-bio-haferdrink-ungesuesst-108112	Haferdrink ungesüßt		1,19 € /l	1.19	
+/shop/p/m-bio-karfiol-541002	Karfiol			2.79	
+/shop/p/m-bio-kidney-bohnen-223614	Kidney Bohnen		5,48 € /kg	2.19	
+/shop/p/m-bio-schwarze-bohnen-223616	Schwarze Bohnen		5,48 € /kg	2.19	
+/shop/p/m-blattspinat-beutel-540811	Blattspinat Beutel		7,56 € /kg	1.89	
+/shop/p/m-blaukraut-550100	Blaukraut		Per kg	1.42	
+/shop/p/m-broccoli-540740	Broccoli			1.89	
+/shop/p/m-bunte-cherrytomaten-544155	Bunte Cherrytomaten		9,96 € /kg	2.49	
+/shop/p/m-champignons-koepfe-108123	Champignons Köpfe		5,70 € /l	1.79	
+/shop/p/m-cherrytomaten-544122	Cherrytomaten		4,98 € /kg	2.49	
+/shop/p/m-dattel-cherrytomaten-544119	Dattel-Cherrytomaten		5,98 € /kg	2.99	
+/shop/p/m-eiweissweckerl-842773	Eiweißweckerl		15,18 € /kg	1.29	
+/shop/p/m-erdnuesse-geroestet-525006	Erdnüsse geröstet		6,23 € /kg	2.49	
+/shop/p/m-faschiertes-gemischt-736004	Faschiertes gemischt		13,98 € /kg	6.99	
+/shop/p/m-faschiertes-mager-gemischt-736006	Faschiertes mager gemischt		14,97 € /kg	4.49	
+/shop/p/m-fleischkaese-737604	Fleischkäse			1.79	
+/shop/p/m-frankfurter-750005	Frankfurter			3.39	
+/shop/p/m-franzoesisches-baguette-841032	Französisches Baguette		3,76 € /kg	0.94	
+/shop/p/m-freilandeier-500192	Freilandeier			6.09	
+/shop/p/m-freilandeier-500193	Freilandeier			3.13	
+/shop/p/m-gurke-541500	Gurke			1.29	
+/shop/p/m-huehner-oberkeulenschnitzel-748021	Hühner Oberkeulenschnitzel		Per kg	14.49	
+/shop/p/m-huehner-unterkeulen-748018	Hühner Unterkeulen		Per kg	12.49	
+/shop/p/m-huehnerbrustfilet-748017	Hühnerbrustfilet		Per kg	16.99	
+/shop/p/m-huehnerbrustfilet-vakuumiert-748013	Hühnerbrustfilet vakuumiert		Per kg	13	
+/shop/p/m-jungzwiebel-561000	Jungzwiebel			1.49	
+/shop/p/m-kalbsbratwuerstl-750549	Kalbsbratwürstl			3.99	
+/shop/p/m-kichererbsen-223609	Kichererbsen		4,98 € /kg	1.99	
+/shop/p/m-kidneybohnen-108125	Kidneybohnen		4,84 € /kg	1.09	
+/shop/p/m-kiwi-gruen-520012	Kiwi Grün			2.99	
+/shop/p/m-knoedelbrot-841303	Knödelbrot		4,30 € /kg	1.42	
+/shop/p/m-kokosmilch-108118	Kokosmilch		4,98 € /l	1.99	
+/shop/p/m-kopfsalat-540000	Kopfsalat			1.39	
+/shop/p/m-mandeln-ganz-264280	Mandeln ganz		11,98 € /kg	5.99	
+/shop/p/m-mandeln-gerieben-264285	Mandeln gerieben		11,98 € /kg	5.99	
+/shop/p/m-midi-rispentomaten-546056	Midi Rispentomaten		8,73 € /kg	3.49	
+/shop/p/m-orangen-500397	Orangen		1,75 € /kg	3.49	
+/shop/p/m-pfefferoni-fleischkaese-737607	Pfefferoni Fleischkäse			1.79	
+/shop/p/m-pizza-fleischkaese-737608	Pizza Fleischkäse			1.79	
+/shop/p/m-porree-580500	Porree		Per kg	4.75	
+/shop/p/m-raeucherlachs-611673	Räucherlachs		39,93 € /kg	5.99	
+/shop/p/m-rinds-faschiertes-736015	Rinds Faschiertes		18,15 € /kg	5.99	
+/shop/p/m-rinds-geschnetzeltes-732350	Rinds Geschnetzeltes		Per kg	18.99	
+/shop/p/m-rinds-gulasch-732301	Rinds Gulasch		Per kg	18.99	
+/shop/p/m-rinds-suppenfleisch-mit-gemuese-knochen-732450	Rinds Suppenfleisch mit Gemüse & Knochen		Per kg	16.99	
+/shop/p/m-rispentomaten-546050	Rispentomaten		Per kg	3.49	
+/shop/p/m-rohnen-roh-540910	Rohnen Roh		Per kg	0.94	
+/shop/p/m-rucola-585344	Rucola		14,20 € /kg	1.42	
+/shop/p/m-schnittlauch-585200	Schnittlauch		56,80 € /kg	1.42	
+/shop/p/m-schweine-geschnetzeltes-731240	Schweine Geschnetzeltes		Per kg	11.99	
+/shop/p/m-schweine-kaiserteilschnitzel-730985	Schweine Kaiserteilschnitzel		8,98 € /kg	4.49	
+/shop/p/m-schweine-kotelette-2-stueck-731309	Schweine Kotelette 2 Stück		Per kg	9.99	
+/shop/p/m-schweine-minutensteak-730983	Schweine Minutensteak		12,98 € /kg	6.49	
+/shop/p/m-schweine-schopfsteaks-geschnitten-731410	Schweine Schopfsteaks geschnitten		10,89 € /kg	5.99	
+/shop/p/m-schweine-schulterbraten-731101	Schweine Schulterbraten		Per kg	8.99	
+/shop/p/m-semmelbroesel-841300	Semmelbrösel		3,60 € /kg	1.8	
+/shop/p/m-sojasauce-108117	Sojasauce		10,60 € /l	1.59	
+/shop/p/m-sonnenmais-108121	Sonnenmais		5,23 € /kg	1.49	
+/shop/p/m-stangensellerie-542528	Stangensellerie 		3,98 € /kg	1.99	
+/shop/p/m-thunfisch-in-sonnenblumenoel-108119	Thunfisch in Sonnenblumenöl		10,21 € /kg	1.99	
+/shop/p/m-thunfisch-natur-108120	Thunfisch Natur		10,21 € /kg	1.99	
+/shop/p/m-tiroler-naturjoghurt-238530	Tiroler Naturjoghurt		2,00 € /kg	1	
+/shop/p/m-tiroler-schwarzbrot-841446	Tiroler Schwarzbrot		3,32 € /kg	3.32	
+/shop/p/m-tomaten-getrocknet-544023	Tomaten getrocknet		29,90 € /kg	2.99	
+/shop/p/m-tomatenmark-3-fach-konzentriert-108124	Tomatenmark 3-fach konzentriert		8,45 € /kg	1.69	
+/shop/p/m-vogerlsalat-585343	Vogerlsalat		17,00 € /kg	1.7	
+/shop/p/m-walnussspitz-842779	Walnussspitz		15,90 € /kg	1.59	
+/shop/p/m-weisskraut-550010	Weißkraut		Per kg	1.23	
+/shop/p/m-wiener-758702	Wiener			1.99	
+/shop/p/m-wirsing-kohl-541100	Wirsing Kohl			1.89	
+/shop/p/m-zitronen-500208	Zitronen		2,39 € /kg	1.79	
+/shop/p/m-zucchini-546030	Zucchini			2.99	
+/shop/p/m-zwiebel-599994	Zwiebel		1,19 € /kg	1.19	
+/shop/p/maggi-fix-faschiertes-275300	Fix Faschiertes			1.29	
+/shop/p/maggi-gemuesesuppe-bouillon-12-wuerfel-275718	Gemüsesuppe Bouillon 12 Würfel		13,25 € /kg	1.59	
+/shop/p/maizena-maizena-maisstaerke-285908	Maizena Maisstärke		6,40 € /kg	15.99	
+/shop/p/maizena-reine-maisstaerke-285907	Reine Maisstärke		7,96 € /kg	1.99	
+/shop/p/mama-instant-bowl-reisnudeln-koriander-186036	Instant-Bowl-Reisnudeln Koriander		44,83 € /kg	2.69	
+/shop/p/mandel-bienenstich-schnitte-844432	Mandel Bienenstich Schnitte		27,26 € /kg	3.19	
+/shop/p/manner-kakao-188372	Kakao		15,53 € /kg	6.99	
+/shop/p/manner-marmeladen-knoepfe-151706	Marmeladen Knöpfe		9,39 € /kg	1.69	
+/shop/p/maretti-bruschette-meersalz-710880	Bruschette Meersalz		15,27 € /kg	2.29	
+/shop/p/mautner-markhof-apfelessig-152580	Apfelessig		7,98 € /l	3.99	
+/shop/p/mautner-markhof-apfelgoldessig-152585	Apfelgoldessig		2,39 € /l	2.39	
+/shop/p/mautner-markhof-germ-frisch-500011	Germ frisch		4,52 € /kg	0.19	
+/shop/p/mazola-rapsoel-203902	Rapsöl		7,98 € /l	3.99	
+/shop/p/menz-gasser-preiselbeer-dekorglas-261107	Preiselbeer Dekorglas		9,31 € /kg	5.49	
+/shop/p/menz-gasser-sauerkirschen-cremig-270286	Sauerkirschen cremig		8,58 € /kg	2.79	
+/shop/p/messmer-aegyptischer-granatapfel-806289	Ägyptischer Granatapfel			2.99	
+/shop/p/messmer-bio-minze-18er-packung-806287	Bio Minze 18er-Packung			3.99	
+/shop/p/miyako-ingwer-eingelegt-186329	Ingwer eingelegt		8,89 € /kg	1.69	
+/shop/p/moevenpick-bourbon-vanille-813026	Bourbon Vanille		6,46 € /l	5.49	
+/shop/p/mogyi-sonnenblumenkerne-186992	Sonnenblumenkerne		12,90 € /kg	1.29	
+/shop/p/more-protein-milchreis-261408	Protein Milchreis		46,00 € /kg	2.99	
+/shop/p/murauer-dunkel-850055	Dunkel			1.45	
+/shop/p/murelli-apfel-birne-einzelflasche-850184	Apfel & Birne Einzelflasche		1,78 € /l	0.89	
+/shop/p/murelli-murelli-rhabarber-minze-20er-kiste-850182	Murelli Rhabarber Minze 20er Kiste		1,80 € /l	17.99	
+/shop/p/murelli-rhabarber-minze-05l-850181	Rhabarber Minze 0,5l		1,78 € /l	0.89	
+/shop/p/mutti-tomaten-geschaelt-156847	Tomaten geschält		8,81 € /kg	2.29	
+/shop/p/mutti-tomaten-passiert-156840	Tomaten passiert		3,84 € /kg	2.69	
+/shop/p/mutti-tomatenmark-156517	Tomatenmark		7,14 € /kg	2	
+/shop/p/natura-kuerbiskerne-292237	Kürbiskerne		13,95 € /kg	2.79	
+/shop/p/natures-charm-kokosmilch-186177	Kokosmilch		8,86 € /l	3.19	
+/shop/p/nesquick-kakao-nachfuellbeutel-182833	Kakao Nachfüllbeutel		10,61 € /kg	8.49	
+/shop/p/nivea-dusche-orange-avocado-346805	Dusche Orange & Avocado			2.79	
+/shop/p/noem-cottage-cheese-natur-694952	Cottage Cheese Natur		9,95 € /kg	1.99	
+/shop/p/noem-pro-skyr-natur-877003	PRO Skyr natur		3,38 € /kg	1.69	
+/shop/p/oatly-haferdrink-barista-gekuehlt-611441	Haferdrink Barista GEKÜHLT		2,79 € /l	2.79	
+/shop/p/oelz-baeckerland-toastbrot-27041	Bäckerland Toastbrot		1,88 € /kg	0.94	
+/shop/p/oelz-blaetterteig-brezel-27571	Blätterteig Brezel		13,30 € /kg	3.99	
+/shop/p/oelz-butter-madeleines-26946	Butter Madeleines		19,95 € /kg	3.99	
+/shop/p/oelz-butter-toast-27030	Butter Toast		7,58 € /kg	3.79	
+/shop/p/oelz-buttertoastbrot-27045	Buttertoastbrot		12,76 € /kg	3.19	
+/shop/p/oelz-riesen-toast-27191	Riesen Toast		7,98 € /kg	3.99	
+/shop/p/oelz-sandwichtoast-27050	Sandwichtoast		6,64 € /kg	3.32	
+/shop/p/oelz-super-soft-toastbrot-26394	Super Soft Toastbrot		3,45 € /kg	2.59	
+/shop/p/okf-aloe-vera-traube-186937	Aloe Vera Traube		3,98 € /l	1.99	
+/shop/p/omuer-hirtenkaese-55-242817	Hirtenkäse 55%		8,74 € /kg	6.99	
+/shop/p/one-food-gnocchi-611695	One Food Gnocchi		3,98 € /kg	1.99	
+/shop/p/orfeas-natives-olivenoel-extra-145078	Natives Olivenöl extra		13,32 € /l	9.99	
+/shop/p/oro-di-parma-tomaten-passiert-215423	Tomaten passiert		4,48 € /kg	1.79	
+/shop/p/oro-di-parma-tomatenmark-3-fach-konzentriert-215450	Tomatenmark 3-fach konzentriert		8,95 € /kg	1.79	
+/shop/p/oswald-schofrulade-banane-813566	Schofrulade Banane		26,85 € /kg	3.49	
+/shop/p/ovomaltine-crisp-muesli-183012	Crisp Müsli		13,31 € /kg	5.99	
+/shop/p/palatum-olivenmix-611482	Olivenmix		21,81 € /kg	3.49	
+/shop/p/palatum-paprini-frischkaesecreme-242305	Paprini Frischkäsecreme		31,13 € /kg	2.49	
+/shop/p/palatum-prepack-tomaten-halbgetrocknet-242303	PrePack Tomaten halbgetrocknet		31,13 € /kg	2.49	
+/shop/p/panko-paniermehl-187071	Panko Paniermehl		14,95 € /kg	2.99	
+/shop/p/papiertrinkhalme-schwarz-609160	Papiertrinkhalme schwarz			1.99	
+/shop/p/parmigiano-reggiano-40-232741	Parmigiano Reggiano 40%		48,95 € /kg	9.79	
+/shop/p/pavesi-ringo-kakao-450542	Ringo Kakao		12,06 € /kg	1.99	
+/shop/p/pecorino-romano-dop-232757	Pecorino Romano DOP		24,95 € /kg	4.99	
+/shop/p/peos-peanut-butter-creamy-500365	Peanut Butter creamy		6,54 € /kg	2.29	
+/shop/p/peos-peanut-butter-crunchy-500366	Peanut Butter crunchy		6,54 € /kg	2.29	
+/shop/p/pesendorfer-cashew-dragiert-251123	Cashew dragiert		32,45 € /kg	6.49	
+/shop/p/pesendorfer-cashewkerne-251107	Cashewkerne		26,76 € /kg	6.69	
+/shop/p/pesendorfer-himbeeren-ganz-251104	Himbeeren ganz		166,33 € /kg	4.99	
+/shop/p/pesendorfer-ingwerstuecke-251112	Ingwerstücke		24,95 € /kg	4.99	
+/shop/p/pesendorfer-walnusskerne-251109	Walnusskerne		38,18 € /kg	6.49	
+/shop/p/pfanner-bio-rote-beete-105016	Bio Rote Beete		4,38 € /l	2.19	
+/shop/p/pfanni-kartoffeln-festkochend-566004	Kartoffeln festkochend		1,90 € /kg	3.8	
+/shop/p/pfluegelmeier-rote-rueben-salat-259406	Rote Rüben Salat		12,19 € /kg	4.39	
+/shop/p/pfluegelmeier-senfgurken-259403	Senfgurken		12,19 € /kg	4.39	
+/shop/p/pfluegelmeier-zucchinisalat-259408	Zucchinisalat		12,19 € /kg	4.39	
+/shop/p/philadelphia-balance-schnittlauch-694785	Balance Schnittlauch		14,23 € /kg	2.49	
+/shop/p/philadelphia-frischkaese-natur-694802	Frischkäse Natur		14,23 € /kg	2.49	
+/shop/p/philadelphia-frischkaese-pflanzlich-694894	Frischkäse pflanzlich		24,07 € /kg	3.49	
+/shop/p/pierre-baguette-gyros-baguette-770186	Gyros Baguette		14,30 € /kg	3.29	
+/shop/p/pinzgau-milch-almsenner-almhuettenkaese-50-810739	Almsenner Almhüttenkäse 50%			1.99	
+/shop/p/pitahaya-drachenfrucht-rot-512804	Pitahaya Drachenfrucht rot			4.99	
+/shop/p/playmobil-marmeladenstand-71445-904525	Marmeladenstand 71445			9.99	
+/shop/p/poco-loco-wraps-180227	Wraps		3,35 € /kg	1.24	
+/shop/p/point-tintenfeinschreiber-701928	Tintenfeinschreiber			3.29	
+/shop/p/point-tintenfeinschreiber-701930	Tintenfeinschreiber			3.29	
+/shop/p/pomito-tomaten-passiert-156769	Tomaten passiert		2,98 € /kg	1.49	
+/shop/p/pomito-tomatenmark-doppelt-konzentriert-156770	Tomatenmark doppelt konzentriert		9,95 € /kg	1.99	
+/shop/p/potluck-avocado-spice-253062	Avocado Spice		74,88 € /kg	5.99	
+/shop/p/premium-cherrytomaten-544112	Premium Cherrytomaten		14,95 € /kg	2.99	
+/shop/p/president-camembert-45-242527	Camembert 45%		18,36 € /kg	4.59	
+/shop/p/president-creme-fraiche-818601	Creme Fraiche		10,75 € /kg	2.15	
+/shop/p/pur-pur-vollkornbrot-dorfbaeck-846151	Pur Pur Vollkornbrot Dorfbäck			4.35	
+/shop/p/puten-gulasch-geschnitten-400509	Puten Gulasch geschnitten		Per kg	16.99	
+/shop/p/putenbrust-schinken-gegrillt-36349	Putenbrust-Schinken gegrillt			3.19	
+/shop/p/q-rice-jasminreis-186180	Jasminreis		4,28 € /kg	4.28	
+/shop/p/radieschen-542100	Radieschen			1.19	
+/shop/p/rama-kochcreme-104884	Kochcreme		7,25 € /l	1.45	
+/shop/p/rama-schlagcreme-104835	Schlagcreme		7,25 € /l	1.45	
+/shop/p/ramazzotti-limoncello-119752	Limoncello		25,70 € /l	17.99	
+/shop/p/rana-lasagneblaetter-611644	Lasagneblätter		11,96 € /kg	2.99	
+/shop/p/rana-ravioli-pesto-genovese-611582	Ravioli Pesto Genovese		15,16 € /kg	3.79	
+/shop/p/rana-tagliatelle-611115	Tagliatelle		11,96 € /kg	2.99	
+/shop/p/rapso-holzkochloeffel-152982	Holzkochlöffel			0.5	
+/shop/p/rapso-rapsoel-152970	Rapsöl		7,99 € /l	5.99	
+/shop/p/rauch-bravo-rote-traube-033-liter-110846	Bravo Rote Traube 0,33 Liter		3,00 € /l	0.99	
+/shop/p/rauch-happy-day-holunder-limette-sprizz-05-liter-110860	Happy Day Holunder Limette Sprizz 0,5 Liter		2,00 € /l	1	
+/shop/p/rauch-mehl-hartweizengriess-401060	Hartweizengrieß		2,84 € /kg	1.42	
+/shop/p/rauch-mehl-polenta-maisgriess-fein-211702	Polenta Maisgrieß fein		1,89 € /kg	1.89	
+/shop/p/rauch-mehl-polenta-maisgriess-grob-211704	Polenta Maisgrieß grob		1,89 € /kg	1.89	
+/shop/p/ravioli-226200	Ravioli		6,98 € /kg	2.79	
+/shop/p/rembrandt-orangen-500512	Rembrandt Orangen		Per kg	1.99	
+/shop/p/ricola-ingwer-orangenminze-zuckerfrei-175510	Ingwer Orangenminze zuckerfrei		33,20 € /kg	2.49	
+/shop/p/riso-gallo-riso-gallo-risotto-reis-297403	Riso Gallo Risotto Reis		4,16 € /kg	2.08	
+/shop/p/riso-gallo-risotto-arborio-297426	Risotto Arborio		5,70 € /kg	2.85	
+/shop/p/riso-gallo-risotto-arborio-297430	Riso Gallo Risotto Arborio		5,24 € /kg	10.48	
+/shop/p/riso-scotti-langkornreis-297511	Riso Scotti Langkornreis		2,00 € /kg	10	
+/shop/p/riso-scotti-milchreis-297509	Milchreis		4,54 € /kg	2.27	
+/shop/p/riso-scotti-risotto-reis-297533	Risotto Reis		4,74 € /kg	2.37	
+/shop/p/roberto-crocchini-rosmarin-850702	Crocchini Rosmarin		10,24 € /kg	2.56	
+/shop/p/roemerquelle-mineralwasser-prickelnd-410501	Mineralwasser Prickelnd		0,89 € /l	0.89	
+/shop/p/roemerquelle-prickelnd-105770	prickelnd		1,79 € /l	0.59	
+/shop/p/roemerquelle-prickelnd-106206	Prickelnd		0,63 € /l	0.95	
+/shop/p/roemerquelle-still-05l-106199	Still 0,5l		1,70 € /l	0.85	
+/shop/p/roemerquelle-still-105772	still		1,79 € /l	0.59	
+/shop/p/rohnen-gekocht-540902	Rohnen gekocht		Per kg	2.37	
+/shop/p/roi-thai-kokosnussmilch-186473	Kokosnussmilch		11,96 € /l	2.99	
+/shop/p/rosmarin-tasse-585454	Rosmarin Tasse		94,50 € /kg	1.89	
+/shop/p/rosso-gargano-tomatenstuecke-156864	Tomatenstücke		3,73 € /kg	1.49	
+/shop/p/rummo-fusilli-222521	Fusilli		3,78 € /kg	1.89	
+/shop/p/rummo-spaghetti-222518	Spaghetti		3,78 € /kg	1.89	
+/shop/p/rustikale-sauerrahm-zwiebel-211671	Rustikale Sauerrahm & Zwiebel		13,64 € /kg	1.5	
+/shop/p/sahnekapseln-603787	Sahnekapseln			4.99	
+/shop/p/salami-napoli-381074	Salami Napoli		52,38 € /kg	4.19	
+/shop/p/salzburgmilch-premium-schnittlauch-873785	Premium Schnittlauch		6,60 € /kg	0.99	
+/shop/p/salzburgmilch-premium-skyr-natur-873791	Premium Skyr Natur		3,49 € /kg	3.49	
+/shop/p/schaer-choco-muesli-glutenfrei-280615	Choco Müsli glutenfrei		12,77 € /kg	4.79	
+/shop/p/schaer-gnocchi-glutenfrei-280369	Gnocchi glutenfrei		9,17 € /kg	2.75	
+/shop/p/schaer-kaiserbroetchen-280707	Kaiserbrötchen		13,83 € /kg	3.32	
+/shop/p/schaer-knaecke-hafer-280636	Knäcke Hafer		18,56 € /kg	3.99	
+/shop/p/schaer-mehrkornbrot-glutenfrei-280353	Mehrkornbrot glutenfrei		10,36 € /kg	3.42	
+/shop/p/schaer-wraps-glutenfrei-280357	Wraps glutenfrei		21,81 € /kg	3.49	
+/shop/p/schaerdinger-bananen-traum-86612	Bananen Traum		2,47 € /l	1.85	
+/shop/p/schaerdinger-broeseltopfen-10-812904	Bröseltopfen 10%		6,76 € /kg	1.69	
+/shop/p/schaerdinger-camembert-45-239105	Camembert 45%		19,90 € /kg	1.99	
+/shop/p/schaerdinger-camembert-45-239244	Camembert 45%		13,30 € /kg	3.99	
+/shop/p/schaerdinger-creme-fraiche-818598	Crème Fraiche		9,20 € /kg	1.15	
+/shop/p/schaerdinger-edamer-40-234202	Edamer 40%			1.99	
+/shop/p/schaerdinger-gouda-45-235046	Gouda 45%		12,99 € /kg	12.99	
+/shop/p/schaerdinger-landfrischkaese-natur-104521	Landfrischkäse natur		11,45 € /kg	2.29	
+/shop/p/schaerdinger-mozzarella-233886	Mozzarella		13,52 € /kg	1.69	
+/shop/p/schaerdinger-primina-teebutter-818730	Primina Teebutter		10,64 € /kg	2.66	
+/shop/p/schaerdinger-protein-pizzakaese-234601	Protein Pizzakäse		15,95 € /kg	3.19	
+/shop/p/schaerdinger-streichgenuss-olivenoel-joghurt-104502	Streichgenuss Olivenöl & Joghurt		12,95 € /kg	2.59	
+/shop/p/schenkel-meersalz-fein-186689	Meersalz fein		2,46 € /kg	1.23	
+/shop/p/schenkel-meersalz-grob-186814	Meersalz grob		2,46 € /kg	1.23	
+/shop/p/schinken-salami-381078	Schinken-Salami		39,90 € /kg	3.99	
+/shop/p/schwarzwaelder-schinken-756826	Schwarzwälder Schinken			2.39	
+/shop/p/schweineschulter-gebraten-949215	Schweineschulter gebraten		Per kg	14.9	
+/shop/p/seeberger-cashewkerne-250779	Cashewkerne		34,95 € /kg	6.99	
+/shop/p/seeberger-cashewkerne-250780	Cashewkerne		29,98 € /kg	14.99	
+/shop/p/seeberger-chiasamen-305180	Chiasamen		13,96 € /kg	3.49	
+/shop/p/seeberger-datteln-entsteint-251343	Datteln entsteint		14,95 € /kg	2.99	
+/shop/p/seeberger-erdnuesse-jumbo-251349	Erdnüsse Jumbo		13,98 € /kg	6.99	
+/shop/p/seeberger-mandeln-braun-250731	Mandeln braun		29,95 € /kg	5.99	
+/shop/p/seeberger-soft-datteln-entsteint-251330	Soft-Datteln entsteint		17,45 € /kg	3.49	
+/shop/p/seeberger-walnusskerne-250735	Walnusskerne		36,60 € /kg	5.49	
+/shop/p/semmelbroesel-1-kg-841309	Semmelbrösel 1 kg		2,66 € /kg	2.66	
+/shop/p/sesamsemmel-26535	Sesamsemmel		15,23 € /kg	0.99	
+/shop/p/severin-severin-raclette-701409	Severin Raclette			39.99	
+/shop/p/shanshi-glasnudeln-vermicelli-186851	Glasnudeln Vermicelli		22,70 € /kg	2.27	
+/shop/p/shanshi-mie-eiernudeln-186838	Mie Eiernudeln		9,08 € /kg	2.27	
+/shop/p/shanshi-reisnudeln-186721	Reisnudeln		9,08 € /kg	2.27	
+/shop/p/shanshi-sojasauce-186677	Sojasauce		16,60 € /l	2.49	
+/shop/p/shanshi-udon-nudeln-186845	Udon Nudeln		9,08 € /kg	2.27	
+/shop/p/silberquelle-holunder-minze-106599	Holunder Minze		2,98 € /l	1.49	
+/shop/p/silberquelle-holunder-minze-gespritzt-107049	Holunder- Minze gespritzt		0,66 € /l	0.99	
+/shop/p/silberquelle-holunder-minze-gespritzt-6x-15-liter-107052	Holunder Minze gespritzt 6x 1,5 Liter		0,66 € /l	5.94	
+/shop/p/silberquelle-orange-802349	Orange		1,69 € /l	1.69	
+/shop/p/silberquelle-zitrone-106564	Zitrone		1,19 € /l	1.79	
+/shop/p/silberquelle-zitrone-802369	Zitrone		1,69 € /l	1.69	
+/shop/p/smarties-smarties-schokolinsen-159936	Smarties Schokolinsen		20,51 € /kg	2.79	
+/shop/p/sojer-mozzarella-50-234478	Mozzarella 50%			1.79	
+/shop/p/soletti-familienpackung-sesam-209821	Familienpackung Sesam		12,13 € /kg	2.79	
+/shop/p/soletti-supersize-rosmarin-211665	SuperSize Rosmarin		6,61 € /kg	1.52	
+/shop/p/sonnensemmel-842149	Sonnensemmel		3,54 € /kg	0.23	
+/shop/p/sorger-knoblauchsalami-38096	Knoblauchsalami		47,87 € /kg	3.59	
+/shop/p/sorger-parmesansalami-38097	Parmesansalami		47,87 € /kg	3.59	
+/shop/p/spak-gourmet-ketchup-157400	Gourmet Ketchup		1,53 € /kg	2.29	
+/shop/p/spak-master-ketchup-157412	Master Ketchup		1,11 € /kg	1	
+/shop/p/spitzpaprika-rot-543085	Spitzpaprika rot		6,63 € /kg	1.99	
+/shop/p/stauds-erdbeere-fruchtaufstrich-213719	Erdbeere Fruchtaufstrich		23,96 € /kg	5.99	
+/shop/p/stauds-waldpreiselbeere-213704	Waldpreiselbeere		17,96 € /kg	4.49	
+/shop/p/steinofenciabatta-thunfisch-22288	Steinofenciabatta Thunfisch		27,44 € /kg	4.39	
+/shop/p/steirerkraft-kuerbiskerne-naturbelassen-180396	Kürbiskerne naturbelassen		17,95 € /kg	3.59	
+/shop/p/stekko-ajvar-paprikazubereitung-mild-213917	Ajvar Paprikazubereitung mild		5,92 € /l	2.19	
+/shop/p/sti-mais-geroestet-187001	STI Mais geröstet		9,16 € /kg	2.29	
+/shop/p/strauss-eierspaetzle-611160	Eierspätzle		9,98 € /kg	4.99	
+/shop/p/streichwurst-fein-32594	Streichwurst fein		14,36 € /kg	3.59	
+/shop/p/suchard-kakaopulver-182602	Kakaopulver		37,52 € /kg	4.69	
+/shop/p/tante-fanny-blechpizzateig-811283	Blechpizzateig		5,73 € /kg	2.29	
+/shop/p/tante-fanny-blechpizzateig-riese-811536	Blechpizzateig Riese		4,15 € /kg	2.49	
+/shop/p/tante-fanny-croissant-und-plunderteig-811286	Croissant- und Plunderteig		6,23 € /kg	2.49	
+/shop/p/tante-fanny-dinkel-flammkuchenteig-243533	Dinkel-Flammkuchenteig		9,58 € /kg	2.49	
+/shop/p/tante-fanny-frische-flammkuchenboeden-4er-packung-611485	Frische Flammkuchenböden 4er-Packung		8,79 € /kg	2.99	
+/shop/p/tante-fanny-frischer-blaetterteig-2er-packung-811294	Frischer Blätterteig 2er-Packung		5,65 € /kg	3.39	
+/shop/p/tante-fanny-frischer-butterblaetterteig-611517	Frischer Butterblätterteig		9,96 € /kg	2.79	
+/shop/p/tante-fanny-frischer-dinkel-blaetterteig-243521	Frischer Dinkel-Blätterteig		9,22 € /kg	2.49	
+/shop/p/tante-fanny-frischer-dinkel-pizzateig-243525	Frischer Dinkel-Pizzateig		7,48 € /kg	2.99	
+/shop/p/tante-fanny-frischer-flammkuchenteig-811393	Frischer Flammkuchenteig		7,65 € /kg	1.99	
+/shop/p/tante-fanny-gezogener-strudelteig-811281	Gezogener Strudelteig		16,58 € /kg	1.99	
+/shop/p/teekanne-blutorange-ingwer-294440	Blutorange Ingwer			3.19	
+/shop/p/tg-xl-tg-xl-schweine-minutensteaks-731008	T&G XL Schweine Minutensteaks		11,65 € /kg	6.99	
+/shop/p/therese-moelk-baguette-842154	Baguette		15,38 € /kg	1.23	
+/shop/p/therese-moelk-baguette-mini-842099	Baguette Mini		13,64 € /kg	0.75	
+/shop/p/therese-moelk-goldweckerl-mit-quinoa-842720	Goldweckerl mit Quinoa		17,38 € /kg	1.39	
+/shop/p/therese-moelk-koerndlbaguette-leinsamen-841741	Körndlbaguette Leinsamen		9,18 € /kg	3.49	
+/shop/p/therese-moelk-mildes-schwarzbrot-mit-natursauerteig-841494	Mildes Schwarzbrot mit Natursauerteig		5,70 € /kg	2.85	
+/shop/p/thunfisch-pikant-211959	Thunfisch Pikant		17,79 € /kg	1.69	
+/shop/p/thymian-tasse-585455	Thymian Tasse		94,50 € /kg	1.89	
+/shop/p/tierell-erdnuesse-gehackt-432439	Erdnüsse gehackt		4,99 € /kg	4.99	
+/shop/p/tierell-meisenknoedel-6er-packung-432442	Meisenknödel 6er-Packung			1.99	
+/shop/p/tierell-sonnenblumenkerne-432444	Sonnenblumenkerne		2,00 € /kg	9.99	
+/shop/p/tierell-sonnenblumenkerne-geschaelt-432443	Sonnenblumenkerne geschält			3.99	
+/shop/p/tirol-milch-rahmjoghurt-natur-10-nach-griechischer-art-87134	Rahmjoghurt Natur 10% nach griechischer Art		3,68 € /kg	1.47	
+/shop/p/tivoli-belegkirschen-rot-151060	Belegkirschen rot		14,90 € /kg	1.49	
+/shop/p/tivoli-orangeat-gewuerfelt-251162	Orangeat gewürfelt		7,90 € /kg	0.79	
+/shop/p/vecchia-romagna-italienischer-brandy-38-125257	Italienischer Brandy 38%		14,29 € /l	10	
+/shop/p/waldhonig-799988	Waldhonig		35,96 € /kg	8.99	
+/shop/p/waldhonig-799993	Waldhonig		29,98 € /kg	14.99	
+/shop/p/warhanek-oberskren-611506	Oberskren		37,38 € /kg	2.99	
+/shop/p/warhanek-wildlachs-deluxe-sockeye-msc-82224	Wildlachs Deluxe Sockeye MSC		59,90 € /kg	5.99	
+/shop/p/wasa-knaeckebrot-sesam-210900	Knäckebrot Sesam		9,45 € /kg	1.89	
+/shop/p/wasa-knaeckebrot-vollkorn-210700	Knäckebrot Vollkorn		8,42 € /kg	2.19	
+/shop/p/weetabix-spiderman-multigrain-crunch-204128	Spiderman Multigrain Crunch		6,67 € /kg	3	
+/shop/p/weizenfrei-laugenstangerl-glutenfrei-810902	Laugenstangerl glutenfrei		9,31 € /kg	4.47	
+/shop/p/wendelin-heideboden-118153	Heideboden		15,32 € /l	11.49	
+/shop/p/wendelin-merlot-118152	Merlot		13,32 € /l	9.99	
+/shop/p/wendelin-rose-118148	Rosé		11,99 € /l	8.99	
+/shop/p/wiener-zucker-feinkristallzucker-400100	Feinkristallzucker		1,59 € /kg	1.59	
+/shop/p/wiener-zucker-staubzucker-400400	Staubzucker		2,58 € /kg	1.29	
+/shop/p/wiener-zucker-streuzucker-nachfuellpackung-202760	Streuzucker Nachfüllpackung		6,98 € /kg	2.79	
+/shop/p/wiener-zucker-wiener-feinkristallzucker-400530	Wiener Feinkristallzucker            (*)		1,52 € /kg	37.99	
+/shop/p/wiko-roestzwiebeln-142319	Röstzwiebeln		9,16 € /kg	2.29	
+/shop/p/wojnars-schnittlauch-aufstrich-233169	Schnittlauch Aufstrich		21,19 € /kg	3.39	
+/shop/p/wow-adult-rind-karotte-und-zucchini-677856	Adult Rind Karotte und Zucchini		6,48 € /kg	2.59	
+/shop/p/wurstaufschnitt-750990	Wurstaufschnitt		13,47 € /kg	2.29	
+/shop/p/xenia-birnen-527501	Xenia Birnen		Per kg	3.32	
+/shop/p/youkon-kabeljaufilet-msc-812141	Kabeljaufilet MSC		31,96 € /kg	7.99	
+/shop/p/youkon-wildlachsfilet-msc-802597	Wildlachsfilet MSC		33,96 € /kg	8.49	
+/shop/p/yuun-mee-shrimps-gekocht-668062	Shrimps gekocht		44,98 € /kg	17.99	
+/shop/p/zenorini-polenta-sprint-211716	Polenta Sprint		3,58 € /kg	1.79	
+/shop/p/zenorini-zenorini-polentamehl-mittel-211715	Zenorini Polentamehl mittel		1,99 € /kg	1.99	
+/shop/p/zipfer-limetten-radler-05-liter-dose-107037	Limetten Radler 0,5 Liter Dose			1.55	
+/shop/p/zitronen-heissgetraenk-187555	Zitronen Heissgetränk			2.49	
+# 0 not read

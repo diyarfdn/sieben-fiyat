@@ -1,0 +1,64 @@
+/products/12s-best-value-eggs-large	Best Value Eggs, Large, 12-pack			4.16		algolia_refresh:1,bopis:true,breakfast_staples
+/products/12x355ml-bubly-orange	Bubly Orange Sparkling Water, 12-Pack, 355-ml			7.99		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/12x355ml-crush-cream-soda	Crush Cream Soda, 12-Pack, 355-ml			8.99		algolia_refresh:1,bbq_favourites,big_game_grocery_deals
+/products/12x355ml-crush-cream-soda-on	Crush Cream Soda, 12-Pack, 355 ml			8.27		algolia_refresh:0,bbq_favourites,big_game_grocery_deals
+/products/170g-raspberries-12	Raspberries, 170 g			4.97		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/1l-montellier-lime	Montellier Carbonated Natural Spring Water Lime Natural Flavour, 1 Litre			1.48		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/1lb-cotton-candy-grapes-10	Cotton Candy Grapes - 1lb			4.97		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/1lb-radishes-14	Radishes, 1 lb			2.97		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/2-5doz-burnbrae-lrg-eggs	Burnbrae Farms White Size Large, 30-Pack			10.18		algolia_refresh:1,bopis:true,breakfast_staples
+/products/200g-miss-vickies-honey-dijon	Miss Vickie's Honey Dijon Kettle Cooked Potato Chips, 220-g			4.66		algolia_refresh:0,bbq_favourites,big_game_grocery_deals
+/products/204g-bc-peanut-butter-mix	Betty Crocker Cookie Mix Peanut Butter, 204 g			1.47		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/20s-dinner-rolls-qc	Dinner Rolls, 20-Pack, 700-g			3.47	3.97	algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/250g-asian-family-rice-stick	Asian Family Rice Stick Noodles, 250-g			2.39		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/2l-chapmans-org-mint-chip	Chapman's Markdale Creamery Mint Chip Ice Cream, 2-L			5.46		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/2pk-zucchini-10	Zucchini, 2-Pack			2.97		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/320g-rold-gold-tiny-twists	Rold Gold Classic Tiny Twists Pretzels, 295-g			3.97		algolia_refresh:0,big_game_grocery_deals,bopis:true
+/products/320g-rold-gold-tiny-twists-1	Rold Gold Classic Style Tiny Twists Pretzels, 320 g			4.59		algolia_refresh:0,big_game_grocery_deals,bopis:true
+/products/340g-brussel-sprouts-bag-12	Taylor Farms Brussels Sprouts, 340 g			3.97		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/3lb-apples-cortland-13	Apple Cortland, 3 lbs			4.97		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/4x130ml-drumstick-chcfdgbrwn	Drumstick Chocolate Fudge Brownie Frozen Dessert Cones, 4-Pack, 130 ml			5.99		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/5lb-potatoes-red-11	Red Potatoes, 5 lbs			4.44		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/5lb-potatoes-yellow-11	Yellow Potatoes, 5 lbs			4.44		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/640g-wonder-wraps-whle-wht	Wonder 100% Whole Wheat Flour Tortillas, 10-Pack, 640-g			4.59		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/681g-spenst-bros-ham-n-pinaple	Spenst Bros Ham & Pineapple Pizza, 681 g			9.99		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/700g-pioneer-sausage-pure-pork	Pioneer Meat Smoked Farmers Sausage Pure Pork, 700 g			9.99	11.49	algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/750ml-babci-polish-sauerkraut	Babci Polish Sauerkraut, 750-ml			3.47		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/agropur-lextra-camembert-cheese-23-m-f-170-g-1	Agropur L'Extra Camembert Cheese 23% M.F., 170-g			6.67		algolia_refresh:1,bbq_favourites,bopis:true
+/products/agropur-signature-brie-cheese-notre-dame-23-m-f-170g-1	Agropur Signature Brie Cheese Notre-Dame 23 % M.F. - 170g			6.98		algolia_refresh:0,bopis:true,breakfast_staples
+/products/agropur-signature-lextra-double-creme-brie-cheese-28-m-f-170-g	Agropur Signature L'Extra Double Crème Brie Cheese, 28 % M.F., 170-g			6.77		algolia_refresh:1,bopis:true,breakfast_staples
+/products/airall-raspberry-170-g	airall Raspberry, 170 g			1.25		algolia_refresh:1,bopis:true,coupon_group_all_but_d9
+/products/ali-bon-cocoa-powder-250-g	Ali Bon Cocoa Powder, 250 g			7.97		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/allens-original-white-vinegar-500ml-1	Allen's Original White Vinegar - 500ml			1.37		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/alpen-secrets-goat-milk-body-wash-17-6fl-oz-1	Alpen Secrets Goat Milk Body Wash - 17.6fl.oz.			4.99		algolia_refresh:1,bopis:true,coupon_group_all_but_d9
+/products/alpino-concentrated-tomato-paste-147-ml	Rodolfi Concentrated Tomato Paste, 147 ml			2.29		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/ancestral-apple-cider-vinegar-500-ml	Ancestral Apple Cider Vinegar, 500 ml			5.97		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/anjou-pears-2lb-1	Anjou Pears - 2lb.			5.97		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/anjou-pears-2lb-2	Anjou Pears - 2lb.			5.97		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/anjou-pears-2lb-3	Anjou Pears - 2lb.			5.97		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/anjou-pears-2lb-bag	Mt. Adams Orchards Anjou Pears, 2 lbs			5.97		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/apple-fritter-6-pack	CT Bakery Apple Fritter, 6-Pack			4.97		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/applesnax-applesauce-homestyle-6pk-678g-1	Applesnax Applesauce Homestyle 6pk. -  678g			2.97		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/applesnax-au-naturel-unsweetened-applesauce-620-ml	Applesnax Au Naturel Unsweetened Applesauce, 620-ml			2.97		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/applesnax-homestyle-applesauce-620-ml-2	Applesnax Homestyle Applesauce, 620-ml			2.97		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/aqua-star-boneless-skinless-basa-fillets-908-g	Aqua Star Boneless Skinless Basa Fillets, 908 g			10		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/aqua-star-pacific-white-shrimp-340g-2	Aqua Star Pacific White Shrimp - 340g			8.97		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/aqua-star-salmon-fillets-440-g-1	Aqua Star Salmon Fillets, 440-g			8.97		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/aqua-star-shrimp-nests-300-g	Aqua Star Shrimp Nests, 300 g			7.97		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/aqua-star-white-pacific-shrimp-340g	Aqua Star White Pacific Shrimp - 340 g			8.97		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/armstrong-black-oil-sunflower-wild-bird-food-3-6-kg	Armstrong Black Oil Sunflower Wild Bird Food, 3.6 kg			13.37		algolia_refresh:1,bopis:true,coupon_group_all_but_d9
+/products/aroy-d-coconut-milk-400-ml	Aroy-D Coconut Milk, 400 ml			2.46		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/asian-family-bihon-rice-vermicelli-250-g	Asian Family Bihon Rice Vermicelli, 250-g			2.39		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/asian-family-coconut-milk-400-ml-1	Asian Family Coconut Milk, 400-ml			2.99		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/asian-family-premium-coconut-milk-400-ml	Asian Family Premium Coconut Milk, 400 ml			1.97		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/astro-original-balkan-natural-yogourt-6-m-f-750g	Astro Original Balkan Natural Yogurt 6% M.F., 750 g			3.47		algolia_refresh:1,bopis:true,breakfast_staples
+/products/astro-original-natural-balkan-yogurt-6-m-f-750g	Astro Original Balkan Natural Yogurt 6% M.F., 750 g			3.47		algolia_refresh:0,bopis:true,breakfast_staples
+/products/astro-original-plain-balkan-yogurt-2-m-f-750g-1	Astro Original Plain Balkan Yogurt 2% M.F. - 750 g			3.47		algolia_refresh:1,bopis:true,breakfast_staples
+/products/atlantic-bakers-bread-roll-mix-homestyle-white-1-36-kg	Atlantic Bakers Bread & Roll Mix Homestyle White, 1.36 kg			3.77		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+/products/atlantic-salmon-kabobs-citrus-garden-blend-130-g	Atlantic Salmon Kabobs, Citrus Garden Blend, 130 g			5		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/atlantic-salmon-kabobs-maple-bbq-130-g	Atlantic Salmon Kabobs, Maple BBQ, 130 g			5		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/attitude-baby-spinach-salad-141g	Earthbound Farm Organic Baby Spinach, 142 g			3.44		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/aurora-cauliflower-hot-500-ml	Aurora Cauliflower Hot, 500-ml			4.99		algolia_refresh:0,bopis:true,coupon_group_all_but_d6
+/products/aurora-diced-tomatoes-pezzettoni-398-ml	Aurora Diced Tomatoes Pezzettoni, 398-ml			1.99		algolia_refresh:1,bopis:true,coupon_group_all_but_d6
+STOP 429
+# 0 not read

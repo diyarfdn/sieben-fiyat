@@ -1,0 +1,205 @@
+# www.lidl.dk 1060 44
+# {"currencyCode":"DKK","currencyCodeSecond":"","currencySymbol":"DKK","currencySymbolSecond":"","hasStar":false,"hasVat":false,"specialTaxes":[],"variantsHaveDifferentPrices":false}
+# ageRestriction,hasColors,awards,canonicalPath,canonicalUrl,category,cutoutimageV2,dealOfDay,designTheme,disclaimers,displayFreeDelivery,energyLabels,erpNumber,flashSales,fullTitle,gs1Attributes,guaranteeLabels,havingPrice,havingThreesixty,havingVideos,highlightedSeals,ians,image,image_V1,isLidlGiftCard,isUsedProduct,itemId,imageList,imageList_V1,imageList_V2,keyfacts,lidlPlus,multipack,nat,online,preventSelling,price,productId,productType,productOrigin,quickAddToCart,regions,regionsV2,regionsPrices,ribbons,renderedTs,seals,stockAvailability,store,storeStartDate,storeEndDate,title,timezoneId,zones,relevancyScore,keywordScore,semanticScore,keywordScoreRaw,ratingScore,freshnessScore,searchHubImpressions,searchHubClicks,searchHubCarts,businessRuleFactor,position,origPos,simi,list,listId,listName,hashParams
+11029390	Økologiske danske gulerødder					frugt-og-groentsager
+# ageRestriction,hasColors,awards,brand,canonicalPath,canonicalUrl,category,cutoutimageV2,dealOfDay,designTheme,disclaimers,displayFreeDelivery,energyLabels,erpNumber,flashSales,fullTitle,gs1Attributes,guaranteeLabels,havingPrice,havingThreesixty,havingVideos,highlightedSeals,ians,image,image_V1,isLidlGiftCard,isUsedProduct,itemId,imageList,imageList_V1,imageList_V2,keyfacts,lidlPlus,multipack,nat,online,preventSelling,price,productId,productType,productOrigin,quickAddToCart,regions,regionsV2,regionsPrices,ribbons,renderedTs,seals,stockAvailability,store,storeStartDate,storeEndDate,title,timezoneId,zones,relevancyScore,keywordScore,semanticScore,keywordScoreRaw,ratingScore,freshnessScore,searchHubImpressions,searchHubClicks,searchHubCarts,businessRuleFactor,position,origPos,simi,list,listId,listName,hashParams
+11029539	Økologisk broccoli					frugt-og-groentsager
+11029840	Økologiske appelsiner					frugt-og-groentsager
+11029856	Økologiske citroner					frugt-og-groentsager
+11029914	Røde æbler	1 kg	Pr. kg 14,00	14		frugt-og-groentsager
+11030070	Pærer	1 kg	Pr. kg 12,00	12		frugt-og-groentsager
+11150774	Pomelo	Stk.		12		frugt-og-groentsager
+11214416	Spidskål	Stk.		12		frugt-og-groentsager
+11004198	TRATTORIA ALFREDO Proteinpizza	254-274 g	Pr. kg maks. 98,43	25		frosne-foedevarer-frozen-food
+11105725	FRESHONA Frossen frugt	750-1000 g	Pr. kg maks. 52,00	39		frosne-foedevarer-frozen-food
+11208650	GELATELLI Frossen yoghurt-is	500 ml	Pr. l 58,00	29		frosne-foedevarer-frozen-food
+11209641	- Cordon bleu eller schnitzel	500 g	Pr. kg 58,00	29		frosne-foedevarer-frozen-food
+11235788	VITASIA Chicken Dippers	720 g	Pr. kg 68,06	49		frosne-foedevarer-frozen-food
+11267628	CHEF SELECT Kyllingekebab					frosne-foedevarer-frozen-food
+11276119	Mou gullaschsuppe	1000 g	Pr. kg 25,00	25		frosne-foedevarer-frozen-food
+11277304	Kartoffel-porresuppe	1000 g	Pr. kg 25,00	25		frosne-foedevarer-frozen-food
+11329471	CHEF SELECT Schnitzel	500 g	Pr. kg 70,00	35		frosne-foedevarer-frozen-food
+11690945	CHEF SELECT High Protein færdigret	350 g	Pr. kg 57,14	20		frosne-foedevarer-frozen-food
+11235434	NAUTICA Koldrøget laks	300 g	Pr. kg 163,33	49		fisk-og-skaldyr
+11252294	SUSHI4YOU Wraps med laks	210 g	Pr. kg 119,05	25		fisk-og-skaldyr
+11252295	SUSHI4YOU Wrap med laks og guacamole	210 g	Pr. kg 119,05	25		fisk-og-skaldyr
+11252296	SUSHI4YOU Wraps med laks, mango og karry	210 g	Pr. kg 119,05	25		fisk-og-skaldyr
+11272759	AMANDA Amanda fiskeboks	150-200 g	Pr. kg maks. 66,67	10		fisk-og-skaldyr
+11276323	SØNDERJYSKE FRISTELSER Skagensalat	140 g	Pr. kg 85,71	12		fisk-og-skaldyr
+11277535	Fiskeægspålæg	190 g	Pr. kg 105,26	20		fisk-og-skaldyr
+11029840	Økologiske appelsiner					frugt
+11029856	Økologiske citroner					frugt
+11029914	Røde æbler	1 kg	Pr. kg 14,00	14		frugt
+11030070	Pærer	1 kg	Pr. kg 12,00	12		frugt
+11150774	Pomelo	Stk.		12		frugt
+11029390	Økologiske danske gulerødder					groentsager
+11029539	Økologisk broccoli					groentsager
+11214416	Spidskål	Stk.		12		groentsager
+11001223	CHEF SELECT Kyllingebrystfilet i strimler	150 g	Pr. kg 100,00	15		koed-fjerkrae
+11252176	Kalkunbrystfilet					koed-fjerkrae
+11252444	Gyros	500 g	Pr. kg 58,00	29		koed-fjerkrae
+11253878	CHEF SELECT Kyllingebrystfilet i strimler	150 g	Pr. kg 100,00	15		koed-fjerkrae
+11255570	Skinketern	500 g	Pr. kg 58,00	29		koed-fjerkrae
+11266463	MADVÆRKET Kyllingebrystfilet uden vand					koed-fjerkrae
+11266833	STRYHN'S Grovhakket postej	275 g	Pr. kg 54,55	15		koed-fjerkrae
+11266955	MADVÆRKET Kyllingeinderfilet	2000 g	Pr. kg 69,50	139		koed-fjerkrae
+11267642	STRYHN'S Fransk postej	275 g	Pr. kg 54,55	15		koed-fjerkrae
+11272570	SLAGTER LAMPE Spegepølse	250 g	Pr. kg 100,00	25		koed-fjerkrae
+11276613	BRAEMOOR High Protein kyllingespyd	340 g	Pr. kg 85,29	29	37.95	koed-fjerkrae
+11276622	MADVÆRKET Nakkekoteletter	1000 g	Pr. kg 65,00	65		koed-fjerkrae
+11277009	Ribeye	300 g	Pr. kg 196,67	59		koed-fjerkrae
+11277064	Entrecote	300 g	Pr. kg 196,67	59		koed-fjerkrae
+11277468	MADVÆRKET Koteletter	1000 g	Pr. kg 65,00	65		koed-fjerkrae
+11277705	ROSE Kyllingestrimler					koed-fjerkrae
+11277919	HIMMERLANDSKØD Kalveculotte	1/2 kg	Pr. kg 138,00	69		koed-fjerkrae
+11328806	BUTCHER'S Hakket kalkunkød	1000 g	Pr. kg 49,00	49		koed-fjerkrae
+11557849	MADVÆRKET Hakket kyllingekød					koed-fjerkrae
+11557944	3-STJERNET Stjernehaps	40 g	Pr. kg 200,00	8		koed-fjerkrae
+11001223	CHEF SELECT Kyllingebrystfilet i strimler	150 g	Pr. kg 100,00	15		fjerkrae
+11252176	Kalkunbrystfilet					fjerkrae
+11253878	CHEF SELECT Kyllingebrystfilet i strimler	150 g	Pr. kg 100,00	15		fjerkrae
+11266463	MADVÆRKET Kyllingebrystfilet uden vand					fjerkrae
+11266955	MADVÆRKET Kyllingeinderfilet	2000 g	Pr. kg 69,50	139		fjerkrae
+11276613	BRAEMOOR High Protein kyllingespyd	340 g	Pr. kg 85,29	29	37.95	fjerkrae
+11277705	ROSE Kyllingestrimler					fjerkrae
+11328806	BUTCHER'S Hakket kalkunkød	1000 g	Pr. kg 49,00	49		fjerkrae
+11557849	MADVÆRKET Hakket kyllingekød					fjerkrae
+11277009	Ribeye	300 g	Pr. kg 196,67	59		oksekoed
+11277064	Entrecote	300 g	Pr. kg 196,67	59		oksekoed
+11277919	HIMMERLANDSKØD Kalveculotte	1/2 kg	Pr. kg 138,00	69		oksekoed
+11252444	Gyros	500 g	Pr. kg 58,00	29		svinekoed
+11255570	Skinketern	500 g	Pr. kg 58,00	29		svinekoed
+11276622	MADVÆRKET Nakkekoteletter	1000 g	Pr. kg 65,00	65		svinekoed
+11277468	MADVÆRKET Koteletter	1000 g	Pr. kg 65,00	65		svinekoed
+11266833	STRYHN'S Grovhakket postej	275 g	Pr. kg 54,55	15		poelser-og-paalaeg
+11267642	STRYHN'S Fransk postej	275 g	Pr. kg 54,55	15		poelser-og-paalaeg
+11272570	SLAGTER LAMPE Spegepølse	250 g	Pr. kg 100,00	25		poelser-og-paalaeg
+11557944	3-STJERNET Stjernehaps	40 g	Pr. kg 200,00	8		poelser-og-paalaeg
+11003713	MILBONA High Protein budding					ost-mejeri-aeg
+11006120	MILBONA High Protein mousse					ost-mejeri-aeg
+11006571	MILBONA Langtidsholdbar mælk					ost-mejeri-aeg
+11006572	MILBONA Langtidsholdbar mælk					ost-mejeri-aeg
+11006595	MILBONA Blød ost i saltlage	1200 g	Pr. kg 65,83	79		ost-mejeri-aeg
+11006897	MILBONA High Protein budding	4 x 115 g	Pr. kg 43,48	20		ost-mejeri-aeg
+11007139	MILBONA High Protein ost	100 g	Pr. kg 100,00	10		ost-mejeri-aeg
+11007516	Drikkeyoghurt	12 x 100 g	Pr. kg 20,83	25		ost-mejeri-aeg
+11028923	MILBONA High Protein budding	4 x 125 g	Pr. kg 40,00	20		ost-mejeri-aeg
+11121644	MILBONA High Protein Granola Pot	185 g	Pr. kg 81,08	15		ost-mejeri-aeg
+11138618	MILBONA High Protein budding	4 x 125 g	Pr. kg 40,00	20		ost-mejeri-aeg
+11147766	LATTERIA High Protein ricotta	250 g	Pr. kg 60,00	15		ost-mejeri-aeg
+11150047	MILBONA High Protein yoghurt	170 g	Pr. kg 88,24	15		ost-mejeri-aeg
+11252863	MADVÆRKET Danbo skiveost					ost-mejeri-aeg
+11252864	MADVÆRKET Danbo skiveost med kommen					ost-mejeri-aeg
+11252866	MADVÆRKET Samsø skiveost					ost-mejeri-aeg
+11254803	VEMONDO Havredrik	1 l	Pr. l 10,00	10		ost-mejeri-aeg
+11267061	Danbo	900 g	Pr. kg 83,33	75		ost-mejeri-aeg
+11269681	Danbo	900 g	Pr. kg 83,33	75		ost-mejeri-aeg
+11275780	ARLA Ostehaps					ost-mejeri-aeg
+11276433	ARLA Yoggi myslitop	166 g	Pr. kg 48,19	8		ost-mejeri-aeg
+11276925	THEM Revet ost	140 g	Pr. kg 71,43	10		ost-mejeri-aeg
+11277129	CHEASY Hytteost	500 g	Pr. kg 36,00	18		ost-mejeri-aeg
+11277263	ARLA Yoggi myslitop	166 g	Pr. kg 48,19	8		ost-mejeri-aeg
+11277269	CHEASY Skyr med passion-banan	1000 g	Pr. kg 18,00	18		ost-mejeri-aeg
+11277271	- Skrabeæg	10 Stk.	Pr. stk. 2,00	20		ost-mejeri-aeg
+11277385	CHEASY Cheasy skyr	1000 g	Pr. kg 18,00	18		ost-mejeri-aeg
+11277480	MAMMEN Hytteost	200 g	Pr. kg 44,75	8.95		ost-mejeri-aeg
+11277547	MAMMEN Økologisk hytteost	200 g	Pr. kg 54,75	10.95		ost-mejeri-aeg
+11277654	CHEASY Cheasy skyr	1000 g	Pr. kg 18,00	18		ost-mejeri-aeg
+11277845	CHEASY Cheasy fraiche	500 g	Pr. kg 30,00	15		ost-mejeri-aeg
+11307034	DR. OETKER Mousse eller fromage	100 g	Pr. kg 50,00	5		ost-mejeri-aeg
+11307045	DR. OETKER Vaniljemousse	100 g	Pr. kg 50,00	5		ost-mejeri-aeg
+12180657	PUCK Græsk-inspireret yoghurt	1000 g	Pr. kg 18,00	18		ost-mejeri-aeg
+11006571	MILBONA Langtidsholdbar mælk					maelk-og-floede
+11006572	MILBONA Langtidsholdbar mælk					maelk-og-floede
+11254803	VEMONDO Havredrik	1 l	Pr. l 10,00	10		maelk-og-floede
+11277845	CHEASY Cheasy fraiche	500 g	Pr. kg 30,00	15		maelk-og-floede
+11007516	Drikkeyoghurt	12 x 100 g	Pr. kg 20,83	25		yoghurt
+11121644	MILBONA High Protein Granola Pot	185 g	Pr. kg 81,08	15		yoghurt
+11150047	MILBONA High Protein yoghurt	170 g	Pr. kg 88,24	15		yoghurt
+11276433	ARLA Yoggi myslitop	166 g	Pr. kg 48,19	8		yoghurt
+11277263	ARLA Yoggi myslitop	166 g	Pr. kg 48,19	8		yoghurt
+11277269	CHEASY Skyr med passion-banan	1000 g	Pr. kg 18,00	18		yoghurt
+11277385	CHEASY Cheasy skyr	1000 g	Pr. kg 18,00	18		yoghurt
+11277654	CHEASY Cheasy skyr	1000 g	Pr. kg 18,00	18		yoghurt
+12180657	PUCK Græsk-inspireret yoghurt	1000 g	Pr. kg 18,00	18		yoghurt
+11006595	MILBONA Blød ost i saltlage	1200 g	Pr. kg 65,83	79		ost
+11007139	MILBONA High Protein ost	100 g	Pr. kg 100,00	10		ost
+11147766	LATTERIA High Protein ricotta	250 g	Pr. kg 60,00	15		ost
+11252863	MADVÆRKET Danbo skiveost					ost
+11252864	MADVÆRKET Danbo skiveost med kommen					ost
+11252866	MADVÆRKET Samsø skiveost					ost
+11267061	Danbo	900 g	Pr. kg 83,33	75		ost
+11269681	Danbo	900 g	Pr. kg 83,33	75		ost
+11275780	ARLA Ostehaps					ost
+11276925	THEM Revet ost	140 g	Pr. kg 71,43	10		ost
+11277129	CHEASY Hytteost	500 g	Pr. kg 36,00	18		ost
+11277480	MAMMEN Hytteost	200 g	Pr. kg 44,75	8.95		ost
+11277547	MAMMEN Økologisk hytteost	200 g	Pr. kg 54,75	10.95		ost
+11277271	- Skrabeæg	10 Stk.	Pr. stk. 2,00	20		aeg
+11003713	MILBONA High Protein budding					desserter
+11006120	MILBONA High Protein mousse					desserter
+11006897	MILBONA High Protein budding	4 x 115 g	Pr. kg 43,48	20		desserter
+11028923	MILBONA High Protein budding	4 x 125 g	Pr. kg 40,00	20		desserter
+11138618	MILBONA High Protein budding	4 x 125 g	Pr. kg 40,00	20		desserter
+11307034	DR. OETKER Mousse eller fromage	100 g	Pr. kg 50,00	5		desserter
+11307045	DR. OETKER Vaniljemousse	100 g	Pr. kg 50,00	5		desserter
+11001990	Frusta med skinke	180 g	Pr. kg 100,00	18		bake-off
+11030092	Proteinbolle	110 g	Pr. kg 63,64	7		bake-off
+11150272	TASTINO Pitabrød	800 g	Pr. kg 18,75	15		bake-off
+11267120	KOHBERG Bagerens Bedste rugbrød					bake-off
+11267708	KOHBERG Madbrød					bake-off
+11267727	KOHBERG Grov cafésandwich					bake-off
+11267880	KOHBERG Proteinbrød					bake-off
+11268164	KOHBERG Solsikkerugbrød					bake-off
+11330984	TASTINO High Protein wraps	372 g	Pr. kg 32,26	12	15.95	bake-off
+11030092	Proteinbolle	110 g	Pr. kg 63,64	7		broed-og-smaakager
+11001990	Frusta med skinke	180 g	Pr. kg 100,00	18		salt-bagvaerk
+11150272	TASTINO Pitabrød	800 g	Pr. kg 18,75	15		toast-og-holdbare-bagvaerk
+11267120	KOHBERG Bagerens Bedste rugbrød					toast-og-holdbare-bagvaerk
+11267708	KOHBERG Madbrød					toast-og-holdbare-bagvaerk
+11267727	KOHBERG Grov cafésandwich					toast-og-holdbare-bagvaerk
+11267880	KOHBERG Proteinbrød					toast-og-holdbare-bagvaerk
+11268164	KOHBERG Solsikkerugbrød					toast-og-holdbare-bagvaerk
+11330984	TASTINO High Protein wraps	372 g	Pr. kg 32,26	12	15.95	toast-og-holdbare-bagvaerk
+11029491	FRESHONA Majs uden tilsat salt	3 x 212 ml	Pr. l 23,58	15	20.95	kolonial
+11265945	Mou græskar/chilisuppe	1000 g	Pr. kg 25,00	25		kolonial
+11267638	Suppe	1000 g	Pr. kg 25,00	25		kolonial
+11270904	Helsekost	150-350 stk.	Pr. stk. maks. 0,53	79		kolonial
+11275981	Mou aspargessuppe	1000 g	Pr. kg 25,00	25		kolonial
+12181028	MADAME BUTTERFLY Økologisk chili sin carne	60 g	Pr. kg 250,00	15		kolonial
+12181034	MADAME BUTTERFLY Økologisk tomatdahl	60 g	Pr. kg 250,00	15		kolonial
+12181049	MADAME BUTTERFLY Økologisk spicy dahl	60 g	Pr. kg 250,00	15		kolonial
+11270904	Helsekost	150-350 stk.	Pr. stk. maks. 0,53	79		ris-pasta-og-baelgfrugter
+11265945	Mou græskar/chilisuppe	1000 g	Pr. kg 25,00	25		supper-saucer
+11267638	Suppe	1000 g	Pr. kg 25,00	25		supper-saucer
+11275981	Mou aspargessuppe	1000 g	Pr. kg 25,00	25		supper-saucer
+12181028	MADAME BUTTERFLY Økologisk chili sin carne	60 g	Pr. kg 250,00	15		supper-saucer
+12181034	MADAME BUTTERFLY Økologisk tomatdahl	60 g	Pr. kg 250,00	15		supper-saucer
+12181049	MADAME BUTTERFLY Økologisk spicy dahl	60 g	Pr. kg 250,00	15		supper-saucer
+11029491	FRESHONA Majs uden tilsat salt	3 x 212 ml	Pr. l 23,58	15	20.95	frugt-og-groentsagskonserves
+11001127	VEMONDO Hummus	200 g	Pr. kg 50,00	10		salater-frugt-og-antipasti-til-at-tage-med
+11251954	GRAASTEN Finhakket skinkesalat	140 g	Pr. kg 85,71	12		salater-frugt-og-antipasti-til-at-tage-med
+11271835	CHEF SELECT Salatblanding	200 g	Pr. kg 40,00	8		salater-frugt-og-antipasti-til-at-tage-med
+11276716	SØNDERJYSKE FRISTELSER Kylling-baconsalat	140 g	Pr. kg 85,71	12		salater-frugt-og-antipasti-til-at-tage-med
+11276718	SØNDERJYSKE FRISTELSER Hønsesalat	140 g	Pr. kg 85,71	12		salater-frugt-og-antipasti-til-at-tage-med
+11276719	SØNDERJYSKE FRISTELSER Kyllingesalat	140 g	Pr. kg 85,71	12		salater-frugt-og-antipasti-til-at-tage-med
+11276800	KOHBERG Cafésandwich					salater-frugt-og-antipasti-til-at-tage-med
+11277543	GRAASTEN Krabbesalat	140 g	Pr. kg 85,71	12		salater-frugt-og-antipasti-til-at-tage-med
+11002476	CROWNFIELD Morgenmadsprodukt	900 g	Pr. kg 43,33	39		morgenmadsprodukter-smoerepaalaeg
+11003446	CROWNFIELD Mysli	1000 g	Pr. kg 39,00	39		morgenmadsprodukter-smoerepaalaeg
+11115689	MCENNEDY Peanutbutter	650 g	Pr. kg 46,15	30		morgenmadsprodukter-smoerepaalaeg
+11266518	FERRERO Nutella	630 g	Pr. kg 103,17	65		morgenmadsprodukter-smoerepaalaeg
+11276887	Myslibar	50 g	Pr. kg 100,00	5		morgenmadsprodukter-smoerepaalaeg
+11115689	MCENNEDY Peanutbutter	650 g	Pr. kg 46,15	30		marmelade-smoerbare-paalaeg-honning
+11266518	FERRERO Nutella	630 g	Pr. kg 103,17	65		marmelade-smoerbare-paalaeg-honning
+11276119	Mou gullaschsuppe	1000 g	Pr. kg 25,00	25		faerdigretter-fra-tk
+11277304	Kartoffel-porresuppe	1000 g	Pr. kg 25,00	25		faerdigretter-fra-tk
+11690945	CHEF SELECT High Protein færdigret	350 g	Pr. kg 57,14	20		faerdigretter-fra-tk
+11105725	FRESHONA Frossen frugt	750-1000 g	Pr. kg maks. 52,00	39		frossen-frugt-og-groentsager
+11209641	- Cordon bleu eller schnitzel	500 g	Pr. kg 58,00	29		frosset-koed-og-fjerkrae
+11235788	VITASIA Chicken Dippers	720 g	Pr. kg 68,06	49		frosset-koed-og-fjerkrae
+11267628	CHEF SELECT Kyllingekebab					frosset-koed-og-fjerkrae
+11329471	CHEF SELECT Schnitzel	500 g	Pr. kg 70,00	35		frosset-koed-og-fjerkrae
+11001450	ALESTO Tørrede tranebær	250 g	Pr. kg 80,00	20		toerret-frugt-og-noedder
+11150456	RICE UP Brown Rice Bar	18 g	Pr. kg 277,78	5		toerret-frugt-og-noedder
+11151553	ALESTO Cashewnødder	150 g	Pr. kg 166,67	25		toerret-frugt-og-noedder

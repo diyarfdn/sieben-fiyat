@@ -1,0 +1,171 @@
+# www.lidl.fi 981 44
+# {"currencyCode":"EUR","currencyCodeSecond":"","currencySymbol":"€","currencySymbolSecond":"","discount":{"absoluteDiscount":0.5,"deletedPrice":1.49,"discountHasStar":false,"fromRecommendedPrice":false,"hideBargainHint":false,"bargainHintEnabled":false,"bargainHintText":"BargainHint_Text","percentageDiscount":33,"showDiscount":true,"showFrom":false,"showPercentage":true,"showUpTo":false},"displayedCurrency":"€","hasStar":false,"hasVat":false,"oldPrice":1.49,"packaging":{"text":"500 g | 1,98 €/kg"},"price":0.99,"priceTheme":"white_red","specialTaxes":[],"variantsHaveDifferentPrices":false}
+# ageRestriction,hasColors,awards,canonicalPath,canonicalUrl,category,cutoutimageV2,dealOfDay,designTheme,disclaimers,displayFreeDelivery,energyLabels,erpNumber,flashSales,fullTitle,gs1Attributes,guaranteeLabels,havingPrice,havingThreesixty,havingVideos,highlightedSeals,ians,image,image_V1,isLidlGiftCard,isUsedProduct,itemId,imageList,imageList_V1,imageList_V2,keyfacts,lidlPlus,multipack,nat,online,preventSelling,price,productId,productType,productOrigin,quickAddToCart,regions,regionsV2,regionsPrices,ribbons,renderedTs,seals,stockAvailability,store,storeStartDate,storeEndDate,title,timezoneId,zones,relevancyScore,keywordScore,semanticScore,keywordScoreRaw,ratingScore,freshnessScore,searchHubImpressions,searchHubClicks,searchHubCarts,businessRuleFactor,position,origPos,simi,list,listId,listName,hashParams
+11030000	Sitruuna	500 g | 1,98 €/kg		0.99	1.49	hedelmaet-ja-vihannekset
+# {"currencyCode":"EUR","currencyCodeSecond":"","currencySymbol":"€","currencySymbolSecond":"","discount":{"absoluteDiscount":1.1,"deletedPrice":3.39,"discountHasStar":false,"fromRecommendedPrice":false,"hideBargainHint":false,"bargainHintEnabled":false,"bargainHintText":"BargainHint_Text","percentageDiscount":32,"showDiscount":true,"showFrom":false,"showPercentage":true,"showUpTo":false},"displayedCurrency":"€","hasStar":false,"hasVat":false,"oldPrice":3.39,"packaging":{"text":"500 g | 4,58 €/kg"},"price":2.29,"priceTheme":"white_red","specialTaxes":[],"variantsHaveDifferentPrices":false}
+# ageRestriction,hasColors,awards,brand,canonicalPath,canonicalUrl,category,cutoutimageV2,dealOfDay,designTheme,disclaimers,displayFreeDelivery,energyLabels,erpNumber,flashSales,fullTitle,gs1Attributes,guaranteeLabels,havingPrice,havingThreesixty,havingVideos,highlightedSeals,ians,image,image_V1,isLidlGiftCard,isUsedProduct,itemId,imageList,imageList_V1,imageList_V2,keyfacts,lidlPlus,multipack,nat,online,preventSelling,price,productId,productType,productOrigin,quickAddToCart,regions,regionsV2,regionsPrices,ribbons,renderedTs,seals,stockAvailability,store,storeStartDate,storeEndDate,title,timezoneId,zones,relevancyScore,keywordScore,semanticScore,keywordScoreRaw,ratingScore,freshnessScore,searchHubImpressions,searchHubClicks,searchHubCarts,businessRuleFactor,position,origPos,simi,list,listId,listName,hashParams
+11030015	Tumma viinirypäle	500 g | 4,58 €/kg		2.29	3.39	hedelmaet-ja-vihannekset
+11150900	Hunajameloni					hedelmaet-ja-vihannekset
+11150915	Syöntikypsä avokado					hedelmaet-ja-vihannekset
+11151038	Romainesalaatti	300 g | 4,64 €/kg	alkuperämaa: Espanja	1.39	1.99	hedelmaet-ja-vihannekset
+11151122	Punainen suippopaprika	500 g | 5,58 €/kg		2.79	3.49	hedelmaet-ja-vihannekset
+11214536	Vihreä omena					hedelmaet-ja-vihannekset
+11493478	Kotimainen sipuli					hedelmaet-ja-vihannekset
+11580993	MUU Kasvipohjainen Maggara					hedelmaet-ja-vihannekset
+11818409	HK Pepperoni	150 g | 16,60 €/kg		2.49		hedelmaet-ja-vihannekset
+66000838	Kotimainen sipuli					hedelmaet-ja-vihannekset
+66000845	Kotimainen keräkaali					hedelmaet-ja-vihannekset
+66000846	RYNECZEK LIDLA Kotimainen Jazzy-peruna	1 kg | 0,89 €/kg		0.89	1.49	hedelmaet-ja-vihannekset
+11004198	TRATTORIA ALFREDO Proteiinipizza	254/274 g | 14,57/15,71 €/kg		3.99		pakasteet-pakastetut-elintarvikkeet
+11004536	GELATELLI Proteiinijäätelöpatukka	5 x 70 ml | 10,55 €/l		3.69		pakasteet-pakastetut-elintarvikkeet
+11005961	CHEF SELECT Pakasteateria	400 g | 7,48 €/kg		2.99		pakasteet-pakastetut-elintarvikkeet
+11029608	Kotimainen uuniperuna	1 kg | 0,99 €/kg		0.99	1.29	pakasteet-pakastetut-elintarvikkeet
+11214228	GÖRANS Kebab	800 g | 12,49 €/kg		9.99		pakasteet-pakastetut-elintarvikkeet
+11214261	KORV GÖRANS Kanakebab	800 g | 12,49 €/kg		9.99		pakasteet-pakastetut-elintarvikkeet
+11254237	Kananugetit dipillä	1 kg | 8,99 €/kg		8.99		pakasteet-pakastetut-elintarvikkeet
+11327755	NAUTICA Paneroidut katkaravut	200 g | 22,45 €/kg		4.49		pakasteet-pakastetut-elintarvikkeet
+11343125	METZGERFRISCH Cordon Bleu XXL	750 g | 10,66 €/kg		7.99		pakasteet-pakastetut-elintarvikkeet
+11556629	JENSENS Pulled Pork					pakasteet-pakastetut-elintarvikkeet
+11575159	SAARIOINEN Kinkkupizza	200 g | 5,63 €/kg	hinta yksittäin 1,55 € | erä	4.5	6.2	pakasteet-pakastetut-elintarvikkeet
+11576650	KANAMESTARI Broilerin siipipalat	n. 1,5 kg		3.89		pakasteet-pakastetut-elintarvikkeet
+11583500	HARTWALL Jaffa Hedelmäpommi 6-pack	6 x 0,33 ml | 1,06 €/l	hinta sis. pantin | hinta yksittäin 4,99 € | maks. 6 kpl/talous | erä	9	14.97	pakasteet-pakastetut-elintarvikkeet
+11606856	KANAMESTARI Kanan grilliboksi					pakasteet-pakastetut-elintarvikkeet
+11653332	Proteiinipizza	400/450 g | 9,98/11,23 €/kg		4.49		pakasteet-pakastetut-elintarvikkeet
+11653636	MUU Iso Maggara					pakasteet-pakastetut-elintarvikkeet
+11662905	SAARIOINEN Vegebolognesepizza	200 g | 5,63 €/kg	hinta yksittäin 1,55 € | erä	4.5	6.2	pakasteet-pakastetut-elintarvikkeet
+11662934	SAARIOINEN Tonnikalapizza	200 g | 5,63 €/kg	hinta yksittäin 1,55 € | erä	4.5	6.2	pakasteet-pakastetut-elintarvikkeet
+11680221	SAARIOINEN Iso burgeri	220/245 g | 12,24-13,64 €/kg	hinta yksittäin 3,49 € | erä	6	6.98	pakasteet-pakastetut-elintarvikkeet
+12324323	PAKKASMARJA Suomalainen Kuningas-marjasekoitus	250 g	20,76 €/kg	5.19		pakasteet-pakastetut-elintarvikkeet
+11580970	HÄTÄLÄ Lohipyörykkä					kalat-ja-merenelaevaet
+11030000	Sitruuna	500 g | 1,98 €/kg		0.99	1.49	hedelmaet
+11030015	Tumma viinirypäle	500 g | 4,58 €/kg		2.29	3.39	hedelmaet
+11150900	Hunajameloni					hedelmaet
+11150915	Syöntikypsä avokado					hedelmaet
+11214536	Vihreä omena					hedelmaet
+11151038	Romainesalaatti	300 g | 4,64 €/kg	alkuperämaa: Espanja	1.39	1.99	vihannekset
+11151122	Punainen suippopaprika	500 g | 5,58 €/kg		2.79	3.49	vihannekset
+11493478	Kotimainen sipuli					vihannekset
+11580993	MUU Kasvipohjainen Maggara					vihannekset
+11818409	HK Pepperoni	150 g | 16,60 €/kg		2.49		vihannekset
+66000838	Kotimainen sipuli					vihannekset
+66000845	Kotimainen keräkaali					vihannekset
+66000846	RYNECZEK LIDLA Kotimainen Jazzy-peruna	1 kg | 0,89 €/kg		0.89	1.49	vihannekset
+11209524	GUSTOLAND Ribs-kylkipala					lihat
+11215384	DULANO Lihapullat					lihat
+11333224	VEMONDO Luomutofu	396 g	5,03 €/kg	1.99		lihat
+11354151	TÖNNIES Naudan entrecote	n. 1 kg		19.99		lihat
+11577439	HK Lauantaimakkara	1,5 kg | 4,33 €/kg		6.49		lihat
+11577653	REILU GOURMET Naudan paahtopaisti	n. 1,1 kg		18.89		lihat
+11580192	GRILLIMAISTERI Rotukarjan hampurilaispihvi	280 g	21,39 €/kg	5.99		lihat
+11581848	KANAMESTARI Kanan minuuttisuikale XXL	1 kg | 8,99 €/kg		8.99		lihat
+11581915	ATRIA Takuumurea naudan sisäfilee	n. 1,5 kg		34.89		lihat
+11581916	KARINIEMEN Kananpojan marinoitu rintaleike	n. 1 kg		7.99		lihat
+11581943	NAAPURIN MAALAISKANA Iso fileesuikale	370 g | 9,01 €/kg	hinta yksittäin 4,65 € | erä	10	13.95	lihat
+11581945	NAAPURIN MAALAISKANA Iso fileesuikale	370 g | 9,01 €/kg	hinta yksittäin 4,65 € | erä	10	13.95	lihat
+11582637	HK Kananpojan fileelastu	180 g | 16,67 €/kg	hinta yksittäin 3,29 € | erä	6		lihat
+11583257	TAMMINEN Possun wienerleike	720 g | 10,41 €/kg		7.49		lihat
+11583260	HK Kananpojan fileelastu	180 g | 16,67 €/kg	hinta yksittäin 3,29 € | erä	6		lihat
+11583486	NAAPURIN MAALAISKANA Iso fileesuikale	370 g | 9,01 €/kg	hinta yksittäin 4,65 € | erä	10	13.95	lihat
+12324734	KARTANON Ihka oikea nakki					lihat
+11581848	KANAMESTARI Kanan minuuttisuikale XXL	1 kg | 8,99 €/kg		8.99		kana-ja-siipikarja
+11581916	KARINIEMEN Kananpojan marinoitu rintaleike	n. 1 kg		7.99		kana-ja-siipikarja
+11581943	NAAPURIN MAALAISKANA Iso fileesuikale	370 g | 9,01 €/kg	hinta yksittäin 4,65 € | erä	10	13.95	kana-ja-siipikarja
+11581945	NAAPURIN MAALAISKANA Iso fileesuikale	370 g | 9,01 €/kg	hinta yksittäin 4,65 € | erä	10	13.95	kana-ja-siipikarja
+11582637	HK Kananpojan fileelastu	180 g | 16,67 €/kg	hinta yksittäin 3,29 € | erä	6		kana-ja-siipikarja
+11583260	HK Kananpojan fileelastu	180 g | 16,67 €/kg	hinta yksittäin 3,29 € | erä	6		kana-ja-siipikarja
+11583486	NAAPURIN MAALAISKANA Iso fileesuikale	370 g | 9,01 €/kg	hinta yksittäin 4,65 € | erä	10	13.95	kana-ja-siipikarja
+11354151	TÖNNIES Naudan entrecote	n. 1 kg		19.99		naudanliha
+11577653	REILU GOURMET Naudan paahtopaisti	n. 1,1 kg		18.89		naudanliha
+11580192	GRILLIMAISTERI Rotukarjan hampurilaispihvi	280 g	21,39 €/kg	5.99		naudanliha
+11581915	ATRIA Takuumurea naudan sisäfilee	n. 1,5 kg		34.89		naudanliha
+11209524	GUSTOLAND Ribs-kylkipala					sianliha
+11583257	TAMMINEN Possun wienerleike	720 g | 10,41 €/kg		7.49		sianliha
+11215384	DULANO Lihapullat					makkaraa-ja-leikkeleitae
+11577439	HK Lauantaimakkara	1,5 kg | 4,33 €/kg		6.49		makkaraa-ja-leikkeleitae
+12324734	KARTANON Ihka oikea nakki					makkaraa-ja-leikkeleitae
+11333224	VEMONDO Luomutofu	396 g	5,03 €/kg	1.99		lihan-korvikkeet
+11002711	MILBONA Gouda	250 g	15,96 €/kg	3.99		juustot-maitotuotteet-ja-kananmunat
+11006120	MILBONA Proteiinimousse					juustot-maitotuotteet-ja-kananmunat
+11007518	DANONE Actimel-jogurttijuoma	8 x 100 g | 4,37 €/kg		3.49	5.25	juustot-maitotuotteet-ja-kananmunat
+11310984	VALIO Olympia-sulatejuusto	400 g | 12,98 €/kg		5.19		juustot-maitotuotteet-ja-kananmunat
+11330123	MILBONA Sulateviipaleet	600 g	5,48 €/kg	3.29		juustot-maitotuotteet-ja-kananmunat
+11341440	MILBONA Goudaviipaleet					juustot-maitotuotteet-ja-kananmunat
+11477396	Limoncello-sitruuna-rahkakakku	200 g	19,95 €/kg	3.99		juustot-maitotuotteet-ja-kananmunat
+11577235	ARLA Kalinka-kerrosjogurtti	150 g | 2,78 €/kg	hinta yksittäin 0,55-0,57 € | erä	2.5	3.42	juustot-maitotuotteet-ja-kananmunat
+11582508	VALIO Profeel-vanukas	185 g | 6,76 €/kg	hinta yksittäin 1,39 € | erä	5	5.56	juustot-maitotuotteet-ja-kananmunat
+11582856	VALIO Profeel-vanukas	185 g | 6,76 €/kg	hinta yksittäin 1,39 € | erä	5	5.56	juustot-maitotuotteet-ja-kananmunat
+11582862	VALIO Profeel-vanukas	185 g | 6,76 €/kg	hinta yksittäin 1,39 € | erä	5	5.56	juustot-maitotuotteet-ja-kananmunat
+11583066	JOKILAAKSON JUUSTO Pippurituorejuusto	90 g | 25,00 €/kg	hinta yksittäin 2,89 € | erä	4.5	5.78	juustot-maitotuotteet-ja-kananmunat
+11583723	VALIO Profeel-vanukas	180 g | 6,95 €/kg	hinta yksittäin 1,39 € | erä	5	5.56	juustot-maitotuotteet-ja-kananmunat
+11662221	JOKILAAKSON JUUSTO Valkosipulituorejuusto	90 g | 25,00 €/kg	hinta yksittäin 2,89 € | erä	4.5	5.78	juustot-maitotuotteet-ja-kananmunat
+11662227	JOKILAAKSON JUUSTO Chilituorejuusto	90 g | 25,00 €/kg	hinta yksittäin 2,89 € | erä	4.5	5.78	juustot-maitotuotteet-ja-kananmunat
+11663323	KUUSAMON JUUSTO Eränkävijä-juusto	140 g | 14,29 €/kg	hinta yksittäin 2,49 € | erä	4	4.98	juustot-maitotuotteet-ja-kananmunat
+11715092	DR. OETKER Paula-suklaavanukas ja vaniljatäplät	500 g | 3,58 €/kg		1.79		juustot-maitotuotteet-ja-kananmunat
+12324324	FIT Laktoositon pehmeä jogurttirahka	200 g	3,75 €/kg	0.75		juustot-maitotuotteet-ja-kananmunat
+11007518	DANONE Actimel-jogurttijuoma	8 x 100 g | 4,37 €/kg		3.49	5.25	jogurtti
+11577235	ARLA Kalinka-kerrosjogurtti	150 g | 2,78 €/kg	hinta yksittäin 0,55-0,57 € | erä	2.5	3.42	jogurtti
+12324324	FIT Laktoositon pehmeä jogurttirahka	200 g	3,75 €/kg	0.75		jogurtti
+11002711	MILBONA Gouda	250 g	15,96 €/kg	3.99		juusto
+11310984	VALIO Olympia-sulatejuusto	400 g | 12,98 €/kg		5.19		juusto
+11330123	MILBONA Sulateviipaleet	600 g	5,48 €/kg	3.29		juusto
+11341440	MILBONA Goudaviipaleet					juusto
+11583066	JOKILAAKSON JUUSTO Pippurituorejuusto	90 g | 25,00 €/kg	hinta yksittäin 2,89 € | erä	4.5	5.78	juusto
+11662221	JOKILAAKSON JUUSTO Valkosipulituorejuusto	90 g | 25,00 €/kg	hinta yksittäin 2,89 € | erä	4.5	5.78	juusto
+11662227	JOKILAAKSON JUUSTO Chilituorejuusto	90 g | 25,00 €/kg	hinta yksittäin 2,89 € | erä	4.5	5.78	juusto
+11663323	KUUSAMON JUUSTO Eränkävijä-juusto	140 g | 14,29 €/kg	hinta yksittäin 2,49 € | erä	4	4.98	juusto
+11006120	MILBONA Proteiinimousse					jaelkiruoat
+11477396	Limoncello-sitruuna-rahkakakku	200 g	19,95 €/kg	3.99		jaelkiruoat
+11582508	VALIO Profeel-vanukas	185 g | 6,76 €/kg	hinta yksittäin 1,39 € | erä	5	5.56	jaelkiruoat
+11582856	VALIO Profeel-vanukas	185 g | 6,76 €/kg	hinta yksittäin 1,39 € | erä	5	5.56	jaelkiruoat
+11582862	VALIO Profeel-vanukas	185 g | 6,76 €/kg	hinta yksittäin 1,39 € | erä	5	5.56	jaelkiruoat
+11583723	VALIO Profeel-vanukas	180 g | 6,95 €/kg	hinta yksittäin 1,39 € | erä	5	5.56	jaelkiruoat
+11715092	DR. OETKER Paula-suklaavanukas ja vaniljatäplät	500 g | 3,58 €/kg		1.79		jaelkiruoat
+11004385	Suklaacronitsi	95 g | 10,53 €/kg	hinta yksittäin 1,39 € | erä	3	4.17	paistopiste-leivaet-ja-leivonnaiset
+11039949	Peruna-sipulileipä	350 g | 7,12 €/kg		2.49		paistopiste-leivaet-ja-leivonnaiset
+11040067	Ranskalainen suklaacroissant	70 g	11,29 €/kg	0.79		paistopiste-leivaet-ja-leivonnaiset
+11214975	Kuningatartäytepulla	90 g | 8,34 €/kg	hinta yksittäin 0,99 € | erä	3	3.96	paistopiste-leivaet-ja-leivonnaiset
+11219299	Maalaiscroissant					paistopiste-leivaet-ja-leivonnaiset
+11269110	Kalkkuna-juustotasku	160 g | 7,82 €/kg	hinta yksittäin 1,99 €	2.5	3.98	paistopiste-leivaet-ja-leivonnaiset
+11310798	Maalaissämpylä	65 g | 6,16 €/kg	hinta yksittäin 0,49 € | erä	2	2.45	paistopiste-leivaet-ja-leivonnaiset
+11327545	Hawaii-pizza					paistopiste-leivaet-ja-leivonnaiset
+11575557	DANEROLLES Croissantit					paistopiste-leivaet-ja-leivonnaiset
+11579337	PÅGEN Limpukka-puolukkasekaleipä	500 g	5,58 €/kg	2.79		paistopiste-leivaet-ja-leivonnaiset
+11581166	Leijonantassu	95 g | 7,90 €/kg	hinta yksittäin 0,99 € | erä	1.5	1.98	paistopiste-leivaet-ja-leivonnaiset
+11581619	Rahkapulla	90 g	11,00 €/kg	0.99		paistopiste-leivaet-ja-leivonnaiset
+11583341	Munkkipallero	20 g | 18,13 €/kg	hinta yksittäin 0,49 €	2.9	3.92	paistopiste-leivaet-ja-leivonnaiset
+11671938	CONFISERIE FIRENZE Proteiinibrownie					paistopiste-leivaet-ja-leivonnaiset
+12321757	DELUXE Artesaanimyslileipä	480 g	6,23 €/kg	2.99		paistopiste-leivaet-ja-leivonnaiset
+12324733	VAASAN Mini Hot Dog -sämpylä	324 g | 9,23 €/kg		2.99		paistopiste-leivaet-ja-leivonnaiset
+11039949	Peruna-sipulileipä	350 g | 7,12 €/kg		2.49		tuoretta-leipaeae
+12321757	DELUXE Artesaanimyslileipä	480 g	6,23 €/kg	2.99		tuoretta-leipaeae
+11214975	Kuningatartäytepulla	90 g | 8,34 €/kg	hinta yksittäin 0,99 € | erä	3	3.96	saempylaet-ja-leivonnaiset
+11219299	Maalaiscroissant					saempylaet-ja-leivonnaiset
+11310798	Maalaissämpylä	65 g | 6,16 €/kg	hinta yksittäin 0,49 € | erä	2	2.45	saempylaet-ja-leivonnaiset
+12324733	VAASAN Mini Hot Dog -sämpylä	324 g | 9,23 €/kg		2.99		saempylaet-ja-leivonnaiset
+11004385	Suklaacronitsi	95 g | 10,53 €/kg	hinta yksittäin 1,39 € | erä	3	4.17	makeiset
+11040067	Ranskalainen suklaacroissant	70 g	11,29 €/kg	0.79		makeiset
+11575557	DANEROLLES Croissantit					makeiset
+11581166	Leijonantassu	95 g | 7,90 €/kg	hinta yksittäin 0,99 € | erä	1.5	1.98	makeiset
+11581619	Rahkapulla	90 g	11,00 €/kg	0.99		makeiset
+11583341	Munkkipallero	20 g | 18,13 €/kg	hinta yksittäin 0,49 €	2.9	3.92	makeiset
+11671938	CONFISERIE FIRENZE Proteiinibrownie					makeiset
+11269110	Kalkkuna-juustotasku	160 g | 7,82 €/kg	hinta yksittäin 1,99 €	2.5	3.98	suolaiset-leivonnaiset
+11327545	Hawaii-pizza					suolaiset-leivonnaiset
+11579337	PÅGEN Limpukka-puolukkasekaleipä	500 g	5,58 €/kg	2.79		paahdettu-leipae-ja-saeilyvaet-leivonnaiset
+11001127	VEMONDO Hummus	200 g | 9,95 €/kg		1.99		salaatit-hedelmaet-ja-antipastit-mukaan
+11579918	FORSSAN Perunasalaatti	800 g | 3,74 €/kg		2.99		salaatit-hedelmaet-ja-antipastit-mukaan
+11007287	CROWNFIELD Proteiinimyslipatukka	3 x 45 g	19,19 €/kg	2.59		murot-hillot-ja-hunajat
+11008123	MARIBEL Hillo	380 g | 6,03 €/kg		2.29		murot-hillot-ja-hunajat
+11323614	CROWNFIELD Proteiinipuuro	200 g | 7,45 €/kg		1.49		murot-hillot-ja-hunajat
+11008123	MARIBEL Hillo	380 g | 6,03 €/kg		2.29		hilloja-levitteitae-ja-hunajaa
+11005961	CHEF SELECT Pakasteateria	400 g | 7,48 €/kg		2.99		pakastetut-valmisruoat
+11327755	NAUTICA Paneroidut katkaravut	200 g | 22,45 €/kg		4.49		pakastettu-kala-ja-aeyriaeiset
+11029608	Kotimainen uuniperuna	1 kg | 0,99 €/kg		0.99	1.29	pakastetut-hedelmaet-ja-vihannekset
+11653636	MUU Iso Maggara					pakastetut-hedelmaet-ja-vihannekset
+12324323	PAKKASMARJA Suomalainen Kuningas-marjasekoitus	250 g	20,76 €/kg	5.19		pakastetut-hedelmaet-ja-vihannekset
+11214228	GÖRANS Kebab	800 g | 12,49 €/kg		9.99		pakasteliha-ja-siipikarja
+11214261	KORV GÖRANS Kanakebab	800 g | 12,49 €/kg		9.99		pakasteliha-ja-siipikarja
+11343125	METZGERFRISCH Cordon Bleu XXL	750 g | 10,66 €/kg		7.99		pakasteliha-ja-siipikarja
+11556629	JENSENS Pulled Pork					pakasteliha-ja-siipikarja
+11576650	KANAMESTARI Broilerin siipipalat	n. 1,5 kg		3.89		pakasteliha-ja-siipikarja
+11606856	KANAMESTARI Kanan grilliboksi					pakasteliha-ja-siipikarja

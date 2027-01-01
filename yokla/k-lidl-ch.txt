@@ -1,0 +1,172 @@
+# www.lidl.ch 3117 44
+# {"currencyCode":"CHF","currencyCodeSecond":"","currencySymbol":"CHF","currencySymbolSecond":"","discount":{"absoluteDiscount":1,"deletedPrice":3.49,"discountHasStar":false,"discountText":"-28%","fromRecommendedPrice":false,"hideBargainHint":false,"bargainHintEnabled":false,"bargainHintText":"BargainHint_Text","percentageDiscount":28,"showDiscount":true,"showFrom":false,"showPercentage":true,"showUpTo":false},"displayedCurrency":"CHF","hasStar":false,"hasVat":false,"oldPrice":3.49,"price":2.49,"priceTheme":"white_red","specialTaxes":[],"superscript":"*","variantsHaveDifferentPrices":false}
+# ageRestriction,hasColors,awards,canonicalPath,canonicalUrl,category,cutoutimageV2,dealOfDay,designTheme,disclaimers,displayFreeDelivery,energyLabels,erpNumber,flashSales,fullTitle,gs1Attributes,guaranteeLabels,havingPrice,havingThreesixty,havingVideos,highlightedSeals,ians,image,image_V1,isLidlGiftCard,isUsedProduct,itemId,imageList,imageList_V1,keyfacts,lidlPlus,multipack,online,preventSelling,price,productId,productType,productOrigin,quickAddToCart,regionsPrices,ribbons,renderedTs,seals,stockAvailability,store,storeStartDate,storeEndDate,title,timezoneId,zones,relevancyScore,keywordScore,semanticScore,keywordScoreRaw,ratingScore,freshnessScore,searchHubImpressions,searchHubClicks,searchHubCarts,businessRuleFactor,position,origPos,simi,list,listId,listName,hashParams
+10064132	Artischockenherzen			2.49	3.49	fruechte-gemuese
+# {"currencyCode":"CHF","currencyCodeSecond":"","currencySymbol":"CHF","currencySymbolSecond":"","discount":{"absoluteDiscount":1,"deletedPrice":2.99,"discountHasStar":false,"discountText":"-33%","fromRecommendedPrice":false,"hideBargainHint":false,"bargainHintEnabled":false,"bargainHintText":"BargainHint_Text","percentageDiscount":33,"showDiscount":true,"showFrom":false,"showPercentage":true,"showUpTo":false},"displayedCurrency":"CHF","hasStar":false,"hasVat":false,"oldPrice":2.99,"price":1.99,"priceTheme":"white_red","specialTaxes":[],"superscript":"*","variantsHaveDifferentPrices":false}
+10064145	Clementinen mit Blatt			1.99	2.99	fruechte-gemuese
+10064146	Honigpomelo			1.39	1.79	fruechte-gemuese
+10064147	Honigpomelo					fruechte-gemuese
+10064148	Tomaten Mix			1.99	2.95	fruechte-gemuese
+10064149	Tomaten Mix					fruechte-gemuese
+10064150	Bio Orangen			1.69	2.29	fruechte-gemuese
+10064151	Bio Orangen					fruechte-gemuese
+10064152	Schweizer Bio Kartoffeln festkochend			2.25	2.85	fruechte-gemuese
+10064153	QUALITÉ SUISSE Weisskohl			1.49	1.99	fruechte-gemuese
+10064154	Salatherzen Little Gem			1.89	2.49	fruechte-gemuese
+10064155	Schweizer Bio Suppengemüse			1.79	2.29	fruechte-gemuese
+10064156	Kiwi					fruechte-gemuese
+10064157	Schweizer Bio Lauch					fruechte-gemuese
+10064158	QUALITÉ SUISSE Schweizer Apfel rot					fruechte-gemuese
+10064140	TRATTORIA ALFREDO Picco Pizzi 12 Stück			2.35	3.15	tiefkuehlkost-gefrorene-lebensmittel
+10064189	QUALITÉ SUISSE Schinkengipfeli			5.89	0	tiefkuehlkost-gefrorene-lebensmittel
+10064242	QUALITÉ SUISSE Pommes Frites Feinschnitt (Aktion nur in der Westschweiz gültig)			3.99	5.29	tiefkuehlkost-gefrorene-lebensmittel
+10064137	Austern Marenne d’Oleron Nr. 3			9.99	0	fisch-meeresfruechte
+10064176	FISHER'S CHOICE ASC Pangasius-Knusperli XXL			6.95	0	fisch-meeresfruechte
+10064177	FISHER'S CHOICE ASC Dorade Royal			1.19	1.79	fisch-meeresfruechte
+10064178	FISHER'S CHOICE ASC Crevetten gekocht (Aktion nur im Tessin gültig)			7.99	8.89	fisch-meeresfruechte
+10064191	NAUTICA Bio Räucherlachs			3.49	4.49	fisch-meeresfruechte
+10064145	Clementinen mit Blatt			1.99	2.99	fruechte
+10064146	Honigpomelo			1.39	1.79	fruechte
+10064147	Honigpomelo					fruechte
+10064150	Bio Orangen			1.69	2.29	fruechte
+10064151	Bio Orangen					fruechte
+10064156	Kiwi					fruechte
+10064158	QUALITÉ SUISSE Schweizer Apfel rot					fruechte
+10064132	Artischockenherzen			2.49	3.49	gemuese
+10064148	Tomaten Mix			1.99	2.95	gemuese
+10064149	Tomaten Mix					gemuese
+10064152	Schweizer Bio Kartoffeln festkochend			2.25	2.85	gemuese
+10064153	QUALITÉ SUISSE Weisskohl			1.49	1.99	gemuese
+10064154	Salatherzen Little Gem			1.89	2.49	gemuese
+10064155	Schweizer Bio Suppengemüse			1.79	2.29	gemuese
+10064157	Schweizer Bio Lauch					gemuese
+10064133	CARNESI Black Angus Rumpsteak am Stück			2.89	0	fleisch-gefluegel
+10064134	QUALITÉ SUISSE Schweinsragout Duopack XXL			7.99	0	fleisch-gefluegel
+10064139	QUALITÉ SUISSE Minipic Anschnitte			2.39	2.99	fleisch-gefluegel
+10064170	QUALITÉ SUISSE Hackfleisch gemischt light			12.99	0	fleisch-gefluegel
+10064171	QUALITÉ SUISSE Rindsentrecôte am Stück			3.89	0	fleisch-gefluegel
+10064172	QUALITÉ SUISSE Schweinsnierstück Plätzli extra dünn			10.99	0	fleisch-gefluegel
+10064173	QUALITÉ SUISSE Schweinsnierstück am Stück			1.89	0	fleisch-gefluegel
+10064174	QUALITÉ SUISSE Schweinskoteletts Duopack			13.89	0	fleisch-gefluegel
+10064175	QUALITÉ SUISSE Mega-Hamburger					fleisch-gefluegel
+10064193	QUALITÉ SUISSE Schinken hauchdünn			1.99	2.49	fleisch-gefluegel
+10064222	QUALITÉ SUISSE Bratspeck			2.09	3.29	fleisch-gefluegel
+10064237	DELUXE Mortadella mit Pistazien (Aktion nur im Tessin gültig)			2.39	2.99	fleisch-gefluegel
+10064238	QUALITÉ SUISSE Kochspeck geräuchert (Aktion nur im Tessin gültig)			0.99	1.49	fleisch-gefluegel
+10064241	DULANO SELECTION Krustenschinken (Aktion nur in der Westschweiz gültig)			3.69	4.49	fleisch-gefluegel
+10064246	DELUXE Fondue Chinoise frisch Schwein			1.99	0	fleisch-gefluegel
+10064247	DELUXE Tischgrill-Platte Mix			3.59	0	fleisch-gefluegel
+10064248	DELUXE Fondue Chinoise frisch Rind			3.49	0	fleisch-gefluegel
+10064249	DELUXE Fondue Chinoise frisch Poulet			2.49	0	fleisch-gefluegel
+10064250	DELUXE Tischgrill-Platte Spiesse			12.99	0	fleisch-gefluegel
+10064249	DELUXE Fondue Chinoise frisch Poulet			2.49	0	gefluegel
+10064133	CARNESI Black Angus Rumpsteak am Stück			2.89	0	rind
+10064170	QUALITÉ SUISSE Hackfleisch gemischt light			12.99	0	rind
+10064171	QUALITÉ SUISSE Rindsentrecôte am Stück			3.89	0	rind
+10064248	DELUXE Fondue Chinoise frisch Rind			3.49	0	rind
+10064134	QUALITÉ SUISSE Schweinsragout Duopack XXL			7.99	0	schwein
+10064172	QUALITÉ SUISSE Schweinsnierstück Plätzli extra dünn			10.99	0	schwein
+10064173	QUALITÉ SUISSE Schweinsnierstück am Stück			1.89	0	schwein
+10064174	QUALITÉ SUISSE Schweinskoteletts Duopack			13.89	0	schwein
+10064238	QUALITÉ SUISSE Kochspeck geräuchert (Aktion nur im Tessin gültig)			0.99	1.49	schwein
+10064246	DELUXE Fondue Chinoise frisch Schwein			1.99	0	schwein
+10064175	QUALITÉ SUISSE Mega-Hamburger					sonstiges-fleisch
+10064247	DELUXE Tischgrill-Platte Mix			3.59	0	sonstiges-fleisch
+10064250	DELUXE Tischgrill-Platte Spiesse			12.99	0	sonstiges-fleisch
+10064139	QUALITÉ SUISSE Minipic Anschnitte			2.39	2.99	wurst-aufschnitt
+10064193	QUALITÉ SUISSE Schinken hauchdünn			1.99	2.49	wurst-aufschnitt
+10064222	QUALITÉ SUISSE Bratspeck			2.09	3.29	wurst-aufschnitt
+10064237	DELUXE Mortadella mit Pistazien (Aktion nur im Tessin gültig)			2.39	2.99	wurst-aufschnitt
+10064241	DULANO SELECTION Krustenschinken (Aktion nur in der Westschweiz gültig)			3.69	4.49	wurst-aufschnitt
+10064138	ITALIAMO Mini Burrata			3.79	4.79	kaese-milchprodukte-eier
+10064143	MILBONA Gorgonzola DOP (Aktion nur im Tessin gültig)			1.95	2.65	kaese-milchprodukte-eier
+10064180	MILBONA Weichkäse in Salzlake			6.99	7.95	kaese-milchprodukte-eier
+10064181	MILBONA Weichkäse in Salzlake					kaese-milchprodukte-eier
+10064182	Appenzeller Raclette Scheiben			5.85	0	kaese-milchprodukte-eier
+10064183	QUALITÉ SUISSE Raclette 1/4 Laib			0.89	1.09	kaese-milchprodukte-eier
+10064184	QUALITÉ SUISSE Gruyère AOP surchoix			3.49	4.39	kaese-milchprodukte-eier
+10064185	QUALITÉ SUISSE Naturjoghurt 3,5%			0.86	1.15	kaese-milchprodukte-eier
+10064186	MILBONA Skyr Frucht			1.65	2.35	kaese-milchprodukte-eier
+10064187	MILBONA Fruit King			1.49	1.99	kaese-milchprodukte-eier
+10064194	QUALITÉ SUISSE Raclette-Scheiben nature			3.79	4.99	kaese-milchprodukte-eier
+10064209	Mini Babybel			7.49	0	kaese-milchprodukte-eier
+10064214	CAILLER Crème Dessert			1.99	0	kaese-milchprodukte-eier
+10064240	ITALIAMO Asiago Käse DOP (Aktion nur im Tessin gültig)			4.79	5.99	kaese-milchprodukte-eier
+10064185	QUALITÉ SUISSE Naturjoghurt 3,5%			0.86	1.15	joghurt
+10064186	MILBONA Skyr Frucht			1.65	2.35	joghurt
+10064187	MILBONA Fruit King			1.49	1.99	joghurt
+10064138	ITALIAMO Mini Burrata			3.79	4.79	kaese
+10064143	MILBONA Gorgonzola DOP (Aktion nur im Tessin gültig)			1.95	2.65	kaese
+10064180	MILBONA Weichkäse in Salzlake			6.99	7.95	kaese
+10064181	MILBONA Weichkäse in Salzlake					kaese
+10064182	Appenzeller Raclette Scheiben			5.85	0	kaese
+10064183	QUALITÉ SUISSE Raclette 1/4 Laib			0.89	1.09	kaese
+10064184	QUALITÉ SUISSE Gruyère AOP surchoix			3.49	4.39	kaese
+10064194	QUALITÉ SUISSE Raclette-Scheiben nature			3.79	4.99	kaese
+10064209	Mini Babybel			7.49	0	kaese
+10064240	ITALIAMO Asiago Käse DOP (Aktion nur im Tessin gültig)			4.79	5.99	kaese
+10064214	CAILLER Crème Dessert			1.99	0	desserts
+10064135	QUALITÉ SUISSE Butterzopf			2.79	3.29	baeckerei
+10064136	QUALITÉ SUISSE Butterzopf					baeckerei
+10064159	QUALITÉ SUISSE 3-Königskuchen mit Sultaninen			2.49	0	baeckerei
+10064160	Veganer 3-Königskuchen			3.49	0	baeckerei
+10064161	3-Königskuchen mit Rosinen			3.49	0	baeckerei
+10064162	3-Königskuchen			3.99	0	baeckerei
+10064163	3-Königskuchen mit Schokolade			3.99	0	baeckerei
+10064164	3-Königskuchen mit Schokolade			2.69	0	baeckerei
+10064165	Blätterteig mit La Vache qui rit (Aktion nur in der Deutsch- und Westschweiz gültig)			0.99	0	baeckerei
+10064166	Lemon Poppies Cheesecake Muffin			0.99	0	baeckerei
+10064167	Cheese Twist			0.99	1.59	baeckerei
+10064168	QUALITÉ SUISSE Terra Natura Butterbrezel			1.15	1.65	baeckerei
+10064169	QUALITÉ SUISSE Pane Maggia (Aktion nur im Tessin gültig)			1.95	2.99	baeckerei
+10064216	BAULI Croissant Pistazien			2.99	0	baeckerei
+10064243	CERTOSSA Weizentoast ohne Rand (Aktion nur in der Westschweiz gültig)			2.39	2.79	baeckerei
+10064244	CERTOSSA Weizentoast ohne Rand (Aktion nur in der Westschweiz gültig)					baeckerei
+10064135	QUALITÉ SUISSE Butterzopf			2.79	3.29	frisches-brot
+10064136	QUALITÉ SUISSE Butterzopf					frisches-brot
+10064169	QUALITÉ SUISSE Pane Maggia (Aktion nur im Tessin gültig)			1.95	2.99	frisches-brot
+10064168	QUALITÉ SUISSE Terra Natura Butterbrezel			1.15	1.65	broetchen-kleingebaeck
+10064159	QUALITÉ SUISSE 3-Königskuchen mit Sultaninen			2.49	0	suessgebaeck
+10064160	Veganer 3-Königskuchen			3.49	0	suessgebaeck
+10064161	3-Königskuchen mit Rosinen			3.49	0	suessgebaeck
+10064162	3-Königskuchen			3.99	0	suessgebaeck
+10064163	3-Königskuchen mit Schokolade			3.99	0	suessgebaeck
+10064164	3-Königskuchen mit Schokolade			2.69	0	suessgebaeck
+10064165	Blätterteig mit La Vache qui rit (Aktion nur in der Deutsch- und Westschweiz gültig)			0.99	0	suessgebaeck
+10064166	Lemon Poppies Cheesecake Muffin			0.99	0	suessgebaeck
+10064216	BAULI Croissant Pistazien			2.99	0	suessgebaeck
+10064167	Cheese Twist			0.99	1.59	herzhaftes-gebaeck
+10064243	CERTOSSA Weizentoast ohne Rand (Aktion nur in der Westschweiz gültig)			2.39	2.79	toast-haltbare-backwaren
+10064244	CERTOSSA Weizentoast ohne Rand (Aktion nur in der Westschweiz gültig)					toast-haltbare-backwaren
+10064192	NIXE MSC Thunfisch Skipjack			1.45	1.85	lebensmittelvorrat
+10064217	KNORR Suprême Saucen Trio			8.99	0	lebensmittelvorrat
+10064223	NIXE MSC Thunfisch im eigenen Saft			1.59	1.99	lebensmittelvorrat
+10064227	KNORR Bündner Gerstensuppe			2.49	0	lebensmittelvorrat
+10064228	KNORR Minestrone			2.49	0	lebensmittelvorrat
+10064229	KNORR Haferkernsuppe			2.49	0	lebensmittelvorrat
+10064217	KNORR Suprême Saucen Trio			8.99	0	suppen-saucen
+10064227	KNORR Bündner Gerstensuppe			2.49	0	suppen-saucen
+10064228	KNORR Minestrone			2.49	0	suppen-saucen
+10064229	KNORR Haferkernsuppe			2.49	0	suppen-saucen
+10064192	NIXE MSC Thunfisch Skipjack			1.45	1.85	fleisch-fischkonserven
+10064223	NIXE MSC Thunfisch im eigenen Saft			1.59	1.99	fleisch-fischkonserven
+10064203	QUALITÉ SUISSE Schweizer Spätzli					frische-pasta-teige
+10064239	CHEF SELECT Gnocchi (Aktion nur im Tessin gültig)			1.25	1.69	frische-pasta-teige
+10064188	NESTLE Lion Cerealien			6.29	0	cerealien-aufstriche
+10064212	NESTLÉ Cerealien Mix Duo			5.99	0	cerealien-aufstriche
+10064231	MARIBEL Bio Konfitüre					cerealien-aufstriche
+10064232	MARIBEL Bio Blütenhonig					cerealien-aufstriche
+10064233	MARIBEL Himbeer-Konfitüre					cerealien-aufstriche
+10064234	MARIBEL Bio Blütenhonig					cerealien-aufstriche
+10064235	MARIBEL Fruchtaufstrich light					cerealien-aufstriche
+10064236	MARIBEL Fruchtaufstrich 75% Frucht					cerealien-aufstriche
+10064231	MARIBEL Bio Konfitüre					marmelade-aufstriche-honig
+10064232	MARIBEL Bio Blütenhonig					marmelade-aufstriche-honig
+10064233	MARIBEL Himbeer-Konfitüre					marmelade-aufstriche-honig
+10064234	MARIBEL Bio Blütenhonig					marmelade-aufstriche-honig
+10064235	MARIBEL Fruchtaufstrich light					marmelade-aufstriche-honig
+10064236	MARIBEL Fruchtaufstrich 75% Frucht					marmelade-aufstriche-honig
+10064141	ALESTO Cashew-Erdnuss Mix			2.39	2.99	trockenobst-nuesse
+10064224	ALESTO Mini Nussmischungen			0.99	1.29	trockenobst-nuesse
+10064225	ALESTO Mini Nussmischungen			0.99	1.29	trockenobst-nuesse
+10064226	ÜLTJE Erdnüsse			1.99	0	trockenobst-nuesse
