@@ -15,6 +15,9 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node --test test.mjs
+      - name: Tokyo'nun resmi fiyatları (ayda bir)
+        run: pip install -q --break-system-packages xlrd==2.0.1 && python3 tokio.py
+        continue-on-error: true
       - id: oku
         run: node roboter.mjs
         continue-on-error: true
