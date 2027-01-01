@@ -18,6 +18,7 @@ const NOT = {
 };
 /** goods whose product was looked up by hand, because pack or price are written differently in the shop */
 const PIN = {
+  speck: '(schinken|speck)wuerfel|bacon', trockentomaten: 'getrocknete-tomaten|tomaten-getrocknet',
   sahne: '^milsani-schlagsahne-200-g', bandnudeln: '^landfreude-bandnudeln-500-g', ketchup: '^delikato-tomaten-ketchup-500-ml', mayo: '^delikato-mayonnaise-500-ml', senf: '^delikato-delikatess-senf-mittelscharf-200-ml', baguette: 'rustikales-baguette-250-g',
 };
 const items = Object.fromEntries(d.items.map((g) => [g.id, { names: [...new Set(`${g.shop?.de ?? ''}|${g.name.de}`.split('|').filter(Boolean))], group: GROUP[g.id] ?? AISLE[g.aisle], ...(NOT[g.id] ? { not: NOT[g.id] } : {}), ...(PIN[g.id] ? { pin: PIN[g.id] } : {}), sell: g.sell }]));
