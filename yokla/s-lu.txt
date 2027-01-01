@@ -1,31 +1,15 @@
-https://www.luxcaddy.lu/en 200 473954
-{"name":"","size":"","unit":"","price":null,"was":null}
-
-=====
-B,eC,eD,eE,eF,eG,eH,eI,eJ,eK,eL,eM,eN,eO,eP,eQ,eR,eS,eT,eU,eV,eW,eX,eY,eZ,e_,e$,fa,fb,fc,fd,fe){return {layout:f,data:[{products:[{id:1288,name:cc,sellingData:{price:cd,vat:p,pricePerUnit:{price:1412,unit:ce},bundle:{unit:cf,quantity:g,content:250,netContent:a,isVariable:b}},maxQtyPerOrder:a,maxBuyableQuantity:k,countryOfOriginInitials:a,countryOfOrigin:a,excludedDeliveryDays:a,canBeBought:c,isNew:b,weightMargin:a,al
----
-alf pressed apple, 10 pressed grapes, squeezed orange, 6 crushed blackcurrants",nutrients:a,nutriscore:a,variation:[],packOptions:[{id:Y,packQuantity:Z,computedPriceCents:2824,discountedPriceCents:a}],tags:[{id:q,name:as,type:at,isPublished:c}]},{id:31504,name:cg,sellingData:{price:ch,vat:r,pricePerUnit:{price:ch,unit:s},bundle:{unit:s,quantity:g,content:g,netContent:a,isVariable:b}},maxQtyPerOrder:z,maxBuyableQuanti
----
- and soft waves.",subtitle:"Big curls – 38 mm barrel",ingredients:a,nutrients:a,nutriscore:a,variation:[],packOptions:[],tags:[]},{id:1404,name:ci,sellingData:{price:bc,vat:r,pricePerUnit:{price:bc,unit:s},bundle:{unit:s,quantity:g,content:g,netContent:a,isVariable:b}},maxQtyPerOrder:a,maxBuyableQuantity:F,countryOfOriginInitials:a,countryOfOrigin:a,excludedDeliveryDays:a,canBeBought:c,isNew:b,weightMargin:a,alcoholP
----
-n:a,subtitle:"1 cleaning towel, raw textile, 100% coton, 60x70cm",ingredients:a,nutrients:a,nutriscore:a,variation:[],packOptions:[{id:Y,packQuantity:k,computedPriceCents:3700,discountedPriceCents:a}],tags:[]},{id:27128,name:cj,sellingData:{price:890,vat:p,pricePerUnit:{price:1780,unit:_},bundle:{unit:$,quantity:g,content:500,netContent:a,isVariable:b}},maxQtyPerOrder:a,maxBuyableQuantity:a,countryOfOriginInitials:a,
----
-:{id:B,url:cr,locale:f}},{id:t,name:aA,type:j,isPublished:c,image:{id:t,url:be,locale:f}},{id:q,name:as,type:at,isPublished:c}]},{id:27689,name:cs,sellingData:{price:5500,vat:r,pricePerUnit:{price:7333,unit:ce},bundle:{unit:cf,quantity:g,content:750,netContent:a,isVariable:b}},maxQtyPerOrder:a,maxBuyableQuantity:ct,countryOfOriginInitials:a,countryOfOrigin:a,excludedDeliveryDays:a,canBeBought:c,isNew:b,weightMargin:a
----
-pagne-blanc-de-blancs-brut",description:a,subtitle:a,ingredients:a,nutrients:a,nutriscore:a,variation:[],packOptions:[],tags:[]},{id:27898,name:cu,sellingData:{price:299,vat:p,pricePerUnit:{price:997,unit:_},bundle:{unit:$,quantity:g,content:300,netContent:a,isVariable:b}},maxQtyPerOrder:a,maxBuyableQuantity:aB,countryOfOriginInitials:a,countryOfOrigin:a,excludedDeliveryDays:a,canBeBought:c,isNew:b,weightMargin:a,alc
----
--fruit-mix",description:a,subtitle:"300G Frozen Mixed Red Fruits",ingredients:a,nutrients:a,nutriscore:a,variation:[],packOptions:[{id:Y,packQuantity:k,computedPriceCents:2990,discountedPriceCents:a}],tags:[{id:w,name:"Frozen",type:A,isPublished:c,image:{id:w,url:"https:\u002F\u002Fluxcaddy-production.s3.eu-central-1.amazonaws.com\u002Fimages\u002Ftag\u002F2\u002Ficon\u002Fdefault\u002Fsurgele-1682000083.png",locale:
----
-oduction.s3.eu-central-1.amazonaws.com\u002Fimages\u002Ftag\u002F2\u002Ficon\u002Fdefault\u002Flarge_surgele-1682000083.png"}]}}]},{id:537,name:cv,sellingData:{price:383,vat:p,pricePerUnit:{price:1824,unit:_},bundle:{unit:$,quantity:g,content:bf,netContent:a,isVariable:b}},maxQtyPerOrder:a,maxBuyableQuantity:n,countryOfOriginInitials:a,countryOfOrigin:a,excludedDeliveryDays:a,canBeBought:c,isNew:b,weightMargin:a,alco
----
-d seed, Vinegar, Salt, Green pepper (3%), Antioxidant, Acid, Spice, E224, E330",nutrients:a,nutriscore:a,variation:[],packOptions:[{id:Y,packQuantity:n,computedPriceCents:4596,discountedPriceCents:a}],tags:[{id:t,name:aA,type:j,isPublished:c,image:{id:t,url:be,locale:f}}]},{id:31708,name:cw,sellingData:{price:895,vat:r,pricePerUnit:{price:ct,unit:s},bundle:{unit:s,quantity:g,content:n,netContent:a,isVariable:b}},maxQ
----
-s-8-4-free",description:a,subtitle:"Piles alcalines",ingredients:a,nutrients:a,nutriscore:a,variation:[],packOptions:[],tags:[]},{id:29136,name:cx,sellingData:{price:au,vat:p,pricePerUnit:{price:au,unit:s},bundle:{unit:s,quantity:g,content:g,netContent:a,isVariable:b}},maxQtyPerOrder:a,maxBuyableQuantity:a,countryOfOriginInitials:a,countryOfOrigin:a,excludedDeliveryDays:a,canBeBought:c,isNew:b,weightMargin:a,alcoholP
----
-e:{id:F,url:cC,locale:f}},{id:o,name:aD,type:j,isPublished:c,image:{id:o,url:cD,locale:f}},{id:q,name:as,type:at,isPublished:c}]},{id:3939,name:cE,sellingData:{price:438,vat:p,pricePerUnit:{price:2305,unit:_},bundle:{unit:$,quantity:g,content:190,netContent:a,isVariable:b}},maxQtyPerOrder:a,maxBuyableQuantity:C,countryOfOriginInitials:a,countryOfOrigin:a,excludedDeliveryDays:a,canBeBought:c,isNew:b,weightMargin:a,alc
----
-r, mustard seeds, brandy vinegar, sea salt,\nCane sugar, MUSTARD flour, spices",nutrients:a,nutriscore:a,variation:[],packOptions:[{id:Y,packQuantity:n,computedPriceCents:5256,discountedPriceCents:a}],tags:[{id:g,name:cm,type:A,isPublished:c,image:{id:g,url:cn,locale:f,formats:[{size:h,url:co},{size:i,url:cp}]}},{id:G,name:av,type:A,isPublished:c,image:{id:aw,url:ax,locale:f,formats:[{size:h,url:ay},{size:i,url:az}]}
----
-w,url:ax,locale:f,formats:[{size:h,url:ay},{size:i,url:az}]}},{id:t,name:aA,type:j,isPublished:c,image:{id:t,url:be,locale:f}}]},{id:25729,name:cF,sellingData:{price:574,vat:p,pricePerUnit:{price:3959,unit:_},bundle:{unit:$,quantity:g,content:145,netContent:a,isVariable:b}},maxQtyPerOrder:a,maxBuyableQuantity:a,countryOfOriginInitials:a,countryOfOrigin:a,excludedDeliveryDays:a,canBeBought:c,isNew:b,weightMargin:a,alc
----
-ublished:c},{id:ab,name:aA,type:I,isPublished:c},{id:aF,name:aD,type:I,isPublished:c},{id:bi,name:"Soya",type:I,isPublished:c}]},{id:31383,name:cG,sellingData:{price:985,vat:r,pricePerUnit:{price:328,unit:s},bundle:{unit:s,quantity:g,content:p,netContent:a,isVariable:b}},maxQtyPerOrder:a,maxBuyableQuantity:w,countryOfOriginInitials:cH,countryOfOrigin:cI,excludedDeliveryDays:a,canBeBought:c,isNew:c,weightMargin:a,alco
+13
+STOP 429
+/en/categories/121/fruit-and-vegetables
+/en/categories/13/butcher
+/en/categories/163/seafood
+/en/categories/2/dairy-products
+/en/categories/14/bakery
+/en/categories/334/deep-frozen
+/en/categories/3/savoury-groceries
+/en/categories/5059/sweet-groceries
+/en/categories/5668/specialties-from-the-world
+/en/categories/150/organic-products
+/en/categories/5/fruits
+/en/categories/101/vegetables
+/en/categories/128/fresh-herbs-spices

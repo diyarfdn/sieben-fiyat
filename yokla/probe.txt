@@ -1,304 +1,0 @@
-== www.supermarches-match.fr
-ERR ENOTFOUND
-
-== www.greenweez.com
-robots 200 all:true names-ai-bots:true https://www.greenweez.com/robots.txt | Disallow: /*cbd* ; Disallow: / ; Disallow: / ; Allow: /$ ; Allow: /api/ucp/ ; Allow: /llms.txt ; Allow: /.well-known/ ; Allow: /sitemap.xml ; Allow: /sitemap-index.xml ; Allow: /sitemaps/ ; Allow: /produit/ ; Allow: /categorie/ ; Allow: /marque/ ; Allow: /vendeur/ ; Allow: /recherche/f/ ; Allow: /green-week ; Allow: /agriculture-regenerative ; Allow: /aide-contact ; Allow: /b2b/espace-entreprises ; Allow: /b2b/espace-fournisseurs ; Allow: /benvenuto ; Allow: /couches-marque-greenweez ; Allow: /engagements/actu-presse-media ; Allow: /engagements/nos-marques ; Allow: /engagements/qui-sommes-nous
-home 403 5662 https://www.greenweez.com/ CHALLENGE 
-
-== www.franprix.fr
-robots 403 html 2838 https://www.franprix.fr/robots.txt
-
-== www.cora.fr
-robots 200 all:true names-ai-bots:false https://www.cora.fr/robots.txt | Disallow: /*/NW-*/NW-* ; Disallow: /*sortby=* ; Disallow: /*?*gotoProductPage= ; Disallow: /*dreux/compte-client/inscription.html ; Disallow: /*apple-touch-icon-114x114.png ; Disallow: /commander.html ; Disallow: /panier ; Disallow: /recherche* ; Disallow: /index.php* ; Disallow: /ads.txt ; Disallow: /api* ; Disallow: /mon-compte*
-home 200 30061 https://www.cora.fr/  "https://fonts.googleapis.com" "https://fonts.googleapis.com/css2?family=Figtree:wght@300..900&display=swap"
-map https://www.cora.fr/sitemap.xml 403 0 
-0 urls
-
-== www.labellevie.com
-robots 200 all:true names-ai-bots:true https://www.labellevie.com/robots.txt | Allow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: /
-home 200 201272 https://www.labellevie.com/  "https://fonts.googleapis.com"
-map https://www.labellevie.com/sitemap.xml 200 20633 https://www.labellevie.com/
-20633 urls
-page 429 178 https://www.labellevie.com/produit/4189/camembert-de-normandie-abbaye-reaux-aop-au-lait-cru-environ-250-g {"name":"429 Too Many Requests","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-page 429 178 https://www.labellevie.com/produit/20364/creme-liquide-entiere-uht-bio-30-mg-pf-lait-plaisirs-3-x-20-cl {"name":"429 Too Many Requests","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-page 200 91060 https://www.labellevie.com/produit/26129/petits-clafoutis-aux-abricots-la-laitiere-4-x-85-g {"name":"Petits clafoutis aux abricots, La Laitière (4 x 85 g)","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-
-== www.picard.fr
-robots 200 all:true names-ai-bots:true https://www.picard.fr/robots.txt | Disallow: /on/demandware.store/ ; Disallow: /*BzvReviews- ; Disallow: /*Product-Print?pid= ; Disallow: /*Wishlist-AddFavorite?pid= ; Disallow: /*Wishlist-Print?wlid= ; Disallow: /*Wishlist-Show ; Disallow: /*/Account-Show ; Disallow: /*/Cart-Show ; Disallow: /*/Login-Show ; Disallow: /*/Picardetmoi-Join ; Disallow: /*/Page-Show ; Disallow: /*/Search-Show ; Disallow: /*/recherche ; Allow: /*/fr_FR/Search-ShowInspiration?step=ingredient ; Allow: /*/fr_FR/Search-ShowInspiration?step=noidea ; Disallow: *?fdid=* ; Disallow: *?prefn1=* ; Disallow: *prefv1=* ; Disallow: *srule= ; Disallow: /*?fdid= ; Disallow: /*?prefn1= ; Disallow: /*prefv1= ; Disallow: /*&sortFilter= ; Disallow: /*viewAll= ; Disallow: /*srule=
-home 200 925623 https://www.picard.fr/  
-map https://www.picard.fr/sitemap_0.xml 200 3413 https://www.picard.fr/astuces/beurre-aux-saveurs-d-asie-A0008.html
-3413 urls
-page 200 416386 https://www.picard.fr/produits/tomates-farcies-R1745.html {"name":"Tomates farcies","size":"","unit":"","price":null,"was":null} ld:true next:false | 
-page 200 443776 https://www.picard.fr/produits/ecrasee-marron-courge-butternut-cranberry-000000000000050969.html {"name":"Ecras&eacute; marron, courge butternut, cranberry","size":"","unit":"","price":null,"was":null} ld:true next:false | 
-page 200 425858 https://www.picard.fr/produits/rose-chocolat-lait-000000000000085984.html {"name":"La rose au chocolat au lait","size":"","unit":"","price":null,"was":null} ld:true next:false | 
-
-== www.dekamarkt.nl
-robots 200 all:true names-ai-bots:false https://www.dekamarkt.nl/robots.txt | Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: /misc/cookies ; Disallow: /misc/default ; Disallow: /misc/rental ; Disallow: /misc/specific ; Allow: /
-home 200 501368 https://www.dekamarkt.nl/  "https://cms-api.dekamarkt.nl" "https://cms-api.dekamarkt.nl/api/v1/" "https://api.dekamarkt.nl/v1/" "https://customers-api.dekamarkt.nl/gateway/accounts" "https://cms-api.dekamarkt.nl/api/v1/"
-map https://www.dekamarkt.nl/sitemap.xml 200 3 https://www.dekamarkt.nl/categories-and-items-sitemap.xml
-map https://www.dekamarkt.nl/categories-and-items-sitemap.xml 200 322 https://www.dekamarkt.nl/services/klantenservice
-map https://www.dekamarkt.nl/products-sitemap.xml 200 10059 https://www.dekamarkt.nl/boodschappen/producten/dranken-sap-koffie-thee/bier/heineken-pilsener-krat-24-x-300-ml/6
-map https://www.dekamarkt.nl/stores-sitemap.xml 200 105 https://www.dekamarkt.nl/winkels/heemskerk/kerkweg/0bae7fd7-e068-421f-9ed5-74f48ced58ee
-10486 urls
-page 404 347061 https://www.dekamarkt.nl/boodschappen/producten/brood-beleg-koek/broodbeleg/orinoko-hazelnootpasta-350-g/38 {"name":"DekaMarkt","size":"","unit":"per l","price":null,"was":null} ld:false next:false | 
-page 404 347082 https://www.dekamarkt.nl/boodschappen/producten/zuivel-kaas/melk-karnemelk/arla-halfvolle-lactose-vrije-melk-drank-1-liter/22741 {"name":"DekaMarkt","size":"","unit":"per l","price":null,"was":null} ld:false next:false | 
-page 404 347096 https://www.dekamarkt.nl/boodschappen/producten/aardappelen-groente-fruit/groenteconserven/deli-di-paolo-semi-zongedroogde-tomaten-180-g/65717 {"name":"DekaMarkt","size":"","unit":"per l","price":null,"was":null} ld:false next:false | 
-
-== mon-marche.fr
-robots 200 all:true names-ai-bots:true https://www.mon-marche.fr/robots.txt | Allow: / ; Allow: /categorie/ ; Allow: /entreprise/ ; Allow: /recette/ ; Allow: /produit/ ; Allow: /info/ ; Allow: /nous/ ; Disallow: /account/ ; Disallow: /client/ ; Disallow: /panier/ ; Disallow: /checkout/ ; Disallow: wstest= ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: /
-home 200 274479 https://www.mon-marche.fr/  
-map https://www.mon-marche.fr/api/sitemap.xml 200 5010 https://www.mon-marche.fr
-map https://www.mon-marche.fr/sitemap.xml 200 247 https://www.mon-marche.fr/hub/guide-pommes-poires
-5257 urls
-page 200 295135 https://www.mon-marche.fr/produit/la-courge-butternut-1 {"name":"La Courge butternut","size":"","unit":"2,59 €/kg","price":4.4,"was":null} ld:true next:true | ":"https://www.mon-marche.fr/produit/la-courge-butternut-1","price":"4.40","priceCurrency":"EUR","priceValidUntil":"2027-01-02T21:46:58.91 ## q2Cc","name":"Courges et légumes anciens"}],"pricing":{"sellPrices":{"perGranularity":{"net":440,"dutyFree":417,"unit":"count","pieces":1,
-page 200 298938 https://www.mon-marche.fr/produit/la-tomate-divinina-hve-1 {"name":"La Tomate divinina  HVE","size":"","unit":"8,59 €/kg","price":8.59,"was":null} ld:true next:true | https://www.mon-marche.fr/produit/la-tomate-divinina-hve-1","price":"8.59","priceCurrency":"EUR","priceValidUntil":"2027-01-02T21:47:01.25 ## :"bfNrTgEbA4pt4nzkPZRqM","name":"Tomates"}],"pricing":{"sellPrices":{"perGranularity":{"net":859,"dutyFree":814,"unit":"kg","pieces":1,"cu
-page 200 296630 https://www.mon-marche.fr/produit/le-chocolat-au-lait-boella-sorrisi {"name":"Le Chocolat au lait \"Boella & Sorrisi\"","size":"","unit":"53,13 €/kg","price":4.25,"was":null} ld:true next:true | w.mon-marche.fr/produit/le-chocolat-au-lait-boella-sorrisi","price":"4.25","priceCurrency":"EUR","priceValidUntil":"2027-01-02T21:47:02.47 ## W6onwg","name":"Chocolats et confiseries"}],"pricing":{"sellPrices":{"perGranularity":{"net":425,"dutyFree":354,"unit":"count","pieces":1,
-
-== www.spar.nl
-robots 200 all:true names-ai-bots:false https://www.spar.nl/robots.txt | Allow: / ; Allow: /remote/store/select/* ; Allow: /remote/select-store/* ; Disallow: /remote/* ; Disallow: /betalen/* ; Disallow: /build/* ; Disallow: *?ms_fk_ ; Disallow: *?term ; Allow: *channable
-home 200 71251 https://www.spar.nl/  
-map https://www.spar.nl/sitemap.xml 200 7 https://www.spar.nl/sitemap/products.xml
-map https://www.spar.nl/sitemap/products.xml 200 8819 https://www.spar.nl/remia-tosti-spread-1000055/
-map https://www.spar.nl/sitemap/recipes.xml 200 10278 https://www.spar.nl/recepten/arepas-reina-pepiada-1/
-map https://www.spar.nl/sitemap/categories.xml 200 755 https://www.spar.nl/boodschappen/bakkerij/
-map https://www.spar.nl/sitemap/stores.xml 200 420 https://www.spar.nl/winkels/spar-hoogwoud-11/
-map https://www.spar.nl/sitemap/press.xml 200 36 https://www.spar.nl/persberichten/spar-is-er-ook-nu-voor-jou-1140/
-20308 urls
-page 200 83170 https://www.spar.nl/padifood-tomatensoep-chinees-9159559/ {"name":"Padifood tomatensoep Chinees","size":"","unit":"","price":3.69,"was":null} ld:true next:false | [{ "name": "Padifood tomatensoep Chinees", "id": "9159559", "price": "3.69", "brand": "Padifood", "category": "soepen, conserven, smaakmak ## 085120109", "sku": "9159559", "offers": { "@type": "Offer", "priceCurrency": "EUR", "url": "https://www.spar.nl/padifood-tomatensoep-chinees-91595
-page 200 55567 https://www.spar.nl/foodclub-latte-small-9270324/ {"name":"FoodClub Latte Small","size":"","unit":"","price":2,"was":null} ld:true next:false | ducts": [{ "name": "FoodClub Latte Small", "id": "9270324", "price": "2.00", "brand": "FoodClub", "category": "", "twid": "249389" }] } }  ## : "517605", "sku": "9270324", "offers": { "@type": "Offer", "priceCurrency": "EUR", "url": "https://www.spar.nl/foodclub-latte-small-9270324/", "p
-page 200 55736 https://www.spar.nl/foodclub-latte-met-haverdrank-9270343/ {"name":"FoodClub Latte Met haverdrank","size":"","unit":"","price":3,"was":null} ld:true next:false | { "name": "FoodClub Latte Met haverdrank", "id": "9270343", "price": "3.00", "brand": "FoodClub", "category": "", "twid": "249408" }] } }  ## : "517620", "sku": "9270343", "offers": { "@type": "Offer", "priceCurrency": "EUR", "url": "https://www.spar.nl/foodclub-latte-met-haverdrank-9270
-
-== www.lafourche.fr
-robots 200 all:true names-ai-bots:false https://shop.lafourche.fr/robots.txt | Allow: / ; Allow: /products/account ; Allow: /products/orders ; Allow: /products/checkout ; Allow: /*/products/account ; Allow: /*/products/orders ; Allow: /*/products/checkout ; Allow: /collections/account ; Allow: /collections/orders ; Allow: /collections/checkout ; Allow: /*/collections/account ; Allow: /*/collections/orders ; Allow: /*/collections/checkout ; Allow: /pages/checkout ; Allow: /*/pages/checkout ; Allow: /blogs/*account ; Allow: /blogs/*orders ; Allow: /blogs/*checkout ; Allow: /*/blogs/*account ; Allow: /*/blogs/*orders ; Allow: /*/blogs/*checkout ; Disallow: /admin ; Disallow: /cart/ ; Disallow: /*/cart/ ; Disallow: /buy/
-home 200 81704 https://shop.lafourche.fr/  
-map https://shop.lafourche.fr/sitemap.xml 200 10 https://shop.lafourche.fr/sitemap_agentic_discovery.xml
-map https://shop.lafourche.fr/sitemap_agentic_discovery.xml 200 1 https://shop.lafourche.fr/agents.md
-map https://shop.lafourche.fr/sitemap_products_1.xml?from=721194123324&to=4381873012871 200 1001 https://shop.lafourche.fr/
-map https://shop.lafourche.fr/sitemap_products_2.xml?from=4381874028679&to=5239984291975 200 1000 https://shop.lafourche.fr/products/bambaw-essuie-tout-reutilisable-en-bambou-zero-dechet
-map https://shop.lafourche.fr/sitemap_products_3.xml?from=5239984324743&to=6633230729351 200 1000 https://shop.lafourche.fr/products/la-fourche-1kg-de-risotto-bio-en-vrac
-map https://shop.lafourche.fr/sitemap_products_4.xml?from=6633230794887&to=6817468579975 200 1000 https://shop.lafourche.fr/products/green-attitude-mini-torsades-bio-0-25kg
-4002 urls
-page 200 72333 https://shop.lafourche.fr/products/petits-pots-carotte-courge-butternut-poulet-riz-des-6-mois {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | tomer":null,"cart":null,"checkout":null,"productVariants":[{"price":{"amount":2.91,"currencyCode":"EUR"},"product":{"title":"Petits pots C ## ee4debd90fc52310acbea26fa2bc3059d2e6a795.jpg?v=1673444944"},"price":{"amount":2.91,"currencyCode":"EUR"},"sku":"2-BAB-119","title":"Defaul
-page 200 72273 https://shop.lafourche.fr/products/laboratoire-gravier-base-lait-corporel-500ml-bio {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | tomer":null,"cart":null,"checkout":null,"productVariants":[{"price":{"amount":8.24,"currencyCode":"EUR"},"product":{"title":"Base Lait Cor ## c3d_23fdd685-7727-4b2b-aef6-8aa5024c2d47.jpg?v=1670978921"},"price":{"amount":8.24,"currencyCode":"EUR"},"sku":"3-GRA-183","title":"Defaul
-page 200 71790 https://shop.lafourche.fr/products/grandeur-nature-veloute-de-tomates-de-provence-bio-1l {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | tomer":null,"cart":null,"checkout":null,"productVariants":[{"price":{"amount":3.87,"currencyCode":"EUR"},"product":{"title":"Velouté de To ## 09b_0f7ddb02-6208-4f6e-a992-325c10dd1bc6.jpg?v=1670980117"},"price":{"amount":3.87,"currencyCode":"EUR"},"sku":"1-GDN-119","title":"Defaul
-
-== www.ekoplaza.nl
-robots 403 html 383 https://www.ekoplaza.nl/robots.txt
-
-== www.britishcornershop.co.uk
-robots 200 all:true names-ai-bots:false https://www.britishcornershop.co.uk/robots.txt | Disallow: /add_to_basket.asp ; Disallow: /add_to_favourites.asp
-home 403 4558 https://www.britishcornershop.co.uk/ CHALLENGE 
-
-== www.spar.co.uk
-robots 200 all:true names-ai-bots:false https://www.spar.co.uk/robots.txt | Disallow: /umbraco/*
-home 403 5395 https://www.spar.co.uk/ CHALLENGE 
-
-== www.volgshop.ch
-robots 200 html 4461 https://www.volgshop.ch/robots.txt/
-robots 200 all:true names-ai-bots:false https://www.volgshop.ch/robots.txt/ | 
-home 200 4461 https://www.volgshop.ch/ CHALLENGE 
-map https://www.volgshop.ch/sitemap.xml 200 0 
-0 urls
-
-== www.aligro.ch
-robots 200 all:true names-ai-bots:false https://www.aligro.ch/robots.txt | Disallow: /admin ; Disallow: /admin2 ; Disallow: /adminlte ; Disallow: /vadmin ; Disallow: /panier ; Disallow: /panier/check-out
-home 200 186451 https://www.aligro.ch/  
-map https://www.aligro.ch/sitemap.xml 404 0 
-0 urls
-
-== www.coop.nl
-robots 200 html 2320 https://www.plus.nl/
-robots 200 all:true names-ai-bots:false https://www.plus.nl/ | 
-home 200 2320 https://www.plus.nl/  
-map https://www.coop.nl/sitemap.xml 200 0 
-0 urls
-
-== www.farmfoods.co.uk
-robots 404 html 196 https://www.farmfoods.co.uk/robots.txt
-robots 404 all:true names-ai-bots:false https://www.farmfoods.co.uk/robots.txt | 
-home 200 23520 https://www.farmfoods.co.uk/  
-map https://www.farmfoods.co.uk/sitemap.xml 404 0 
-0 urls
-
-== www.poiesz-supermarkten.nl
-robots 200 all:true names-ai-bots:false https://www.poiesz-supermarkten.nl/robots.txt | Disallow: / ; Disallow: / ; Disallow: / ; Disallow: /misc/cookies ; Disallow: /misc/default ; Disallow: /misc/rental ; Disallow: /misc/specific ; Allow: /
-home 200 21269 https://www.poiesz-supermarkten.nl/  
-map https://www.poiesz-supermarkten.nl/sitemap.xml 200 881 https://www.poiesz-supermarkten.nl/poiesz
-881 urls
-page 200 26528 https://www.poiesz-supermarkten.nl/gebak/klein-gebak/appeltaartpuntenmix {"name":"Gebak","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-page 200 26352 https://www.poiesz-supermarkten.nl/spaarcadeaus/uitjes/ijsbeelden-festival-2027 {"name":"IJsbeelden Festival 2027","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-
-== www.crisp.nl
-robots 200 all:true names-ai-bots:false https://crisp.nl/robots.txt | 
-home 200 105454 https://crisp.nl/  
-map https://crisp.nl/sitemap.xml 200 9 https://crisp.nl/
-9 urls
-page 200 140990 https://crisp.nl/lunch-en-fruit-op-kantoor {"name":"Lunch op kantoor, met smaak","size":"Een lunch met smaak - waar je al vanaf 9 uur naar uitkijkt. Met knisperverse salades, brood dat 's ochtends vroeg gebakken is en fruit dat net van de boom komt.","unit":"per l","price":null,"was":null} ld:false next:false | 
-page 200 202305 https://crisp.nl/weekbox {"name":"De maaltijdbox die nooit verveelt","size":"","unit":"","price":null,"was":null} ld:false next:false | ,"color":{"color":"#1BA690","name":"greenThree"}}}]}}},"heroPriceLabel":{"basePrice":"47.99","price":"24.00"},"faqBlocks":[{"question":"Tussen
-
-== www.spar.ch
-robots 200 all:true names-ai-bots:false https://www.spar.ch/robots.txt | Allow: / ; Disallow: /typo3/ ; Disallow: /typo3conf/ ; Allow: /typo3conf/ext/ ; Allow: /typo3temp/ ; Allow: /sitemap.xml ; Disallow: /*?id=* ; Disallow: /*cHash ; Disallow: /*tx_powermail_pi1 ; Disallow: /*tx_form_formframework ; Disallow: /fileadmin/Intern_nicht_indexiert/ ; Disallow: /intranet_files/
-home 200 1769319 https://www.spar.ch/  
-map https://www.spar.ch/sitemap.xml 200 11 https://www.spar.ch/sitemap.xml?sitemap=products&cHash=261d238f56177222614673d8e3adc23f
-map https://www.spar.ch/sitemap.xml?sitemap=products&cHash=261d238f56177222614673d8e3adc23f 200 667 https://www.spar.ch/sortiment/artikel/spar-n1-orangensaft-gekuehlt
-map https://www.spar.ch/sitemap.xml?sitemap=pages&cHash=410fb078ff0b5682d483726d0969d757 200 99 https://www.spar.ch/
-map https://www.spar.ch/sitemap.xml?sitemap=blog&cHash=819565da9fbf49c829aec56ca20d25bc 200 226 https://www.spar.ch/blog/detail/frisch-aus-der-nachbarschaft
-map https://www.spar.ch/sitemap.xml?sitemap=markets&cHash=08df2849a5289236cfdee16b790213d7 200 245 https://www.spar.ch/standorte/detail/sm-disentis-muster
-map https://www.spar.ch/sitemap.xml?sitemap=wines&cHash=c38e29975afe16ab1a7208796213f3d6 200 138 https://www.spar.ch/trinkgenuss/winzer-und-weine/weine/wein/fendant-aoc
-1375 urls
-page 200 1758172 https://www.spar.ch/sortiment/artikel/spar-natural-bio-milchdrink {"name":"SPAR Natural Bio Milchdrink","size":"","unit":"27/l","price":null,"was":null} ld:true next:false | 
-page 200 1971897 https://www.spar.ch/sortiment/artikel/spar-milchdrink-pasteurisiert-25 {"name":"SPAR Milchdrink pasteurisiert 2.5%","size":"","unit":"27/l","price":null,"was":null} ld:true next:false | 
-page 200 1755397 https://www.spar.ch/sortiment/artikel/fresh-to-go-getrocknete-tomaten {"name":"Fresh to Go getrocknete Tomaten","size":"","unit":"27/l","price":null,"was":null} ld:true next:false | 
-
-== www.e-leclerc.lu
-ERR ECONNRESET
-
-== www.extra24.is
-robots 404 html 2086 https://www.extra.is/robots.txt
-robots 404 all:true names-ai-bots:false https://www.extra.is/robots.txt | 
-home 404 2359 https://www.extra.is/  
-map https://www.extra24.is/sitemap.xml 404 0 
-0 urls
-
-== www.prisverslun.is
-robots 200 html 148880 https://prisarar.is/
-robots 200 all:true names-ai-bots:false https://prisarar.is/ | 
-home 200 148880 https://prisarar.is/  
-map https://www.prisverslun.is/sitemap.xml 200 0 
-0 urls
-
-== www.fjardarkaup.is
-robots 200 all:true names-ai-bots:false https://www.fjardarkaup.is/robots.txt | 
-home 200 140214 https://www.fjardarkaup.is/  
-map http://www.fjardarkaup.is/sitemap.xml 200 185 http://www.fjardarkaup.is/afmælisleikur
-185 urls
-page 200 75300 http://www.fjardarkaup.is/jolauppskrift-brakandi-muna-marengstoppar {"name":"Brakandi Muna marengstoppar","size":"","unit":"","price":null,"was":null} ld:true next:false | 
-page 200 68350 http://www.fjardarkaup.is/heilsudagar-haust-2021 {"name":"","size":"","unit":"","price":null,"was":null} ld:true next:false | 
-
-== www.luxcaddy.lu
-robots 200 all:true names-ai-bots:true https://www.luxcaddy.lu/robots.txt | Allow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: /
-home 200 474983 https://luxcaddy.lu/en  
-map https://www.luxcaddy.lu/sitemap.xml 200 104 https://luxcaddy.lu/de
-104 urls
-page 404 194711 https://luxcaddy.lu/fr/auth/register/details {"name":"404","size":"Page not found","unit":"","price":null,"was":null} ld:false next:false | _cart:"Ajouter au panier",pack_of:"Pack de {qty}",pack_unit_price:"{price}\u002Fu",pack_options_title:"Options pack",unit_item:"1 pce",a ## nsactionStatus:"Statut",items:{quantity:N,product:"Produit",price:"Prix"},actions:{download_invoice:"Télécharger la facture",add_all_to_
-page 404 193695 https://luxcaddy.lu/lb/auth/register/details {"name":"404","size":"Page not found","unit":"","price":null,"was":null} ld:false next:false | nsactionStatus:E,items:{quantity:"Unzuel",product:"Produit",price:"Präis"},actions:{download_invoice:"Rechnung eroflueden",add_all_to_ca
-
-== www.naturata.lu
-robots 404 html 46910 https://www.naturata.lu/de/robots.txt
-robots 404 all:true names-ai-bots:false https://www.naturata.lu/de/robots.txt | 
-home 200 446702 https://www.naturata.lu/de/  
-map https://www.naturata.lu/sitemap.xml 200 390 https://www.oikopolis.lu/de/deals/neue-biog-suppen
-390 urls
-page 200 885788 https://www.oikopolis.lu/de/medias/gallery/biog-molkerei-der-weg-der-bio-milchprodukte {"name":"Fotogalerie","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-
-== www.nemlig.com
-robots 200 all:true names-ai-bots:true https://www.nemlig.com/robots.txt | Disallow: /*?search= ; Disallow: /*&search= ; Disallow: /*?q= ; Disallow: /*&q= ; Disallow: /soeg$ ; Disallow: /soeg? ; Disallow: /*?sort= ; Disallow: /*&sort= ; Disallow: /*?filter= ; Disallow: /*&filter= ; Disallow: /checkout/ ; Disallow: /*?search= ; Disallow: /*&search= ; Disallow: /*?q= ; Disallow: /*&q= ; Disallow: /*?sort= ; Disallow: /*&sort= ; Disallow: /*?filter= ; Disallow: /*&filter= ; Disallow: /checkout/ ; Disallow: /*(dialog ; Disallow: /*%28dialog ; Disallow: /*?search= ; Disallow: /*&search= ; Disallow: /*?q=
-home 200 1780442 https://www.nemlig.com/  
-map https://www.nemlig.com/sitemap/products.xml 200 13769 https://www.nemlig.com/produkt/5050925
-map https://www.nemlig.com/sitemap/categories.xml 200 657 https://www.nemlig.com/kategori/ris-pasta-konserves/oliven
-map https://www.nemlig.com/sitemap/cmsPages.xml 200 534 https://www.nemlig.com/aktuelt-og-saeson
-map https://www.nemlig.com/sitemap/recipes.xml 200 139 https://www.nemlig.com/maaltider/kategorier/aftensmad
-map https://www.nemlig.com/sitemap/recipeDetailPages.xml 200 1581 https://www.nemlig.com/maaltider/opskrift/1-dej-3-slags-julesmaakager-98004128
-map https://www.nemlig.com/sitemap/recipeFilterPages.xml 200 84 https://www.nemlig.com/maaltider/temaer/aebler
-16764 urls
-page 200 746958 https://www.nemlig.com/kategori/ris-pasta-konserves/ketchup-mayonnaise-og-dressinger/fastfood-dressinger {"name":"Fastfood-dressinger","size":"","unit":"","price":null,"was":null} ld:true next:false | ion":"Tilbudsperiode"},"guarantee":{"title":"Reklamation"}},"price":{"textCommaDash":"{0},-","textDiscountA11y":"nedsat med {0}","textCurr ## ncy":"{0} kr"},"units":{"textPriceVolume":"kr.\u002Fl","textPriceWeight":"kr.\u002Fkg","textPricePiece":"kr.\u002Fstk","textPriceLength":"kr.\u
-
-== www.spar.no
-robots 200 all:true names-ai-bots:false https://spar.no/robots.txt | Allow: / ; Disallow: /vero-tester ; Disallow: /alle-komponenter
-home 200 177682 https://spar.no/  "https://api.ngdata.no\"
-map https://spar.no/sitemap.xml 200 23 https://spar.no/sitemap/content.xml
-map https://spar.no/sitemap/content.xml 200 516 https://spar.no
-map https://spar.no/sitemap/recipes.xml 200 1019 https://spar.no/oppskrifter/host
-map https://spar.no/sitemap/product-category/1.xml 200 1025 https://spar.no/varer/drikke
-map https://spar.no/sitemap/product-category/2.xml 200 754 https://spar.no/varer/middagstilbehor
-map https://spar.no/sitemap/product-category/3.xml 200 86 https://spar.no/varer/fisk-og-skalldyr
-3400 urls
-page 200 243628 https://spar.no/varer/fisk-og-skalldyr/skalldyr/scampi/torpedo-prawns-7042961016426 {"name":"Torpedo Prawns","size":"160G","unit":"","price":44.9,"was":null} ld:true next:false | mpi/torpedo-prawns-7042961016426","offers":{"@type":"Offer","price":"44.9","priceCurrency":"NOK","availability":"https://schema.org/OutOfS
-page 200 210233 https://spar.no/varer/fisk-og-skalldyr/fisk/laks/laks-rokt/laks-rokt-7035620005329 {"name":"Laks Røkt","size":"100G","unit":"","price":44.9,"was":null} ld:true next:false | aks-rokt/laks-rokt-7035620005329","offers":{"@type":"Offer","price":"44.9","priceCurrency":"NOK","availability":"https://schema.org/OutOfS
-
-== www.mathem.se
-robots 200 all:true names-ai-bots:true https://www.mathem.se/robots.txt | Disallow: /*/?*filter_* ; Disallow: /*/cart/partial/ ; Disallow: /*/cart/products/ ; Disallow: /*/cart/toggle/ ; Disallow: /*/checkout/ ; Disallow: /*/delivery/ajax/delivery-availability/ ; Disallow: /*/shopping-lists/ajax/0/products/ ; Disallow: /*/shopping-lists/ajax/new/ ; Disallow: /*/support/product-suggestion/ ; Disallow: /*/user/login/? ; Disallow: /*/user/verify/? ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: /
-home 200 532461 https://www.mathem.se/se/  "https://1teetjp9.apicdn.sanity.io\"
-map https://www.mathem.se/sitemap.xml 200 25 https://www.mathem.se/sitemap/sv/brands/1.xml
-map https://www.mathem.se/sitemap/sv/brands/1.xml 200 1000 https://www.mathem.se/se/products/brand/923-7up/
-map https://www.mathem.se/sitemap/sv/brands/2.xml 200 386 https://www.mathem.se/se/products/brand/1230-pfanner/
-map https://www.mathem.se/sitemap/sv/flat/1.xml 200 380 https://www.mathem.se/se/
-map https://www.mathem.se/sitemap/sv/product-categories/1.xml 200 1000 https://www.mathem.se/se/categories/1-frukt-gront/
-map https://www.mathem.se/sitemap/sv/product-categories/2.xml 200 137 https://www.mathem.se/se/categories/1160-nyar/1170-festliga-drycker/
-2903 urls
-page 200 282815 https://www.mathem.se/se/products/brand/3624-butter/ {"name":"Butter","size":"","unit":"635,71 kr /kg","price":null,"was":null} ld:true next:false | 
-page 200 288266 https://www.mathem.se/se/products/brand/5076-latteria-sociale-mantova/ {"name":"Latteria Sociale Mantova","size":"","unit":"293,00 kr /kg","price":null,"was":null} ld:true next:false | 
-page 200 313032 https://www.mathem.se/se/products/brand/5019-roslagsmjolk/ {"name":"Roslagsmjölk","size":"","unit":"22,95 kr /kg","price":null,"was":null} ld:true next:false | 
-
-== www.meny.no
-robots 200 all:true names-ai-bots:false https://meny.no/robots.txt | Allow: / ; Disallow: /maler/* ; Disallow: /hjem ; Disallow: /forsettelsesforsikring-niva-3-for-butikkmedarbeider ; Disallow: /maler ; Disallow: /testing ; Disallow: /testing/* ; Disallow: /fordeler-bedrift ; Disallow: /forsettelsesforsikring-niva-4-for-kjopmann ; Disallow: /joacim-tester ; Disallow: /info/pameldt-nyhetsbrev ; Disallow: /konkurranser/tidligere-vinnere ; Disallow: /info/avvik-bonus ; Disallow: /info/takk ; Disallow: /info/bekreftelse-5-bonus ; Disallow: /konkurranser/konkurranseregler-spinn-og-vinn ; Disallow: /info/avmeldt-nyhetsbrev ; Disallow: /faq/avmelding-sms-nyhetsbrev ; Disallow: /varer/tema/kampanje-ferdig ; Disallow: /varer/merkevarer/stor ; Disallow: /varer/merkevarer/liten ; Disallow: /forsiden ; Disallow: /forside
-home 200 251755 https://meny.no/  "https://api.ngdata.no\"
-map https://meny.no/sitemap.xml 200 23 https://meny.no/sitemap/content.xml
-map https://meny.no/sitemap/content.xml 200 2126 https://meny.no
-map https://meny.no/sitemap/recipes.xml 200 3075 https://meny.no/oppskrifter/konfekt
-map https://meny.no/sitemap/product-category/1.xml 200 1025 https://meny.no/varer/drikke
-map https://meny.no/sitemap/product-category/2.xml 200 1019 https://meny.no/varer/middagstilbehor
-map https://meny.no/sitemap/product-category/3.xml 200 240 https://meny.no/varer/fisk-skalldyr
-7485 urls
-page 200 255186 https://meny.no/varer/fisk-skalldyr/fisk/laks/laks-rokt/laks-rokt-7035620005329 {"name":"Laks Røkt","size":"100G","unit":"","price":45.5,"was":null} ld:true next:false | aks-rokt/laks-rokt-7035620005329","offers":{"@type":"Offer","price":"45.5","priceCurrency":"NOK","availability":"https://schema.org/OutOfS
-page 200 245938 https://meny.no/varer/fisk-skalldyr/torket-fisk/klippfisk/klippfisk-7038420001003 {"name":"Klippfisk","size":"400G","unit":"","price":259,"was":null} ld:true next:false | lippfisk/klippfisk-7038420001003","offers":{"@type":"Offer","price":"259","priceCurrency":"NOK","availability":"https://schema.org/OutOfSt
-
-== www.k-ruoka.fi
-robots 200 all:true names-ai-bots:false https://www.k-ruoka.fi/robots.txt | Disallow: /*?*haku= ; Disallow: /*?*suodata= ; Disallow: /*?*q= ; Disallow: /artikkelit/*?*tuote= ; Disallow: /reseptit/*?*tuote= ; Disallow: /*?*play= ; Disallow: /*?*utm_source= ; Disallow: /*?*utm_medium= ; Disallow: /*?*utm_content= ; Disallow: /*?*gclid= ; Disallow: /*?*gclsrc= ; Disallow: /*?*fbclid= ; Disallow: /*?*qt-1= ; Disallow: /*?*qt-2= ; Disallow: /*?*qt-3= ; Disallow: /k-citymarket/tarjouslehti
-home 403 84705 https://www.k-ruoka.fi/  
-
-== www.sonaeshop.pt
-ERR ENOTFOUND
-
-== www.decarlospesa.it
-ERR ENOTFOUND
-
-== www.nonghyupmall.com
-robots 403 html 179 https://www.nonghyupmall.com/robots.txt
-
-== www.megamart.com
-robots 404 html 191623 https://www.megamart.com/robots.txt
-robots 404 all:true names-ai-bots:false https://www.megamart.com/robots.txt | 
-home 200 300330 https://www.megamart.com/  "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800&display=swap"
-map https://www.megamart.com/sitemap.xml 404 0 
-0 urls
-
-== www.supermercato24.it
-robots 404 html 2044 https://www.supermercato24.it/robots.txt
-robots 404 all:true names-ai-bots:false https://www.supermercato24.it/robots.txt | 
-home 404 84322 https://www.supermercato24.it/  
-map https://www.supermercato24.it/sitemap.xml 200 724 https://www.supermercato24.it
-724 urls
-page 404 84321 https://www.supermercato24.it/spesa/u2 {"name":"404","size":"Spiacenti. La pagina che stavi cercando non è stata trovata.","unit":"","price":null,"was":null} ld:false next:false | 
-page 404 84322 https://www.supermercato24.it/spesa/zooplanet {"name":"404","size":"Spiacenti. La pagina che stavi cercando non è stata trovata.","unit":"","price":null,"was":null} ld:false next:false | 
-
-== www.hemkop.se
-robots 200 all:true names-ai-bots:false https://www.hemkop.se/robots.txt | Disallow: /kassa/ ; Disallow: /varukorg ; Disallow: /mina-sidor/ ; Disallow: /min-order/ ; Disallow: /o/ ; Disallow: /*?sort= ; Disallow: /*?q= ; Disallow: /dev-info ; Disallow: /beta/
-home 200 316359 https://www.hemkop.se/  
-map https://www.hemkop.se/sitemap.xml 200 6 https://www.hemkop.se/medias/Homepage-en-SEK-8549081316128590239.xml?context=bWFzdGVyfHJvb3R8MjI5fHRleHQveG1sfGFEazBMMmhpTkM4eU56TTNNamMyTURZeU9USTNPQzlJYjIxbGNHRm5aUzFsYmkxVFJVc3RPRFUwT1RBNE1UTXhOakV5T0RVNU1ESXpPUzU0Yld3fGRmMGRlOTk2YWRhZWMyOWY2YTU0ZWQ5YzdlNTA4MTUxNmY4MjI2ODI5MTY3ZmEwZmRmMzIxMTE0ZDNhMjM1NzU
-map https://www.hemkop.se/medias/Product-en-SEK-6800687964336554092.xml?context=bWFzdGVyfHJvb3R8MjQ5NzczfHRleHQveG1sfGFHSTVMMmcxTkM4eU56TTNNamMyTVRNMU1ERTNOQzlRY205a2RXTjBMV1Z1TFZORlN5MDJPREF3TmpnM09UWTBNek0yTlRVME1Ea3lMbmh0YkF8ZWYzMjk2ZjYyY2VmZWRlNGMzYmVkZGRlMjc5MDA3MDJjZjY2MTIzODYyZmQxNTk4YTZjOWVkNWY4YzA5OWE3OQ 200 1024 https://www.hemkop.se/produkt/Pear-Halves-In-Juice-Paronhalvor-100001971_ST
-map https://www.hemkop.se/medias/Homepage-en-SEK-8549081316128590239.xml?context=bWFzdGVyfHJvb3R8MjI5fHRleHQveG1sfGFEazBMMmhpTkM4eU56TTNNamMyTURZeU9USTNPQzlJYjIxbGNHRm5aUzFsYmkxVFJVc3RPRFUwT1RBNE1UTXhOakV5T0RVNU1ESXpPUzU0Yld3fGRmMGRlOTk2YWRhZWMyOWY2YTU0ZWQ5YzdlNTA4MTUxNmY4MjI2ODI5MTY3ZmEwZmRmMzIxMTE0ZDNhMjM1NzU 200 1 https://www.hemkop.se/
-map https://www.hemkop.se/medias/Category-en-SEK-14747323220784451095.xml?context=bWFzdGVyfHJvb3R8NTM0Nzl8dGV4dC94bWx8YUdZNUwyZzFNQzh5TnpNM01qYzJNVFE0TVRJME5pOURZWFJsWjI5eWVTMWxiaTFUUlVzdE1UUTNORGN6TWpNeU1qQTNPRFEwTlRFd09UVXVlRzFzfDE3ZjRkZTA1YTE4NDE4MzU1ZGNmNTFhNDcyMmU4MzkwNWI0NGIyZWJhN2JlNGYyMTE5ODdlOTJkMTUwZjYzZjY 200 525 https://www.hemkop.se/sortiment/djur/ovrig-djurmat
-map https://www.hemkop.se/medias/Content-en-SEK-11491917033344413913.xml?context=bWFzdGVyfHJvb3R8NTczMDh8dGV4dC94bWx8YUdaakwyZzBaQzh5TnpNM01qYzJNVFUwTmpjNE1pOURiMjUwWlc1MExXVnVMVk5GU3kweE1UUTVNVGt4TnpBek16TTBORFF4TXpreE15NTRiV3d8YmEyMjFlOWU3YTZhNGQ4ZWUwNzc5NTczNzUxYjA2Y2FiMjU2MGU4ZGZhZDZhZjVjYzA3MzM1M2JlNWQ5NmMzYw 200 667 https://www.hemkop.se/artikel/aboutus
-map https://www.hemkop.se/medias/Store-en-SEK-4454969550147771544.xml?context=bWFzdGVyfHJvb3R8MTQzODN8dGV4dC94bWx8YUdWaEwyZzBZUzh5TnpNM01qYzJNVFl4TWpNeE9DOVRkRzl5WlMxbGJpMVRSVXN0TkRRMU5EazJPVFUxTURFME56YzNNVFUwTkM1NGJXd3wyYThlYmU2YmEzM2Q3ZmNlMGU3OGI4YTJmMTk3ZWI3MDhiOTVhZGQ1NGU0NWM1MTM0ZGU1OTA2NDZlMjI4MDhk 200 209 https://www.hemkop.se/butik/4190
-2426 urls
-page 200 235678 https://www.hemkop.se/produkt/Tomat-Basilika-Latt-Creme-Fraiche-11procent-100012148_ST {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:true | 
-page 200 235646 https://www.hemkop.se/produkt/Mezze-Penne-Tricolore-Pasta-100310708_ST {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:true | 
-page 200 235626 https://www.hemkop.se/produkt/Basilico-Pastasas-100524194_ST {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:true | 
-
-== www.laspesaonline.it
-ERR UND_ERR_CONNECT_TIMEOUT
-
-== www.cortilia.it
-robots 200 all:true names-ai-bots:false https://www.cortilia.it/robots.txt | Disallow: /admin ; Disallow: /criteo-feed.xml ; Disallow: /home.html
-home 200 217039 https://www.cortilia.it/  
-map https://www.cortilia.it/sitemap.xml 200 5 https://www.cortilia.it/sitemap-prodotti.xml
-map https://www.cortilia.it/sitemap-prodotti.xml 200 7379 https://www.cortilia.it/prodotti/scrigno-saponi-ciliegia-e-lampone_330PROD1024
-map https://www.cortilia.it/sitemap-categorie.xml 200 185 https://www.cortilia.it/prodotti/scoperto-per-voi
-map https://www.cortilia.it/sitemap-ricette.xml 200 795 https://www.cortilia.it/ricette
-map https://www.cortilia.it/sitemap-produttori.xml 200 791 https://www.cortilia.it/produttori
-map https://www.cortilia.it/sitemap-statiche.xml 200 42 https://www.cortilia.it/
-9192 urls
-page 200 157714 https://www.cortilia.it/prodotti/scrigno-saponi-cioccolato-e-fiordilatte_329PROD1024 {"name":"Scrigno Saponi Cioccolato e Fiordilatte","size":"","unit":"","price":11.99,"was":null} ld:true next:true | e":"Brand","name":"Greenatural"},"offers":[{"@type":"Offer","price":"11.99","priceCurrency":"EUR","availability":"https://schema.org/InSto ## s://media.cortilia.it/images/v1/pc/329PROD1024.{w}x{h}.{f}","price":"11.99","seoTitle":"Acquistare Scrigno Saponi Cioccolato e Fiordilatte
-page 200 156172 https://www.cortilia.it/prodotti/pecorino-di-amatrice-stagionato_054PROD1120 {"name":"Pecorino di Amatrice stagionato","size":"","unit":"","price":9.99,"was":null} ld:true next:true | Brand","name":"Caseus Amatrice"},"offers":[{"@type":"Offer","price":"9.99","priceCurrency":"EUR","availability":"https://schema.org/InStoc ## s://media.cortilia.it/images/v1/pc/054PROD1120.{w}x{h}.{f}","price":"9.99","seoTitle":"Acquistare Pecorino di Amatrice stagionato online",
-page 200 153581 https://www.cortilia.it/prodotti/burro-parmareggio_159PROD1125 {"name":"Burro Parmareggio","size":"","unit":"","price":1.68,"was":null} ld:true next:true | e":"Brand","name":"Parmareggio"},"offers":[{"@type":"Offer","price":"1.68","priceCurrency":"EUR","availability":"https://schema.org/InStoc ## s://media.cortilia.it/images/v1/pc/159PROD1125.{w}x{h}.{f}","price":"1.68","seoTitle":"Acquistare Burro Parmareggio online","description":
