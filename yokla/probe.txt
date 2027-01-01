@@ -1,441 +1,0 @@
-== www.buywholefoodsonline.co.uk
-robots 403 html 5497 https://www.buywholefoodsonline.co.uk/robots.txt
-
-== www.costco.co.uk
-robots 200 html 58821 https://www.costco.co.uk/robots.txt
-robots 200 all:true names-ai-bots:false https://www.costco.co.uk/robots.txt | 
-home 200 1601741 https://www.costco.co.uk/  
-map https://www.costco.co.uk/sitemap.xml 200 0 
-0 urls
-
-== www.abelandcole.co.uk
-robots 200 all:true names-ai-bots:false https://www.abelandcole.co.uk/robots.txt | Disallow: /shop/search?term= ; Disallow: /account/ ; Disallow: /my-account* ; Disallow: /shop/offer/223 ; Disallow: /Recipes/Search?text= ; Disallow: /shop/product/2124 ; Disallow: /shop/product/5001 ; Disallow: /shop/product/5404 ; Disallow: /NPEGG ; Disallow: /TUCKB ; Disallow: /UUDR ; Disallow: /NPMRO ; Disallow: /NPCHO ; Disallow: /NPMEL ; Disallow: /NPTFU ; Disallow: /NPSY1 ; Disallow: /NPPUK ; Disallow: /NPJAM ; Disallow: /NPFRY ; Disallow: /NPBRS ; Disallow: /NPPAS ; Disallow: /NPDIP ; Disallow: /NPMK2 ; Disallow: /NPOML ; Disallow: /sumarta-ground-coffee-eat-your-hat-
-home 200 738611 https://www.abelandcole.co.uk/  "//abelandcole.api.useinsider.com/ins.js?id=c=0" "//abelandcole.api.useinsider.com/ins.js?id=c=0\"
-map https://www.abelandcole.co.uk/sitemap.xml 200 12105 https://www.abelandcole.co.uk/contact-us
-12105 urls
-page 200 675792 https://www.abelandcole.co.uk/wild-red-rice-real-foods {"name":"Wild Red Riceo","size":"Organico","unit":"","price":4.25,"was":null} ld:true next:false | "@type":"Offer","availability":"https://schema.org/SoldOut","price":4.25,"priceCurrency":"GBP"},"aggregateRating":{"@type":"AggregateRatin
-page 200 85507 https://www.abelandcole.co.uk/recipes/seafood-spaghetti-with-a-smoky-tomato-sauce {"name":"Seafood Spaghetti with a Smoky Tomato Sauce","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-page 200 39142 https://www.abelandcole.co.uk/box-recipes/creamy-seafood-pasta-bake {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-
-== www.approvedfood.co.uk
-robots 200 all:true names-ai-bots:false https://approvedfood.co.uk/robots.txt | Disallow: /my-account ; Disallow: /basket
-home 200 30367 https://approvedfood.co.uk/  
-map https://approvedfood.co.uk/sitemap.xml 200 6 https://approvedfood.co.uk/sitemap_main.xml
-map https://approvedfood.co.uk/sitemap_main.xml 200 23234 https://approvedfood.co.uk/about-us/
-map https://approvedfood.co.uk/sitemap_p1.xml 200 47417 https://approvedfood.co.uk/6-nik-nak-9-pack-multipack
-map https://approvedfood.co.uk/sitemap_p2.xml 200 46889 https://approvedfood.co.uk/166181-de-identified-spaghetti-500g
-map https://approvedfood.co.uk/sitemap_p3.xml 200 46947 https://approvedfood.co.uk/308099-mr-muscle-brillo-multi-use-soap-pads
-map https://approvedfood.co.uk/sitemap_p4.xml 200 46747 https://approvedfood.co.uk/30864023-solgar-saw-palmetto-berries-100-capsules
-211234 urls
-page 200 30367 https://approvedfood.co.uk/deals/case-price/ {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-page 200 30367 https://approvedfood.co.uk/937-heinz-special-blend-tomato-sauce-330g {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-page 200 30367 https://approvedfood.co.uk/5779-new-price-taylors-of-harrogate-spiced-christmas-leaf-tea-125g {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-
-== www.riverford.co.uk
-robots 200 all:true names-ai-bots:false https://www.riverford.co.uk/robots.txt | Allow: /.well-known/ ; Disallow: /search ; Disallow: /account/ ; Disallow: /refer/ ; Disallow: /pay ; Disallow: /delivery-schedule ; Disallow: /f2f* ; Disallow: /remix/ ; Disallow: /get-started/ ; Disallow: /planet-action$ ; Disallow: /planet-action/ ; Disallow: /unsubscribe ; Disallow: /productfeed.json
-home 200 225165 https://www.riverford.co.uk/  
-map https://www.riverford.co.uk/sitemap.xml 200 4 https://www.riverford.co.uk/pages.xml
-map https://www.riverford.co.uk/products.xml 200 281 https://www.riverford.co.uk/shop/products/brue-valley-butter
-map https://www.riverford.co.uk/pages.xml 200 93 https://www.riverford.co.uk/
-map https://www.riverford.co.uk/editorial.xml 200 217 https://www.riverford.co.uk/
-map https://www.riverford.co.uk/recipes.xml 200 3048 https://www.riverford.co.uk/recipes/aglio-olio
-3639 urls
-page 200 348629 https://www.riverford.co.uk/shop/products/brue-valley-butter {"name":"Brue Valley salted butter","size":"","unit":"","price":3.85,"was":null} ld:true next:false | ,"metaKeywords":null,"name":"Brue Valley salted butter","netPrice":3.85,"nutritionDescription":"","packInfo":{"amount":null,"packQuantity ## :512,"tags":["gallery","packshot"]}],"preparedAlongside":[],"price":3.85,"priceInPence":385,"productType":"default","protein":"0.6","quote
-page 200 401220 https://www.riverford.co.uk/shop/products/carrots-large {"name":"Carrots","size":"","unit":"perl","price":3.95,"was":null} ld:true next:false | t from our farms.","metaKeywords":null,"name":"Carrots","netPrice":3.95,"nutritionDescription":null,"packInfo":{"amount":null,"packQuanti ## 35,"tags":["gallery","packshot"]}],"preparedAlongside":null,"price":3.95,"priceInPence":395,"productType":"default","protein":null,"quotes
-page 200 367179 https://www.riverford.co.uk/shop/products/milk-semi-2l {"name":"Semi-skimmed milk","size":"","unit":"","price":3.25,"was":null} ld:true next:false | ilable.","metaKeywords":null,"name":"Semi-skimmed milk","netPrice":3.25,"nutritionDescription":"","packInfo":{"amount":null,"packQuantity ## :200,"tags":["gallery","packshot"]}],"preparedAlongside":[],"price":3.25,"priceInPence":325,"productType":"default","protein":"3.4","quote
-
-== www.planetorganic.com
-robots 200 all:true names-ai-bots:false https://www.planetorganic.com/robots.txt | Allow: / ; Allow: /products/account ; Allow: /products/orders ; Allow: /products/checkout ; Allow: /*/products/account ; Allow: /*/products/orders ; Allow: /*/products/checkout ; Allow: /collections/account ; Allow: /collections/orders ; Allow: /collections/checkout ; Allow: /*/collections/account ; Allow: /*/collections/orders ; Allow: /*/collections/checkout ; Allow: /pages/checkout ; Allow: /*/pages/checkout ; Allow: /blogs/*account ; Allow: /blogs/*orders ; Allow: /blogs/*checkout ; Allow: /*/blogs/*account ; Allow: /*/blogs/*orders ; Allow: /*/blogs/*checkout ; Disallow: /admin ; Disallow: /cart/ ; Disallow: /*/cart/ ; Disallow: /buy/
-home 200 575243 https://www.planetorganic.com/  "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js" "https://fonts.googleapis.com/css2?family=Lobster+Two:wght@400;700&display=swap" "https://fonts.googleapis.com/css2?family=Lobster+Two:wght@400;700&display=swap"
-map https://www.planetorganic.com/sitemap.xml 200 9 https://www.planetorganic.com/sitemap_agentic_discovery.xml
-map https://www.planetorganic.com/sitemap_agentic_discovery.xml 200 1 https://www.planetorganic.com/agents.md
-map https://www.planetorganic.com/sitemap_products_1.xml?from=5755746812061&to=5756448276637 200 1001 https://www.planetorganic.com/
-map https://www.planetorganic.com/sitemap_products_2.xml?from=5756448473245&to=7803264663709 200 999 https://www.planetorganic.com/products/biona-organic-jelly-dinos-75g
-map https://www.planetorganic.com/sitemap_products_3.xml?from=7803264762013&to=15114009411970 200 1000 https://www.planetorganic.com/products/dr-hauschka-apricot-day-cream-30ml
-map https://www.planetorganic.com/sitemap_products_4.xml?from=15114009477506&to=15434739122562 200 461 https://www.planetorganic.com/products/sknfed-organic-lip-balm-mango-avocado-15g
-3462 urls
-page 200 596897 https://www.planetorganic.com/products/king-soba-brown-rice-ramen-280g {"name":"King Soba Brown Rice Ramen 280g","size":"","unit":"per l","price":4,"was":null} ld:true next:false | tomer":null,"cart":null,"checkout":null,"productVariants":[{"price":{"amount":4.0,"currencyCode":"GBP"},"product":{"title":"King Soba Brow ## 064_ce7c509e-0ae2-4204-82d7-884858000625.jpg?v=1637554312"},"price":{"amount":4.0,"currencyCode":"GBP"},"sku":"18064","title":"18064","unt
-page 200 600686 https://www.planetorganic.com/products/viridian-milk-thistle-herb-and-seed-90-tabs {"name":"Viridian Milk Thistle Herb And Seed 90 tablets","size":"","unit":"per l","price":26.4,"was":null} ld:true next:false | tomer":null,"cart":null,"checkout":null,"productVariants":[{"price":{"amount":26.4,"currencyCode":"GBP"},"product":{"title":"Viridian Milk ## 457_70d16e19-3e9b-4fb1-b541-6ab74aa61480.jpg?v=1637568336"},"price":{"amount":26.4,"currencyCode":"GBP"},"sku":"5457","title":"5457","untr
-page 200 610372 https://www.planetorganic.com/products/manucurist-green-milky-white-15ml {"name":"MANUCURIST GREEN - Milky White 15ml","size":"","unit":"per l","price":14,"was":null} ld:true next:false | tomer":null,"cart":null,"checkout":null,"productVariants":[{"price":{"amount":14.0,"currencyCode":"GBP"},"product":{"title":"MANUCURIST GR ## ganic.com\/cdn\/shop\/files\/45277-F_new.jpg?v=1781110291"},"price":{"amount":14.0,"currencyCode":"GBP"},"sku":"45277","title":"45277","un
-
-== www.bookerdirect.co.uk
-ERR UND_ERR_CONNECT_TIMEOUT
-
-== www.milkandmore.co.uk
-robots 200 all:true names-ai-bots:false https://www.milkandmore.co.uk/robots.txt | Allow: /medias/Homepage-en-* ; Allow: /medias/Product-en-* ; Allow: /medias/Category-en-* ; Allow: /medias/Content-en-* ; Allow: /medias/Custom-en-* ; Disallow: /cart ; Disallow: /checkout ; Disallow: /my-account ; Disallow: /medias/ ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: /*?ajax=1
-home 200 205226 https://www.milkandmore.co.uk/  
-map https://www.milkandmore.co.uk/sitemap.xml 200 5 https://www.milkandmore.co.uk/medias/Homepage-en-GBP-5426603064696898411.xml?context=bWFzdGVyfHJvb3R8MzEzfHRleHQveG1sfGFETXpMMmhsWlM4eE5ESXlNRGN3TkRrd056STVOQzlJYjIxbGNHRm5aUzFsYmkxSFFsQXROVFF5TmpZd016QTJORFk1TmpnNU9EUXhNUzU0Yld3fGI1YTZlYzczNzkwOWVhNDI0OTY5ZmIyM2JmZTIyNzEyMmNjYjI1OGU4ZDllNzY2Zjc2N2ZhMjVmMTI1ZTNkYTc
-map https://www.milkandmore.co.uk/medias/Product-en-GBP-15804818408796081218.xml?context=bWFzdGVyfHJvb3R8NjAyMjJ8dGV4dC94bWx8YURCaEwyZzVaaTh4TkRJeU1EY3dOVEUyT1RRek9DOVFjbTlrZFdOMExXVnVMVWRDVUMweE5UZ3dORGd4T0RRd09EYzVOakE0TVRJeE9DNTRiV3d8ZDhiNDdiMjlkMmVmMmFhMWUyNWQzYTBjZjE2YmQyOThlNWU3YjIwYWU1YzA4Nzg0NjFhYTJlZjdjZTY1ZTg3Mg 200 283 https://www.milkandmore.co.uk/Christmas-Shop/Hampers/The-Delicious-Treats-Hamper/p/77580
-map https://www.milkandmore.co.uk/medias/Homepage-en-GBP-5426603064696898411.xml?context=bWFzdGVyfHJvb3R8MzEzfHRleHQveG1sfGFETXpMMmhsWlM4eE5ESXlNRGN3TkRrd056STVOQzlJYjIxbGNHRm5aUzFsYmkxSFFsQXROVFF5TmpZd016QTJORFk1TmpnNU9EUXhNUzU0Yld3fGI1YTZlYzczNzkwOWVhNDI0OTY5ZmIyM2JmZTIyNzEyMmNjYjI1OGU4ZDllNzY2Zjc2N2ZhMjVmMTI1ZTNkYTc 200 1 https://www.milkandmore.co.uk${siteMapUrl.loc}
-map https://www.milkandmore.co.uk/medias/Category-en-GBP-5042343573795060218.xml?context=bWFzdGVyfHJvb3R8MzIzMDl8dGV4dC94bWx8YUdZNUwyZzVZaTh4TkRJeU1EY3dOVEl6TkRrM05DOURZWFJsWjI5eWVTMWxiaTFIUWxBdE5UQTBNak0wTXpVM016YzVOVEEyTURJeE9DNTRiV3d8MzM4ZDcxMzY3YjI5Yjk0Yzg2ZjBiNWVjNzNlMmFlNmEwNWQ5MDhhNzM2ODcxYTY4ODExZDhiNmYxMDJiOTcyMg 200 190 https://www.milkandmore.co.uk/Fresh-Milk-Delivery/Organic-Milk/c/organic-milk
-map https://www.milkandmore.co.uk/medias/Content-en-GBP-2639605773180193567.xml?context=bWFzdGVyfHJvb3R8Mjg5ODd8dGV4dC94bWx8YUdVM0wyZzVPQzh4TkRJeU1EY3dOVE13TURVeE1DOURiMjUwWlc1MExXVnVMVWRDVUMweU5qTTVOakExTnpjek1UZ3dNVGt6TlRZM0xuaHRiQXwwYzNjZDM2ZGU3MjQyYzdjM2Y1MThhMmEwM2M2MTkyNjJlMTRjMTRkN2NhZTM5MDgzMjYzMmUzZmY2MzJiMmQ4 200 201 https://www.milkandmore.co.uk//3off-tac
-map https://www.milkandmore.co.uk/medias/Custom-en-GBP-9130541143490423038.xml?context=bWFzdGVyfHJvb3R8NzA0fHRleHQveG1sfGFETTVMMmc1T0M4eE5ESXlNRGN3TlRNMk5qQTBOaTlEZFhOMGIyMHRaVzR0UjBKUUxUa3hNekExTkRFeE5ETTBPVEEwTWpNd016Z3VlRzFzfDRlOTA5ZjE5MDQ2NGMxYTM5YWEwNDMyY2VlYTM5NGIzNTYyNTUzM2Y5YmMyZGE4ZDE4NWZhMmU5ZGI3Njg1ZWE 200 4 https://www.milkandmore.co.uk/about-us
-map https://www.milkandmore.co.uk${siteMapUrl.loc} fetch failed
-678 urls
-page 200 224487 https://www.milkandmore.co.uk/Christmas-Shop/Hampers/The-Delicious-Treats-Hamper/p/77580 {"name":"Festive Favourites","size":"","unit":"","price":null,"was":null} ld:false next:false | tem_name="Milk for Santa Glass Bottle Keepsake, 250ml" data-price="1.99" data-currency="GBP" data-item_brand="" data-item_category="Milk ## data-item_name="The Artisan Bakery Mince Pies, 6 Pack" data-price="6.99" data-currency="GBP" data-item_brand="" data-item_category="Cake
-page 200 224487 https://www.milkandmore.co.uk/Christmas-Shop/Hampers/Frosted-Gift-Hamper/p/77582 {"name":"Festive Favourites","size":"","unit":"","price":null,"was":null} ld:false next:false | tem_name="Milk for Santa Glass Bottle Keepsake, 250ml" data-price="1.99" data-currency="GBP" data-item_brand="" data-item_category="Milk ## data-item_name="The Artisan Bakery Mince Pies, 6 Pack" data-price="6.99" data-currency="GBP" data-item_brand="" data-item_category="Cake
-page 200 224452 https://www.milkandmore.co.uk/Festive-Favourites/c/christmas-shop {"name":"Festive Favourites","size":"","unit":"","price":null,"was":null} ld:false next:false | tem_name="Milk for Santa Glass Bottle Keepsake, 250ml" data-price="1.99" data-currency="GBP" data-item_brand="" data-item_category="Milk ## data-item_name="The Artisan Bakery Mince Pies, 6 Pack" data-price="6.99" data-currency="GBP" data-item_brand="" data-item_category="Cake
-
-== www.amazonfresh.co.uk
-ERR ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR
-
-== www.healthfoodonline.ie
-ERR ENOTFOUND
-
-== shop.aldi.ie
-ERR ENOTFOUND
-
-== www.centra.ie
-robots 403 html 334 https://www.centra.ie/robots.txt
-
-== www.evergreen.ie
-robots 200 all:true names-ai-bots:false https://evergreen.ie/robots.txt | Allow: / ; Allow: /products/account ; Allow: /products/orders ; Allow: /products/checkout ; Allow: /*/products/account ; Allow: /*/products/orders ; Allow: /*/products/checkout ; Allow: /collections/account ; Allow: /collections/orders ; Allow: /collections/checkout ; Allow: /*/collections/account ; Allow: /*/collections/orders ; Allow: /*/collections/checkout ; Allow: /pages/checkout ; Allow: /*/pages/checkout ; Allow: /blogs/*account ; Allow: /blogs/*orders ; Allow: /blogs/*checkout ; Allow: /*/blogs/*account ; Allow: /*/blogs/*orders ; Allow: /*/blogs/*checkout ; Disallow: /admin ; Disallow: /cart/ ; Disallow: /*/cart/ ; Disallow: /buy/
-home 200 539702 https://evergreen.ie/  "https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"
-map https://evergreen.ie/sitemap.xml 200 12 https://evergreen.ie/sitemap_agentic_discovery.xml
-map https://evergreen.ie/sitemap_agentic_discovery.xml 200 1 https://evergreen.ie/agents.md
-map https://evergreen.ie/sitemap_products_1.xml?from=6721548124351&to=6761777561791 200 1001 https://evergreen.ie/
-map https://evergreen.ie/sitemap_products_2.xml?from=6761777791167&to=6762064543935 200 1000 https://evergreen.ie/products/satya-nag-champa-agarbatti-incense
-map https://evergreen.ie/sitemap_products_3.xml?from=6762064609471&to=7326140858559 200 1000 https://evergreen.ie/products/together-health-vitamin-c
-map https://evergreen.ie/sitemap_products_4.xml?from=7326140924095&to=9191397359942 200 998 https://evergreen.ie/products/the-best-free-from-versatile-sweet-mix
-4000 urls
-page 200 566345 https://evergreen.ie/products/pulsin-rice-protein {"name":"Pulsin Rice Protein","size":"","unit":"","price":14.65,"was":null} ld:true next:false | tomer":null,"cart":null,"checkout":null,"productVariants":[{"price":{"amount":14.65,"currencyCode":"EUR"},"product":{"title":"Pulsin Rice  ## vergreen.ie\/cdn\/shop\/products\/rice_3.jpg?v=1624524127"},"price":{"amount":14.65,"currencyCode":"EUR"},"sku":"I0019860","title":"250g",
-page 200 552764 https://evergreen.ie/products/vivani-organic-50-dark-milk-chocolate {"name":"Vivani Organic 50% Dark Milk Chocolate","size":"","unit":"","price":4,"was":null} ld:true next:false | tomer":null,"cart":null,"checkout":null,"productVariants":[{"price":{"amount":4.0,"currencyCode":"EUR"},"product":{"title":"Vivani Organic ## /evergreen.ie\/cdn\/shop\/products\/50_2.jpg?v=1625748669"},"price":{"amount":4.0,"currencyCode":"EUR"},"sku":"I0006525","title":"80g","un
-page 200 545290 https://evergreen.ie/products/moogoo-cover-up-buttercup {"name":"MooGoo Cover Up Buttercup SPF 15 Natural Moisturiser","size":"","unit":"","price":19.75,"was":null} ld:true next:false | tomer":null,"cart":null,"checkout":null,"productVariants":[{"price":{"amount":19.75,"currencyCode":"EUR"},"product":{"title":"MooGoo Cover ## ie\/cdn\/shop\/products\/coverupbuttercp.jpg?v=1639670427"},"price":{"amount":19.75,"currencyCode":"EUR"},"sku":"I0050980","title":"120g",
-
-== www.manor.ch
-robots 200 all:true names-ai-bots:false https://www.manor.ch/robots.txt | Disallow: /de/cart ; Disallow: /fr/cart ; Disallow: /it/cart ; Disallow: /de/checkout ; Disallow: /fr/checkout ; Disallow: /it/checkout ; Disallow: /de/my-account ; Disallow: /fr/my-account ; Disallow: /it/my-account ; Disallow: /en/ ; Allow: / ; Disallow: /*?_=* ; Disallow: /*?*lea_source= ; Disallow: /*?*leaengagement= ; Disallow: /*?*bvroute= ; Disallow: /*?*option-dropdown= ; Disallow: /*?*selected-product-set= ; Disallow: /de/cart ; Disallow: /fr/cart ; Disallow: /it/cart ; Disallow: /de/checkout ; Disallow: /fr/checkout ; Disallow: /it/checkout ; Disallow: /de/my-account ; Disallow: /fr/my-account
-home 200 520121 https://www.manor.ch/de  "https://ecom-api.manor.ch/graphql" "https://ecom-api.manor.ch"
-map https://www.manor.ch/sitemap.xml 200 375 https://www.manor.ch/sub-sitemaps/BRAND-de-CHF-0.xml
-map https://www.manor.ch/sub-sitemaps/BRAND-de-CHF-0.xml 200 10000 https://www.manor.ch/de/shop/buecher/b/nordsuedverlag/books
-map https://www.manor.ch/sub-sitemaps/BRAND-de-CHF-1.xml 200 10000 https://www.manor.ch/de/shop/heim-reisen/esszimmer/wein-und-bar-zubehoer/flaschenkuehler/b/vacu-vin/living-dining-room-wine-and-bar-accessories-bottle-cooler
-map https://www.manor.ch/sub-sitemaps/BRAND-de-CHF-10.xml 200 536 https://www.manor.ch/de/shop/beauty/make-up/augen-make-up/wimpernserum/b/revitalash/makeup-augen-wimpernserum
-map https://www.manor.ch/sub-sitemaps/BRAND-de-CHF-2.xml 200 10000 https://www.manor.ch/de/shop/damen/damenbekleidung/socken-strumpfhosen/sneakersocken/b/calvin-klein/woman-socks-sneaker
-map https://www.manor.ch/sub-sitemaps/BRAND-de-CHF-3.xml 200 10000 https://www.manor.ch/de/shop/damen/accessoires/rucksaecke/b/fjallraven/woman-bag-backpack
-40536 urls
-page 200 324334 https://www.manor.ch/de/shop/beauty/koerperpflege/zahnpflege/zahnpasta/b/oral-b/koerperpflege_mund_zahnpasta {"name":"Oral-B Zahnpasta","size":"","unit":"","price":null,"was":null} ld:true next:true | Professioneller Schutz Zahncreme mit Reinigungskristallen"},"priceValue":{"__typename":"Price","currency":"CHF","amount":4.75,"digits":2,"forma ## ncy":"CHF","amount":4.75,"digits":2,"formattedValue":"4.75","priceType":null},"uvpPrice":null,"unitPriceValue":{"__typename":"UnitPrice","curr
-page 200 307822 https://www.manor.ch/de/shop/heim-reisen/wohnzimmer/b/rice/living-livingroom {"name":"Aufbewahrungskorb aus Bast Happy Forest","size":"","unit":"","price":31.9,"was":null} ld:true next:true | ,"offerCode":"offer_214104935","discountLabels":[],"originalPrice":{"__typename":"Price","currency":"CHF","amount":31.9,"digits":2,"forma ## cy":"CHF","amount":31.9,"digits":2,"formattedValue":"31.90","priceType":"BUY"},"quantity":1,"seller":{"__typename":"Seller","code":"6470","log
-page 200 693020 https://www.manor.ch/de/shop/multimedia/computer-software/speichermedien-festplatten/usb-sticks/b/sandisk/computer-software-storage-media-harddisks-usb-sticks {"name":"SanDisk USB-Sticks","size":"","unit":"","price":null,"was":null} ld:true next:true | d":"","third":"SanDisk Ultra USB 3.0 Flash Laufwerk 64 GB"},"priceValue":{"__typename":"Price","currency":"CHF","amount":21.95,"digits":2,"form ## y":"CHF","amount":21.95,"digits":2,"formattedValue":"21.95","priceType":null},"uvpPrice":null,"unitPriceValue":{"__typename":"UnitPrice","curr
-
-== www.ottos.ch
-robots 200 all:true names-ai-bots:false https://www.ottos.ch/robots.txt | Disallow: */checkout/* ; Disallow: */order-confirmation* ; Disallow: */my-account* ; Disallow: */login ; Disallow: */multiuser-login ; Disallow: /api/* ; Disallow: */search* ; Disallow: /*?viewtype ; Disallow: /*?sort ; Disallow: /*&viewtype ; Disallow: /*&sort ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: */checkout/* ; Disallow: */order-confirmation* ; Disallow: */my-account* ; Disallow: */login ; Disallow: */multiuser-login ; Disallow: /api/* ; Disallow: */search* ; Disallow: /*?viewtype ; Disallow: /*?sort ; Disallow: /*&viewtype
-home 200 1189164 https://www.ottos.ch/de/  "https://api.ottos.ch" "https://api.sherpaoutdoor.com"
-map https://www.ottos.ch/sitemap.xml 200 30 https://api.ottos.ch/medias/Homepage-de-CHF-1940073943041403676.xml?context=bWFzdGVyfHJvb3R8MzI5fHRleHQveG1sfGFERTVMMmcxWVM4MU1qWXlNakUyTkRjeU1UWTVOQzlJYjIxbGNHRm5aUzFrWlMxRFNFWXRNVGswTURBM016azBNekEwTVRRd016WTNOaTU0Yld3fDhlYTdhZTM4OGFiZWU0YWRiMGU4YmIzM2NhZDcwZjI1YjY1ZjQ4YjQ4OTQwODRlODRlNTUxZjZhMDRkNjZmMTk
-map https://api.ottos.ch/medias/Product-de-CHF-0-9328549089176890019.xml?context=bWFzdGVyfHJvb3R8MTI2MDY5ODl8dGV4dC94bWx8YUdKaEwyZzVNaTgxTWpZeU1qSXhPVEExTVRBek9DOVFjbTlrZFdOMExXUmxMVU5JUmkwd0xUa3pNamcxTkRrd09Ea3hOelk0T1RBd01Ua3VlRzFzfDJlMGNjMTBlNTU5MjFkNWNlZGYzZTI1MDgwMzlhOGYyMTBmMmY1MWYyMzhiNjk0ZDEyZDlkZWNjOTA2ZWVkMjc 200 50000 https://www.ottos.ch/de/beauty-gesundheit/parfum/damenparfums/thierry-mugler-alien-eau-de-parfum/p/base_195860
-map https://api.ottos.ch/medias/Product-fr-CHF-0-467073942497799933.xml?context=bWFzdGVyfHJvb3R8MTMyNjAzNzh8dGV4dC94bWx8YUdKakwyZzRaaTgxTWpZeU1qSXhPVEV4TmpVM05DOVFjbTlrZFdOMExXWnlMVU5JUmkwd0xUUTJOekEzTXprME1qUTVOemM1T1Rrek15NTRiV3d8MzRhNDAxNTk0ODU4YTljNGRhMWQ3ZGM4MDkyNWU1NDZiMTFkOTE1MTA2ODYyZTM4ZTVhMjQwNjE3MDU2ODI3ZA 200 50000 https://www.ottos.ch/fr/beaute-sante/parfums/parfums-pour-dames/thierry-mugler-alien-eau-de-parfum/p/base_195860
-map https://api.ottos.ch/medias/Product-it-CHF-0-13495652964030996011.xml?context=bWFzdGVyfHJvb3R8MTMxOTE5NjF8dGV4dC94bWx8YUdaaUwyZzRaUzgxTWpZeU1qSXhPVEU0TWpFeE1DOVFjbTlrZFdOMExXbDBMVU5JUmkwd0xURXpORGsxTmpVeU9UWTBNRE13T1RrMk1ERXhMbmh0YkF8MTNjODllNzdhYzU0MmUzZWEzODVmODk1YmRjNWU2NmI4NjRlY2M0OTg4Mjk2MjRkNWM5NWJiNWUxYmIxNzg3OA 200 50000 https://www.ottos.ch/it/bellezza-salute/profumi/profumi-da-donna/thierry-mugler-alien-eau-de-parfum/p/base_195860
-map https://api.ottos.ch/medias/Product-de-CHF-1-3306281646887869217.xml?context=bWFzdGVyfHJvb3R8MTI3NzUyMDV8dGV4dC94bWx8YUdaa0wyZzRZaTgxTWpZeU1qSXhPVEkwTnpZME5pOVFjbTlrZFdOMExXUmxMVU5JUmkweExUTXpNRFl5T0RFMk5EWTRPRGM0TmpreU1UY3VlRzFzfDFjNTMyMDcxMGRlZDFkYzMwM2YyMmQ2M2JhOGNjNDEyMTExMDdmNjVlNGUzZTc2OGE2NjNkYzk1M2JmNDY1MzE 200 50000 https://www.ottos.ch/de/sport-freizeit/sportbekleidung/sportbekleidung-damen/sporthosen-tights-damen/adidas-bw-branded-bik-da/p/3352970005
-map https://api.ottos.ch/medias/Product-fr-CHF-1-1213597811209226170.xml?context=bWFzdGVyfHJvb3R8MTM1MDYyNzB8dGV4dC94bWx8YUdWakwyZzRPQzgxTWpZeU1qSXhPVE14TXpFNE1pOVFjbTlrZFdOMExXWnlMVU5JUmkweExURXlNVE0xT1RjNE1URXlNRGt5TWpZeE56QXVlRzFzfDkzYTI3M2QzOTFkM2YxMzQyY2I2ZmYxZTQ0NDY2YmViODY4OWI4YWU2YjYzZjkwNjkyY2UwNDU2OWE2MjM5MTE 200 50000 https://www.ottos.ch/fr/sport-loisirs/vetements-de-sports/vetements-de-sport-pour-femmes/pantalons-collants-pour-femmes/adidas-bw-branded-bik-da/p/3352970005
-250000 urls
-page 200 820957 https://www.ottos.ch/de/supermarkt-weine/lebensmittel/chips-snacks/mini-flutes-mit-butter-und-salz-100-g/p/100263 {"name":"Mini-Flûtes mit Butter und Salz 100 g","size":"","unit":"","price":2.5,"was":null} ld:true next:false | Flûtes mit Butter und Salz 100 g","offers":{"@type":"Offer","price":2.5,"priceCurrency":"CHF","availability":"outOfStock"},"image":"https: ## r":"false","productReferenceTypes":"SIMILAR","displayProductPrices":"true","maximumNumberProducts":"5","displayProductTitles":"true","layo
-page 200 820537 https://www.ottos.ch/de/beauty-gesundheit/koerperpflege/handseifen-badezusaetze/dove-pflegendes-cremebad-mandelmilch-hibiskusduft-2-x-750-ml/p/117846 {"name":"Dove Pflegendes Cremebad Mandelmilch &amp; Hibiskusduft 2 x 750 ml","size":"","unit":"","price":8.95,"was":null} ld:true next:false | ch &amp; Hibiskusduft 2 x 750 ml","offers":{"@type":"Offer","price":8.95,"priceCurrency":"CHF","availability":"outOfStock"},"image":"https ## r":"false","productReferenceTypes":"SIMILAR","displayProductPrices":"true","maximumNumberProducts":"5","displayProductTitles":"true","layo
-page 200 826641 https://www.ottos.ch/de/supermarkt-weine/lebensmittel/fruehstueck/melegatti-croissant-cacao-latte-6-x-50-g/p/399294 {"name":"Melegatti Croissant Cacao Latte 6 x 50 g","size":"","unit":"","price":3.5,"was":null} ld:true next:false | i Croissant Cacao Latte 6 x 50 g","offers":{"@type":"Offer","price":3.5,"priceCurrency":"CHF","availability":"outOfStock"},"image":"https: ## r":"false","productReferenceTypes":"SIMILAR","displayProductPrices":"true","maximumNumberProducts":"5","displayProductTitles":"true","layo
-
-== www.spar.ie
-robots 200 all:true names-ai-bots:false https://www.spar.ie/robots.txt | Disallow:Sitemap: https://www.spar.ie/sitemap_index.xml
-home 200 121493 https://www.spar.ie/  "https://fonts.googleapis.com" "https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" "https://api.w.org/" "https://fonts.googleapis.com/css?display=swap&amp;family=Open+Sans%3A300%2C400"
-map https://www.spar.ie/sitemap.xml 200 3 https://www.spar.ie/page-sitemap.xml
-map https://www.spar.ie/page-sitemap.xml 200 35 https://www.spar.ie/
-map https://www.spar.ie/recipes-sitemap.xml 200 14 https://www.spar.ie/recipes/
-map https://www.spar.ie/competitions-sitemap.xml 200 9 https://www.spar.ie/competitions/
-58 urls
-page 200 63066 https://www.spar.ie/competitions/win-big-with-spar-vip-trip-to-the-european-athletics-championship-in-birmingham-2/ {"name":"Win Big with SPAR – VIP Trip to the European Athletics Championship in Birmingham","size":"","unit":"","price":null,"was":null} ld:true next:false | 
-page 200 62489 https://www.spar.ie/competitions/fizzique-katie-taylor-ticket-giveaway/ {"name":"Fizzique Katie Taylor Ticket Giveaway","size":"","unit":"","price":null,"was":null} ld:true next:false | 
-
-== www.edelweiss-market.ch
-ERR ENOTFOUND
-
-== www.smood.ch
-robots 403 html 926325 https://www.smood.ch/robots.txt
-
-== www.coopathome.ch
-robots 403 html 773 https://www.coopathome.ch/robots.txt
-
-== www.reformhaus.ch
-robots 200 all:true names-ai-bots:false https://reformhaus.ch/robots.txt | Allow: / ; Disallow: /checkout ; Disallow: /cart ; Disallow: /login ; Disallow: /signup ; Disallow: /password ; Disallow: /account ; Disallow: /*/checkout ; Disallow: /*/checkout/* ; Disallow: /*/cart ; Disallow: /*/login ; Disallow: /*/signup ; Disallow: /*/password ; Disallow: /*/password/* ; Disallow: /*/account ; Disallow: /*/account/* ; Disallow: /*/search
-home 200 106547 https://reformhaus.ch/  
-map https://reformhaus.ch/sitemap.xml 200 1 https://reformhaus.ch/sitemap-de
-map https://reformhaus.ch/sitemap-de 200 3276 https://reformhaus.ch/
-3276 urls
-page 200 57315 https://reformhaus.ch/products/soyananda-sonnengetrocknete-tomaten-fermentiert-bio-140-g-5741 {"name":"Soyananda Sonnengetrocknete Tomaten fermentiert Bio, 140 g","size":"Vegane Alternative zu Frischkäse auf der Basis von Soja.","unit":"","price":4.1,"was":null} ld:true next:false | 46e9fa7c99525ed9e008fc0d82.webp"},"offers":{"@type":"Offer","priceCurrency":"CHF","price":"4.10","url":"https://reformhaus.ch/products/soyananda-s
-page 200 50025 https://reformhaus.ch/products/deocreme-sheabutter-zirbenol-30-ml-19550 {"name":"Deocreme Sheabutter/Zirbenöl, 30 ml","size":"","unit":"","price":18,"was":null} ld:true next:false | a4701ee33e079237d9a2b8efea.webp"},"offers":{"@type":"Offer","priceCurrency":"CHF","price":"18.00","url":"https://reformhaus.ch/products/deocreme-s
-page 200 55184 https://reformhaus.ch/products/erbsen-rote-linsen-kokosmilch-suppe-bio-375-ml-19890 {"name":"Erbsen Rote Linsen Kokosmilch Suppe Bio, 375 ml","size":"","unit":"","price":4.9,"was":null} ld:true next:false | d65284e135decdeda8b19f20df.webp"},"offers":{"@type":"Offer","priceCurrency":"CHF","price":"4.90","url":"https://reformhaus.ch/products/erbsen-rote
-
-== www.piccantino.ch
-robots 200 all:true names-ai-bots:false https://www.piccantino.ch/robots.txt | Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: /de-CH/kunden/* ; Disallow: /de-CH/webshop/* ; Disallow: /en-CH/kunden/* ; Disallow: /en-CH/webshop/*
-home 200 88923 https://www.piccantino.ch/  
-map https://www.piccantino.ch/de-CH/sitemap-c.xml 200 743 https://www.piccantino.ch/de-CH
-map https://www.piccantino.ch/de-CH/sitemap-cs.xml 200 945 https://www.piccantino.ch/de-CH
-map https://www.piccantino.ch/de-CH/sitemap-p.xml 200 8746 https://www.piccantino.ch/de-CH
-map https://www.piccantino.ch/de-CH/sitemap-p404.xml 200 2853 https://www.piccantino.ch/de-CH
-map https://www.piccantino.ch/de-CH/sitemap-i.xml 200 234 https://www.piccantino.ch/de-CH/info/wir-und-unsere-umwelt
-map https://www.piccantino.ch/de-CH/sitemap-sp.xml 200 9 https://www.piccantino.ch/de-CH
-map https://www.piccantino.ch/de-CH/sitemap-r.xml 200 34 https://www.piccantino.ch/de-CH
-map https://www.piccantino.ch/de-CH/update.rss 200 0 
-13564 urls
-page 200 122550 https://www.piccantino.ch/de-CH/alnatura/milch-milchersatzprodukte {"name":"Milch & Milchersatzprodukte von Alnatura","size":"","unit":"7.88 / kg","price":null,"was":null} ld:true next:false | 
-page 200 92297 https://www.piccantino.ch/de-CH/naturprodukte-fuchs/popcorn-vollmilchschoko {"name":"Naturprodukte Fuchs Popcorn Vollmilchschoko, 80 g","size":"","unit":"34.00 / kg","price":3.5,"was":null} ld:true next:false | nt="Für daheim oder als Mitbringsel bei der nächsten Party. Preis: CHF 3.50. Inhalt: 80 g. Lieferung in 3 Tagen."><link rel="alternate"  ## t="Popcorn Vollmilchschoko 80 g" /> <meta property="product:price:amount" content="3.50"> <meta property="product:price:currency" conten
-page 200 82529 https://www.piccantino.ch/de-CH/exotic-food/kokosnussmilch-fettgehalt-ca-18 {"name":"Exotic Food Kokosnussmilch Fettgehalt: ca. 18%, 400 ml","size":"","unit":"7.13 / l","price":2.85,"was":null} ld:true next:false | ntent="Verleihe Currys, Suppen &amp; Desserts volle Exotik. Preis: CHF 2.85. Inhalt: 400 ml. Lieferung in 3 Tagen."><link rel="alternate ## ilch Fettgehalt: ca. 18% 400 ml" /> <meta property="product:price:amount" content="2.85"> <meta property="product:price:currency" conten
-
-== www.brack.ch
-ERR The operation was aborted due to timeout
-
-== www.biomondo.ch
-robots 200 all:true names-ai-bots:false https://www.biomondo.ch/robots.txt | Disallow: /admin-overview ; Disallow: /de/admin-overview ; Disallow: /fr/admin-overview ; Disallow: /it/admin-overview ; Disallow: /de/admin-overview ; Disallow: /fr/admin-overview ; Disallow: /it/admin-overview ; Disallow: /de/user/ ; Disallow: /fr/user/ ; Disallow: /it/user/ ; Disallow: /de/my-favorites ; Disallow: /fr/my-favorites ; Disallow: /it/my-favorites ; Disallow: /de/order/my-orders ; Disallow: /it/order/my-orders ; Disallow: /fr/order/my-orders ; Disallow: /de/checkout ; Disallow: /fr/checkout ; Disallow: /it/checkout ; Disallow: /shopping-feed ; Disallow: /de/shopping-feed ; Disallow: /fr/shopping-feed ; Disallow: /it/shopping-feed
-home 200 641270 https://www.biomondo.ch/de  "https://api.biomondo.ch" "https://api.biomondo.ch/graphql"
-map https://www.biomondo.ch/sitemap.xml 200 3 https://www.biomondo.ch/__sitemap__/de.xml
-map https://www.biomondo.ch/sitemap_index.xml 200 3 https://www.biomondo.ch/__sitemap__/de.xml
-map https://www.biomondo.ch/__sitemap__/de.xml 200 7566 https://www.biomondo.ch/
-map https://www.biomondo.ch/__sitemap__/fr.xml 200 7565 https://www.biomondo.ch/fr
-map https://www.biomondo.ch/__sitemap__/it.xml 200 7565 https://www.biomondo.ch/it
-map https://www.biomondo.ch/__sitemap__/de.xml 200 7566 https://www.biomondo.ch/
-map https://www.biomondo.ch/__sitemap__/fr.xml 200 7565 https://www.biomondo.ch/fr
-map https://www.biomondo.ch/__sitemap__/it.xml 200 7565 https://www.biomondo.ch/it
-45392 urls
-page 200 493012 https://www.biomondo.ch/de/search/alternativen-zu-ei-milchprodukten {"name":"Alternativen zu Ei & Milchprodukten","size":"","unit":"","price":null,"was":null} ld:true next:false | ,"weightKg":399,"lengthCm":300,"widthCm":136,"heightCm":136,"priceChf":7,"packageOptionId":175},"S",1.8,{"id":40,"name":401,"weightKg":402,"l ## 4,"weightKg":85,"lengthCm":300,"widthCm":136,"heightCm":136,"priceChf":181,"packageOptionId":175},"L",{"id":40,"internalName":406,"name":407,
-page 200 674108 https://www.biomondo.ch/it/blog/acquistare-direttamente/acquistare-prodotti-regionali-perche-la-vicinanza-non-e-automaticamente-sostenibile-ma-puo-comunque-fare-molto {"name":"Acquistare prodotti regionali: perché la vicinanza non è automaticamente sostenibile – ma può comunque fare molto","size":"","unit":"per l","price":null,"was":null} ld:true next:false | ,"weightKg":399,"lengthCm":300,"widthCm":136,"heightCm":136,"priceChf":7,"packageOptionId":175},"S",1.8,{"id":40,"name":401,"weightKg":402,"l ## 4,"weightKg":85,"lengthCm":300,"widthCm":136,"heightCm":136,"priceChf":181,"packageOptionId":175},"L",{"id":40,"internalName":406,"name":407,
-page 200 995149 https://www.biomondo.ch/fr/search/produits-laitiers-oeufs {"name":"Produits laitiers & œufs","size":"","unit":"","price":null,"was":null} ld:true next:false | ,"weightKg":399,"lengthCm":300,"widthCm":136,"heightCm":136,"priceChf":7,"packageOptionId":175},"S",1.8,{"id":40,"name":401,"weightKg":402,"l ## 4,"weightKg":85,"lengthCm":300,"widthCm":136,"heightCm":136,"priceChf":181,"packageOptionId":175},"L",{"id":40,"internalName":406,"name":407,
-
-== www.landi.ch
-robots 200 all:true names-ai-bots:false https://www.landi.ch/robots.txt | Disallow: /login ; Disallow: /login? ; Disallow: /checkout/delivery/warenkorb ; Disallow: /checkout/pickup/warenkorb ; Disallow: /checkout/merkzettel ; Disallow: /searchresult?query= ; Disallow: /fr/searchresult ; Disallow: /fr/login ; Disallow: /fr/checkout/memo ; Disallow: /fr/checkout/pickup/warenkorb ; Disallow: /fr/checkout/delivery/warenkorb ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: /
-home 200 282320 https://www.landi.ch/  
-map https://www.landi.ch/sitemap.xml 200 2 https://www.landi.ch/fr/sitemap.xml
-map https://www.landi.ch/fr/sitemap.xml 200 13808 https://www.landi.ch/fr/
-map https://www.landi.ch/de/sitemap.xml 200 13820 https://www.landi.ch/
-27628 urls
-page 200 292367 https://www.landi.ch/fr/shop/huiles-transmissions-et-distributeurs-automatiques_170703 {"name":"Huiles pour boîtes de vitesses et boîtes automatiques","size":"","unit":"7.90 / l","price":null,"was":null} ld:false next:false | 
-page 200 291133 https://www.landi.ch/fr/shop/extremites-des-tuyaux_100801/partie-male-laiton-3-4-19mm_90057 {"name":"Partie mâle laiton 3/4'' 19mm","size":"Okay. Raccord pour tuyaux de 3/4\" (19 mm). Matériau : laiton.","unit":"","price":3.5,"was":null} ld:true next:false | 
-page 200 293473 https://www.landi.ch/shop/schrauben_171001/spanplattenschr-sk-316mm-75-stueck_54150 {"name":"Spanplattenschr. Sk 3×16mm 75 Stück","size":"","unit":"","price":2.7,"was":null} ld:true next:false | 
-
-== www.spar.be
-robots 200 all:true names-ai-bots:false https://www.spar.be/robots.txt | Allow: /core/*.css$ ; Allow: /core/*.css? ; Allow: /core/*.js$ ; Allow: /core/*.js? ; Allow: /core/*.gif ; Allow: /core/*.jpg ; Allow: /core/*.jpeg ; Allow: /core/*.png ; Allow: /core/*.svg ; Allow: /profiles/*.css$ ; Allow: /profiles/*.css? ; Allow: /profiles/*.js$ ; Allow: /profiles/*.js? ; Allow: /profiles/*.gif ; Allow: /profiles/*.jpg ; Allow: /profiles/*.jpeg ; Allow: /profiles/*.png ; Allow: /profiles/*.svg ; Disallow: /core/ ; Disallow: /profiles/ ; Disallow: /README.txt ; Disallow: /web.config ; Disallow: /admin/ ; Disallow: /comment/reply/ ; Disallow: /filter/tips
-home 403 5385 https://www.spar.be/ CHALLENGE 
-
-== www.sparcolruytgroup.be
-ERR ENOTFOUND
-
-== www.match.be
-ERR ENOTFOUND
-
-== www.louisdelhaize.be
-robots 404 all:true names-ai-bots:false https://louisdelhaize.be/robots.txt | Disallow: /wp/wp-admin/ ; Allow: /wp/wp-admin/admin-ajax.php ; Disallow:
-home 200 243065 https://louisdelhaize.be/  "https://api.w.org/"
-map https://louisdelhaize.be/sitemap_index.xml 200 10 https://louisdelhaize.be/page-sitemap.xml
-map https://louisdelhaize.be/page-sitemap.xml 200 51 https://louisdelhaize.be/
-map https://louisdelhaize.be/jobs-sitemap.xml 200 4 https://louisdelhaize.be/jobs/business-developer/
-map https://louisdelhaize.be/news-sitemap.xml 200 89 https://louisdelhaize.be/news/le-comfort-food-quand-manger-fait-du-bien-au-corps-et-au-coeur/
-map https://louisdelhaize.be/recipes-sitemap.xml 200 688 https://louisdelhaize.be/recipes/gaufres-au-saumon-fume-et-oeuf-benedicte/
-map https://louisdelhaize.be/brands-sitemap.xml 200 2 https://louisdelhaize.be/brands/louis-delhaize/
-834 urls
-page 200 182149 https://louisdelhaize.be/brands/louis-delhaize/ {"name":"","size":"","unit":"","price":null,"was":null} ld:true next:false | 
-page 200 180651 https://louisdelhaize.be/nl/brands/louis-delhaize-nl/ {"name":"","size":"","unit":"","price":null,"was":null} ld:true next:false | 
-
-== www.collectandgo.be
-robots 200 all:true names-ai-bots:true https://www.collectandgo.be/robots.txt | Allow: / ; Disallow: /booking/register ; Disallow: /booking/slot ; Disallow: /fr/checkout ; Disallow: /nl/checkout ; Disallow: /orderreserve/overview ; Disallow: /OrderDetail ; Disallow: /fr/MyAccount ; Disallow: /nl/MyAccount ; Disallow: /nl/xtraprofiel ; Disallow: /fr/xtraprofiel ; Disallow: /fr/profilxtra ; Disallow: /nl/profilxtra ; Disallow: /nl/great-offers ; Disallow: /fr/great-offers ; Disallow: /nl/merchandiserlijstes ; Disallow: /fr/listesdemarchandiseur ; Disallow: /GenericStaticContentPageLayoutView ; Disallow: /SearchDisplay ; Disallow: /CategoryDisplay ; Disallow: /nl/greenscore/ ; Disallow: /fr/greenscore/ ; Disallow: /nl/uitschrijven/ ; Disallow: /fr/desinscription/ ; Disallow: /nl/zoek
-home 200 460226 https://www.collectandgo.be/  
-map https://www.collectandgo.be/sitemap.xml 200 16 https://www.collectandgo.be/sitemap-folder/sitemap-nl_BE-content-1.xml.gz
-map https://www.collectandgo.be/sitemap-folder/sitemap-nl_BE-content-1.xml.gz 200 383 https://www.collectandgo.be/nl/home
-map https://www.collectandgo.be/sitemap-folder/sitemap-fr_FR-content-1.xml.gz 200 362 https://www.collectandgo.be/fr/home
-map https://www.collectandgo.be/sitemap-folder/sitemap-nl_BE-product-1.xml.gz 200 5000 https://www.collectandgo.be/nl/assortiment/galbani-ricotta-250g
-map https://www.collectandgo.be/sitemap-folder/sitemap-nl_BE-product-2.xml.gz 200 5000 https://www.collectandgo.be/nl/assortiment/macon-chardonnay-37-5cl
-map https://www.collectandgo.be/sitemap-folder/sitemap-nl_BE-product-3.xml.gz 200 4037 https://www.collectandgo.be/nl/assortiment/dove-persoonlijke-verzorging-invisible-dry-original-50ml-roller
-14782 urls
-page 200 103626 https://www.collectandgo.be/nl/assortiment/korean-food-style-kant-en-klaarmaaltijd-fried-rice-beef-bulgogi-300g {"name":"KOREAN FOOD ST rice beef 300g","size":"","unit":"","price":6.06,"was":null} ld:true next:false | "],"x_soldPerPiece":"Y","x_soldPerPack":"N","owner":"CLP","xprice":[{"basePriceVol":"20,20","catalogId":"10429","offerPrice":"5,58","offe ## Reaction","priceReasonP2":"Reaction","currency":"EUR","offerPriceVol":"18,60","redFlag":"N","basePrice":"6,06"}],"promotions":[],"parentCata
-page 200 103167 https://www.collectandgo.be/nl/assortiment/korean-food-style-kant-en-klaarmaaltijd-fried-rice-groenten-300g {"name":"KOREAN FOOD ST fried rice groent 300g","size":"","unit":"","price":4.91,"was":null} ld:true next:false | "],"x_soldPerPiece":"Y","x_soldPerPack":"N","owner":"CLP","xprice":[{"basePriceVol":"16,37","catalogId":"10429","offerPrice":"4,52","offe ## Reaction","priceReasonP2":"Reaction","currency":"EUR","offerPriceVol":"15,07","redFlag":"N","basePrice":"4,91"}],"promotions":[],"parentCata
-page 200 102331 https://www.collectandgo.be/nl/assortiment/xxl-nutrition-healthy-food-drink-njoy-priced-coffee-310ml {"name":"XXL NUTRITION N&#039;Joy Pr.Iced Coffee 310ml","size":"","unit":"","price":2.59,"was":null} ld:true next:false | l","x_soldPerPiece":"Y","x_soldPerPack":"N","owner":"CLP","xprice":[{"basePriceVol":"8,36","catalogId":"10429","priceReasonP1":"FALLBACK" ## /_\/0\/_\/0\/_\/2\/_\/0\/_\/-\/_\/0\/_\/0"],"owner":"CLP","xprice":[{"basePriceVol":"8,36","catalogId":"10429","priceReasonP1":"FALLBACK"
-
-== www.bioplanet.be
-robots 200 all:true names-ai-bots:false https://www.bioplanet.be/robots.txt | Allow: /content/bioplanet/*.*.json$ ; Disallow: /threat ; Disallow: /nl/error ; Disallow: /fr/error ; Disallow: /fr-lu/error ; Disallow: /nl/producten/product-detail ; Disallow: /fr/producten/product-detail ; Disallow: /fr/produits/product-detail ; Disallow: /content/bioplanet ; Disallow: /fr/producten/
-home 456 355674 https://www.bioplanet.be/  
-map https://www.bioplanet.be/sitemap.xml 200 2 https://www.bioplanet.be/nl/sitemap.xml
-map https://www.bioplanet.be/nl/sitemap.xml 200 5 https://www.bioplanet.be/nl/sitemap.recipes.xml
-map https://www.bioplanet.be/fr/sitemap.xml 200 5 https://www.bioplanet.be/fr/sitemap.recipes.xml
-map https://www.bioplanet.be/nl/sitemap.recipes.xml 200 957 https://www.bioplanet.be/nl/recepten/pastasalade-met-artisjok-en-tomaat
-map https://www.bioplanet.be/nl/sitemap.products.xml 456 0 
-map https://www.bioplanet.be/nl/sitemap.faq.xml 200 55 https://www.bioplanet.be/nl/contact/xtra
-map https://www.bioplanet.be/nl/sitemap.places.xml 200 70 https://www.bioplanet.be/nl/winkels/bioplanet-aalst
-map https://www.bioplanet.be/nl/sitemap.content.xml 200 1369 https://www.bioplanet.be/nl/over-bio-planet/je-supermarkt
-map https://www.bioplanet.be/fr/sitemap.recipes.xml 200 957 https://www.bioplanet.be/fr/recettes/salade-de-pates-aux-artichauts-et-aux-tomates
-map https://www.bioplanet.be/fr/sitemap.products.xml 200 5226 https://www.bioplanet.be/fr/produits/14901
-map https://www.bioplanet.be/fr/sitemap.faq.xml 456 0 
-map https://www.bioplanet.be/fr/sitemap.places.xml 456 0 
-map https://www.bioplanet.be/fr/sitemap.content.xml 456 0 
-8634 urls
-page 456 355674 https://www.bioplanet.be/nl/verhalen/producten-pur-natur/melk {"name":"","size":"","unit":"prl","price":null,"was":null} ld:false next:false | 
-page 456 355674 https://www.bioplanet.be/nl/producten/alle-categorieen/kruiden-bloem-sauzen-en-soepen/pastasauzen {"name":"","size":"","unit":"prl","price":null,"was":null} ld:false next:false | 
-page 456 355674 https://www.bioplanet.be/nl/producten/alle-categorieen/pasta-rijst-en-granen/overige-granen-en-mixen {"name":"","size":"","unit":"prl","price":null,"was":null} ld:false next:false | 
-
-== www.okay.be
-robots 200 all:true names-ai-bots:false https://www.okay.be/robots.txt | Allow: /content/okay/*.*.json$ ; Disallow: /threat ; Disallow: /nl/error ; Disallow: /fr/error ; Disallow: /content/okay ; Disallow: /fr/producten ; Disallow: /*?xtraUnsub=*
-home 405 358223 https://www.okay.be/ CHALLENGE 
-map https://www.okay.be/sitemap.xml 200 2 https://www.okay.be/nl/sitemap.xml
-map https://www.okay.be/nl/sitemap.xml 200 5 https://www.okay.be/nl/sitemap.recipes.xml
-map https://www.okay.be/fr/sitemap.xml 200 5 https://www.okay.be/fr/sitemap.recipes.xml
-map https://www.okay.be/nl/sitemap.recipes.xml 200 1278 https://www.okay.be/nl/koken-en-inspiratie/recepten/komkommerslaatje
-map https://www.okay.be/nl/sitemap.products.xml 200 11120 https://www.okay.be/nl/producten/13732
-map https://www.okay.be/nl/sitemap.faq.xml 200 76 https://www.okay.be/nl/contact/product
-map https://www.okay.be/nl/sitemap.places.xml 200 188 https://www.okay.be/nl/onze-winkels/okay-alken
-map https://www.okay.be/nl/sitemap.content.xml 200 1228 https://www.okay.be/nl
-map https://www.okay.be/fr/sitemap.recipes.xml 200 1278 https://www.okay.be/fr/cuisine-et-inspiration/recettes/salade-de-concombre
-map https://www.okay.be/fr/sitemap.products.xml 200 11129 https://www.okay.be/fr/produits/13732
-map https://www.okay.be/fr/sitemap.faq.xml 405 0 
-map https://www.okay.be/fr/sitemap.places.xml 405 0 
-map https://www.okay.be/fr/sitemap.content.xml 405 0 
-26297 urls
-page 405 358223 https://www.okay.be/nl/producten/assortiment/alle-producten/verse-bereidingen-en-kant-en-klaar/verse-pasta {"name":"","size":"","unit":"prl","price":null,"was":null} ld:false next:false | 
-page 405 358223 https://www.okay.be/nl/producten/assortiment/alle-producten/koeken-chocolade-snacks-en-snoep/chocolade/melkchocolade-tabletten/melkchocolade-zonder-vulling {"name":"","size":"","unit":"prl","price":null,"was":null} ld:false next:false | 
-page 405 358223 https://www.okay.be/nl/producten/assortiment/alle-producten/pasta-rijst-en-granen/rijst/losse-rijst {"name":"","size":"","unit":"prl","price":null,"was":null} ld:false next:false | 
-
-== www.intermarche.be
-robots 200 all:true names-ai-bots:true https://www.intermarche.be/robots.txt | Allow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: /
-home 200 226828 https://www.intermarche.be/  "https://api.w.org/"
-map https://www.intermarche.be/sitemap_index.xml 200 17 https://www.intermarche.be/page-sitemap.xml
-map https://www.intermarche.be/page-sitemap.xml 200 117 https://www.intermarche.be/
-map https://www.intermarche.be/product-sitemap.xml 200 1002 https://www.intermarche.be/produits/
-map https://www.intermarche.be/product-sitemap2.xml 200 281 https://www.intermarche.be/produits/bacardi/
-map https://www.intermarche.be/recipe-sitemap.xml 200 1002 https://www.intermarche.be/recettes/
-map https://www.intermarche.be/recipe-sitemap2.xml 200 546 https://www.intermarche.be/nl/kookrecept/brochettes-van-rauwkost-met-kruidensaus/
-2948 urls
-page 200 198231 https://www.intermarche.be/produits/lait-demi-ecreme-paturages-1l/ {"name":"Les promotions du moment","size":"","unit":"27/l","price":null,"was":null} ld:true next:false | 
-page 200 198231 https://www.intermarche.be/produits/milka/ {"name":"Les promotions du moment","size":"","unit":"27/l","price":null,"was":null} ld:true next:false | 
-page 200 197972 https://www.intermarche.be/nl/producten/platte-zeeuwse-oesters-2/ {"name":"Huidige promoties","size":"","unit":"27/l","price":null,"was":null} ld:true next:false | 
-
-== www.smatch.be
-ERR ECONNREFUSED
-
-== www.ah.be
-robots 403 html 3947 https://www.ah.be/robots.txt
-
-== www.irma.dk
-robots 200 html 191886 https://coop.dk/varer/vores-maerker/irma/
-robots 200 all:true names-ai-bots:false https://coop.dk/varer/vores-maerker/irma/ | 
-home 200 191886 https://coop.dk/varer/vores-maerker/irma/  
-map https://www.irma.dk/sitemap.xml 200 0 
-0 urls
-
-== www.foetex.dk
-robots 200 all:true names-ai-bots:false https://www.foetex.dk/robots.txt | Disallow: /kurv ; Disallow: /cookies ; Disallow: /checkout ; Disallow: /wishlist ; Disallow: /search ; Disallow: /kvittering ; Disallow: /signin ; Disallow: /account ; Disallow: /update-browser ; Disallow: /storetablet/* ; Disallow: */content* ; Disallow: */plp-main* ; Disallow: */plp-top* ; Disallow: */plp-bottom* ; Disallow: /bilka-plus-partn3rford3le75902xyj/ ; Disallow: /spil.bilka.dk/ ; Disallow: /ny.bilka.dk/
-home 200 160395 https://www.foetex.dk/  
-map https://foetex.dk/sitemap/sitemap-index.xml 200 1 https://www.foetex.dk/sitemap/sitemap-0.xml
-map https://www.foetex.dk/sitemap/sitemap-0.xml 200 40644 https://www.foetex.dk/vin-spiritus/
-40644 urls
-page 200 63399 https://www.foetex.dk/produkter/skeight-core-butterfly-rulleskoejter-str-31-34/200376930/ {"name":"Skeight Core Butterfly rulleskøjter str. 31-34","size":"","unit":"perl","price":299,"was":null} ld:true next:false | g få gratis Klik & Hent",display_cc_fee:"29,-",display_list_price:t,display_sales_price:t,documents:e,ecc_article_number:"11296961",ener ## ,is_in_stock_stores:r,in_stock_stores_count:2,is_always_low_price:r,is_exposed:i,is_reservable:i,item_family_id:l,item_family_name:e,key
-page 200 74938 https://www.foetex.dk/produkter/fisher-price-venskabsskoven-aktivitetsgrill/200349507/ {"name":"Fisher-Price Venskabsskoven aktivitetsgrill","size":"","unit":"perl","price":299,"was":null} ld:true next:false | g få gratis Klik & Hent",display_cc_fee:"29,-",display_list_price:a,display_sales_price:a,documents:e,ecc_article_number:"11167411",ener ## ,is_in_stock_stores:t,in_stock_stores_count:0,is_always_low_price:t,is_exposed:r,is_reservable:r,item_family_id:s,item_family_name:e,key
-page 200 87943 https://www.foetex.dk/produkter/karies-kontrol-tandpasta/200186990/ {"name":"Karies Kontrol tandpasta","size":"","unit":"perl","price":16,"was":null} ld:true next:false | rsonalCare","CFH.Toothpaste"],display_cc_fee:e,display_list_price:t,display_sales_price:t,ecc_article_number:"10462009",erp_product_id:m ## is_in_stock_stores:r,in_stock_stores_count:78,is_always_low_price:a,is_exposed:r,is_reservable:a,item_family_id:o,list_price:16,membersh
-
-== www.bilkatogo.dk
-robots 200 all:true names-ai-bots:false https://www.bilkatogo.dk/robots.txt | Disallow: /kurv ; Disallow: /kassen ; Disallow: /s/ ; Disallow: /s$ ; Disallow: /s? ; Disallow: /kvittering ; Disallow: /profil
-home 200 129706 https://www.bilkatogo.dk/  "https://api.sallinggroup.com" "https://api.bilkatogo.dk/www/frontpage/infoomvaren?clean=true"
-map https://www.bilkatogo.dk/sitemap-categories.xml 200 2265 https://www.bilkatogo.dk/kategori/frugt-og-groent/
-map https://www.bilkatogo.dk/sitemap-products.xml 200 39994 https://www.bilkatogo.dk/produkt/bananer-4-pak-oeko/72008/
-map https://www.bilkatogo.dk/sitemap-content.xml 200 847 https://www.bilkatogo.dk/inspiration/opskrifter/madplaner/
-43106 urls
-page 200 58060 https://www.bilkatogo.dk/kategori/kolonial/konserves-bouillon-og-krydderier/tomatprodukter/ {"name":"Tomatprodukter","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-page 200 5748 https://www.bilkatogo.dk/produkt/haribo-butterflies/120516/ {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-page 200 5748 https://www.bilkatogo.dk/produkt/dalla-costa-teddypasta-oeko/107458/ {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-
-== www.spar.dk
-robots 200 all:true names-ai-bots:false https://spar.dk/robots.txt | Allow: / ; Disallow: /api/ ; Disallow: /sites/ ; Disallow: /store/busy-hours/*
-home 200 386908 https://spar.dk/  "http://api.spar.dk/api/file/file/26d9961c-9a2e-4b5a-b7c5-be3ea288298c" "http://api.spar.dk/api/file/file/25a9445d-f064-4355-a69a-00369442a24b" "http://api.spar.dk/api/file/file/549c2b32-261b-4f12-af7c-193d599ab198" "http://api.spar.dk/api/file/file/5746af61-52c1-4d52-b81f-a0ead6f29b18" "http://api.spar.dk/api/file/file/65884c5d-307c-4352-9441-ff144dc31101"
-map https://spar.dk/spar/sitemap.xml 200 239 https://spar.dk/
-239 urls
-page 200 244737 https://spar.dk/butik/spar-roervig-smedestraede {"name":"SPAR Rørvig, Smedestræde","size":"","unit":"Prl","price":null,"was":null} ld:true next:true | 
-page 200 245106 https://spar.dk/butik/spar-oester-toerslev {"name":"SPAR Øster Tørslev","size":"","unit":"Prl","price":null,"was":null} ld:true next:true | 
-
-== www.jumbo.be
-robots 200 all:true names-ai-bots:false https://jumboplay.com/robots.txt | Allow: / ; Allow: /products/account ; Allow: /products/orders ; Allow: /products/checkout ; Allow: /*/products/account ; Allow: /*/products/orders ; Allow: /*/products/checkout ; Allow: /collections/account ; Allow: /collections/orders ; Allow: /collections/checkout ; Allow: /*/collections/account ; Allow: /*/collections/orders ; Allow: /*/collections/checkout ; Allow: /pages/checkout ; Allow: /*/pages/checkout ; Allow: /blogs/*account ; Allow: /blogs/*orders ; Allow: /blogs/*checkout ; Allow: /*/blogs/*account ; Allow: /*/blogs/*orders ; Allow: /*/blogs/*checkout ; Disallow: /admin ; Disallow: /cart/ ; Disallow: /*/cart/ ; Disallow: /buy/
-home 200 742767 https://jumboplay.com/  
-map https://jumboplay.com/sitemap.xml 200 55 https://jumboplay.com/sitemap_agentic_discovery.xml
-map https://jumboplay.com/sitemap_agentic_discovery.xml 200 1 https://jumboplay.com/agents.md
-map https://jumboplay.com/sitemap_products_1.xml?from=8706499346766&to=10159859597646 200 137 https://jumboplay.com/
-map https://jumboplay.com/sitemap_products_2.xml?from=10166496657742&to=16331637752142 200 87 https://jumboplay.com/products/water-magic-pirates-1005443
-map https://jumboplay.com/sitemap_pages_1.xml?from=121259852110&to=750068793678 200 49 https://jumboplay.com/pages/hitster
-map https://jumboplay.com/sitemap_collections_1.xml?from=601635422542&to=705359315278 200 112 https://jumboplay.com/collections/frontpage
-386 urls
-page 200 406621 https://jumboplay.com/products/jvh-la-tomatina-1000-pieces-20043 {"name":"Jan van Haasteren - La Tomatina (1000 pieces)","size":"","unit":"","price":null,"was":null} ld:true next:false | ,"hide_resource":false,"hide_links_to_resource":false,"hide_price":false,"hide_add_to_cart":false,"transparent":true,"locks":{"all":[],"o ## tomer":null,"cart":null,"checkout":null,"productVariants":[{"price":{"amount":0.0,"currencyCode":"EUR"},"product":{"title":"Jan van Haaste
-page 200 397935 https://jumboplay.com/products/wasgij-destiny-27-cafe-to-latte-1000-pieces-1110100332 {"name":"Wasgij Destiny 27 - Café to Latte! (1000 pieces)","size":"","unit":"","price":null,"was":null} ld:true next:false | ,"hide_resource":false,"hide_links_to_resource":false,"hide_price":false,"hide_add_to_cart":false,"transparent":true,"locks":{"all":[],"o ## tomer":null,"cart":null,"checkout":null,"productVariants":[{"price":{"amount":0.0,"currencyCode":"EUR"},"product":{"title":"Wasgij Destiny
-
-== www.albertheijn.be
-ERR UND_ERR_CONNECT_TIMEOUT
-
-== www.cora.lu
-ERR ECONNREFUSED
-
-== www.match.lu
-ERR ERR_SSL_TLSV1_UNRECOGNIZED_NAME
-
-== 365discount.coop.dk
-robots 200 all:true names-ai-bots:false https://365discount.coop.dk/robots.txt | Disallow: /install/ ; Disallow: /umbraco/ ; Disallow: /App_Plugins/
-home 200 175471 https://365discount.coop.dk/  
-map https://365discount.coop.dk/sitemap.xml 200 430 https://365discount.coop.dk/find-butik/365discount-odense-sv-maagebakken/24002/
-430 urls
-page 200 155512 https://365discount.coop.dk/kampagne/stoet-brysterne/ {"name":"Vi støtter brysterne","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-page 200 172821 https://365discount.coop.dk/365discount-supermarkt-in-der-naehe/ {"name":"Supermarkt in der Nähe – 365discount in Dänemark finden","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-
-== www.coop.dk
-robots 200 all:true names-ai-bots:false https://coop.dk/robots.txt | Disallow: /install/ ; Disallow: /umbraco/ ; Disallow: /App_Plugins/
-home 200 212861 https://coop.dk/  
-map https://coop.dk/sitemap.xml 200 516 https://coop.dk/
-516 urls
-page 200 137101 https://coop.dk/mad/ {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-page 200 139156 https://coop.dk/webshop/ {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-
-== www.dagrofa.dk
-robots 200 all:true names-ai-bots:false https://www.dagrofa.dk/robots.txt | Disallow: /wp-content/uploads/wpforms/ ; Disallow:
-home 200 480208 https://www.dagrofa.dk/  "https://api.w.org/"
-map https://www.dagrofa.dk/sitemap_index.xml 200 6 https://www.dagrofa.dk/page-sitemap.xml
-map https://www.dagrofa.dk/page-sitemap.xml 200 72 https://www.dagrofa.dk/
-map https://www.dagrofa.dk/butikker-sitemap.xml 200 21 https://www.dagrofa.dk/butikker/letkoeb-fjellerad/
-map https://www.dagrofa.dk/artikel-sitemap.xml 200 94 https://www.dagrofa.dk/artikel/rebekka-er-m365-product-owner-i-dagrofa-it/
-map https://www.dagrofa.dk/team-sitemap.xml 200 20 https://www.dagrofa.dk/team/lars-hall-baek-farsoee/
-map https://www.dagrofa.dk/category-sitemap.xml 200 1 https://www.dagrofa.dk/category/uncategorized/
-208 urls
-page 200 163738 https://www.dagrofa.dk/artikel/first-price-lanceres-i-estland/ {"name":"First Price lanceres i Estland","size":"","unit":"Perl","price":null,"was":null} ld:true next:false | 
-
-== www.matas.dk
-robots 200 all:true names-ai-bots:false https://www.matas.dk/robots.txt | Disallow: /internal/ ; Disallow: /betaling-behandler ; Disallow: /betalning-behandlare ; Disallow: /hkb/
-home 200 2100652 https://www.matas.dk/  
-map https://www.matas.dk/sitemap 200 11 https://www.matas.dk/sitemap/product
-map https://www.matas.dk/sitemap/product 200 2 https://www.matas.dk/sitemap/product/1
-map https://www.matas.dk/sitemap/productgroup 200 33778 https://www.matas.dk/maend/dufte/eau-de-parfum
-map https://www.matas.dk/sitemap/brand 200 1719 https://www.matas.dk/givenchy
-map https://www.matas.dk/sitemap/serie 200 3259 https://www.matas.dk/mcosmetics/serie/makeuptilbehoer-prof
-map https://www.matas.dk/sitemap/cms 200 275 https://www.matas.dk/maerker
-map https://www.matas.dk/sitemap/product/1 200 39996 https://www.matas.dk/hermes-h24-herbes-vives-eau-de-parfum-50-ml
-map https://www.matas.dk/sitemap/product/2 200 23976 https://www.matas.dk/opi-infinite-shine-neglelak-bubble-bath
-103003 urls
-page 200 299222 https://www.matas.dk/diet-food_3181/gruppe/helse-sundhed/madvarer/pasta-ris-baelgfrugter/pasta-nudler {"name":"Diet Food Konjac Fettuccine 300 g","size":"","unit":"","price":29.36,"was":null} ld:true next:false |  g" data-cnstrc-item-variation-id="826433" data-cnstrc-item-price="29.36" class="CardShell__StyledCardShell-sc-2mvqcn-0 fDmmRx styles__P ##  g" data-cnstrc-item-variation-id="833961" data-cnstrc-item-price="37.06" class="CardShell__StyledCardShell-sc-2mvqcn-0 fDmmRx styles__P
-page 200 303812 https://www.matas.dk/the-body-shop-coconut-body-butter-200-ml_10367335 {"name":"THE BODY SHOP Coconut Body Butter 400 ml","size":"","unit":"./l","price":294.95,"was":null} ld:true next:false | HE BODY SHOP Coconut Body Butter 200 ml","variant":"200 ml","price":"174.95","category":"Hudpleje/Kropspleje/Bodylotion","category_id":"55 ## "THE BODY SHOP Coconut Body Butter 200 ml" data-cnstrc-item-price="174.95"><div class="Page-sc-nint2b-0 A-Dzpl"><section class="Containe
-page 200 302799 https://www.matas.dk/the-body-shop-brittish-rose-body-butter-400-ml {"name":"THE BODY SHOP British Rose Body Butter 50 ml","size":"","unit":"./l","price":64.95,"was":null} ld:true next:false | DY SHOP British Rose Body Butter 400 ml","variant":"400 ml","price":"294.95","category":"Hudpleje/Kropspleje/Bodylotion","category_id":"55 ## BODY SHOP British Rose Body Butter 400 ml" data-cnstrc-item-price="294.95"><div class="Page-sc-nint2b-0 A-Dzpl"><section class="Containe
-
-== www.pallcenter.lu
-robots 200 all:true names-ai-bots:false https://www.pallcenter.lu/robots.txt | Disallow:
-home 200 318276 https://www.pallcenter.lu/  "https://api.w.org/"
-map https://www.pallcenter.lu/sitemap_index.xml 200 5 https://www.pallcenter.lu/post-sitemap.xml
-map https://www.pallcenter.lu/post-sitemap.xml 200 1 https://www.pallcenter.lu/2023/04/06/intemporel/
-map https://www.pallcenter.lu/page-sitemap.xml 200 30 https://www.pallcenter.lu/
-map https://www.pallcenter.lu/3d-flip-book-sitemap.xml 200 2 https://www.pallcenter.lu/3d-flip-book/
-map https://www.pallcenter.lu/category-sitemap.xml 200 1 https://www.pallcenter.lu/category/uncategorized/
-map https://www.pallcenter.lu/author-sitemap.xml 200 1 https://www.pallcenter.lu/author/jeremie/
-35 urls
-page 200 186702 https://www.pallcenter.lu/category/uncategorized/ {"name":"","size":"","unit":"","price":null,"was":null} ld:true next:false | 
-page 200 187170 https://www.pallcenter.lu/author/jeremie/ {"name":"","size":"","unit":"","price":null,"was":null} ld:true next:false | 
-
-== www.cactusathome.lu
-ERR UND_ERR_CONNECT_TIMEOUT
-
-== www.grosbusch.lu
-robots 200 all:true names-ai-bots:false https://grosbusch.lu/robots.txt | Disallow: /wp-admin/ ; Allow: /wp-admin/admin-ajax.php
-home 200 66674 https://grosbusch.lu/  "https://api.w.org/" "//ajax.googleapis.com/ajax/libs/prototype/1.7.1.0/prototype.js" "//ajax.googleapis.com/ajax/libs/scriptaculous/1.9.0/scriptaculous.js?load=effects" "//ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"
-map https://grosbusch.lu/wp-sitemap.xml 200 9 https://grosbusch.lu/wp-sitemap-posts-page-1.xml
-map https://grosbusch.lu/wp-sitemap-posts-page-1.xml 200 31 https://grosbusch.lu/
-map https://grosbusch.lu/de/wp-sitemap-posts-page-1.xml 200 2 https://grosbusch.lu/de/
-map https://grosbusch.lu/en/wp-sitemap-posts-page-1.xml 200 2 https://grosbusch.lu/en/
-map https://grosbusch.lu/wp-sitemap-posts-produit-1.xml 200 44 https://grosbusch.lu/produit/asperge/
-map https://grosbusch.lu/de/wp-sitemap-posts-produit-1.xml 200 46 https://grosbusch.lu/de/produit/spargel/
-125 urls
-page 404 46423 https://grosbusch.lu/produit/tomate-roma/ {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-page 404 46423 https://grosbusch.lu/de/produit/butterbohnen/ {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-page 404 46423 https://grosbusch.lu/de/produit/roma-tomaten/ {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
-
-== www.monoprix.lu
-ERR UND_ERR_CONNECT_TIMEOUT
