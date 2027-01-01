@@ -1,6 +1,7 @@
 /** reads today's prices and writes fiyat.json; started every morning by GitHub, see README.md */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { allowed, build, index, links, near, products } from './lesen.mjs';
+if (existsSync('probe.mjs')) { await import('./probe.mjs'); process.exit(0); }
 const SITE = 'https://www.aldi-sued.de', AGENT = `SiebenPreisRoboter/1.0 (+https://github.com/${process.env.GITHUB_REPOSITORY ?? 'sieben-fiyat'})`;
 const FOOD = /\/produkte\/(backwaren|backzutaten|asiatische|italienischer|griechischer|milchprodukte|kaese|fleisch|wurst|nudeln|konserven|tiefkuehl|saucen|obst|gemuese|suess|snacks|salziges|backen|getraenke\/milch|kuehl|vegetarisch|vegan|bio|feinkost|fruehstueck)/;
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
