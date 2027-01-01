@@ -139,10 +139,10 @@ backpulver.0 0.45 back-family-backpulver-150-g
 hefe.0 0.49 back-family-trockenbackhefe-42-g
 baguette.0 0.49 meine-backwelt-rustikales-baguette-250-g
 sahne.0 0.89 milsani-schlagsahne-200-g
-speck.0 1.79 cucina-gourmet-tortelloni-250-g-rohschinken
 bandnudeln.0 1.19 landfreude-bandnudeln-500-g
-trockentomaten.0 1.99 gourmet-finest-cuisine-pesto-190-g-tomate-burrata
 senf.0 0.59 delikato-delikatess-senf-mittelscharf-200-ml
 meerrettich.0 0.99 delikato-meerrettich-tafel-meerrettich-190-g
 ketchup.0 0.89 delikato-tomaten-ketchup-500-ml
 mayo.0 1.69 delikato-mayonnaise-500-ml
+speck.0 1.89 feinkost-popp-brotaufstrich-250-g-ei-bacon
+trockentomaten.0 2.19 bio-bio-antipasti-getrocknete-tomaten-120-g

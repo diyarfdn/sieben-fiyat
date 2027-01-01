@@ -683,22 +683,10 @@
   "price": 0.89,
   "day": "2027-01-01"
  },
- "speck.0": {
-  "id": "000000000665190004",
-  "slug": "cucina-gourmet-tortelloni-250-g-rohschinken",
-  "price": 1.79,
-  "day": "2027-01-01"
- },
  "bandnudeln.0": {
   "id": "000000000000489111",
   "slug": "landfreude-bandnudeln-500-g",
   "price": 1.19,
-  "day": "2027-01-01"
- },
- "trockentomaten.0": {
-  "id": "000000000193981010",
-  "slug": "gourmet-finest-cuisine-pesto-190-g-tomate-burrata",
-  "price": 1.99,
   "day": "2027-01-01"
  },
  "senf.0": {
@@ -723,6 +711,18 @@
   "id": "000000000000706943",
   "slug": "delikato-mayonnaise-500-ml",
   "price": 1.69,
+  "day": "2027-01-01"
+ },
+ "speck.0": {
+  "id": "000000000202306003",
+  "slug": "feinkost-popp-brotaufstrich-250-g-ei-bacon",
+  "price": 1.89,
+  "day": "2027-01-01"
+ },
+ "trockentomaten.0": {
+  "id": "000000000459212001",
+  "slug": "bio-bio-antipasti-getrocknete-tomaten-120-g",
+  "price": 2.19,
   "day": "2027-01-01"
  }
 }
