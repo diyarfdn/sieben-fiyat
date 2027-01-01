@@ -1,0 +1,77 @@
+== www.netto.is
+robots 200 all:true names-ai-bots:false https://www.netto.is/robots.txt | 
+home 200 145854 https://www.netto.is/  
+map https://www.netto.is/sitemap.xml 404 0 
+0 urls
+
+== bonus.is
+robots 200 all:true names-ai-bots:false https://bonus.is/robots.txt | disallow: /
+home 200 12037 https://bonus.is/  
+map https://bonus.is/sitemap_index.xml 200 0 
+0 urls
+
+== www.samkaup.is
+robots 200 all:true names-ai-bots:false https://www.samkaup.is/robots.txt | Disallow: /wp-admin/ ; Allow: /wp-admin/admin-ajax.php
+home 200 81937 https://www.samkaup.is/  "https://api.w.org/"
+map https://www.samkaup.is/sitemap.xml 200 4 https://www.samkaup.is/post-sitemap.xml
+map https://www.samkaup.is/post-sitemap.xml 200 78 https://www.samkaup.is/
+map https://www.samkaup.is/page-sitemap.xml 200 31 https://www.samkaup.is/
+map https://www.samkaup.is/stores-sitemap.xml 200 7 https://www.samkaup.is/verslun/kjorbudin/
+map https://www.samkaup.is/category-sitemap.xml 200 1 https://www.samkaup.is/category/frettir/
+117 urls
+page 200 64582 https://www.samkaup.is/verslun/netto/ {"name":"Nettó","size":"Nettó er matvöruverslun sem leggur áherslu á gott vöruúrval, hagstætt verð og þægilega verslunarupplifun.","unit":"","price":null,"was":null} ld:true next:false | 
+page 200 81262 https://www.samkaup.is/category/frettir/ {"name":"Category: Fréttir","size":"","unit":"","price":null,"was":null} ld:true next:false | 
+
+== kronan.is
+robots 200 all:true names-ai-bots:false https://kronan.is/robots.txt | Allow: / ; Allow: /snjallverslun$ ; Disallow: /adgangur* ; Disallow: /afgreidsla* ; Disallow: /pontun* ; Disallow: /snjallverslun*
+home 200 573688 https://kronan.is/  
+map https://kronan.is/sitemap.xml 200 2 https://kronan.is/sitemap-0.xml
+map https://kronan.is/server-sitemap.xml 200 301 https://kronan.is/stefna-um-vafrakoekur
+map https://kronan.is/sitemap-0.xml 200 6 https://kronan.is/.well-known/apple-app-site-association
+map https://kronan.is/server-sitemap.xml 200 301 https://kronan.is/stefna-um-vafrakoekur
+608 urls
+page 200 526642 https://kronan.is/frettir/kronan-endurvinnur-nu-allt-plast-ur-rekstri-sinum {"name":"Krónan endurvinnur nú allt plast úr rekstri sínum","size":"","unit":"","price":null,"was":null} ld:true next:false | 
+page 200 541338 https://kronan.is/frettir/12-milljonir-i-styrki {"name":"12 milljónir í styrki","size":"","unit":"","price":null,"was":null} ld:true next:false | 
+
+== netto.is
+robots 200 all:true names-ai-bots:false https://www.netto.is/robots.txt | 
+home 200 145854 https://www.netto.is/  
+map https://netto.is/sitemap.xml 404 0 
+0 urls
+
+== www.kronan.is
+robots 200 all:true names-ai-bots:false https://www.kronan.is/robots.txt | Allow: / ; Allow: /snjallverslun$ ; Disallow: /adgangur* ; Disallow: /afgreidsla* ; Disallow: /pontun* ; Disallow: /snjallverslun*
+home 200 573688 https://www.kronan.is/  
+map https://kronan.is/sitemap.xml 200 2 https://kronan.is/sitemap-0.xml
+map https://kronan.is/server-sitemap.xml 200 301 https://kronan.is/stefna-um-vafrakoekur
+map https://kronan.is/sitemap-0.xml 200 6 https://kronan.is/.well-known/apple-app-site-association
+map https://kronan.is/server-sitemap.xml 200 301 https://kronan.is/stefna-um-vafrakoekur
+608 urls
+page 200 526642 https://kronan.is/frettir/kronan-endurvinnur-nu-allt-plast-ur-rekstri-sinum {"name":"Krónan endurvinnur nú allt plast úr rekstri sínum","size":"","unit":"","price":null,"was":null} ld:true next:false | 
+page 200 541338 https://kronan.is/frettir/12-milljonir-i-styrki {"name":"12 milljónir í styrki","size":"","unit":"","price":null,"was":null} ld:true next:false | 
+
+== www.hagkaup.is
+robots 200 all:true names-ai-bots:false https://www.hagkaup.is/robots.txt | Allow: / ; Disallow: /minar-sidur/ ; Disallow: /innskra ; Disallow: /afgreida/ ; Disallow: /oskalisti ; Disallow: /fyrirvari/ ; Disallow: /sida/ ; Disallow: /api/
+home 200 392196 https://www.hagkaup.is/  
+map https://www.hagkaup.is/sitemap.xml 200 23 https://www.hagkaup.is/sitemaps/products/1
+map https://www.hagkaup.is/sitemaps/products/1 200 500 https://www.hagkaup.is/vara/the-ordinary-b-oil-30ml-1215404
+map https://www.hagkaup.is/sitemaps/products/2 200 500 https://www.hagkaup.is/vara/bespoke-amber-spice-and-vanilla-body-spray-150ml-1254115
+map https://www.hagkaup.is/sitemaps/products/3 200 500 https://www.hagkaup.is/vara/basic-tai-briefs-svartar-1232217
+map https://www.hagkaup.is/sitemaps/products/4 200 500 https://www.hagkaup.is/vara/soley-blaer-shower-ge-1118774
+map https://www.hagkaup.is/sitemaps/products/5 200 500 https://www.hagkaup.is/vara/sensai-eye-contour-b-939900
+2500 urls
+page 200 184225 https://www.hagkaup.is/vara/essie-1016-tomato-tomahto-1253740 {"name":"1016 Tomato Tomahto","size":"","unit":"","price":2199,"was":null} ld:true next:false | -5996-4aa3-b163-1652ec184924.jpg","offers":{"@type":"Offer","price":2199,"priceCurrency":"ISK","availability":"https://schema.org/InStock"
+page 200 151466 https://www.hagkaup.is/vara/the-body-shop-body-butter-shea-200ml-1242109 {"name":"Body Butter Shea 200ml","size":"","unit":"","price":3699,"was":null} ld:true next:false | 49b817/HAG1242109_STK2042160.jpg","offers":{"@type":"Offer","price":3699,"priceCurrency":"ISK","availability":"https://schema.org/InStock"
+page 200 185198 https://www.hagkaup.is/vara/nyx-pmu-buttermelt-bronzer-1246291 {"name":"Buttermelt Bronzer","size":"","unit":"","price":2795,"was":null} ld:true next:false | 532623ce66eec219a9/1246291-1.jpg","offers":{"@type":"Offer","price":2795,"priceCurrency":"ISK","availability":"https://schema.org/InStock"
+
+== www.heimkaup.is
+robots 200 all:true names-ai-bots:true https://heimkaup.is/robots.txt | Allow: / ; Disallow: /cabinet ; Disallow: /cart ; Disallow: /favs ; Disallow: /checkout ; Disallow: /order ; Disallow: /search ; Disallow: /onboarding ; Disallow: /complete ; Disallow: /api/ ; Allow: /assets/ ; Allow: /img/ ; Disallow: /cabinet ; Disallow: /cart ; Disallow: /favs ; Disallow: /checkout ; Disallow: /order ; Disallow: /search ; Disallow: /onboarding ; Disallow: /complete ; Disallow: /api/
+home 200 534619 https://heimkaup.is/ CHALLENGE "https://api2.jiffygrocery.co.uk" "https://api2.jiffygrocery.co.uk"
+map https://heimkaup.is/sitemap.xml 200 4 https://www.heimkaup.is/product-categories-sitemap.xml
+map https://www.heimkaup.is/product-categories-sitemap.xml 200 105 https://www.heimkaup.is/c/lager-4236
+map https://www.heimkaup.is/product-type-categories-sitemap.xml 200 186 https://www.heimkaup.is/c/all-lagers-4237
+map https://www.heimkaup.is/products-sitemap.xml 200 1098 https://www.heimkaup.is/p/malt-6x330ml-gler-42425
+map https://www.heimkaup.is/images-sitemap.xml 200 1186 https://www.heimkaup.is/c/lager-4236
+2575 urls
+page 200 96050 https://www.heimkaup.is/p/miraval-cotes-de-provence-rose-750ml-141772 {"name":"Miraval Côtes de Provence Rosé 750ml","size":"","unit":"","price":4790,"was":null} ld:true next:false | 69152-3ba9-4eca-8072-d0a774b92e62_thumb.webp"}],"videos":[],"price":479000,"discountPrice":null,"ratingAverage":0,"ratingHistogram":null," ## are.com/offers/28e8e63b-c5b3-4c16-a094-c7f88b4c461e.webp"}],"price":479000,"discountPrice":null,"sellableWarehouses":{"H495":12},"stocks":
+page 200 94560 https://www.heimkaup.is/p/estrella-damm-6x330ml-gler-149244 {"name":"Estrella Damm 6x330ml (Gler)","size":"","unit":"","price":1499,"was":null} ld:true next:false | b859b-e3d8-4fba-8677-e64267f82b4c_thumb.webp"}],"videos":[],"price":232400,"discountPrice":null,"ratingAverage":0,"ratingHistogram":null," ## are.com/offers/724d2698-3a25-41ba-9f8d-916ac57761f4.webp"}],"price":232400,"discountPrice":149900,"sellableWarehouses":{"H495":0},"stocks"

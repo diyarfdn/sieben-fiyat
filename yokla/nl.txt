@@ -1,0 +1,30 @@
+== www.ah.nl
+robots 403 html 3947 https://www.ah.nl/robots.txt
+
+== www.lidl.nl
+robots 200 all:true names-ai-bots:false https://www.lidl.nl/robots.txt | Disallow: /cc.js* ; Disallow: /cdn/assets/cwv/ ; Disallow: /user-api/* ; Disallow: /cqe/* ; Disallow: *search?q=* ; Disallow: *?offset=* ; Disallow: *idsOnly=* ; Disallow: *productsOnly=* ; Disallow: *id=* ; Disallow: *pageId=* ; Disallow: *advisor=* ; Disallow: *sort=*
+home 200 450490 https://www.lidl.nl/  
+map https://www.lidl.nl/static/sitemap.xml 200 3 https://www.lidl.nl/p/export/NL/nl/product_sitemap.xml.gz
+map https://www.lidl.nl/p/export/NL/nl/product_sitemap.xml.gz 200 11672 https://www.lidl.nl/p/gude-elektrische-lier/p100018075
+map https://www.lidl.nl/s/nl-NL/winkel/sitemap.xml 200 524 https://www.lidl.nl/s/
+map https://www.lidl.nl/explore/assets/s/pages_nl-NL_nl.xml.gz 200 1860 https://www.lidl.nl/c/content-page-monitoring-nl/s208
+14056 urls
+page 404 411 https://www.lidl.nl/h/waterverzorging/h10103236 {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
+page 200 1115691 https://www.lidl.nl/h/hondenbenodigdheden/h10104080 {"name":"Hondenbenodigdheden","size":"","unit":"perl","price":0.44,"was":null} ld:true next:false | ro:"LidlFontCondPro";--ods-typography-font-family-lidl-font-price:"LidlFontPrice";--ods-typography-font-family-lidl-font-pro:"LidlFontPr ## lor-text-surface-notification:#fff;--ods-color-text-surface-price:#e60a14;--ods-color-text-surface-primary:#1e2124;--ods-color-text-surf
+
+== www.hoogvliet.com
+ERR UND_ERR_CONNECT_TIMEOUT
+
+== www.plus.nl
+ERR UND_ERR_CONNECT_TIMEOUT
+
+== www.dirk.nl
+robots 200 all:true names-ai-bots:false https://www.dirk.nl/robots.txt | Allow: /
+ERR UND_ERR_CONNECT_TIMEOUT
+
+== www.vomar.nl
+robots 200 all:true names-ai-bots:false https://www.vomar.nl/robots.txt | Allow: /
+ERR UND_ERR_CONNECT_TIMEOUT
+
+== www.jumbo.com
+ERR The operation was aborted due to timeout

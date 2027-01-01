@@ -1,0 +1,21 @@
+== www.auchan.lu
+robots 403 html 134 https://www.auchan.lu/robots.txt
+
+== www.pall-center.lu
+ERR UND_ERR_CONNECT_TIMEOUT
+
+== www.cactus.lu
+robots 200 all:true names-ai-bots:false https://www.cactus.lu/robots.txt | Allow: /core/*.css$ ; Allow: /core/*.css? ; Allow: /core/*.js$ ; Allow: /core/*.js? ; Allow: /core/*.gif ; Allow: /core/*.jpg ; Allow: /core/*.jpeg ; Allow: /core/*.png ; Allow: /core/*.svg ; Allow: /profiles/*.css$ ; Allow: /profiles/*.css? ; Allow: /profiles/*.js$ ; Allow: /profiles/*.js? ; Allow: /profiles/*.gif ; Allow: /profiles/*.jpg ; Allow: /profiles/*.jpeg ; Allow: /profiles/*.png ; Allow: /profiles/*.svg ; Disallow: /core/ ; Disallow: /profiles/ ; Disallow: /README.txt ; Disallow: /INSTALL.txt ; Disallow: /web.config ; Disallow: /admin/ ; Disallow: /comment/reply/
+ERR UND_ERR_CONNECT_TIMEOUT
+
+== www.delhaize.lu
+robots 200 all:true names-ai-bots:false https://www.delhaize.lu/robots.txt | Disallow:
+ERR UND_ERR_CONNECT_TIMEOUT
+
+== www.luxcaddy.lu
+robots 200 all:true names-ai-bots:true https://www.luxcaddy.lu/robots.txt | Allow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: /
+home 200 477887 https://luxcaddy.lu/en  
+map https://www.luxcaddy.lu/sitemap.xml 200 104 https://luxcaddy.lu/de
+104 urls
+page 404 194711 https://luxcaddy.lu/fr/auth/register/details {"name":"404","size":"Page not found","unit":"","price":null,"was":null} ld:false next:false | _cart:"Ajouter au panier",pack_of:"Pack de {qty}",pack_unit_price:"{price}\u002Fu",pack_options_title:"Options pack",unit_item:"1 pce",a ## nsactionStatus:"Statut",items:{quantity:N,product:"Produit",price:"Prix"},actions:{download_invoice:"Télécharger la facture",add_all_to_
+page 404 193695 https://luxcaddy.lu/lb/auth/register/details {"name":"404","size":"Page not found","unit":"","price":null,"was":null} ld:false next:false | nsactionStatus:E,items:{quantity:"Unzuel",product:"Produit",price:"Präis"},actions:{download_invoice:"Rechnung eroflueden",add_all_to_ca

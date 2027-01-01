@@ -1,0 +1,25 @@
+== www.farmy.ch
+ERR ENOTFOUND
+
+== www.migros.ch
+robots 200 all:true names-ai-bots:false https://www.migros.ch/robots.txt | Disallow: *?query= ; Disallow: *?*isPreview= ; Disallow: */checkout ; Disallow: */account/ ; Disallow: *bm:customer ; Disallow: *bm:location ; Disallow: *bm:replace ; Disallow: *sm:mlogin ; Disallow: */process-login ; Disallow: */process-link ; Disallow: */order/ ; Disallow: */my-products ; Disallow: */shopping-list ; Disallow: */offers/instore/ ; Disallow: */offers/coupons/ ; Disallow: */promotion/ ; Disallow: */hand-scanner ; Disallow: */magic-basket
+home 403 213649 https://www.migros.ch/  
+
+== www.coop.ch
+robots 403 html 767 https://www.coop.ch/robots.txt
+
+== www.denner.ch
+robots 200 all:true names-ai-bots:false https://www.denner.ch/robots.txt | Allow: / ; Disallow: /headless-brick-preview/ ; Disallow: /de/checkout ; Disallow: /fr/checkout ; Disallow: /it/checkout ; Disallow: /de/shopping-list ; Disallow: /fr/shopping-list ; Disallow: /it/shopping-list ; Disallow: */open-id-connect-/auth?_target* ; Disallow: */open-id-connect-/register?_target*
+ERR UND_ERR_CONNECT_TIMEOUT
+
+== www.lidl.ch
+robots 200 all:true names-ai-bots:false https://www.lidl.ch/robots.txt | Disallow: /q/search?id=* ; Disallow: /cc.js* ; Disallow: /1* ; Disallow: /2* ; Disallow: /3* ; Disallow: /4* ; Disallow: /5* ; Disallow: /6* ; Disallow: /7* ; Disallow: /8* ; Disallow: /9* ; Disallow: /cdn/assets/cwv/
+home 200 485216 https://www.lidl.ch/  
+map https://www.lidl.ch/static/sitemap.xml 200 9 https://www.lidl.ch/p/export/CH/de/product_sitemap.xml.gz
+map https://www.lidl.ch/p/export/CH/de/product_sitemap.xml.gz 200 393 https://www.lidl.ch/p/de-CH/swisscom/p10000043
+map https://www.lidl.ch/s/de-CH/filialfinder/sitemap.xml 200 216 https://www.lidl.ch/s/
+map https://www.lidl.ch/s/fr-CH/recherche-filiale/sitemap.xml 200 216 https://www.lidl.ch/s/
+map https://www.lidl.ch/s/it-CH/ricerca-filiale/sitemap.xml 200 216 https://www.lidl.ch/s/
+map https://www.lidl.de/cdn/assets/sitemaps/brands.xml 200 776 https://www.lidl.de/q/brand/aquapur/b307
+1817 urls
+page 200 223832 https://www.lidl.ch/s/it-CH/ricerca-filiale/spreitenbach/shopping-center-4/ {"name":"Filiale Lidl Svizzera Shopping-Center 4, 8957 Spreitenbach","size":"","unit":"","price":null,"was":null} ld:true next:false | 

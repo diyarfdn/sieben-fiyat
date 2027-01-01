@@ -1,0 +1,37 @@
+== www.lotteon.com
+robots 403 html 938 https://www.lotteon.com/robots.txt
+
+== emart.ssg.com
+robots 200 all:false names-ai-bots:true https://emart.ssg.com/robots.txt | Allow: /item/itemView.ssg ; Allow: /item/dealItemView.ssg ; Allow: /plan/planShop.ssg ; Allow: /planshop/detail.ssg ; Allow: /disp/brandShop.ssg ; Allow: /disp/category.ssg ; Allow: /obanjang/main.ssg ; Disallow: /*&ckwhere= ; Disallow: /*?ckwhere= ; Disallow: /item/itemView.ssg?*&* ; Disallow: /item/dealItemView.ssg?*&* ; Disallow: /plan/planShop.ssg?*&* ; Disallow: /planshop/detail.ssg?*&* ; Disallow: /disp/brandShop.ssg?*&* ; Disallow: /disp/category.ssg?*&* ; Disallow: /search/image ; Disallow: /pitem/ ; Disallow: /comm/ ; Disallow: /special/*/search.ssg ; Disallow: /channel/affiliate ; Allow: / ; Disallow: /channel/affiliate ; Allow: /*.png$ ; Allow: /*.gif$ ; Allow: /*.jpg$
+
+== www.costco.co.kr
+robots 200 html 58821 https://www.costco.co.kr/robots.txt
+robots 200 all:true names-ai-bots:false https://www.costco.co.kr/robots.txt | 
+home 200 2018503 https://www.costco.co.kr/  
+map https://www.costco.co.kr/sitemap.xml 200 0 
+0 urls
+
+== mfront.homeplus.co.kr
+robots 200 all:true names-ai-bots:false https://mfront.homeplus.co.kr/robots.txt | Disallow: /favorite ; Disallow: /mypage
+ERR UND_ERR_CONNECT_TIMEOUT
+
+== www.homeplus.co.kr
+ERR UND_ERR_CONNECT_TIMEOUT
+
+== www.oasis.co.kr
+robots 404 html 67944 https://www.oasis.co.kr/robots.txt
+robots 404 all:true names-ai-bots:false https://www.oasis.co.kr/robots.txt | 
+ERR UND_ERR_CONNECT_TIMEOUT
+
+== www.kurly.com
+robots 200 all:true names-ai-bots:false https://www.kurly.com/robots.txt | Allow: / ; Disallow: /mypage/ ; Disallow: /order/ ; Disallow: /popup/ ; Disallow: /games/ ; Disallow: /shop/goods/goods_qna.php ; Allow: / ; Disallow: /mypage/ ; Disallow: /order/ ; Disallow: /popup/ ; Disallow: /games/ ; Disallow: /shop/goods/goods_qna.php ; Allow: / ; Disallow: /mypage/ ; Disallow: /order/ ; Disallow: /popup/ ; Disallow: /games/ ; Disallow: /shop/goods/goods_qna.php ; Allow: / ; Disallow: /mypage/ ; Disallow: /order/ ; Disallow: /popup/ ; Disallow: /games/ ; Disallow: /shop/goods/goods_qna.php ; Allow: /
+home 200 371770 https://www.kurly.com/main  
+map https://www.kurly.com/sitemap/index-sitemap.xml 200 227 https://www.kurly.com/sitemap/goods-1.xml
+map https://www.kurly.com/sitemap/goods-1.xml 200 500 https://www.kurly.com/goods/1001445420
+map https://www.kurly.com/sitemap/goods-2.xml 200 500 https://www.kurly.com/goods/1001601116
+map https://www.kurly.com/sitemap/goods-3.xml 200 500 https://www.kurly.com/goods/1001901367
+map https://www.kurly.com/sitemap/goods-4.xml 200 500 https://www.kurly.com/goods/1000750937
+map https://www.kurly.com/sitemap/goods-5.xml 200 500 https://www.kurly.com/goods/1000438918
+2500 urls
+page 200 119478 https://www.kurly.com/goods/1001469685 {"name":"[샘표] 소면 500g","size":"","unit":"","price":1980,"was":null} ld:true next:true | .","datePublished":"2026-08-17"}],"offers":{"@type":"Offer","price":1980,"priceCurrency":"KRW","availability":"https://schema.org/InStock" ## roduct":{"allergy":"- 밀 함유 ","couponAvailable":false,"couponPriceAvailable":true,"couponDiscountRate":null,"couponDiscountedPrice":null,"earliestC
+page 200 131604 https://www.kurly.com/goods/1001463079 {"name":"[오뚜기] 참깨드레싱 2종 (택1)","size":"","unit":"","price":4480,"was":null} ld:true next:true | ublished":"2026-12-17"}],"offers":{"@type":"AggregateOffer","priceCurrency":"KRW","lowPrice":4480,"highPrice":7680,"offerCount":2,"availability":" ## 쇠고기, 돼지고기, 우유, 조개류(굴) 혼입 가능","couponAvailable":false,"couponPriceAvailable":true,"couponDiscountRate":null,"couponDiscountedPrice":null,"earliestC

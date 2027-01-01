@@ -1,0 +1,72 @@
+== www.gurkerl.at
+robots 200 all:true names-ai-bots:true https://www.gurkerl.at/robots.txt | Disallow: /regal/* ; Disallow: / ; Disallow: / ; Disallow: *?products=* ; Disallow: */sort/price-asc ; Disallow: */sort/price-desc ; Disallow: */sort/unit-price-asc ; Allow: / ; Allow: / ; Allow: / ; Allow: / ; Allow: / ; Allow: / ; Allow: / ; Allow: / ; Allow: / ; Allow: / ; Disallow: / ; Disallow: /
+home 403 5508 https://www.gurkerl.at/ CHALLENGE 
+
+== shop.billa.at
+robots 403 html 134 https://shop.billa.at/robots.txt
+
+== www.billa.at
+robots 403 html 134 https://www.billa.at/robots.txt
+
+== www.spar.at
+robots 200 all:true names-ai-bots:false https://www.spar.at/robots.txt | Disallow: ; Disallow: /cdn-cgi/ ; Disallow: / ; Disallow: / ; Disallow: / ; Disallow: /karriere/jobboerse.sitemap ; Disallow: /mahlzeit.sitemap.xml ; Disallow: /standorte.sitemap.xml
+home 403 5377 https://www.spar.at/ CHALLENGE 
+
+== www.interspar.at
+robots 200 all:true names-ai-bots:false https://www.interspar.at/robots.txt | Disallow: /-global/
+home 403 5406 https://www.interspar.at/ CHALLENGE 
+
+== www.penny.at
+robots 403 html 134 https://www.penny.at/robots.txt
+
+== www.lidl.at
+robots 200 all:true names-ai-bots:false https://www.lidl.at/robots.txt | Disallow: /q/search?id=* ; Disallow: /cc.js* ; Disallow: /1* ; Disallow: /2* ; Disallow: /3* ; Disallow: /4* ; Disallow: /5* ; Disallow: /6* ; Disallow: /7* ; Disallow: /8* ; Disallow: /9* ; Disallow: /cdn/assets/cwv/
+home 200 462699 https://www.lidl.at/  
+map https://www.lidl.at/static/sitemap.xml 200 3 https://www.lidl.at/p/export/AT/de/product_sitemap.xml.gz
+map https://www.lidl.at/p/export/AT/de/product_sitemap.xml.gz 200 333 https://www.lidl.at/p/sportyfeel-creamy-protein-riegel/p11000050
+map https://www.lidl.at/s/de-AT/filialsuche/sitemap.xml 200 290 https://www.lidl.at/s/
+map https://www.lidl.at/explore/assets/s/pages_de-AT_at.xml.gz 200 806 https://www.lidl.at/c/monsieur-cuisine/s10011533
+1429 urls
+page 200 569120 https://www.lidl.at/h/kaese-milchprodukte-eier/h10095761 {"name":"Käse, Milchprodukte & Eier","size":"","unit":"","price":0.65,"was":null} ld:true next:false | ro:"LidlFontCondPro";--ods-typography-font-family-lidl-font-price:"LidlFontPrice";--ods-typography-font-family-lidl-font-pro:"LidlFontPr ## lor-text-surface-notification:#fff;--ods-color-text-surface-price:#e60a14;--ods-color-text-surface-primary:#1e2124;--ods-color-text-surf
+
+== www.mpreis.at
+robots 200 all:true names-ai-bots:true https://www.mpreis.at/robots.txt | Disallow: / ; Disallow: / ; Disallow: / ; Disallow: / ; Allow: / ; Disallow: /search/ ; Disallow: *?filter* ; Disallow: /newsletter/ ; Disallow: *?index=* ; Allow: / ; Disallow: /search/ ; Disallow: *?filter* ; Disallow: /newsletter/ ; Disallow: *?index=* ; Allow: / ; Disallow: /search/ ; Disallow: *?filter* ; Disallow: /newsletter/ ; Disallow: *?index=* ; Allow: / ; Disallow: /search/ ; Disallow: *?filter* ; Disallow: /newsletter/ ; Disallow: *?index=* ; Allow: /
+home 200 566710 https://www.mpreis.at/  "https://api.eu1.exponea.com" "https://api.dsa.mpreis.at" "https://api.dsa.mpreis.at/app"
+map https://www.mpreis.at/sitemap.xml 200 20 https://www.mpreis.at/sitemap/pages/sitemap.xml
+map https://www.mpreis.at/sitemap/pages/sitemap.xml 200 782 https://www.mpreis.at/
+map https://www.mpreis.at/sitemap/categories/sitemap.xml 200 331 https://www.mpreis.at/shop/c/drogerie/wasch-putzmittel-36986355
+map https://www.mpreis.at/sitemap/products/sitemap.xml 200 1000 https://www.mpreis.at/shop/p/snickers-10g-proteinbar-166405
+map https://www.mpreis.at/sitemap/products-1/sitemap.xml 200 1000 https://www.mpreis.at/shop/p/zipfer-bier-00-alkoholfrei-tray-6x-033-liter-104085
+map https://www.mpreis.at/sitemap/products-2/sitemap.xml 200 1000 https://www.mpreis.at/shop/p/frank-juice-bio-suesskartoffel-suppe-367102
+4113 urls
+page 200 751822 https://www.mpreis.at/shop/c/lebensmittel/milch-eier/milch-30552924 {"name":"Milch","size":"","unit":"1,50 € /l","price":null,"was":null} ld:true next:false | a="1" name="description" content="Milch (Milch & Eier) bei MPREIS: große Auswahl zu günstigen Preisen. Verfügbarkeit in deiner Filiale o ## roperty="og:description" content="Milch (Milch & Eier) bei MPREIS: große Auswahl zu günstigen Preisen. Verfügbarkeit in deiner Filiale o
+page 200 394930 https://www.mpreis.at/shop/p/tirol-milch-bergbauern-kakao-36-818696 {"name":"Bergbauern Kakao 3,6%","size":"","unit":"2,39 € /l","price":1.79,"was":null} ld:true next:false | g/NewCondition","availability":"https://schema.org/InStock","price":1.79,"priceCurrency":"EUR","url":"https://www.mpreis.at/shop/p/tirol-m ## ter.profile":"Konto","footer.faq":"Häufige Fragen","footer.mpreis":"MPREIS","footer.marketInfo":"Standorte & Öffnungszeiten","footer.jobs
+page 200 397005 https://www.mpreis.at/shop/p/alnatura-bio-tomatensauce-klassik-365202 {"name":"Bio Tomatensauce Klassik","size":"","unit":"7,11 € /l","price":2.49,"was":null} ld:true next:false | g/NewCondition","availability":"https://schema.org/InStock","price":2.49,"priceCurrency":"EUR","url":"https://www.mpreis.at/shop/p/alnatur ## ter.profile":"Konto","footer.faq":"Häufige Fragen","footer.mpreis":"MPREIS","footer.marketInfo":"Standorte & Öffnungszeiten","footer.jobs
+
+== www.unimarkt.at
+robots 200 html 7141 https://www.unimarkt.at/robots.txt
+robots 200 all:true names-ai-bots:false https://www.unimarkt.at/robots.txt | 
+home 200 7199 https://www.unimarkt.at/  
+map https://www.unimarkt.at/sitemap.xml fetch failed
+0 urls
+
+== www.adeg.at
+robots 200 all:true names-ai-bots:false https://www.adeg.at/robots.txt | Disallow: /*?id=* ; Disallow: /*&id=* ; Disallow: /*?L=0* ; Disallow: /*&L=0* ; Disallow: /typo3temp/var/* ; Disallow: /typo3/ ; Disallow: /typo3conf/ ; Disallow: /*/Private/* ; Allow:    /*/Public/* ; Disallow: /*/Configuration/* ; Disallow: *.sql ; Disallow: *.sql.gz
+home 200 49262 https://www.adeg.at/  
+map https://www.adeg.at/sitemap.xml 200 4 https://www.adeg.at/sitemap.xml?sitemap=pages&cHash=f03468db2b08dc461b7c17043d77858a
+map https://www.adeg.at/sitemap.xml?sitemap=pages&cHash=f03468db2b08dc461b7c17043d77858a 200 533 https://www.adeg.at/
+map https://www.adeg.at/sitemap.xml?sitemap=news&cHash=c0a6aee9ba4b6431f29cdc86b59e645a 200 66 https://www.adeg.at/unternehmen/presse-medien/presseaussendungen/details/dorfleben-reportr-4-auflage
+map https://www.adeg.at/sitemap.xml?sitemap=recipe&cHash=6da929bbf0fcc40f4dd4a9d95e83e4dd 200 165 https://www.adeg.at/rezept/allerheiligen-striezel
+map https://www.adeg.at/sitemap.xml?sitemap=wlp&cHash=b7e33a34c797a4eea08efcfc2c28259e 200 26 https://www.adeg.at/neuwirth-furth/sitemap.xml
+map https://www.adeg.at/neuwirth-furth/sitemap.xml 200 1 https://www.adeg.at/neuwirth-furth/sitemap.xml?sitemap=pages&cHash=941c5f5fe6295c2ab6ed8ce06bebb119
+map https://www.adeg.at/neuwirth-absdorf/sitemap.xml 200 1 https://www.adeg.at/neuwirth-absdorf/sitemap.xml?sitemap=pages&cHash=1626f657ccc7c143d0d4d10cc4b6d63f
+map https://www.adeg.at/neuwirth-pyhra/sitemap.xml 200 2 https://www.adeg.at/neuwirth-pyhra/sitemap.xml?sitemap=pages&cHash=aadc8d111794a760c40bbeb071ce6bcb
+map https://www.adeg.at/szabo/sitemap.xml 200 1 https://www.adeg.at/szabo/sitemap.xml?sitemap=pages&cHash=31f201d9f59b8a7b562e059f3c8c2cf6
+map https://www.adeg.at/prachthaeuser/sitemap.xml 200 1 https://www.adeg.at/prachthaeuser/sitemap.xml?sitemap=pages&cHash=9d4cda066f0c682706a543e07c4d6883
+map https://www.adeg.at/neuwirth-furth/sitemap.xml?sitemap=pages&cHash=941c5f5fe6295c2ab6ed8ce06bebb119 200 16 https://www.adeg.at/neuwirth-furth/
+map https://www.adeg.at/neuwirth-absdorf/sitemap.xml?sitemap=pages&cHash=1626f657ccc7c143d0d4d10cc4b6d63f 200 16 https://www.adeg.at/neuwirth-absdorf/
+map https://www.adeg.at/neuwirth-pyhra/sitemap.xml?sitemap=pages&cHash=aadc8d111794a760c40bbeb071ce6bcb 200 28 https://www.adeg.at/neuwirth-pyhra/
+map https://www.adeg.at/neuwirth-pyhra/sitemap.xml?sitemap=news&cHash=e3f5baf262cb29866c2e01e40a79c6ef 200 1 https://www.adeg.at/neuwirth-pyhra/aktuelles/foto-vom-markt
+825 urls
+page 200 30483 https://www.adeg.at/plattenservice/unsere-produktauswahl {"name":"Unsere Produktauswahl","size":"","unit":"","price":null,"was":null} ld:true next:false | 
+page 200 35245 https://www.adeg.at/unternehmen/presse-medien/presseaussendungen/details/faire-milch-vom-bauern-genuss-mit-verantwortung {"name":"Presse & Medien","size":"","unit":"","price":null,"was":null} ld:true next:false | 

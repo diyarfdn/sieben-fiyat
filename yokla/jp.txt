@@ -1,0 +1,60 @@
+== www.iy-net.jp
+ERR ENOTFOUND
+
+== www.mandai-netsuper.com
+ERR ENOTFOUND
+
+== delivery-store.daimaru.co.jp
+ERR ENOTFOUND
+
+== netsuper.rakuten.co.jp
+robots 403 html 394 https://netsuper.rakuten.co.jp/robots.txt
+
+== www.kakuyasu.co.jp
+robots 403 html 919 https://www.kakuyasu.co.jp/robots.txt
+
+== www.costco.co.jp
+robots 200 html 58821 https://www.costco.co.jp/robots.txt
+robots 200 all:true names-ai-bots:false https://www.costco.co.jp/robots.txt | 
+home 200 1852426 https://www.costco.co.jp/  
+map https://www.costco.co.jp/sitemap.xml 200 0 
+0 urls
+
+== shop.aeon.com
+robots 200 html 469 https://shop.aeon.com/robots.txt
+robots 200 all:true names-ai-bots:false https://shop.aeon.com/robots.txt | 
+home 200 469 https://shop.aeon.com/ CHALLENGE 
+map https://shop.aeon.com/sitemap.xml 200 0 
+0 urls
+
+== www.life-netsuper.jp
+robots 200 html 15471 https://www.life-netsuper.jp/robots.txt
+robots 200 all:true names-ai-bots:false https://www.life-netsuper.jp/robots.txt | 
+home 200 15471 https://www.life-netsuper.jp/  "https://maps.googleapis.com/maps/api/js?key=AIzaSyBMmSJkGGs0IpRrqells6JIDxuMtdzoeoM"
+map https://www.life-netsuper.jp/sitemap.xml 200 0 
+0 urls
+
+== www.itoyokado.co.jp
+robots 404 html 29020 https://www.itoyokado.co.jp/robots.txt
+robots 404 all:true names-ai-bots:false https://www.itoyokado.co.jp/robots.txt | 
+home 200 56571 https://www.itoyokado.co.jp/  "https://maps.googleapis.com/maps/api/js?v=3.exp"
+map https://www.itoyokado.co.jp/sitemap.xml 200 31 https://www.itoyokado.co.jp/store/index.html
+31 urls
+page 200 117784 https://www.itoyokado.co.jp/special/global/kr/ {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
+page 200 5180 https://www.itoyokado.co.jp/special/tax_free_guide/index.html {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
+
+== www.oisix.com
+ERR The operation was aborted due to timeout
+
+== www.seiyu.co.jp
+robots 200 all:true names-ai-bots:false https://www.seiyu.co.jp/robots.txt | 
+home 200 56202 https://www.seiyu.co.jp/  "https://api.w.org/"
+map https://www.seiyu.co.jp/sitemap.xml 200 10 https://www.seiyu.co.jp/wp-sitemap-posts-post-1.xml
+map https://www.seiyu.co.jp/wp-sitemap-posts-post-1.xml 200 217 https://www.seiyu.co.jp/%e5%a4%8f%e3%82%ae%e3%83%95%e3%83%88/
+map https://www.seiyu.co.jp/wp-sitemap-posts-page-1.xml 200 106 https://www.seiyu.co.jp/
+map https://www.seiyu.co.jp/wp-sitemap-posts-info-1.xml 200 4 https://www.seiyu.co.jp/info/%e3%83%97%e3%83%a9%e3%82%a4%e3%83%90%e3%82%b7%e3%83%bc%e3%83%9d%e3%83%aa%e3%82%b7%e3%83%bc%e4%b8%80%e9%83%a8%e6%94%b9%e8%a8%82%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/
+map https://www.seiyu.co.jp/wp-sitemap-posts-shop-1.xml 200 245 https://www.seiyu.co.jp/shop/%e8%a5%bf%e5%8f%8b%e9%9d%92%e4%ba%95%e5%ba%97/
+map https://www.seiyu.co.jp/wp-sitemap-posts-campaign-1.xml 200 6 https://www.seiyu.co.jp/campaign/deli/
+578 urls
+page 200 38346 https://www.seiyu.co.jp/campaign/ehomaki_2027/ {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
+page 200 42496 https://www.seiyu.co.jp/campaign/newyear_coupon_2701/ {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 

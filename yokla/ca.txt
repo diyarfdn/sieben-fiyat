@@ -1,0 +1,117 @@
+== www.saveonfoods.com
+robots 403 html 5451 https://www.saveonfoods.com/robots.txt
+
+== shop.longos.com
+ERR ENOTFOUND
+
+== www.pccoop.ca
+ERR ENOTFOUND
+
+== www.tntsupermarket.com
+robots 403 html 390 https://www.tntsupermarket.com/robots.txt
+
+== www.iga.net
+robots 403 html 379 https://www.iga.net/robots.txt
+
+== www.calgarycoop.com
+robots 200 all:true names-ai-bots:false https://www.calgarycoop.com/robots.txt | Disallow:
+home 200 72013 https://www.calgarycoop.com/  "https://maps.googleapis.com" "https://api.w.org/"
+map https://www.calgarycoop.com/sitemap_index.xml 200 11 https://www.calgarycoop.com/post-sitemap.xml
+map https://www.calgarycoop.com/post-sitemap.xml 200 1 https://www.calgarycoop.com/home-health-care-reorder-form/
+map https://www.calgarycoop.com/page-sitemap.xml 200 124 https://www.calgarycoop.com/
+map https://www.calgarycoop.com/blog-sitemap.xml 200 121 https://www.calgarycoop.com/blog/
+map https://www.calgarycoop.com/community_story-sitemap.xml 200 2 https://www.calgarycoop.com/community-stories/
+map https://www.calgarycoop.com/location-sitemap.xml 200 45 https://www.calgarycoop.com/locations/
+293 urls
+page 200 59797 https://www.calgarycoop.com/locations/centennial/ {"name":"Centennial","size":"","unit":"per l","price":null,"was":null} ld:true next:false | 
+page 200 60067 https://www.calgarycoop.com/locations/barlow-crossing/ {"name":"Barlow Crossing","size":"","unit":"","price":null,"was":null} ld:true next:false | 
+
+== www.gianttiger.com
+robots 200 all:true names-ai-bots:false https://www.gianttiger.com/robots.txt | Allow: / ; Allow: /products/account ; Allow: /products/orders ; Allow: /products/checkout ; Allow: /*/products/account ; Allow: /*/products/orders ; Allow: /*/products/checkout ; Allow: /collections/account ; Allow: /collections/orders ; Allow: /collections/checkout ; Allow: /*/collections/account ; Allow: /*/collections/orders ; Allow: /*/collections/checkout ; Allow: /pages/checkout ; Allow: /*/pages/checkout ; Allow: /blogs/*account ; Allow: /blogs/*orders ; Allow: /blogs/*checkout ; Allow: /*/blogs/*account ; Allow: /*/blogs/*orders ; Allow: /*/blogs/*checkout ; Disallow: /admin ; Disallow: /cart/ ; Disallow: /*/cart/ ; Disallow: /buy/
+home 200 399425 https://www.gianttiger.com/  
+map https://www.gianttiger.com/sitemap.xml 200 63 https://www.gianttiger.com/sitemap_agentic_discovery.xml
+map https://www.gianttiger.com/sitemap_agentic_discovery.xml 200 1 https://www.gianttiger.com/agents.md
+map https://www.gianttiger.com/sitemap_products_1.xml?from=6890384425021&to=6921930407997 200 1001 https://www.gianttiger.com/
+map https://www.gianttiger.com/sitemap_products_2.xml?from=6921930506301&to=6922059808829 200 1000 https://www.gianttiger.com/products/kikkoman-soy-sauce-148-ml-3
+map https://www.gianttiger.com/sitemap_products_3.xml?from=6922059907133&to=6922154016829 200 1000 https://www.gianttiger.com/products/gillette-fusion-5-mens-razor-3pc-1
+map https://www.gianttiger.com/sitemap_products_4.xml?from=6922154278973&to=6922245963837 200 1000 https://www.gianttiger.com/products/knorr-soup-mix-recipe-onion-pouches-4-pack-113-g-1
+4002 urls
+page 200 464438 https://www.gianttiger.com/products/twizzlers-black-licorice-twists-375g {"name":"Twizzlers Licorice Twists Candy, 375-g","size":"","unit":"","price":3.77,"was":null} ld:true next:false | "parent:0","shippable:false","spring_summer_confectionery"],"price":377,"price_min":377,"price_max":377,"available":true,"price_varies":fa ## ndy, 375-g","public_title":null,"options":["Default Title"],"price":377,"weight":0,"compare_at_price":null,"inventory_management":"shopify
+page 200 462763 https://www.gianttiger.com/products/beatrice-fresh-chocolate-partly-skimmed-milk-1-m-f-2l-3 {"name":"Beatrice Fresh Chocolate Partly Skimmed Milk 1% M.F. - 2L","size":"","unit":"","price":4.97,"was":null} ld:true next:false | "packaging_instruction:false","parent:0","shippable:false"],"price":497,"price_min":497,"price_max":497,"available":true,"price_varies":fa ##  M.F. - 2L","public_title":null,"options":["Default Title"],"price":497,"weight":0,"compare_at_price":537,"inventory_management":"shopify"
+page 200 464051 https://www.gianttiger.com/products/frenchs-tomato-ketchup-1l-1 {"name":"French's Tomato Ketchup - 1L","size":"","unit":"","price":3.27,"was":null} ld:true next:false | "packaging_instruction:false","parent:0","shippable:false"],"price":327,"price_min":327,"price_max":327,"available":true,"price_varies":fa ## tchup - 1L","public_title":null,"options":["Default Title"],"price":327,"weight":0,"compare_at_price":null,"inventory_management":"shopify
+
+== www.metro.ca
+robots 200 all:true names-ai-bots:false https://www.metro.ca/robots.txt | Disallow: /mon-compte/ ; Disallow: /en/my-account/ ; Disallow: /en/my-cart ; Disallow: /mon-panier ; Disallow: /commander ; Disallow: /en/checkout ; Disallow: /commander/ ; Disallow: /en/checkout/ ; Disallow: */bought-with ; Disallow: */achete-avec ; Disallow: *sortOrder=* ; Disallow: *free-text=* ; Disallow: *keywords=* ; Disallow: *filter=* ; Disallow: *hide=* ; Disallow: *locale=* ; Disallow: *categories=* ; Disallow: *mode=* ; Disallow: *page=* ; Disallow: *criteria.keywords=* ; Disallow: *flyer_type_name=* ; Disallow: *flyer_run_id=* ; Disallow: *share_flyer_item_id=* ; Disallow: *store_code=* ; Disallow: *auto_locate=*
+home 200 261670 https://www.metro.ca/  
+map https://www.metro.ca/sitemap.xml 200 8 https://www.metro.ca/sitemap-ecomm-en-qc.xml
+map https://www.metro.ca/sitemap-ecomm-en-qc.xml 200 27455 https://www.metro.ca/en/online-grocery/aisles/baby
+map https://www.metro.ca/sitemap-ecomm-fr-qc.xml 200 26357 https://www.metro.ca/epicerie-en-ligne/allees/aliments-vegetariens-et-vegetaliens
+map https://www.metro.ca/sitemap-ecomm-en-on.xml 200 0 
+map https://www.metro.ca/sitemap-ecomm-fr-on.xml 200 0 
+map https://www.metro.ca/sitemap-general-en-qc.xml 200 7851 https://www.metro.ca/en
+61663 urls
+page 403 17707 https://www.metro.ca/en/online-grocery/aisles/baby/food-formula/cereal/honey-and-wheat-baby-cereal-with-milk/p/055000207812 {"name":"Enable JavaScript and cookies to continue (function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'Ch6bKaKFtqJcH5PMvRVAGG_kAxf1VsEoZrd1iovi4zeDBMtbFjYzXQzxQMM8I-E-RAG4IIcj6fzABAXx5sw3DzVHvDmxVUMSzIe6CLzgT8ooBo8Pi9g1Rona3RQs8flo',cITimeS: '1798838418',cRay: ' ld:false next:false | 
+ERR UND_ERR_CONNECT_TIMEOUT
+
+== www.costco.ca
+robots 200 all:true names-ai-bots:false https://www.costco.ca/robots.txt | Disallow: /*WarehouseLocatorBrowseView* ; Disallow: /*AddressBookDisplayView* ; Disallow: /*ChangePassword* ; Disallow: /*CommunicationPreferenceView* ; Disallow: /*NonAjaxAddressBook* ; Disallow: /*OrderStatusCmd* ; Disallow: /*PaymentMethodDisplayView* ; Disallow: /*UserAccountView* ; Disallow: /*UserRegistrationErrorView* ; Disallow: /*CashCardBalanceInquiry* ; Disallow: /*CashCardFormView* ; Disallow: /*BillingPaymentDisplayView* ; Disallow: /*CheckoutReviewDisplayView* ; Disallow: /*CostcoOrderReview* ; Disallow: /*MultipleShipmentOrderSummaryView* ; Disallow: /*OrderBillingView* ; Disallow: /*OrderConfirmationView* ; Disallow: /*AccessControlErrorView* ; Disallow: /*AuthenticationPolicyErrorView* ; Disallow: /*CrossSiteRequestForgeryErrorView* ; Disallow: /*GenericApplicationError* ; Disallow: /*GenericError* ; Disallow: /*GenericSystemError* ; Disallow: /*InvalidInputErrorView* ; 
+home 200 2586776 https://www.costco.ca/  "https://gdx-api.costco.com/identity/accounts/profile-attribute/v1/api\" "https://gdx-api.costco.com/catalog/product/product-api-availability/v2/availability\" "https://ecom-api.costco.com/ebusiness/product/v1/products/graphql\" "https://gdx-api.costco.com/catalog/search/api/v1/search\" "https://gdx-api.costco.com/catalog/product/product-api/v1/products\"
+map https://www.costco.ca/sitemap_lw_index.xml 200 12 https://www.costco.ca/sitemap_lw_c_000.xml
+map https://www.costco.ca/sitemap_lw_c_000.xml 200 24 https://www.costco.ca
+map https://www.costco.ca/sitemap_lw_i_001.xml 200 14543 https://www.costco.ca/Prestige-Wine-Kit%2C-2-x-5.3L.product.4201002370.html
+map https://www.costco.ca/sitemap_lw_p_mod_001.xml 200 14589 https://www.costco.ca/p/-/webber-naturals-magnesium-citrate-150-mg---300-capsules/100107807
+map https://www.costco.ca/sitemap_lw_ac_001.xml 200 4 https://www.costco.ca/photo.html
+map https://www.costco.ca/sitemap_lw_l_001.xml 200 120 https://www.costco.ca/warehouse-locations
+29280 urls
+page 200 1851276 https://www.costco.ca/Milkis-Yogurt-Soda-Variety-Pack%2C-250-mL-24-pack.product.4000357889.html {"name":"Milkis Yogurt Soda Variety Pack, 250 mL 24-pack","size":"","unit":"","price":22.99,"was":null} ld:true next:false | /4000357889","availability":"https://schema.org/OutOfStock","priceCurrency":"CAD","price":22.99,"shippingDetails":{"@type":"OfferShippingDetails",
+page 200 1827200 https://www.costco.ca/Herdez-Avo-Tomatillo-Salsa%2C-2-%C3%97-425-mL.product.4000373315.html {"name":"Herdez Avo Tomatillo Salsa, 2 × 425 mL","size":"","unit":"","price":12.99,"was":null} ld:true next:false | /4000373315","availability":"https://schema.org/OutOfStock","priceCurrency":"CAD","price":12.99}}</script><div class="MuiGrid-root MuiGrid-directi
+page 200 1894636 https://www.costco.ca/Di-Bari-100%25-Italian-Wheat-Pasta-Variety-Pack%2C-6-%C3%97-350-g.product.4000278104.html {"name":"Di Bari 100% Italian Wheat Pasta Variety Pack, 6 × 350 g","size":"","unit":"","price":26.99,"was":null} ld:true next:false | /4000278104","availability":"https://schema.org/OutOfStock","priceCurrency":"CAD","price":26.99}}</script><div class="MuiGrid-root MuiGrid-directi
+
+== voila.ca
+robots 200 all:true names-ai-bots:false https://voila.ca/robots.txt | Disallow: /sso-login ; Disallow: /content/dp ; Disallow: /content/dp/ ; Disallow: /api/ ; Disallow: /events/ ; Disallow: /api/v5/products/search ; Disallow: /api/v4/products/search ; Disallow: /products/search
+home 200 670485 https://voila.ca/ CHALLENGE 
+map https://voila.ca/sitemaps/sitemap_index.xml 200 5 https://voila.ca/sitemaps/sitemap-categories-part1.xml
+map https://voila.ca/sitemaps/sitemap-categories-part1.xml 200 944 https://voila.ca/categories/summer/skin-care/sunscreen-sun-care/WEB312331285
+map https://voila.ca/sitemaps/sitemap-collections-part1.xml 200 30 https://voila.ca/recipes/collections/back-to-routine-recipes/H0BC6V7MleClzy6PLyBcW
+map https://voila.ca/sitemaps/sitemap-products-part1.xml 200 50000 https://voila.ca/products/prairie-naturals-conditioner-collagen-care-350-ml/996020EA
+map https://voila.ca/sitemaps/sitemap-products-part2.xml 200 23665 https://voila.ca/products/aor-vegan-curcumin-ultra-237-mg-capsules-60-count/692009EA
+map https://voila.ca/sitemaps/sitemap-recipes-part1.xml 200 280 https://voila.ca/recipes/christmas-charcuterie-board/3LOfF19rf4VGooHpHV9UH7
+74919 urls
+page 403 919 https://voila.ca/categories/frozen-foods/frozen-meals-entrees-sides/frozen-pasta-dinners/WEB35517481 {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
+page 403 919 https://voila.ca/products/cadbury-dairy-milk-creamy-salted-caramel-95-g/641365EA {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
+page 403 919 https://voila.ca/products/compliments-movie-theatre-popcorn-butter-190-g/605110EA {"name":"","size":"","unit":"","price":null,"was":null} ld:false next:false | 
+
+== www.well.ca
+robots 200 all:true names-ai-bots:false https://well.ca/robots.txt | Allow: / ; Disallow: /cgi-bin/ ; Disallow: /fr/cgi-bin/ ; Disallow: /ajax_index.php ; Disallow: /fr/ajax_index.php ; Disallow: /tell_a_friend/ ; Disallow: /fr/tell_a_friend/ ; Disallow: /cookie_usage.html ; Disallow: /fr/cookie_usage.html ; Disallow: /account.html ; Disallow: /fr/account.html ; Disallow: /shopping_cart.html ; Disallow: /fr/shopping_cart.html ; Disallow: /login.html ; Disallow: /fr/login.html ; Disallow: /terms.html ; Disallow: /fr/terms.html ; Disallow: /searchresult.html ; Disallow: /fr/searchresult.html ; Disallow: /badrobots.php ; Disallow: /fr/badrobots.php ; Disallow: /fr/compte.html ; Disallow: /fr/mon_panier.html ; Disallow: /fr/connexion.html ; Disallow: /fr/conditions_generales.html
+home 200 231672 https://well.ca/ CHALLENGE 
+map https://well.ca/sitemap_wellca_index.xml 200 4 https://well.ca/sitemap_wellca_products.xml
+map https://well.ca/sitemap_wellca_products.xml 200 44207 https://well.ca/products/claritin-non-drowsy-allergy-small_20.html
+map https://well.ca/sitemap_wellca_categories_fr.xml 200 4675 https://well.ca/fr/categories/rasoirs-et-rasoirs-electriques_201.html
+map https://well.ca/sitemap_wellca_brands.xml 200 2952 https://well.ca/brand/index.html
+map https://well.ca/sitemap_wellca_categories.xml 200 4675 https://well.ca/categories/razors-electric-shavers_201.html
+56509 urls
+page 200 207608 https://well.ca/products/burts-bees-almond-milk-hand-cream_1604.html {"name":"Burt's Bees Almond & Milk Hand Cream","size":"","unit":"","price":null,"was":null} ld:true next:false | 
+page 200 202583 https://well.ca/products/live-clean-coconut-milk-moisturizing_103544.html {"name":"Live Clean Coconut Milk Moisturizing Conditioner","size":"","unit":"","price":null,"was":null} ld:true next:false | 
+page 200 202617 https://well.ca/products/nuts-to-you-organic-cashew-butter_166305.html {"name":"Nuts To You Organic Cashew Butter Smooth","size":"","unit":"","price":null,"was":null} ld:true next:false | 
+
+== www.walmart.ca
+robots 200 all:true names-ai-bots:false https://www.walmart.ca/robots.txt | Disallow: /en/*+* ; Disallow: /fr/*+* ; Disallow: /ws/* ; Disallow: /webjars/* ; Disallow: /css-pattern-library ; Disallow: /*/app$ ; Disallow: /*/global$ ; Disallow: /cart ; Disallow: /panier ; Disallow: /search/* ; Disallow: /cherche/* ; Disallow: /search?* ; Disallow: /recherche?* ; Disallow: /en/search ; Disallow: /search?*z=1 ; Disallow: /en/search?*z=1 ; Disallow: /en/kiosk/* ; Disallow: /fr/kiosk/* ; Disallow: /*/associates ; Disallow: /*?f=* ; Disallow: /ce/*?c=* ; Disallow: /cf/*?c=* ; Disallow: /ouvrir-une-session* ; Disallow: /sign-in* ; Disallow: /en/ip/*/*null$
+home 200 7535 https://www.walmart.ca/blocked?url=L2Vu&uuid=278ad26c-0629-11f2-8104-aa57d1f5aea9&vid=&g=b CHALLENGE 
+map https://www.walmart.ca/sitemap-categories.xml 200 2 https://www.walmart.ca/sitemap-category-en0.xml.gz
+map https://www.walmart.ca/sitemap-browse.xml 200 3 https://www.walmart.ca/sitemap-browse-en0.xml.gz
+map https://www.walmart.ca/sitemap-brand-1p-en.xml 200 1 https://www.walmart.ca/sitemap-brand-1p-en.xml.gz
+map https://www.walmart.ca/sitemap-brand-3p-en.xml 200 4 https://www.walmart.ca/sitemap-brand-3p-en.xml.gz
+map https://www.walmart.ca/sitemap-brand-1p-fr.xml 200 1 https://www.walmart.ca/sitemap-brand-1p-fr.xml.gz
+map https://www.walmart.ca/sitemap-brand-3p-fr.xml 200 4 https://www.walmart.ca/sitemap-brand-3p-fr.xml.gz
+map https://www.walmart.ca/sitemap-collections.xml 200 2 https://www.walmart.ca/sitemap-collections-en0.xml.gz
+map https://www.walmart.ca/sitemap-collections-ca.xml 200 2 https://www.walmart.ca/sitemap-collections-ca-en0.xml.gz
+map https://www.walmart.ca/sitemap-category-en0.xml.gz 200 1502 https://www.walmart.ca/en/browse/appliances/small-appliances/coffee-espresso-tea/10018_21074_6000198663483
+map https://www.walmart.ca/sitemap-category-fr0.xml.gz 200 1513 https://www.walmart.ca/en/cp/articles-pour-chatons/6000206320797
+map https://www.walmart.ca/sitemap-browse-en0.xml.gz 200 49999 https://www.walmart.ca/en/browse/appliances/10018_21074_6000199014460?facet=special_offers%3AClearance
+map https://www.walmart.ca/sitemap-browse-en1.xml.gz 200 10982 https://www.walmart.ca/en/browse/outdoor-living/patio-outdoor-decor/garden-statues-sculptures/elephant-statues/10009_20085_6000203333429_6000209292148
+map https://www.walmart.ca/sitemap-browse-fr0.xml.gz 200 11951 https://www.walmart.ca/fr/browse/animalerie/chats/articles-de-litiere-pour-chats/bacs-a-litiere-autonettoyants-automatiques/21103_33294_6000200523887_6000207282065
+map https://www.walmart.ca/sitemap-brand-1p-en.xml.gz 200 9328 https://www.walmart.ca/en/c/brand/karcher
+85275 urls
+page 200 7535 https://www.walmart.ca/en/cp/grocery/pantry-food/dry-pasta-rice-and-beans/quinoa-specialty-grains/6000195493220 {"name":"We like real shoppers, not robots!","size":"","unit":"","price":null,"was":null} ld:false next:false | 
+page 200 7535 https://www.walmart.ca/en/browse/grocery/pantry-food/dry-pasta/penne/10019_6000194326346_6000194329528_6000207825591?facet=brand%3ACATELLI {"name":"We like real shoppers, not robots!","size":"","unit":"","price":null,"was":null} ld:false next:false | 
+page 200 7535 https://www.walmart.ca/fr/browse/articles-pour-bebes/articles-d-alimentation-d-allaitement/biberons/poignees-de-biberon/10002_20025_30357_6000210013331 {"name":"We like real shoppers, not robots!","size":"","unit":"","price":null,"was":null} ld:false next:false | 

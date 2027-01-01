@@ -1,0 +1,113 @@
+== www.carrefour.it
+robots 403 html 5471 https://www.carrefour.it/robots.txt
+
+== www.bennet.com
+robots 403 html 382 https://www.bennet.com/robots.txt
+
+== www.easycoop.com
+robots 200 all:true names-ai-bots:false https://www.easycoop.com/robots.txt | Disallow: /rest/ ; Disallow: / ; Disallow: /index.php/ ; Disallow: /checkout/ ; Disallow: /app/ ; Disallow: /lib/ ; Disallow: /*.php$ ; Disallow: /pkginfo/ ; Disallow: /report/ ; Disallow: /var/ ; Disallow: /catalog/ ; Disallow: /customer/ ; Disallow: /sendfriend/ ; Disallow: /review/ ; Disallow: /*SID=
+home 403 129 https://www.easycoop.com/  
+
+== www.tigros.it
+robots 403 html 4552 https://www.tigros.it/robots.txt
+
+== www.penny.it
+robots 403 html 134 https://www.penny.it/robots.txt
+
+== www.cosicomodo.it
+robots 200 all:true names-ai-bots:false https://www.cosicomodo.it/robots.txt | Disallow: / ; Disallow: /*login?redirectUrl ; Disallow: /*login?loginList ; Disallow: /*?attributionToken ; Disallow: */amz
+home 200 607857 https://www.cosicomodo.it/  
+map https://www.cosicomodo.it/sitemap.xml 200 16 /ilgigante/sitemap.xml
+map /ilgigante/sitemap.xml Failed to parse URL from /ilgigante/sitemap.xml
+map /sole365/sitemap.xml Failed to parse URL from /sole365/sitemap.xml
+map /spesa-online/sitemap.xml Failed to parse URL from /spesa-online/sitemap.xml
+map /familanordest/sitemap.xml Failed to parse URL from /familanordest/sitemap.xml
+map /italmark/sitemap.xml Failed to parse URL from /italmark/sitemap.xml
+0 urls
+
+== www.pampanorama.it
+robots 200 all:true names-ai-bots:true https://www.pampanorama.it/robots.txt | Allow: / ; Disallow: /area-personale/ ; Disallow: /api/ ; Disallow: /admin/ ; Allow: / ; Disallow: /area-personale/ ; Disallow: /api/ ; Disallow: /admin/ ; Allow: / ; Disallow: /area-personale/ ; Disallow: /api/ ; Disallow: /admin/ ; Allow: / ; Disallow: /area-personale/ ; Disallow: /api/ ; Disallow: /admin/ ; Allow: / ; Disallow: /area-personale/ ; Disallow: /api/ ; Disallow: /admin/ ; Allow: / ; Disallow: /area-personale/ ; Disallow: /api/ ; Disallow: /admin/
+home 200 335725 https://www.pampanorama.it/  
+map https://www.pampanorama.it/sitemap.xml 200 8622 https://www.pampanorama.it/
+8622 urls
+page 200 385646 https://www.pampanorama.it/ricette/esplora/comfort-food {"name":"Comfort food","size":"Piatti caldi e avvolgenti, da gustare con calma. 90 ricette.","unit":"","price":null,"was":null} ld:true next:false | 
+page 200 202434 https://www.pampanorama.it/prodotti/burro-senza-lattosio-semplici-e-buoni {"name":"Burro senza lattosio Semplici e Buoni","size":"","unit":"","price":null,"was":null} ld:true next:false | 
+page 200 389763 https://www.pampanorama.it/prodotti/pam-qualita-per-te-fettuccine-pasta-all-uovo-250-g {"name":"PAM Qualità per te Fettuccine pasta all'uovo 250 g","size":"","unit":"","price":null,"was":null} ld:true next:false | 
+
+== www.lidl.it
+robots 200 all:true names-ai-bots:false https://www.lidl.it/robots.txt | Disallow: /q/search?id=* ; Disallow: /cc.js* ; Disallow: /1* ; Disallow: /2* ; Disallow: /3* ; Disallow: /4* ; Disallow: /5* ; Disallow: /6* ; Disallow: /7* ; Disallow: /8* ; Disallow: /9* ; Disallow: /cdn/assets/cwv/
+home 200 229224 https://www.lidl.it/  
+map https://www.lidl.it/static/sitemap.xml 200 3 https://www.lidl.it/p/export/IT/it/product_sitemap.xml.gz
+map https://www.lidl.it/p/export/IT/it/product_sitemap.xml.gz 200 245 https://www.lidl.it/p/succo-di-arancia-kiwi-e-bergamotto/p10012525
+map https://www.lidl.it/s/it-IT/ricerca-negozio/sitemap.xml 200 922 https://www.lidl.it/s/
+map https://www.lidl.it/explore/assets/s/pages_it-IT_it.xml.gz 200 775 https://www.lidl.it/c/newsletter/s10017039
+1942 urls
+page 200 163829 https://www.lidl.it/s/it-IT/ricerca-negozio/novara-no/ {"name":"Negozi Lidl a Novara (NO)","size":"","unit":"per l","price":null,"was":null} ld:true next:false | 
+page 200 215938 https://www.lidl.it/s/it-IT/ricerca-negozio/monteforte-irpino-av/via-rivarano-16-b/ {"name":"Negozio Lidl Via Rivarano, 16/B, Monteforte Irpino (AV) 83024","size":"","unit":"per l","price":null,"was":null} ld:true next:false | 
+page 200 216257 https://www.lidl.it/s/it-IT/ricerca-negozio/novara/via-25-aprile-1945-snc/ {"name":"Negozio Lidl Via 25 Aprile 1945 snc, Novara 28100","size":"","unit":"per l","price":null,"was":null} ld:true next:false | 
+
+== www.esselunga.it
+ERR UND_ERR_CONNECT_TIMEOUT
+
+== spesaonline.esselunga.it
+ERR UND_ERR_CONNECT_TIMEOUT
+
+== www.iperalspesaonline.it
+robots 200 all:true names-ai-bots:false https://www.iperalspesaonline.it/robots.txt | Allow: / ; Disallow: /*/front$ ; Disallow: /*/back$ ; Disallow: /*/other_1$ ; Disallow: /*/other_2$ ; Disallow: /*/other_3$ ; Disallow: /*/other_4$ ; Disallow: ; Disallow:
+home 200 4561 https://www.iperalspesaonline.it/ CHALLENGE 
+map https://www.iperalspesaonline.it/sitemap.xml 200 2 https://www.iperalspesaonline.it/sitemap_ebsn.xml
+map https://www.iperalspesaonline.it/sitemap_ebsn.xml 200 19 https://www.iperalspesaonline.it/category.xml
+map https://www.iperalspesaonline.it/p/sitemap_index.xml 200 5 https://www.iperalspesaonline.it/p/page-sitemap.xml
+map https://www.iperalspesaonline.it/product1.xml 200 1501 https://www.iperalspesaonline.it
+map https://www.iperalspesaonline.it/product2.xml 200 1501 https://www.iperalspesaonline.it
+map https://www.iperalspesaonline.it/product3.xml 200 1501 https://www.iperalspesaonline.it
+map https://www.iperalspesaonline.it/product4.xml 200 1501 https://www.iperalspesaonline.it
+map https://www.iperalspesaonline.it/product5.xml 200 1501 https://www.iperalspesaonline.it
+map https://www.iperalspesaonline.it/p/page-sitemap.xml 200 14 https://www.iperalspesaonline.it/p/
+map https://www.iperalspesaonline.it/p/blocks-sitemap.xml 200 1 https://www.iperalspesaonline.it/p/blocks/servizi-spesa-online/
+map https://www.iperalspesaonline.it/p/faq-sitemap.xml 200 48 https://www.iperalspesaonline.it/p/faq/i-sacchetti-sono-a-pagamento/
+map https://www.iperalspesaonline.it/p/vantaggi-sitemap.xml 200 2 https://www.iperalspesaonline.it/p/vantaggi/spese-di-consegna-scontate-over-65/
+map https://www.iperalspesaonline.it/p/categoria_faq-sitemap.xml 200 9 https://www.iperalspesaonline.it/p/categoria-faq/come-fare-un-ordine/
+7579 urls
+page 200 4561 https://www.iperalspesaonline.it/product/latte-uht-parzialmente-scremato-zymil-parmalat-alta-digeribilita-senza-lattosio-lt-1 {"name":"","size":"","unit":"27/l","price":null,"was":null} ld:true next:false | 
+page 200 4561 https://www.iperalspesaonline.it/product/tavoletta-di-cioccolato-al-latte-finissimo-novi-g-100 {"name":"","size":"","unit":"27/l","price":null,"was":null} ld:true next:false | 
+page 200 4561 https://www.iperalspesaonline.it/product/pasta-lenitiva-protettiva-bepanthenol-g-100 {"name":"","size":"","unit":"27/l","price":null,"was":null} ld:true next:false | 
+
+== www.cicalia.com
+robots 200 html 12143 https://www.cicalia.com/robots.txt
+robots 200 all:true names-ai-bots:false https://www.cicalia.com/robots.txt | 
+home 200 12029 https://www.cicalia.com/  
+map https://www.cicalia.com/sitemap.xml 200 0 
+0 urls
+
+== www.sezamo.it
+robots 200 html 142581 https://www.rohlik.group/
+robots 200 all:true names-ai-bots:false https://www.rohlik.group/ | 
+home 200 142581 https://www.rohlik.group/  
+map https://www.sezamo.it/sitemap.xml 200 0 
+0 urls
+
+== spesaonline.conad.it
+robots 404 all:true names-ai-bots:false https://spesaonline.conad.it/robots.txt | 
+home 200 468243 https://spesaonline.conad.it/ CHALLENGE 
+map https://spesaonline.conad.it/sitemap.xml 200 3 https://spesaonline.conad.it/sitemap/pages.xml
+map https://spesaonline.conad.it/sitemap/pages.xml 200 120 https://spesaonline.conad.it/provenienza-ittico
+map https://spesaonline.conad.it/sitemap/categories.xml 200 148 https://spesaonline.conad.it/c/frutta-e-verdura--01
+map https://spesaonline.conad.it/sitemap/products.xml 200 5376 https://spesaonline.conad.it/p/100-stuzzicadenti-in-barattolo-incartati-singolarmente-conad--302300
+5644 urls
+page 200 391592 https://spesaonline.conad.it/p/latte-intero-microfiltrato-pastorizzato-prodotto-di-montagna-1-l-sapori-dintorni-conad--402483 {"name":"Latte Intero Microfiltrato Pastorizzato Prodotto di Montagna 1 L Sapori & Dintorni Conad","size":"","unit":"per l","price":null,"was":null} ld:true next:false | 
+page 200 414047 https://spesaonline.conad.it/p/garnier-maschera-riparatrice-fructis-hair-food-3in1-capelli-danneggiati-papaya--10968551 {"name":"Garnier Maschera Riparatrice Fructis Hair Food, 3in1 Capelli Danneggiati, Papaya","size":"","unit":"per l","price":null,"was":null} ld:true next:false | 
+
+== www.eurospin.it
+robots 200 all:true names-ai-bots:false https://www.eurospin.com/robots.txt | Allow: / ; Disallow: /error/ ; Disallow: /area-riservata/ ; Disallow: /leaflet/ ; Disallow: /404/ ; Disallow: /search-results/
+home 200 249066 https://www.eurospin.com/it-it/  
+map https://www.eurospin.com/sitemap-index.xml 200 12 https://www.eurospin.com/it-it/sitemap.xml
+map https://www.eurospin.com/it-it/sitemap.xml 200 185 https://www.eurospin.com/it-it/
+map https://www.eurospin.com/it-it/sitemap-images.xml 200 167 https://www.eurospin.com/it-it/
+map https://www.eurospin.com/it-it/sitemap-stores.xml 200 1296 https://www.eurospin.com/it-it/punti-vendita/montecchio-mag-viale-europa/
+map https://www.eurospin.com/it-it/sitemap-products.xml 200 23207 https://www.eurospin.com/it-it/prodotti/biscottini-per-cani-a-forma-di-osso-radames-400g-14665201/
+map https://www.eurospin.com/hr-hr/sitemap.xml 200 98 https://www.eurospin.com/hr-hr/
+24953 urls
+page 200 133722 https://www.eurospin.com/it-it/prodotti/friggitrice-ad-aria-5l-moulinex-19291710/ {"name":"","size":"","unit":"per l","price":null,"was":null} ld:true next:false | 
+page 200 133718 https://www.eurospin.com/it-it/prodotti/impastatrice-planetaria-enkho-16014110/ {"name":"","size":"","unit":"per l","price":null,"was":null} ld:true next:false | 
+page 200 133756 https://www.eurospin.com/it-it/prodotti/secchiello-pasta-da-modellare-cacc-il-giocoliere-15489501/ {"name":"","size":"","unit":"per l","price":null,"was":null} ld:true next:false | 
