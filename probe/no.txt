@@ -1,0 +1,101 @@
+# no https://oda.com
+robots 200
+# Policy for running scrapers/crawlers:
+#
+# 1) Send a meaningful User-Agent header, which should include:
+#    - the substring "bot"
+#    - a name for your program
+#    - your company name or a contact email
+# 2) Handle errors (such as HTTP 429 or 5xx):
+#    - use exponential backoff
+#    - respect the Retry-After response header if present
+#
+# Failure to comply may result in your traffic being blocked.
+
+User-agent: *
+Disallow: /*/?*filter_*
+Disallow: /*/cart/partial/
+Disallow: /*/cart/products/
+Disallow: /*/cart/toggle/
+Disallow: /*/checkout/
+Disallow: /*/delivery/ajax/delivery-availability/
+Disallow: /*/shopping-lists/ajax/0/products/
+Disallow: /*/shopping-lists/ajax/new/
+Disallow: /*/support/product-suggestion/
+Disallow: /*/user/login/?
+Disallow: /*/user/verify/?
+
+# Block misbehaving bots
+User-agent: MJ12bot
+Disallow: /
+
+# Claims "compatible with Googlebot" in its User-Agent but is not Googlebot;
+# hammers product pages from a single Hetzner IP.
+User-agent: SentiBot
+Disallow: /
+
+# Block AI training crawlers.
+#
+# These bots crawl the site to build LLM training corpora. We get no SEO
+# benefit from them and they generate significant origin load on SSR pages
+# (see meta-externalagent from 57.141.0.0/24 saturating tienda-web).
+#
+# We intentionally do NOT block AI-native *search* bots -- being a citation
+# source for AI answers drives commerce traffic. That means the following
+# are allowed and should stay allowed:
+#   - OAI-SearchBot        (SearchGPT index)
+#   - ChatGPT-User         (on-demand fetch when a ChatGPT user asks)
+#   - Claude-SearchBot     (Anthropic search index)
+#   - Claude-User          (on-demand fetch from Claude)
+#   - PerplexityBot        (Perplexity search index -- keep allowed!)
+#   - Perplexity-User      (on-demand fetch from Perplexity)
+#   - GPTBot               (OpenAI; SEO treats as indexable)
+#   - ClaudeBot            (Anthropic; SEO treats as indexable)
+#   - Googlebot            (Google Search, including AI Overviews)
+#   - Google-Extended      (Gemini grounding; Google does not split this
+#                           from training, so blocking it also blocks live
+#                           Gemini fetches)
+#   - Applebot             (Siri / Spotlight / Safari suggestions)
+#   - facebookexternalhit / Twitterbot / LinkedInBot / Slackbot / WhatsApp
+#     (share-card / link-preview crawlers)
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+Sitemap: https://oda.com/sitemap.xml
+
+---
+map https://oda.com/sitemap.xml 200 15 e.g. https://oda.com/sitemap/nb/brands/1.xml https://oda.com/sitemap/nb/campaign-pages/1.xml
+map https://oda.com/sitemap/nb/brands/1.xml 200 948 e.g. https://oda.com/no/products/brand/2205-7up/ https://oda.com/no/products/brand/3654-a/
+map https://oda.com/sitemap/nb/campaign-pages/1.xml 200 222 e.g. https://oda.com/no/k/634-nye-og-tradisjonelle-julekaker-med-melange/ https://oda.com/no/k/76-Halloween/
+map https://oda.com/sitemap/nb/flat/1.xml 200 308 e.g. https://oda.com/no/ https://oda.com/no/cart/
+map https://oda.com/sitemap/nb/product-categories/1.xml 200 810 e.g. https://oda.com/no/categories/2670-alder-0-3-ar/ https://oda.com/no/categories/2671-alder-3-6-ar/
+map https://oda.com/sitemap/nb/products/1.xml 200 1000 e.g. https://oda.com/no/products/70544-lindahls-kvarg-vanilje/ https://oda.com/no/products/70543-lindahls-kvarg-bringebaer/
+map https://oda.com/sitemap/nb/products/2.xml 200 1000 e.g. https://oda.com/no/products/68547-define-clean-healthy-condtioner/ https://oda.com/no/products/68525-define-clean-healthy-shampoo/
+map https://oda.com/sitemap/nb/products/3.xml 200 1000 e.g. https://oda.com/no/products/66942-prima-lavpris-entrecote-av-storfe-botswana-nambia/ https://oda.com/no/products/66909-tine-bremykt-mykere/
+map https://oda.com/sitemap/nb/products/4.xml 200 1000 e.g. https://oda.com/no/products/63717-quelli-della-pinsella-pizzabunn-porsjonbunner/ https://oda.com/no/products/63715-negrini-nduja/
+map https://oda.com/sitemap/nb/products/5.xml 200 1000 e.g. https://oda.com/no/products/30273-bredrup-henriksenpolse/ https://oda.com/no/products/15813-gilde-sylte-skivet/
+map https://oda.com/sitemap/nb/products/6.xml 200 1000 e.g. https://oda.com/no/products/16161-twinings-earl-grey-losvekt/ https://oda.com/no/products/25448-best-friend-festival-woody-spon-burstro/
+map https://oda.com/sitemap/nb/products/7.xml 200 534 e.g. https://oda.com/no/products/6505-trondhjems-lapskaus-lys/ https://oda.com/no/products/6493-trondhjems-brun-lapskaus/
+map https://oda.com/sitemap/nb/recipes/1.xml 200 1000 e.g. https://oda.com/no/recipes/5112-silje-feiring-rask-bang-bang-laksebowl/ https://oda.com/no/recipes/5108-silje-feiring-pepperkakecookies/
+map https://oda.com/sitemap/nb/recipes/2.xml 200 731 e.g. https://oda.com/no/recipes/2812-dognvill-mr-president-burger/ https://oda.com/no/recipes/2811-dognvill-chipotleburger/
+map https://oda.com/sitemap/nb/recipe-providers/1.xml 200 137 e.g. https://oda.com/no/recipes/provider/73-vektkonsulentene-5-2-detox/ https://oda.com/no/recipes/provider/76-vektkonsulentene-5-2-kombi/
+map https://oda.com/sitemap/nb/recipe-tags/1.xml 200 140 e.g. https://oda.com/no/recipes/tags/341-jul/ https://oda.com/no/recipes/tags/329-mocktails/
+products 7494
+
+page https://oda.com/sitemap/nb/products/5.xml 200 147734
+LD 
+NEAR -
+
+page https://oda.com/no/products/64558-corny-corny-big-muslibar-peanut/ 200 494918
+LD {"@context":"https://schema.org","@type":"Product","name":"Corny big müslibar peanut","image":["https://images.oda.com/local_products/77b94270-17b2-4cf2-8b23-e2589e9e49ff.jpg?fit=bounds&amp;format=auto&amp;optimize=medium&amp;width=1000&amp;s=0x28752cd4aae3e7ac3172e6afeda92a3fe04a3582"],"brand":"Corny","offers":{"@type":"Offer","url":"https://oda.com/no/products/64558-corny-corny-big-muslibar-peanut/","itemCondition":"https://schema.org/NewCondition","priceCurrency":"NOK","price":"10.90","availability":"https://schema.org/InStock"}} {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Hjem","item":"https://oda.com/no/"},{"@type":"ListItem","position":2,"name":"Alle produkter","item":"https://oda.com/no/products/"},{"@type":"ListItem","position":3,"name":"Trening","item":"https://oda.com/no/categories/1190-trening/"},{"@type":"ListItem","position":4,"name":"Energi","item":"https://oda.com/no/categories/1190-trening/2910-energi/"},{"@type":"ListItem","position":5,"name":"Måltidserstatter og mellommåltid","item":"https://oda.com/no/categories/1190-trening/2910-energi/397-maltidserstatter-og-mellommaltid/"},{"@type":"ListItem","position":6,"name":"Corny big müslibar peanut","item":"https://oda.com/no/products/64558-corny-corny-big-muslibar-peanut/"}]}
+NEAR on-end gV9DMa_AppLinkButton NO7l3a_AppLink" href="/no/products/brand/2745-corny/"><span class="k-button__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="presentation"><path d="m13.205 12-3.9-3.9a.95.95 0 0 1-.275-.7q0-.425.275-.7a.95.95 0 0 1 .7-.275q.425 0 .7.275l4.6 4.6q.15.15.213.325.062.175.062.375t-.062.375a.9.9 0 0 1-.213.325l-4.6 4.6a.95.95 0 0 1-.7.275.95.95 0 0 1-.7-.275.95.95 0 0 1-.275-.7q0-.425.275-.7z"></path></svg></span><span class="k-text-style k-text-style--label-s">Se alle varer fra Corny</span></a><div class="k-flex k-flex--gap-0 k-flex--direction-column"><div class="o0O3iW_productPrice"><div class="k-spacer-spacing-5 md:k-spacer-spacing-7" role="none"></div><div class="k-flex k-flex--gap-0 k-flex--direction-column"><div class="k-flex k-align-items-flex-end k-flex--gap-4 k-flex--direction-row"><span class="k-visually-hidden">Gjeldende pris er: 10,90 kr</span><span aria-hidden="true" class="k-text-style k-text-style--headline-m k-text-color--default">10,90 kr</span></div><span aria-hidden="true" class="k-text-style k-text-style--body-m k-text-color--subdued">218,00 kr /kg</span><span class="k-visually-hidden">Stykkpris: 218,00 kr /kg</span></div></div></div><div class="k-spacer-spacing-4" role="none"></div><div class="k-flex k-flex--gap-3 k-flex--direction-column md:k-flex--direction-row lg:k-flex--direction-column xl:k-flex--direction-

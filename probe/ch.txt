@@ -1,0 +1,63 @@
+# ch https://www.aldi-suisse.ch
+robots 200
+User-agent: *
+Disallow: /tools
+Disallow: /*?q=
+Allow: /*?page=*
+
+Sitemap: https://www.aldi-suisse.ch/de/sitemap.xml
+Sitemap: https://www.aldi-suisse.ch/it/sitemap.xml
+
+Sitemap: https://www.aldi-suisse.ch/it/sitemap_products.xml
+Sitemap: https://www.aldi-suisse.ch/fr/sitemap_products.xml
+Sitemap: https://www.aldi-suisse.ch/de/sitemap_products.xml
+
+Sitemap: https://www.aldi-suisse.ch/de/sitemap_stores.xml
+Sitemap: https://www.aldi-suisse.ch/fr/sitemap_stores.xml
+Sitemap: https://www.aldi-suisse.ch/it/sitemap_stores.xml
+
+
+User-Agent: GPTBot
+Allow: /
+User-Agent: ChatGPT-User
+Allow: /
+User-Agent: OAI-SearchBot
+Allow: /
+User-Agent: Google-Extended
+Allow: /
+User-Agent: Cohere-Ai
+Allow: /
+User-Agent: OmgiliBot
+Allow: /
+User-Agent: Omgili
+Allow: /
+User-Agent: Claude-Web
+Allow: /
+User-Agent: ClaudeBot
+Allow: /
+User-Agent: PerplexityBot
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+User-agent: applebot-extended
+Allow: /
+---
+map https://www.aldi-suisse.ch/de/sitemap.xml 200 429 e.g. https://www.aldi-suisse.ch/de https://www.aldi-suisse.ch/de/broschuere
+map https://www.aldi-suisse.ch/it/sitemap.xml 200 377 e.g. https://www.aldi-suisse.ch/it https://www.aldi-suisse.ch/it/opuscolo
+map https://www.aldi-suisse.ch/it/sitemap_products.xml 200 2728 e.g. https://www.aldi-suisse.ch/it/prodotto/no-brand-msc-bastoncini-di-pesce-000000000000100049 https://www.aldi-suisse.ch/it/prodotto/panetteria-rosette-000000000000100932
+map https://www.aldi-suisse.ch/fr/sitemap_products.xml 200 2728 e.g. https://www.aldi-suisse.ch/fr/produit/no-brand-batonnets-de-poisson-pane-000000000000100049 https://www.aldi-suisse.ch/fr/produit/panetteria-rosette-imperiale-000000000000100932
+map https://www.aldi-suisse.ch/de/sitemap_products.xml 200 2728 e.g. https://www.aldi-suisse.ch/de/produkt/no-brand-fish-fingers-000000000000100049 https://www.aldi-suisse.ch/de/produkt/panetteria-kaisersemmel-000000000000100932
+map https://www.aldi-suisse.ch/de/sitemap_stores.xml 200 440 e.g. https://www.aldi-suisse.ch/de/filialen-und-oeffnungszeiten/l/zurich https://www.aldi-suisse.ch/de/filialen-und-oeffnungszeiten/l/belp
+map https://www.aldi-suisse.ch/fr/sitemap_stores.xml 200 442 e.g. https://www.aldi-suisse.ch/fr/filiales-et-heures-douverture https://www.aldi-suisse.ch/fr/filiales-et-heures-douverture/l
+map https://www.aldi-suisse.ch/it/sitemap_stores.xml 200 442 e.g. https://www.aldi-suisse.ch/it/filiali-e-orari-dapertura https://www.aldi-suisse.ch/it/filiali-e-orari-dapertura/l
+products 8184
+
+page https://www.aldi-suisse.ch/it/prodotto/genuss-100-aus-oesterreich-salanettis-dolci-000000000000107095 200 577058
+LD {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.aldi-suisse.ch/it"},{"@type":"ListItem","position":2,"name":"Prodotti","item":"https://www.aldi-suisse.ch/it/prodotti"},{"@type":"ListItem","position":3,"name":"Carne","item":"https://www.aldi-suisse.ch/it/prodotti/carne/k/1588161418433042"},{"@type":"ListItem","position":4,"name":"Salumie e insaccati","item":"https://www.aldi-suisse.ch/it/prodotti/carne/salumie-e-insaccati/k/158816141843304201"},{"@type":"ListItem","position":5,"name":"Salanettis, dolci","item":"https://www.aldi-suisse.ch/it/prodotto/genuss-100-aus-oesterreich-salanettis-dolci-000000000000107095"}]} {"offers":{"@type":"Offer","url":"https://www.aldi-suisse.ch/it/prodotto/genuss-100-aus-oesterreich-salanettis-dolci-000000000000107095","price":"3.59","priceCurrency":"CHF","itemCondition":"https://schema.org/NewCondition","availability":"https://schema.org/InStock"},"image":["https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/300/f67e881a-9056-4629-809a-7a75a96f856c/Salanettis%20dolci"],"@type":"Product","name":"Salanettis, dolci","@context":"https://schema.org/","brand":{"@type":"Brand","name":"GENUSS 100% AUS ÖSTERREICH"}}
+NEAR giunto","Cambia posizione {serviceType}","Cambia servizio in {newService}","Posizione attuale:","Ricorda che prezzi e disponibilità possono variare.","Mantieni","Nessun risultato trovato! Controlla il tuo indirizzo di consegna","Il tuo indirizzo ora è in un’altra area di consegna. Scegli un negozio di consegna a tua scelta.","Passa a ritiro (Curbside)","Puoi anche ritirare gli acquisti in un negozio a tua scelta:","Articoli e prezzi possono cambiare selezionando un altro negozio. Controlla il carrello nel riepilogo.","Seleziona negozio di consegna","Attributi carrello non caricati","Attributi previsti ma non definiti","Cliccando sul pulsante \"Continua al pagamento\" accetti l’aggiornata \u003Ca href='\u002Fonline-privacy-notice' target='_blank'>Informativa sulla privacy\u003C\u002Fa> e i \u003Ca href='\u002Fterms-of-use' target='_blank'>Termini d’uso\u003C\u002Fa> di ALDI.","Paga ora","$0.00","Spiacenti, non possiamo consegnare al tuo indirizzo!","Purtroppo non possiamo consegnare all’indirizzo fornito. Prova un altro indirizzo. Oppure vuoi provare il nostro servizio di ritiro?","Prenota e continua: Il tuo indirizzo {addressType}, {address}, Fascia oraria selezionata, {timeslot}","Fascia oraria {timeslot} salvata","Annulla checkout","Cambia negozio","Seleziona consegna","Puoi anche passare alla consegna o cambiare negozio.","MMM DD","Cambia indirizzo","Seleziona ritiro (Curbsi
+
+page https://www.aldi-suisse.ch/fr/produit/saveurs-suisses-chorizo-piquant-000000000288288004 200 573767
+LD {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Page d'accueil","item":"https://www.aldi-suisse.ch/fr"},{"@type":"ListItem","position":2,"name":"Produits","item":"https://www.aldi-suisse.ch/fr/produits"},{"@type":"ListItem","position":3,"name":"Viande","item":"https://www.aldi-suisse.ch/fr/produits/viande/k/1588161418433042"},{"@type":"ListItem","position":4,"name":"Charcuterie et saucisses","item":"https://www.aldi-suisse.ch/fr/produits/viande/charcuterie-et-saucisses/k/158816141843304201"},{"@type":"ListItem","position":5,"name":"Chorizo, piquant","item":"https://www.aldi-suisse.ch/fr/produit/saveurs-suisses-chorizo-piquant-000000000288288004"}]} {"offers":{"@type":"Offer","url":"https://www.aldi-suisse.ch/fr/produit/saveurs-suisses-chorizo-piquant-000000000288288004","price":"2.69","priceCurrency":"CHF","itemCondition":"https://schema.org/NewCondition","availability":"https://schema.org/InStock"},"image":["https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/300/87acde9d-398f-4f64-ac18-23ae3f2d8f6b/Chorizo%20piquant"],"@type":"Product","name":"Chorizo, piquant","description":"5-6 semaines d’affinage","@context":"https://schema.org/","brand":{"@type":"Brand","name":"SAVEURS SUISSES"}}
+NEAR ","Aucun résultat ! Veuillez vérifier votre adresse de livraison","Votre adresse se trouve maintenant dans une autre zone de livraison. Veuillez choisir un magasin de livraison de votre choix.","Passer au retrait en bordure","Vous pouvez également retirer vos achats dans le magasin de votre choix :","Les articles et les prix peuvent changer si vous sélectionnez un autre magasin. Veuillez vérifier votre panier dans le récapitulatif.","Sélectionnez le magasin de livraison","Impossible de charger les attributs du panier","Les attributs devaient être définis mais ne l’étaient pas","En cliquant sur le bouton « Continuer vers le paiement », vous acceptez la \u003Ca href='\u002Fonline-privacy-notice' target='_blank'>Politique de confidentialité\u003C\u002Fa> et les \u003Ca href='\u002Fterms-of-use' target='_blank'>Conditions d’utilisation\u003C\u002Fa> mises à jour d’ALDI.","Payer maintenant","$0.00","Désolé, nous ne pouvons pas livrer à votre adresse !","Malheureusement, nous ne pouvons pas livrer à l’adresse que vous avez indiquée. Veuillez essayer une autre adresse. Ou peut-être souhaitez-vous essayer notre service de retrait ?","Réserver et continuer : Votre adresse {addressType}, {address}, Votre créneau sélectionné, {timeslot}","Créneau {timeslot} enregistré","Annuler le passage en caisse","Changer de magasin","Sélectionner la livraison","Vous pouvez aussi passer à la livraison 

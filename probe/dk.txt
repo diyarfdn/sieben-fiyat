@@ -1,0 +1,11 @@
+# dk https://www.rema1000.dk
+robots 200
+User-agent: *
+Disallow: /api/*
+Disallow: /konto/*
+
+Sitemap: https://rema1000.dk/sitemap_index.xml
+---
+map https://rema1000.dk/sitemap_index.xml 200 1 e.g. https://rema1000.dk/__sitemap__/stores.xml
+map https://rema1000.dk/__sitemap__/stores.xml 200 448 e.g. https://rema1000.dk/find-butik-og-abningstider/401 https://rema1000.dk/find-butik-og-abningstider/402
+products 0

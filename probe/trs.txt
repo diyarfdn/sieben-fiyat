@@ -1,0 +1,21 @@
+# trs https://www.sokmarket.com.tr
+robots 200
+User-agent: *
+Disallow: /arama
+Sitemap: https://www.sokmarket.com.tr/sitemap/sitemap.xml
+
+---
+map https://www.sokmarket.com.tr/sitemap/sitemap.xml 200 4 e.g. https://www.sokmarket.com.tr/sitemap/ekstra-product_1.xml https://www.sokmarket.com.tr/sitemap/ekstra-category_1.xml
+map https://www.sokmarket.com.tr/sitemap/ekstra-product_1.xml 200 3516 e.g. https://www.sokmarket.com.tr/ekstra/jcb-18v-akulu-matkap-ve-akulu-darbeli-vidalama-set-p-266768 https://www.sokmarket.com.tr/ekstra/mandella-80x140-masa-takimi-4-kisilik-kahverengi-p-149611
+map https://www.sokmarket.com.tr/sitemap/ekstra-category_1.xml 200 208 e.g. https://www.sokmarket.com.tr/projeksiyon-c-34290 https://www.sokmarket.com.tr/infrared-isiticilar-c-31860
+map https://www.sokmarket.com.tr/sitemap/market-product_1.xml 200 21876 e.g. https://www.sokmarket.com.tr/doli-toz-mama-kabi-290-cc-p-15005 https://www.sokmarket.com.tr/puretex-yuzey-temizlik-havlusu-pembe-cicek-100-lu-p-758635
+map https://www.sokmarket.com.tr/sitemap/market-category_1.xml 200 944 e.g. https://www.sokmarket.com.tr/ic-giyim-ve-pijama-c-24768 https://www.sokmarket.com.tr/canta-c-29615
+products 25392
+
+page https://www.sokmarket.com.tr/ekstra/altus-al-606-sr-toz-torbasiz-elektrikli-supurge-p-593122 200 824525
+LD 
+NEAR l\":\"stylesheet\",\"href\":\"/_next/static/css/ff3f6d1335054060.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}],[\"$\",\"link\",\"2\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/292c2dbc0e305f61.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}],[\"$\",\"link\",\"3\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/92b861e2e20c019b.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}],[\"$\",\"link\",\"4\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/1a60d10b7c3d855a.css\",\"precedence\":\"nex"])</script><script>self.__next_f.push([1,"t\",\"crossOrigin\":\"$undefined\"}],[\"$\",\"link\",\"5\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/644eba69510b5a77.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}]],\"$Le\"],null],null],\"couldBeIntercepted\":false,\"initialHead\":[null,\"$Lf\"],\"globalErrorComponent\":\"$10\",\"missingSlots\":\"$W11\"}]\n"])</script><script>self.__next_f.push([1,"12:I[88003,[\"6879\",\"static/chunks/5a6b6006-903df74d323a4d8b.js\",\"8925\",\"static/chunks/13fd6b68-1ecdbd0109e6e8bb.js\",\"5783\",\"static/chunks/68dfcca6-4dafcb7ade222aa9.js\",\"2717\",\"static/chunks/701de2a6-299101aa6c000f7a.js\",\"6485\",\"static/chunks/6485-72d019fb764f826b.js\",\"9571\",\"static/chunks/9571-0bb5c9dd2cfb3ed5.js\",\"2972\",\"static/chunks/2972-c1dc171f230c8108.js\",\"4969\",\"static/chunks/4969-
+
+page https://www.sokmarket.com.tr/kadin-desenli-2-li-slip-kirazli-s-m-p-27418 200 813661
+LD 
+NEAR l\":\"stylesheet\",\"href\":\"/_next/static/css/ff3f6d1335054060.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}],[\"$\",\"link\",\"2\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/292c2dbc0e305f61.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}],[\"$\",\"link\",\"3\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/92b861e2e20c019b.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}],[\"$\",\"link\",\"4\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/1a60d10b7c3d855a.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}],[\"$\",\"link"])</script><script>self.__next_f.push([1,"\",\"5\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/644eba69510b5a77.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}]],\"$Le\"],null],null],\"couldBeIntercepted\":false,\"initialHead\":[null,\"$Lf\"],\"globalErrorComponent\":\"$10\",\"missingSlots\":\"$W11\"}]\n"])</script><script>self.__next_f.push([1,"12:I[88003,[\"6879\",\"static/chunks/5a6b6006-903df74d323a4d8b.js\",\"8925\",\"static/chunks/13fd6b68-1ecdbd0109e6e8bb.js\",\"5783\",\"static/chunks/68dfcca6-4dafcb7ade222aa9.js\",\"2717\",\"static/chunks/701de2a6-299101aa6c000f7a.js\",\"6485\",\"static/chunks/6485-72d019fb764f826b.js\",\"9571\",\"static/chunks/9571-0bb5c9dd2cfb3ed5.js\",\"2972\",\"static/chunks/2972-c1dc171f230c8108.js\",\"4969\",\"static/chunks/4969-

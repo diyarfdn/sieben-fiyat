@@ -1,0 +1,76 @@
+# uk https://www.aldi.co.uk
+robots 200
+# For all robots
+User-agent: *
+Disallow: /results$
+Disallow: /results?
+Disallow: /*?page=
+Disallow: /*&page=
+Disallow: /*?utm_
+Disallow: /*&utm_
+Disallow: /*?cid=
+Disallow: /*&cid=
+Disallow: /*?bid=
+Disallow: /*&bid=
+Disallow: /tools/clp/*
+
+# Sitemaps
+Sitemap: https://www.aldi.co.uk/sitemap.xml
+Sitemap: https://www.aldi.co.uk/sitemap_categories.xml
+Sitemap: https://www.aldi.co.uk/sitemap_products.xml
+Sitemap: https://www.aldi.co.uk/sitemap_stores.xml
+
+
+# Block known low-value crawlers
+User-agent: CazoodleBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: dotbot
+Disallow: /
+
+User-agent: Gigabot
+Disallow: /
+
+User-Agent: GPTBot
+Allow: /
+User-Agent: ChatGPT-User
+Allow: /
+User-Agent: OAI-SearchBot
+Allow: /
+User-Agent: Google-Extended
+Allow: /
+User-Agent: Cohere-Ai
+Allow: /
+User-Agent: OmgiliBot
+Allow: /
+User-Agent: Omgili
+Allow: /
+User-Agent: Claude-Web
+Allow: /
+User-Agent: ClaudeBot
+Allow: /
+User-Agent: PerplexityBot
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+User-agent: applebot-extended
+Allow: /
+---
+map https://www.aldi.co.uk/sitemap.xml 200 2066 e.g. https://www.aldi.co.uk https://www.aldi.co.uk/cheesebert
+map https://www.aldi.co.uk/sitemap_categories.xml 200 151 e.g. https://www.aldi.co.uk/products/specialbuys/k/1588161416584096 https://www.aldi.co.uk/products/specialbuys/baby-and-toddler/k/1588161416584098
+map https://www.aldi.co.uk/sitemap_products.xml 200 5201 e.g. https://www.aldi.co.uk/product/comfort-honeysuckle-fabric-softener-000000000000599232 https://www.aldi.co.uk/product/crestwood-yorkshire-puddings-4-pack-000000000000405543
+map https://www.aldi.co.uk/sitemap_stores.xml 200 1844 e.g. https://www.aldi.co.uk/store-finder/l/wimbledon https://www.aldi.co.uk/store-finder/l/gainsborough
+products 5354
+
+page https://www.aldi.co.uk/products/specialbuys/electricals/k/1588161416584101 200 786157
+LD {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.aldi.co.uk/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://www.aldi.co.uk/products"},{"@type":"ListItem","position":3,"name":"SpecialBuys","item":"https://www.aldi.co.uk/products/specialbuys/k/1588161416584096"},{"@type":"ListItem","position":4,"name":"Electricals","item":"https://www.aldi.co.uk/products/specialbuys/electricals/k/1588161416584101"}]}
+NEAR 290-436e-afa4-26f8c27c5127/Premium%20Smoothie%20Maker" alt="Premium Smoothie Maker" width="122" height="153" onerror="this.setAttribute(&#39;data-error&#39;, 1)" draggable="false" aria-hidden="true"><!----></div></div><div class="product-tile__badges"><div class="base-label base-label--info" data-test="product-tile__on-sale-label"><!--[--><!--]--> While Stock Lasts</div><!----></div></div><div class="product-tile__brandname" data-test="product-tile__brandname"><p aria-label="AMBIANO,">AMBIANO</p></div><div class="product-tile__name" data-test="product-tile__name"><p aria-label="Premium Smoothie Maker,">Premium Smoothie Maker</p></div><div class="product-tile__selling-size-and-comparison"><div data-test="product-tile__unit-of-measurement" class="product-tile__unit-of-measurement"><p>1 Each</p></div><div data-test="product-tile__comparison-price" class="product-tile__comparison-price"><p>(£24.99/1 Each)</p></div></div><div class="base-price base-price--product-tile" data-test="product-tile__price"><!----><div class="base-price__discount-tag__wrapper"><!----></div><span class="base-price__regular"><span>£24.99</span><!----><!----><!----></span><!----><!----><!----><!----></div><!--]--></a><button class="add-to-shopping-list-button add-to-shopping-list-button--small product-tile__add-to-shopping-list-button" aria-label="Add to list"><!----><span class="base-icon color--primary-blue
+
+page https://www.aldi.co.uk/product/carlos-garlic-cheese-doughballs-tear-share-12-pack-000000000633176001 200 688064
+LD {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.aldi.co.uk/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://www.aldi.co.uk/products"},{"@type":"ListItem","position":3,"name":"Chilled Food","item":"https://www.aldi.co.uk/products/chilled-food/k/1588161416978051"},{"@type":"ListItem","position":4,"name":"Pizza, Pasta & Garlic Bread","item":"https://www.aldi.co.uk/products/chilled-food/pizza-pasta-garlic-bread/k/1588161416978051008"},{"@type":"ListItem","position":5,"name":"Garlic & Cheese Doughballs Tear & Share 12 Pack","item":"https://www.aldi.co.uk/product/carlos-garlic-cheese-doughballs-tear-share-12-pack-000000000633176001"}]} {"offers":{"@type":"Offer","url":"https://www.aldi.co.uk/product/carlos-garlic-cheese-doughballs-tear-share-12-pack-000000000633176001","price":"1.99","priceCurrency":"GBP","itemCondition":"https://schema.org/NewCondition","availability":"https://schema.org/InStock"},"image":["https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/300/04882591-4710-4761-b417-81eb09b78f53/Garlic%20%20Cheese%20Doughballs%20Tear%20%20Share%2012%20Pack"],"@type":"Product","name":"Garlic & Cheese Doughballs Tear & Share 12 Pack","description":"Doughballs with garlic spread &amp; mozzarella cheese.","@context":"https://schema.org/","brand":{"@type":"Brand","name":"CARLOS"}}
+NEAR -6.718 0l-1.14 1.14-.613-.612-.53-.528a4.75 4.75 0 0 0-6.717 6.718l4.066 4.066.003-.003 1.103 1.103a1.5 1.5 0 0 0 0-2.121l-.354-.354-.009-.003-3.748-3.749a3.25 3.25 0 1 1 4.596-4.596l1.344 1.343.328.328a.75.75 0 0 0 1.061 0l1.67-1.671a3.25 3.25 0 0 1 4.597 4.596l-6.55 6.55.001.001-.249.25a1.5 1.5 0 0 0 0 2.121l1.414-1.414v-.003l6.445-6.444a4.75 4.75 0 0 0 0-6.718Z"></path></svg><!--]--></span></button><!--]--></div><div class="product-details__buying-area"><a href="/brands/CARLOS" aria-label="View products for brand: CARLOS" data-track-type="internal" draggable="false" class="base-link product-details__brand-name aem-link--text-link"><!--[-->CARLOS<!--]--></a><h1 class="product-details__title">Garlic &amp; Cheese Doughballs Tear &amp; Share 12 Pack</h1><span data-test="product-details__unit-of-measurement" class="product-details--initializing product-details__unit-of-measurement">206 g (£9.66/1 KG)</span><!----><!----><div class="product-details__bottom-safe-area-fill"></div><div class="product-details__sticky-interaction"><div class="product-details__sticky-interaction-content"><div class="product-details__weight-and-price"><!--[--><span class="product-details--initializing product-details__comparison-price"> (£9.66/1 KG) </span><div class="base-price base-price--product-details price-section product-details--initializing"><!----><div class=""><!----></div><span class="base-pr

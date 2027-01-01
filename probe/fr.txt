@@ -1,0 +1,39 @@
+# fr https://www.aldi.fr
+robots 200
+User-agent: * 
+
+Sitemap: https://www.aldi.fr/.aldi-nord-sitemap.xml
+
+Disallow: /reg-cat.html
+Disallow: /reg-bal.html
+Disallow: /reg-can.html 
+Disallow: /ua-bot.html
+
+Disallow: /can/
+Disallow: /can.html
+Disallow: /can$
+
+Disallow: /bal/
+Disallow: /bal.html
+Disallow: /bal$
+
+Disallow: /mds/
+
+Disallow: /*?*filters
+Disallow: /*?*jobId=
+
+---
+map https://www.aldi.fr/.aldi-nord-sitemap.xml 200 4 e.g. https://www.aldi.fr/sitemaps/.aldi-nord-sitemap-pages.xml https://www.aldi.fr/sitemaps/.aldi-nord-sitemap-products.xml
+map https://www.aldi.fr/sitemaps/.aldi-nord-sitemap-pages.xml 200 421 e.g. https://www.aldi.fr/evenements.html https://www.aldi.fr/evenements/brin-muguet.html
+map https://www.aldi.fr/sitemaps/.aldi-nord-sitemap-products.xml 200 5939 e.g. https://www.aldi.fr/fiches-produits/yaourt-nature-au-lait-de-brebis-9974.html https://www.aldi.fr/fiches-produits/2-steaks-haches-facon-bouchere-9937.html
+map https://www.aldi.fr/sitemaps/.aldi-nord-sitemap-stores.xml 200 1372 e.g. https://www.aldi.fr/magasins-et-horaires-d-ouverture/saint-priest/19-boulevard-des-roses/3435033.html https://www.aldi.fr/magasins-et-horaires-d-ouverture/sarreguemines/42-rue-des-freres-remy/3435034.html
+map https://www.aldi.fr/sitemaps/.aldi-nord-sitemap-faq.xml 200 6 e.g. https://www.aldi.fr/foire-aux-questions/jeu-concours.html https://www.aldi.fr/foire-aux-questions/nos-magasins.html
+products 114
+
+page https://www.aldi.fr/produits/viande-poisson.html 200 230900
+LD {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/nos-rayons/produits/viande-poisson/viandes-poissons-header-large-standard-d.png","datePublished":"","description":"Viandes et poissons","name":""} {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.aldi.fr","name":"ALDI : nos offres au meilleur prix toute l’année !"}},{"@type":"ListItem","position":2,"item":{"@id":"https://www.aldi.fr/produits.html","name":"Produits"}},{"@type":"ListItem","position":3,"item":{"@id":"https://www.aldi.fr","name":"Viandes et poissons"}}]} {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/nos-rayons/produits/viande-poisson/quick-link_viandes-rouges-GI1146013960.png","datePublished":"","description":"Viandes rouges","name":"Viandes rouges"} {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/nos-rayons/produits/viande-poisson/quick-link_viandes-porc-GI153902283.png","datePublished":"","description":"Viands de proc","name":"Viandes de porc"} {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/nos-rayons/produits/viande-poisson/quick-link_volailles-GI1336357630.png","datePublished":"","description":"Volailles","name":"Volailles"} {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://p
+NEAR -
+
+page https://www.aldi.fr/produits/boissons/sodas-aromatise.html 200 406415
+LD {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.aldi.fr","name":"ALDI : nos offres au meilleur prix toute l’année !"}},{"@type":"ListItem","position":2,"item":{"@id":"https://www.aldi.fr/produits.html","name":"Produits"}},{"@type":"ListItem","position":3,"item":{"@id":"https://www.aldi.fr/produits/boissons.html","name":"Boissons"}},{"@type":"ListItem","position":4,"item":{"@id":"https://www.aldi.fr","name":"Sodas et boissons aromatisées"}}]} {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://prd.an-pcm.com/dam/asset-migration/aem-assets/france/products/gp-2024/6264.main.01.nonalcoholicbeverages.gp2024.png","datePublished":"","description":"","name":""} {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://prd.an-pcm.com/dam/asset-migration/aem-assets/france/products/pac/2027/cw02/5028161.main.2.fr_fr.All.jusmelon-WEB.png","datePublished":"","description":"","name":""} {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://prd.an-pcm.com/dam/asset-migration/aem-assets/france/products/pac/2027/cw02/5028159.main.2.fr_fr.All.juslitchi-WEB.png","datePublished":"","description":"","name":""} {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://prd.an-pcm.com/dam/asset-migration/aem-assets/france/products/pac/2027/cw01/5027453.main.1.fr_fr.All.jusasiatique-WEB.png","datePublished":"","description":"","name":""} {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://prd.an-pcm.com/dam/asset-migration/aem-assets/fr
+NEAR tle="-20% SUR LE 2ÈME" data-testid="tag-promo-label">-20% SUR LE 2ÈME</span></div><div class="tag__price-box" data-testid="tag-price-box"><div class="tag__current" data-testid="tag-current-price"><span class="tag__label tag__label--addition">le 2ème :</span><span class="tag__label tag__label--price" data-testid="tag-current-price-amount">1.02</span></div><div class="tag__cross-price" data-testid="tag-cross-price"><span class="tag__label strike-price" data-testid="tag-cross-price-label"><span>1.27</span></span></div></div></div><div class="tag__info" data-testid="tag-info"><span class="tag__marker tag__marker--salesunit" data-testid="tag-sales-unit">250ML</span><span class="tag__marker tag__marker--base-price" data-testid="tag-base-price">L<!-- --> =<!-- --> <!-- -->4.60</span><span class="tag__marker tag__marker--additional-info" data-testid="tag-additional-info">Le produit vendu seul : 1.27€ (soit 5.08€ le l), Les 2 produits : 2.29€ (soit 4.60€ le l)</span></div></div></div></div></div></div><a title="RED BULL® PÊCHE BLANCHE" href="https://www.aldi.fr/fiches-produits/red-bullr-peche-blanche-5021820.html" data-attr-1="Product Tile" data-attr-2="RED BULL® PÊCHE BLANCHE" data-testid="product-tile-grid-product-tile-10" class="link product-tile__action">RED BULL® PÊCHE BLANCHE</a></div><div class="product-tile" tabindex="0" role="link" data-testid="product-tile-grid-product-tile-11

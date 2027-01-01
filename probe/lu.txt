@@ -1,0 +1,39 @@
+# lu https://www.aldi.lu
+robots 200
+User-agent: * 
+
+Sitemap: https://www.aldi.lu/.aldi-nord-sitemap.xml
+
+Disallow: /reg-cat.html
+Disallow: /reg-bal.html
+Disallow: /reg-can.html 
+Disallow: /ua-bot.html
+
+Disallow: /can/
+Disallow: /can.html
+Disallow: /can$
+
+Disallow: /bal/
+Disallow: /bal.html
+Disallow: /bal$
+
+Disallow: /mds/
+
+Disallow: /*?*filters
+Disallow: /*?*jobId=
+
+---
+map https://www.aldi.lu/.aldi-nord-sitemap.xml 200 4 e.g. https://www.aldi.lu/sitemaps/.aldi-nord-sitemap-pages.xml https://www.aldi.lu/sitemaps/.aldi-nord-sitemap-products.xml
+map https://www.aldi.lu/sitemaps/.aldi-nord-sitemap-pages.xml 200 259 e.g. https://www.aldi.lu https://www.aldi.lu/resultats-de-recherche.html
+map https://www.aldi.lu/sitemaps/.aldi-nord-sitemap-products.xml 200 2855 e.g. https://www.aldi.lu/product/chips-bolognese-ou-barbecue-9880.html https://www.aldi.lu/product/pop-corn-9870.html
+map https://www.aldi.lu/sitemaps/.aldi-nord-sitemap-stores.xml 200 19 e.g. https://www.aldi.lu/magasins/capellen/parc-d'activites-capellen-2-4/3592100.html https://www.aldi.lu/magasins/gasperich/rue-christophe-plantin-9/3592101.html
+map https://www.aldi.lu/sitemaps/.aldi-nord-sitemap-faq.xml 200 7 e.g. https://www.aldi.lu/foire-aux-questions/programme-de-fidelit%C3%A9.html https://www.aldi.lu/foire-aux-questions/nos-offres-aldi.html
+products 2979
+
+page https://www.aldi.lu/produits/pain-boulangerie-et-cuisson-maison/pain.html 200 377481
+LD {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.aldi.lu","name":"ALDI Luxembourg"}},{"@type":"ListItem","position":2,"item":{"@id":"https://www.aldi.lu/produits.html","name":"Produits"}},{"@type":"ListItem","position":3,"item":{"@id":"https://www.aldi.lu/produits/pain-boulangerie-et-cuisson-maison.html","name":"Pain, boulangerie et cuisson maison"}},{"@type":"ListItem","position":4,"item":{"@id":"https://www.aldi.lu","name":"Pain"}}]} {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://prd.an-pcm.com/dam/products/02_bakery/02-57_bakery-cakes/02-57-02_bread/be_lu/96680000/0/9668_vers_bruin_tijgerbrood_26-2.png","datePublished":"","description":"","name":"9668_vers_bruin_tijgerbrood_26-2.png"} {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://prd.an-pcm.com/dam/products/02_bakery/02-56_bake-off/02-56-03_special-bread/be_lu/91770000/0/9177_pain_de_mais-1.png","datePublished":"","description":"","name":"9177_pain_de_mais-1.png"} {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://prd.an-pcm.com/dam/products/02_bakery/02-57_bakery-cakes/02-57-07_ambient-bread/be_lu/74570000/0/7457_wit_toastbrood_1.png","datePublished":"","description":"","name":"7457_wit_toastbrood.png"} {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://prd.an-pcm.com/dam/products/02_bakery/02-57_bakery-cakes/02-57-02_bread/be_lu/61930001/0/6193_vers_wit_zweeds_brood_26-2.png","datePublished":"","description":"","name":"6193_vers_wit_zweeds_brood_26-2.png"} {"@context":"https://schema.org"
+NEAR -
+
+page https://www.aldi.lu/product/tiroler-speck-3012293.html 200 223111
+LD {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.aldi.lu","name":"ALDI Luxembourg"}},{"@type":"ListItem","position":2,"item":{"@id":"https://www.aldi.lu/produits.html","name":"Produits"}},{"@type":"ListItem","position":3,"item":{"@id":"https://www.aldi.lu","name":"Tiroler Speck"}}]} {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://prd.an-pcm.com/dam/products/09_pantry/09-49_long-life-meats/09-49-01_long-life-meats/be_lu/30122930000/0/3012293.0.spek.all_belu.2027.cw02-grp.png","datePublished":"","description":"","name":"3012293.0.spek.all_belu.2027.cw02-grp.png"} {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://prd.an-pcm.com/dam/products/09_pantry/09-49_long-life-meats/09-49-01_long-life-meats/be_lu/30122930000/0/3012293.1.spek.all_belu.2027.cw02.png","datePublished":"","description":"","name":"3012293.1.spek.all_belu.2027.cw02.png"} {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://prd.an-pcm.com/dam/products/09_pantry/09-49_long-life-meats/09-49-01_long-life-meats/be_lu/30122930000/0/3012293.2.spek.all_belu.2027.cw02.png","datePublished":"","description":"","name":"3012293.2.spek.all_belu.2027.cw02.png"} {"@context":"https://schema.org","@type":"ImageObject","author":"","contentLocation":"","contentUrl":"https://prd.an-pcm.com/dam/products/09_pantry/09-49_long-life-meats/09-49-01_long-life-meats/be_lu/30122930000/0/95707.png","datePublished":"","description":"","name":"Streekproduct PGI FR"} {"@context":"https://schema.org","@type":"Product","name":"Tiroler Speck","image":["https://prd.an-pcm.com/dam/pr
+NEAR -
