@@ -155,22 +155,10 @@
   "price": 2.99,
   "day": "2027-01-01"
  },
- "mozzarella.0": {
-  "id": "000000000202689002",
-  "slug": "cucina-mozzarella-125-g-light",
-  "price": 0.89,
-  "day": "2027-01-01"
- },
  "camembert.0": {
   "id": "000000000000589036",
   "slug": "milsani-deutscher-camembert-125-g",
   "price": 0.99,
-  "day": "2027-01-01"
- },
- "eier.0": {
-  "id": "000000000000265319",
-  "slug": "landfreude-bunte-eier-gekocht-10er-packung",
-  "price": 2.99,
   "day": "2027-01-01"
  },
  "eier.2": {
@@ -231,12 +219,6 @@
   "id": "000000000648517002",
   "slug": "my-vay-bio-tofu-geraeuchert-360-g",
   "price": 2.29,
-  "day": "2027-01-01"
- },
- "speck.0": {
-  "id": "000000000205351001",
-  "slug": "wonnemeyer-pasta-salate-250-g-penne-schinken",
-  "price": 1.99,
   "day": "2027-01-01"
  },
  "schinken.0": {
@@ -305,12 +287,6 @@
   "price": 7.79,
   "day": "2027-01-01"
  },
- "sgulasch.0": {
-  "id": "000000000000725047",
-  "slug": "meine-metzgerei-schweine-gyros-500-g",
-  "price": 3.79,
-  "day": "2027-01-01"
- },
  "leberkaese.0": {
   "id": "000000000000535492",
   "slug": "meine-metzgerei-leberkaese-450-g",
@@ -345,18 +321,6 @@
   "id": "000000000584724001",
   "slug": "bio-bio-gemuesesortiment-750-g-junge-bohnen",
   "price": 2.69,
-  "day": "2027-01-01"
- },
- "rlinsen.0": {
-  "id": "000000000194190005",
-  "slug": "bio-bio-huelsenfruechte-500-g-berglinsen",
-  "price": 1.45,
-  "day": "2027-01-01"
- },
- "rlinsen.2": {
-  "id": "000000000194190005",
-  "slug": "bio-bio-huelsenfruechte-500-g-berglinsen",
-  "price": 1.45,
   "day": "2027-01-01"
  },
  "linsen.0": {
@@ -461,22 +425,10 @@
   "price": 0.89,
   "day": "2027-01-01"
  },
- "oliven.0": {
-  "id": "000000000621000002",
-  "slug": "cucina-grissotti-200-g-olivenoel-meersalz",
-  "price": 1.29,
-  "day": "2027-01-01"
- },
  "oliven.2": {
   "id": "000000000484535001",
   "slug": "bio-bio-oliven-entsteint-180-g-gruen",
   "price": 1.79,
-  "day": "2027-01-01"
- },
- "trockentomaten.0": {
-  "id": "000000000205351003",
-  "slug": "wonnemeyer-pasta-salate-250-g-makkaroni-tomate",
-  "price": 1.99,
   "day": "2027-01-01"
  },
  "sauerkraut.0": {
@@ -507,18 +459,6 @@
   "id": "000000000633629001",
   "slug": "grandessa-erdnusscreme-340-g-creamy",
   "price": 1.7,
-  "day": "2027-01-01"
- },
- "pesto.0": {
-  "id": "000000000603835001",
-  "slug": "cucina-pesto-190-g-rosso",
-  "price": 0.99,
-  "day": "2027-01-01"
- },
- "thunfisch.0": {
-  "id": "000000000000191907",
-  "slug": "almare-seafood-thunfischstuecke-in-gemuese-185-g",
-  "price": 1.29,
   "day": "2027-01-01"
  },
  "knoedel.0": {
@@ -617,12 +557,6 @@
   "price": 2.85,
   "day": "2027-01-01"
  },
- "meerrettich.0": {
-  "id": "000000000193921002",
-  "slug": "delikato-meerrettich-sahne-185-g",
-  "price": 0.99,
-  "day": "2027-01-01"
- },
  "balsamico.0": {
   "id": "000000000646844001",
   "slug": "cucina-balsamico-di-modena-igp-500-ml-balsamico",
@@ -635,12 +569,6 @@
   "price": 1.79,
   "day": "2027-01-01"
  },
- "lyoner.0": {
-  "id": "000000000205851004",
-  "slug": "wonnemeyer-fleischsalat-200-g-pikant",
-  "price": 0.99,
-  "day": "2027-01-01"
- },
  "pommes.0": {
   "id": "000000000000191682",
   "slug": "speisezeit-pommes-frites-1-kg",
@@ -651,6 +579,114 @@
   "id": "000000000000211159",
   "slug": "bellasan-margarine-250-g",
   "price": 0.79,
+  "day": "2027-01-01"
+ },
+ "mozzarella.0": {
+  "id": "000000000202689001",
+  "slug": "cucina-mozzarella-125-g-classic",
+  "price": 0.89,
+  "day": "2027-01-01"
+ },
+ "eier.0": {
+  "id": "000000000000205265",
+  "slug": "landfreude-eier-aus-freilandhaltung-10er-packung",
+  "price": 2.99,
+  "day": "2027-01-01"
+ },
+ "speck.0": {
+  "id": "000000000000330686",
+  "slug": "landbeck-schinken-bockwuerstchen-5-stueck-250-g",
+  "price": 1.99,
+  "day": "2027-01-01"
+ },
+ "sgulasch.0": {
+  "id": "000000000000211993",
+  "slug": "meine-metzgerei-gulasch-vom-schwein-500-g",
+  "price": 3.79,
+  "day": "2027-01-01"
+ },
+ "rlinsen.0": {
+  "id": "000000000194190004",
+  "slug": "bio-bio-huelsenfruechte-500-g-rote-linsen",
+  "price": 1.45,
+  "day": "2027-01-01"
+ },
+ "rlinsen.2": {
+  "id": "000000000194190004",
+  "slug": "bio-bio-huelsenfruechte-500-g-rote-linsen",
+  "price": 1.45,
+  "day": "2027-01-01"
+ },
+ "mehl.0": {
+  "id": "000000000000188687",
+  "slug": "back-family-qualitaets-weizenmehl-type-405-1-kg",
+  "price": 0.59,
+  "day": "2027-01-01"
+ },
+ "oliven.0": {
+  "id": "000000000201264003",
+  "slug": "king-s-crown-oliven-entsteint-gruene-hojiblanca-170-g",
+  "price": 1.29,
+  "day": "2027-01-01"
+ },
+ "trockentomaten.0": {
+  "id": "000000000211994001",
+  "slug": "cucina-pizzateig-mit-tomatensosse-600-g-classic",
+  "price": 1.99,
+  "day": "2027-01-01"
+ },
+ "pesto.0": {
+  "id": "000000000603835002",
+  "slug": "cucina-pesto-190-g-genovese",
+  "price": 0.99,
+  "day": "2027-01-01"
+ },
+ "thunfisch.0": {
+  "id": "000000000000309672",
+  "slug": "almare-seafood-thunfischfilet-in-eigenem-saft-150-g",
+  "price": 1.29,
+  "day": "2027-01-01"
+ },
+ "zimt.0": {
+  "id": "000000000000710971",
+  "slug": "le-gusto-zimt-68-g",
+  "price": 0.99,
+  "day": "2027-01-01"
+ },
+ "meerrettich.0": {
+  "id": "000000000640711004",
+  "slug": "almette-frischkaese-fass-150-g-meerrettich",
+  "price": 0.99,
+  "day": "2027-01-01"
+ },
+ "zucker.0": {
+  "id": "000000000285258001",
+  "slug": "no-brand-brauner-rohzucker-0-5-kg-fein",
+  "price": 1.29,
+  "day": "2027-01-01"
+ },
+ "staerke.0": {
+  "id": "000000000000187296",
+  "slug": "goldaehren-speisestaerke-400-g",
+  "price": 0.79,
+  "day": "2027-01-01"
+ },
+ "paniermehl.0": {
+  "id": "000000000000187194",
+  "slug": "goldaehren-paniermehl-1-kg",
+  "price": 1.49,
+  "day": "2027-01-01"
+ },
+ "backpulver.0": {
+  "id": "000000000000186882",
+  "slug": "back-family-backpulver-150-g",
+  "price": 0.45,
+  "day": "2027-01-01"
+ },
+ "hefe.0": {
+  "id": "000000000000186912",
+  "slug": "back-family-trockenbackhefe-42-g",
+  "price": 0.49,
   "day": "2027-01-01"
  }
 }
