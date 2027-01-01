@@ -30,7 +30,7 @@ Kullanıcı adın ya da depo adın farklıysa uygulamadaki `src/state/live.ts` d
 | Kanada | Giant Tiger | |
 | Avustralya | ALDI | Harris Farm |
 | Singapur | Cold Storage | |
-| Japonya | Tokyo'nun resmi ortalama fiyatları (Aralık 2026) | Seijo Ishii |
+| Japonya | Tokyo'nun resmi ortalama fiyatları (ayda bir, `tokio.py`) | Seijo Ishii |
 | İsveç / Danimarka / Finlandiya | Willys / REMA 1000 / S-kaupat | |
 | Norveç | Oda | SPAR |
 | Türkiye | marketfiyati.org.tr: A101, BİM, ŞOK, Tarım Kredi | Migros, CarrefourSA |
@@ -58,4 +58,5 @@ Kullanıcı adın ya da depo adın farklıysa uygulamadaki `src/state/live.ts` d
 - `basis.json`: başlangıç fiyatları. Uygulamaya yeni malzeme eklenince: `node basis.mjs ../src/data/zutaten.json`
 - `zuordnung.json`: hangi fiyatın hangi ALDI ürününden geldiği
 - `bericht.txt`, `laender.txt`: son çalışmanın raporu
+- `tokio.py`, `tokio.json`: Tokyo'nun resmi ortalama fiyatlarını ayda bir okur
 - `test.mjs`: testler, her çalışmadan önce koşar

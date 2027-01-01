@@ -62,7 +62,7 @@ export async function visit(c, pins, get, log) {
       const shopify = SHOPIFY.has(h);
       for (const [id, url, share] of list) {
         const u = shopify ? `${url}.js` : url; if (!ok(new URL(u).pathname)) { bad++; continue; }
-        try { const t = await get(u), p = shopify ? shop(t) : h === HOST.sg ? singapore(t) : h === LUX ? luxembourg(t, u.split('/').pop()) : page(t); if (p?.price) got[`${id}.0`] = part(p, share); else bad++; refused = 0; } catch (e) { bad++; if ((e.stop && ++refused > 3) || e.message === 'out of time') { log(`${c}: ${e.message}`); break; } if (e.stop) await wait(20000); }
+        try { const t = await get(u), p = shopify ? shop(t, h !== HARRIS) : h === HOST.sg ? singapore(t) : h === LUX ? luxembourg(t, u.split('/').pop()) : page(t); if (p?.price) got[`${id}.0`] = part(p, share); else bad++; refused = 0; } catch (e) { bad++; if ((e.stop && ++refused > 3) || e.message === 'out of time') { log(`${c}: ${e.message}`); break; } if (e.stop) await wait(20000); }
         await wait(shopify ? 2600 : h === LUX ? 7000 : 450);
       }
     }));
@@ -74,8 +74,9 @@ const round = (x) => Math.round(x * 100) / 100;
 /** the price of a part of a pack, or of a piece of what is sold by the kilo */
 const part = (p, share) => ({ price: round(p.price * share), was: p.was ? round(p.was * share) : undefined });
 /** shops built on Shopify answer with the product as data; they want few questions per minute */
-const SHOPIFY = new Set(['https://www.gianttiger.com', 'https://www.harrisfarm.com.au', 'https://seijoishii.com', 'https://www.planetorganic.com', 'https://evergreen.ie']), LIDL = 'https://www.lidl.com', LUX = 'https://luxcaddy.lu';
-export function shop(text) { const j = JSON.parse(text), price = j.price / 100, was = j.compare_at_price / 100; return j.available === false || !(price > 0) ? { price: null } : { price, was: was > price ? was : undefined }; }
+const HARRIS = 'https://www.harrisfarm.com.au', SHOPIFY = new Set(['https://www.gianttiger.com', HARRIS, 'https://seijoishii.com', 'https://www.planetorganic.com', 'https://evergreen.ie']), LIDL = 'https://www.lidl.com', LUX = 'https://luxcaddy.lu';
+/** soldOut: the price of something that is out of stock counts too, unless the shop then shows a made-up one (Harris Farm) */
+export function shop(text, soldOut = true) { const j = JSON.parse(text), price = j.price / 100, was = j.compare_at_price / 100; return (j.available === false && !soldOut) || !(price > 0) ? { price: null } : { price, was: was > price ? was : undefined }; }
 export function singapore(t) {
   const a = t.indexOf('product-info__name'), d = t.slice(Math.max(0, a), a + 12000), price = Number(/product-info__price__[^>]*>\s*(?:<[^>]*>)*\s*\$([\d.]+)/.exec(t)?.[1]), was = Number(/(?:original|old|strike|was)[^>]*>\s*\$([\d.]+)/i.exec(d)?.[1]); return { price: price > 0 ? price : null, was: was > price ? was : undefined };
 }

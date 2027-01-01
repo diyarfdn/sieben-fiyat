@@ -53,7 +53,7 @@ test('a country: today\'s price, the offer, a jump that is believed the second t
 test('the languages of the shops', () => {
   assert.deepEqual(swedish({ priceValue: 33.9, potentialPromotions: [{ campaignType: 'GENERAL', conditionLabel: 'Spara 4,00 kr/st', price: { value: 29.9 } }] }), { price: 29.9, was: 33.9 }); assert.deepEqual(swedish({ priceValue: 33.9, potentialPromotions: [{ campaignType: 'LOYALTY', conditionLabel: 'Spara 4,00 kr/st', price: { value: 29.9 } }] }), { price: 33.9 });
   assert.deepEqual(danish('<script type="application/json">[1,{"id":2,"underline":3,"prices":4},46101,"500 GR.",[5,6],{"price":7},{"price":8},12.5,15]</script>', 46101), { price: 12.5, was: 15 });
-assert.deepEqual(shop('{"price":297,"compare_at_price":397,"available":true}'), { price: 2.97, was: 3.97 }); assert.equal(shop('{"price":297,"available":false}').price, null);
+assert.deepEqual(shop('{"price":297,"compare_at_price":397,"available":true}'), { price: 2.97, was: 3.97 }); assert.equal(shop('{"price":297,"available":false}').price, 2.97); assert.equal(shop('{"price":297,"available":false}', false).price, null);
   assert.deepEqual(singapore('<h1 class="product-info__name">Milk</h1><div class="product-info__price__x"><span>$5.35</span></div><del class="was">$6.95</del><i class="product-info__atc">'), { price: 5.35, was: 6.95 });
   assert.deepEqual([...lidl('<script>[1,{"fullTitle":2,"price":3,"itemId":4},"Milk",{"price":5,"oldPrice":6},"11237181",1.97,2.49]</script>')], [['11237181', { price: 1.97, was: 2.49 }]]);
   assert.deepEqual(turkish({ productDepotInfoList: [{ marketAdi: 'migros', price: 50 }, { marketAdi: 'a101', price: 42 }, { marketAdi: 'bim', price: 40 }] }, 0), { price: 40, shop: 'BI' });
