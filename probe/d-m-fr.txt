@@ -1,0 +1,95 @@
+/fiches-produits/carottes-6336.html	CAROTTES				
+/fiches-produits/croquettes-de-pomme-de-terre-5006800.html	CROQUETTES DE POMME DE TERRE				
+/fiches-produits/pomme-de-terre-de-consommation-6100.html	POMME DE TERRE DE CONSOMMATION				
+/fiches-produits/pommes-de-terre-cuite-vapeur-6213.html	POMMES DE TERRE CUITE VAPEUR	500G	KG = 2.70	1.35	
+/fiches-produits/pommes-de-terre-a-la-sarladaise-5009762.html	POMMES DE TERRE À LA SARLADAISE	600G	KG = 4.99	2.99	
+/fiches-produits/poulet-roti-pommes-de-terre-fondantes-0915.html	POULET RÔTI POMMES DE TERRE FONDANTES	900G	KG = 5.37	4.83	
+/fiches-produits/pomme-de-terre-de-consommation-a-chair-ferme-6181.html	POMME DE TERRE DE CONSOMMATION À CHAIR FERME	Le filet de 2,5kg	KG = 0.92	2.29	
+/fiches-produits/double-concentre-tomate-5024593.html	DOUBLE CONCENTRE TOMATE				
+/fiches-produits/double-concentre-tomate-5027450.html	DOUBLE CONCENTRE TOMATE				
+/fiches-produits/feuilletes-tomate-mozzarella-5026369.html	FEUILLETÉS TOMATE MOZZARELLA				
+/fiches-produits/pulpe-de-tomates-5016434.html	PULPE DE TOMATES				
+/fiches-produits/tomates-entieres-pelees-4326.html	TOMATES ENTIÈRES PELÉES	240G	KG = 3.42	0.82	
+/fiches-produits/veloute-de-tomate-5026312.html	VELOUTÉ DE TOMATE				
+/fiches-produits/lasagnes-feta-courgettes-5026421.html	LASAGNES FETA COURGETTES				
+/fiches-produits/veloute-courgettes-chevre-5026309.html	VELOUTÉ COURGETTES CHÈVRE				
+/fiches-produits/croquettes-chats-sterilises-5021356.html	CROQUETTES CHATS STÉRILISÉS				
+/fiches-produits/gingembre-5022242.html	GINGEMBRE				
+/fiches-produits/badoitr-zest-citron-vert-5019038.html	BADOIT® ZEST CITRON VERT				
+/fiches-produits/burrata-au-basilic-5024815.html	BURRATA AU BASILIC				
+/fiches-produits/ravioles-au-basilic-5027376.html	RAVIOLES AU BASILIC				
+/fiches-produits/olives-vertes-au-basilic-5010905.html	OLIVES VERTES AU BASILIC				
+/fiches-produits/sirop-de-menthe-5018565.html	SIROP DE MENTHE				
+/fiches-produits/6-petits-pains-bretzel-5022329.html	6 PETITS PAINS BRETZEL				
+/fiches-produits/pain-hamburger-5018130.html	PAIN HAMBURGER				
+/fiches-produits/6-pains-burger-double-5026616.html	6 PAINS BURGER DOUBLE				
+/fiches-produits/8-mini-pains-burger-5016956.html	8 MINI PAINS BURGER				
+/fiches-produits/8-mini-pains-burger-5016957.html	8 MINI PAINS BURGER				
+/fiches-produits/4-bagels-brioches-5019253.html	4 BAGELS BRIOCHÉS				
+/fiches-produits/feta-grecque-aop-5018203.html	FETA GRECQUE AOP				
+/fiches-produits/cubes-de-feta-en-saumure-5022672.html	CUBES DE FÉTA EN SAUMURE				
+/fiches-produits/mozzarella-5002787.html	MOZZARELLA				
+/fiches-produits/mozzarella-5003469.html	MOZZARELLA				
+/fiches-produits/mozzarella-5003874.html	MOZZARELLA				
+/fiches-produits/mozzarella-5020145.html	MOZZARELLA				
+/fiches-produits/mozzarella-6415.html	MOZZARELLA				
+/fiches-produits/mozzarella-6565.html	MOZZARELLA	125G	KG = 7.44	0.93	
+/fiches-produits/houmous-1795.html	HOUMOUS				
+/fiches-produits/houmous-xxl-5019189.html	HOUMOUS XXL				
+/fiches-produits/chair-a-saucisse-5017901.html	CHAIR À SAUCISSE				
+/fiches-produits/2-haches-au-porc-5024991.html	2 HACHÉS AU PORC				
+/fiches-produits/4-haches-au-porc-4927.html	4 HACHÉS AU PORC				
+/fiches-produits/saucisse-salsiccia-5020251.html	SAUCISSE SALSICCIA				
+/fiches-produits/saucisses-cocktail-5025669.html	SAUCISSES COCKTAIL				
+/fiches-produits/saucisses-fumees-5001477.html	SAUCISSES FUMÉES				
+/fiches-produits/saucisses-fumees-5022292.html	SAUCISSES FUMÉES				
+/fiches-produits/saucisses-fumees-5022579.html	SAUCISSES FUMÉES				
+/fiches-produits/saucisses-seches-5025981.html	SAUCISSES SÈCHES				
+/fiches-produits/boeuf-bourguignon-5010089.html	BŒUF BOURGUIGNON***				
+/fiches-produits/4-batonnets-fruits-rouges-5025802.html	4 BÂTONNETS FRUITS ROUGES				
+/fiches-produits/yoplait-panier-fruits-rouges-8x125g-5025568.html	YOPLAIT PANIER FRUITS ROUGES 8X125G				
+/fiches-produits/tranches-vege-lentilles-corail-5021839.html	TRANCHES VÉGÉ LENTILLES CORAIL				
+/fiches-produits/riz-au-lait-5004440.html	RIZ AU LAIT				
+/fiches-produits/boulgour-fin-1-kg-5026298.html	BOULGOUR FIN 1 KG				
+/fiches-produits/boulgour-gros-1-kg-5026297.html	BOULGOUR GROS 1 KG				
+/fiches-produits/polenta-9633.html	POLENTA				
+/fiches-produits/assortiment-de-choucroute-5022445.html	ASSORTIMENT DE CHOUCROUTE				
+/fiches-produits/capres-5024505.html	CAPRES				
+/fiches-produits/capres-capucines-4407.html	CÂPRES CAPUCINES				
+/fiches-produits/miel-de-france-5019866.html	MIEL DE FRANCE				
+/fiches-produits/miel-liquide-de-grece-4779.html	MIEL LIQUIDE DE GRÈCE				
+/fiches-produits/cofffret-degustation-de-miels-5019580.html	COFFFRET DÉGUSTATION DE MIELS				
+/fiches-produits/croquant-aux-amandes-et-miel-5011339.html	CROQUANT AUX AMANDES ET MIEL				
+/fiches-produits/cerneaux-de-noix-2269.html	CERNEAUX DE NOIX				
+/fiches-produits/cerneaux-de-noix-5004664.html	CERNEAUX DE NOIX				
+/fiches-produits/cerneaux-de-noix-5005424.html	CERNEAUX DE NOIX				
+/fiches-produits/cerneaux-de-noix-5026704.html	CERNEAUX DE NOIX				
+/fiches-produits/cacahuetes-grillees-5019539.html	CACAHUÈTES GRILLÉES				
+/fiches-produits/souffles-cacahuetes-5002668.html	SOUFFLÉS CACAHUÈTES				
+/fiches-produits/souffles-cacahuetes-5019215.html	SOUFFLÉS CACAHUÈTES				
+/fiches-produits/arachides-coques-grillees-5018259.html	ARACHIDES COQUES GRILLÉES				
+/fiches-produits/cacahuetes-grillees-salees-3608.html	CACAHUÈTES GRILLÉES SALÉES	250 g	KG = 3.40	0.85	
+/fiches-produits/cacahuetes-grillees-salees-5019535.html	CACAHUÈTES GRILLÉES SALÉES				
+/fiches-produits/graines-de-courge-5023569.html	GRAINES DE COURGE				
+/fiches-produits/graines-de-courges-5023571.html	GRAINES DE COURGES				
+/fiches-produits/graines-de-tournesol-pour-oiseaux-5014082.html	GRAINES DE TOURNESOL POUR OISEAUX				
+/fiches-produits/graines-de-chia-bio-5027645.html	GRAINES DE CHIA BIO				
+/fiches-produits/paprika-doux-2055.html	PAPRIKA DOUX				
+/fiches-produits/eminces-de-porc-au-curry-5024585.html	ÉMINCÉS DE PORC AU CURRY				
+/fiches-produits/cubes-de-filet-de-poulet-au-curry-5025542.html	CUBES DE FILET DE POULET AU CURRY				
+/fiches-produits/gerbler-sesame-5026323.html	GERBLÉ® SÉSAME				
+/fiches-produits/rosti-de-patates-douces-5022588.html	RÖSTI DE PATATES DOUCES				
+/fiches-produits/soupe-patate-douce-chorizo-5026781.html	SOUPE PATATE DOUCE CHORIZO				
+/fiches-produits/veloute-patate-douce-chevre-miel-5026310.html	VELOUTÉ PATATE DOUCE CHÈVRE MIEL				
+/fiches-produits/plant-de-tomate-cocktail-6321.html	PLANT DE TOMATE COCKTAIL				
+/fiches-produits/assortiment-peches-ou-poires-5022440.html	ASSORTIMENT PÊCHES OU POIRES				
+/fiches-produits/gaufres-aux-oeufs-5010680.html	GAUFRES AUX OEUFS				
+/fiches-produits/oeuf-de-paques-5024322.html	OEUF DE PÂQUES				
+/fiches-produits/oeufs-de-mouettes-5020754.html	OEUFS DE MOUETTES				
+/fiches-produits/oeufs-de-truite-0211.html	ŒUFS DE TRUITE				
+/fiches-produits/16-gaufres-aux-oeufs-5022327.html	16 GAUFRES AUX OEUFS				
+/fiches-produits/18-oeufs-de-caille-7812.html	18 OEUFS DE CAILLE	180G	KG = 13.28	2.39	
+/fiches-produits/pate-feuilletee-6693.html	PÂTE FEUILLETÉE	230 g	KG = 3.27	0.75	
+/fiches-produits/pate-feuilletee-pur-beurre-1750.html	PÂTE FEUILLETÉE PUR BEURRE	230 g	KG = 5.00	1.15	
+/fiches-produits/legumineuse-cuisinees-au-chorizo-5027379.html	LEGUMINEUSE CUISINEES AU CHORIZO				
+# 0 not read

@@ -1,0 +1,137 @@
+/groceries/product/organic-whole-carrots-bag-1-lb-bag/118613	Organic Whole Carrots Bag		perl	1.39	
+/groceries/product/natures-promise-organic-matchstick-carrots-10-oz-bag/393872	Nature's Promise Organic Matchstick Carrots		perl	2.39	
+/groceries/product/natures-promise-organic-whole-carrots-bag-1-lb-bag/191935	Nature's Promise Organic Whole Carrots Bag		perl	1.39	
+/groceries/product/natures-promise-organic-whole-carrots-bag-2-lb-bag/366985	Nature's Promise Organic Whole Carrots Bag		perl	2.89	
+/groceries/product/natures-promise-organic-whole-carrots-bag-5-lb-bag/123728	Nature's Promise Organic Whole Carrots Bag		perl	5.99	
+/groceries/product/gerber-organic-carrot-apple-mango-fruit-veggie-blends-6m-3-5-oz-sqz/200864	Gerber Organic Carrot Apple Mango Fruit & Veggie Blends 6M+		perl	1.69	
+/groceries/product/jumbo-organic-garlic-2-5-oz-pkg/203405	Jumbo Organic Garlic		perl	1.59	
+/groceries/product/kinders-woodfired-garlic-seasoning-6-oz-btl/328675	Kinder's Woodfired Garlic Seasoning		perl	4.99	
+/groceries/product/food-lion-mashed-potatoes-garlic-24-oz-pkg/301279	Food Lion Mashed Potatoes Garlic		perl	3.78	
+/groceries/product/idahoan-roasted-garlic-mashed-potatoes-4-oz-pkg/127965	Idahoan Roasted Garlic Mashed Potatoes		perl	1.88	
+/groceries/product/kinders-woodfired-garlic-seasoning-2-3-oz-btl/400820	Kinder's Woodfired Garlic Seasoning		perl	2.49	
+/groceries/product/gold-potatoes-bag-5-lb-bag/118802	Gold Potatoes Bag		perl	4.99	
+/groceries/product/red-potatoes-apx-1-4-lb/178049	Red Potatoes		perl	0.37	
+/groceries/product/red-potatoes-bag-5-lb-bag/118847	Red Potatoes Bag		perl	4.99	
+/groceries/product/russet-potatoes-bag-5-lb-bag/121173	Russet Potatoes Bag		perl	3.99	
+/groceries/product/baking-russet-potatoes-apx-1-2-lb/178048	Baking Russet Potatoes		perl	0.5	
+/groceries/product/eastern-white-potatoes-bag-5-lb-bag/389522	Eastern White Potatoes Bag		perl	7.49	
+/groceries/product/yellow-bell-peppers-1-ea/342940	Yellow Bell Peppers		perl	1.59	
+/groceries/product/rainbow-bell-peppers-3-ct-pkg/349059	Rainbow Bell Peppers		perl	3.49	
+/groceries/product/pero-family-farms-organic-green-bell-peppers-2-ct-pkg/372727	Pero Family Farms Organic Green Bell Peppers		perl	3.49	
+/groceries/product/mt-olive-medium-heat-red-pepper-relish-squeeze-10-oz-sqz/394485	Mt. Olive Medium Heat Red Pepper Relish Squeeze		perl	2.49	
+/groceries/product/mucci-farms-rustico-sweet-long-peppers-3-ct-16-oz-pkg/407323	Mucci Farms Rustico Sweet Long Peppers - 3 ct		perl	3.49	
+/groceries/product/del-monte-whole-kernel-southwest-style-corn-with-poblano-red-peppers-15-25-oz-can/246156	Del Monte Whole Kernel Southwest Style Corn with Poblano & Red Peppers		perl	2.29	
+/groceries/product/hot-house-tomatoes-apx-1-2-lb/340838	Hot House Tomatoes		perl	1	
+/groceries/product/large-vine-ripened-tomatoes-apx-1-lb/340846	Large Vine-Ripened Tomatoes		perl	1.99	
+/groceries/product/natures-promise-organic-tomatoes-2-ct-pkg/298644	Nature's Promise Organic Tomatoes		perl	2.79	
+/groceries/product/taste-of-inspirations-wild-wonders-tomatoes-12-oz-pkg/400862	Taste of Inspirations Wild Wonders Tomatoes		perl	3.79	
+/groceries/product/del-monte-original-recipe-stewed-tomatoes-w-onions-celery-green-peppers-14-5-oz-can/2154	Del Monte Original Recipe Stewed Tomatoes w/Onions Celery & Green Peppers		perl	1.49	
+/groceries/product/salad-pizazz-asian-sesame-ginger-salad-toppers-4-oz-pkg/331433	Salad Pizazz! Asian Sesame Ginger Salad Toppers		perl	3.69	
+/groceries/product/terry-hos-gluten-free-japanese-ginger-dressing-16-oz-btl/245630	Terry Ho's Gluten Free Japanese Ginger Dressing		perl	4.99	
+/groceries/product/bragg-organic-raw-unfiltered-citrus-ginger-apple-cider-vinegar-with-mother-16-oz-btl/307593	Bragg Organic Raw Unfiltered Citrus Ginger Apple Cider Vinegar with Mother		perl	7.79	
+/groceries/product/robinson-fresh-limes-bag-2-lb-bag/360020	Robinson Fresh Limes Bag		perl	4.99	
+/groceries/product/mrs-wages-pickling-lime-16-oz-pkg/273800	Mrs. Wages Pickling Lime		perl	5.49	
+/groceries/product/organic-limes-6-8-ct-bag-1-lb-bag/393972	Organic Limes 6-8 ct Bag		perl	2.99	
+/groceries/product/outshine-lime-fruit-ice-bars-6-ct-15-oz-box/49674	Outshine Lime Fruit Ice Bars - 6 ct		perl	4.99	
+/groceries/product/clr-multi-use-calcium-lime-rust-remover-28-oz-btl/24951	CLR Multi-Use Calcium Lime & Rust Remover		perl	6.49	
+/groceries/product/wonderful-no-shells-jalapeno-lime-pistachios-5-5-oz-pkg/359542	Wonderful Shelled Jalapeno Lime Pistachios		perl	6.29	
+/groceries/product/natures-promise-organic-basil-leaves-0-5-oz-btl/220522	Nature's Promise Organic Basil Leaves		perl	4.39	
+/groceries/product/natures-promise-organic-basil-leaves-0-50-oz-pkg/269598	Nature's Promise Organic Basil Leaves		perl	2.19	
+/groceries/product/mt-olive-dill-relish-8-oz-jar/331429	Mt. Olive Dill Relish		perl	2.29	
+/groceries/product/mtolive-dill-salad-cubes-12-oz-jar/295827	Mt.Olive Dill Salad Cubes		perl	2.59	
+/groceries/product/simply-organic-dill-weed-0-81-oz-btl/167697	Simply Organic Dill Weed		perl	5.99	
+/groceries/product/natures-promise-organic-dill-weed-0-6-oz-jar/213328	Nature's Promise Organic Dill Weed		perl	3.79	
+/groceries/product/mt-olive-deli-style-dill-clearly-relish-12-oz-jar/393849	Mt. Olive Clearly Deli Style Dill Relish		perl	2.49	
+/groceries/product/careone-antibacterial-mint-denture-cleanser-tablets-40-ct-box/168900	CareOne Antibacterial Mint Denture Cleanser Tablets		perl	2.39	
+/groceries/product/natures-promise-organic-mint-fresh-0-5-oz-pkg/269594	Nature's Promise Organic Mint Fresh		perl	2.19	
+/groceries/product/therabreath-anticavity-sparkle-mint-oral-rinse-16-oz-btl/274213	TheraBreath Anticavity Sparkle Mint Oral Rinse		perl	9.99	
+/groceries/product/axe-phoenix-crushed-mint-rosemary-body-wash-16-oz-btl/150791	AXE Phoenix Crushed Mint & Rosemary Body Wash		perl	4.92	
+/groceries/product/careone-alcohol-free-antispetic-mint-oral-rinse-1-ltr-btl/168998	CareOne Alcohol Free Antispetic Mint Oral Rinse		perl	3.59	
+/groceries/product/mentos-chewy-candies-mint-6-pk-7-92-oz-pkg/148300	Mentos Chewy Candies Mint - 6 pk		perl	4.79	
+/groceries/product/envy-apples-apx-1-2-lb/357057	Envy Apples		perl	1.15	
+/groceries/product/fuji-apples-apx-1-2-lb/178044	Fuji Apples		perl	1	
+/groceries/product/gala-apples-apx-1-2-lb/175181	Gala Apples		perl	0.9	
+/groceries/product/honeycrisp-apples-apx-1-2-lb/178043	Honeycrisp Apples		perl	1	
+/groceries/product/mcintosh-apples-bag-3-lb-bag/118760	Mcintosh Apples Bag		perl	4.99	
+/groceries/product/smuckers-apple-jelly-18-oz-jar/359972	Smucker's Apple Jelly		perl	3.39	
+/groceries/product/nasoya-vegan-wonton-wraps-12-oz-pkg/142951	Nasoya Vegan Wonton Wraps		perl	2.99	
+/groceries/product/careone-elastic-wrap-bandage-4-inch-1-ct-box/318689	CareOne Elastic Wrap Bandage 4 Inch		perl	4.49	
+/groceries/product/toufayan-classic-plain-wraps-6-ct-11-oz-pkg/140797	Toufayan Classic Plain Wraps - 6 ct		perl	3.99	
+/groceries/product/band-aid-hurt-free-wrap-1-ct-pkg/279591	Band-Aid Hurt-Free Wrap		perl	6.99	
+/groceries/product/guerrero-burrito-flour-tortillas-95-inch-8-ct-20-oz-pkg/276621	Guerrero Burrito Flour Tortillas 9.5 Inch - 8 ct		perl	3.99	
+/groceries/product/pepperidge-farm-goldfish-pretzels-family-size-12-oz-bag/374736	Pepperidge Farm Goldfish Pretzels Family Size		perl	4.29	
+/groceries/product/rold-gold-original-tiny-twists-pretzels-16-oz-bag/104872	Rold Gold Original Tiny Twists Pretzels		perl	3.99	
+/groceries/product/dots-homestyle-honey-mustard-seasoned-pretzel-twists-16-oz-bag/319484	Dot's Homestyle Honey Mustard Seasoned Pretzel Twists		perl	6.99	
+/groceries/product/dots-homestyle-parmesan-garlic-seasoned-pretzel-twists-16-oz-pkg/369577	Dot's Homestyle Parmesan Garlic Seasoned Pretzel Twists		perl	6.99	
+/groceries/product/snyders-of-hanover-low-fat-pretzels-rods-12-oz-bag/49547	Snyder's of Hanover Low Fat Pretzels Rods		perl	5.19	
+/groceries/product/snyders-of-hanover-low-fat-pretzel-sticks-family-size-16-oz-bag/80704	Snyder's of Hanover Low Fat Pretzel Sticks Family Size		perl	5.19	
+/groceries/product/superpretzel-bavarian-soft-pretzel-sticks-10-ct-frozen-24-75-oz-box/352499	SuperPretzel Bavarian Soft Pretzel Sticks - 10 ct Frozen		perl	6.49	
+/groceries/product/1-low-fat-milk-1-gallon/296832	1% Low Fat Milk		perl	3.79	
+/groceries/product/food-lion-whole-milk-vanilla-blended-greek-yogurt-32-oz-tub/398649	Food Lion Whole Milk Vanilla Blended Greek Yogurt		perl	3.99	
+/groceries/product/rose-beef-tripe-with-milk-16-oz-can/310261	Rose Beef Tripe with Milk		perl	12.99	
+/groceries/product/phillips-milk-of-magnesia-wild-cherry-liquid-12-oz-btl/77419	Phillips' Milk Of Magnesia Wild Cherry Liquid		perl	6.49	
+/groceries/product/rose-pork-brains-with-milk-gravy-7-oz-can/345287	Rose Pork Brains with Milk Gravy		perl	3.29	
+/groceries/product/whoppers-original-malted-milk-balls-candy-12-oz-ctn/22845	WHOPPERS Original Malted Milk Balls Candy		perl	3.79	
+/groceries/product/pictsweet-farms-butter-peas-frozen-12-oz-bag/300716	Pictsweet Farms Butter Peas Frozen		perl	3.29	
+/groceries/product/quaker-butter-instant-grits-1-48-oz-cup/240576	Quaker Butter Instant Grits		perl	1.69	
+/groceries/product/challenge-salted-butter-sticks-2-ct-8-oz-box/363451	Challenge Salted Butter Sticks - 2 ct		perl	3.49	
+/groceries/product/challenge-salted-butter-sticks-4-ct-16-oz-box/293019	Challenge Salted Butter Sticks - 4 ct		perl	5.29	
+/groceries/product/challenge-unsalted-butter-sticks-2-ct-8-oz-box/363452	Challenge Unsalted Butter Sticks - 2 ct		perl	3.49	
+/groceries/product/challenge-unsalted-butter-sticks-4-ct-16-oz-box/292941	Challenge Unsalted Butter Sticks - 4 ct		perl	5.29	
+/groceries/product/nellies-free-range-large-brown-eggs-12-ct-1-doz/196027	Nellie's Free Range Large Brown Eggs - 12 ct		perl	5.99	
+/groceries/product/nestfresh-free-range-large-brown-eggs-12-ct-1-doz/270987	NestFresh Free Range Large Brown Eggs - 12 ct		perl	5.99	
+/groceries/product/nestfresh-pasture-raised-large-brown-eggs-12-ct-1-doz/270989	NestFresh Pasture Raised Large Brown Eggs - 12 ct		perl	6.49	
+/groceries/product/egglands-best-cage-free-large-brown-eggs-12-ct-1-doz/126136	Eggland's Best Cage Free Large Brown Eggs - 12 ct		perl	4.99	
+/groceries/product/natures-promise-cage-free-large-brown-eggs-12-ct-1-doz/290722	Nature's Promise Cage Free Large Brown Eggs - 12 ct		perl	3.49	
+/groceries/product/egglands-best-medium-hard-cooked-peeled-eggs-6-ct-6-ct-pkg/189954	Eggland's Best Medium Hard-Cooked Peeled Eggs - 6 ct		perl	4.29	
+/groceries/product/fiorucci-antipasti-pancetta-diced-4-oz-pkg/318214	Fiorucci Antipasti Pancetta Diced		perl	5.49	
+/groceries/product/food-lion-fully-cooked-real-bacon-bits-3-oz-pkg/411105	Food Lion Fully Cooked Real Bacon Bits		perl	2.19	
+/groceries/product/food-lion-fully-cooked-real-bacon-bits-9-oz-pkg/411106	Food Lion Fully Cooked Real Bacon Bits		perl	6.89	
+/groceries/product/food-lion-reduced-sodium-real-bacon-bits-2-5-oz-bag/318195	Food Lion Reduced Sodium Real Bacon Bits		perl	2.19	
+/groceries/product/hobes-country-ham-trimmings-6-oz-pkg/316644	Hobe's Country Ham Trimmings		perl	2.99	
+/groceries/product/buddig-premium-deli-honey-ham-9-oz-pkg/339595	Buddig Premium Deli Honey Ham		perl	4.49	
+/groceries/product/hobes-country-ham-fat-skin-8-oz-pkg/345812	Hobe's Country Ham Fat & Skin		perl	1.99	
+/groceries/product/hormel-ham-in-water-smoked-5-oz-can/169916	Hormel Ham in Water Smoked		perl	2.69	
+/groceries/product/underwood-deviled-ham-spread-4-25-oz-can/6709	Underwood Deviled Ham Spread		perl	2.59	
+/groceries/product/nestle-drumstick-lil-drums-vanilla-chocolate-cones-12-ct-27-oz-box/154766	Nestle Drumstick Lil' Drums Vanilla & Chocolate Cones - 12 ct		perl	10.19	
+/groceries/product/food-lion-bone-in-skin-on-chicken-leg-quarters-family-pack-10-lb-bag/398651	Food Lion Bone-In & Skin-On Chicken Leg Quarters Family Pack		perl	8.99	
+/groceries/product/food-lion-bone-in-skin-on-chicken-thighs-family-pack-fresh-apx-4-lb/311564	Food Lion Bone-In Skin-On Chicken Thighs Family Pack Fresh		perl	7.96	
+/groceries/product/nestle-drumstick-mini-drums-simply-dipped-vanilla-sundae-cones-20-ct-16-9-oz-box/279701	Nestle Drumstick Mini Drums Simply Dipped Vanilla Sundae Cones - 20 ct		perl	10.19	
+/groceries/product/natures-promise-natural-bone-in-skin-on-chicken-drumsticks-fresh-apx-1-6-lb/317353	Nature's Promise Natural Bone-In Skin-On Chicken Drumsticks Fresh		perl	4.78	
+/groceries/product/natures-promise-natural-bone-in-skin-on-chicken-thighs-fresh-apx-1-4-lb/317352	Nature's Promise Natural Bone-In Skin-On Chicken Thighs Fresh		perl	4.19	
+/groceries/product/better-than-gravy-premium-roasted-beef-gravy-12-oz-jar/384575	Better Than Gravy Premium Roasted Beef Gravy		perl	3.99	
+/groceries/product/kinders-grandpas-beef-stew-seasoning-packet-1-2-oz-pkt/339918	Kinder's Grandpa's Beef Stew Seasoning Packet		perl	1.69	
+/groceries/product/food-lion-boneless-beef-cubes-stew-meat-fresh-apx-1-3-lb/317783	Food Lion Choice Boneless Beef Cubes Stew Meat Fresh		perl	12.99	
+/groceries/product/food-lion-boneless-beef-chuck-steak-2-ct-fresh-apx-1-7-lb/317797	Food Lion Choice Boneless Beef Chuck Steak - 2 ct Fresh		perl	16.98	
+/groceries/product/food-lion-boneless-beef-chuck-steak-5-ct-fresh-apx-1-4-lb/317785	Food Lion Choice Boneless Beef Chuck Steak - 5 ct Fresh		perl	13.99	
+/groceries/product/food-lion-boneless-thick-cut-beef-chuck-eye-steak-fresh-apx-1-lb/335449	Food Lion Boneless Thick Cut Beef Chuck Eye Steak Fresh		perl	12.99	
+/groceries/product/margaritaville-boomerang-shrimp-frozen-10-oz-box/229017	Margaritaville Boomerang Shrimp Frozen		perl	7.99	
+/groceries/product/zatarains-crawfish-shrimp-crab-boil-seasoning-4-oz-box/297794	Zatarain's Crawfish Shrimp & Crab Boil Seasoning		perl	2.29	
+/groceries/product/margaritaville-island-lime-shrimp-frozen-8-oz-box/133584	Margaritaville Island Lime Shrimp Frozen		perl	7.99	
+/groceries/product/margaritaville-jammin-jerk-shrimp-frozen-8-oz-box/140030	Margaritaville Jammin' Jerk Shrimp Frozen		perl	7.99	
+/groceries/product/zatarains-concentrated-shrimp-crab-boil-4-oz-btl/297539	Zatarain's Concentrated Shrimp & Crab Boil		perl	2.49	
+/groceries/product/mt-olive-whole-dill-pickles-80-oz-jar/295817	Mt. Olive Whole Dill Pickles		perl	5.89	
+/groceries/product/claussen-kosher-dill-pickle-halves-refrigerated-32-oz-jar/6399	Claussen Kosher Dill Pickle Halves Refrigerated		perl	6.19	
+/groceries/product/mt-olive-dill-pickle-portable-single-1-ct-pkg/381528	Mt. Olive Dill Pickle Portable Single		perl	1.29	
+/groceries/product/mt-olive-kosher-baby-dill-pickles-16-oz-jar/290671	Mt. Olive Kosher Baby Dill Pickles		perl	3.49	
+/groceries/product/mt-olive-kosher-baby-dill-pickles-24-oz-jar/160536	Mt. Olive Kosher Baby Dill Pickles		perl	3.69	
+/groceries/product/mt-olive-kosher-dill-pickle-sliders-24-oz-jar/290673	Mt. Olive Kosher Dill Pickle Sliders		perl	3.29	
+/groceries/product/food-lion-pineapple-tidbits-in-juice-20-oz-can/299003	Food Lion Pineapple Tidbits in Juice		perl	1.69	
+/groceries/product/lakewood-pure-pineapple-juice-organic-32-oz-btl/159695	Lakewood Pure Pineapple Juice Organic		perl	9.99	
+/groceries/product/libbys-chunk-pineapple-in-juice-8-oz-can/342010	Libby's Chunk Pineapple in Juice		perl	1.69	
+/groceries/product/libbys-crushed-pineapple-in-juice-8-oz-can/342011	Libby's Crushed Pineapple in Juice		perl	1.69	
+/groceries/product/libbys-sliced-pineapple-in-juice-8-oz-can/342013	Libby's Sliced Pineapple in Juice		perl	1.69	
+/groceries/product/dole-pineapple-chunks-in-heavy-syrup-20-oz-can/3965	Dole Pineapple Chunks in Heavy Syrup		per kg	3.19	
+/groceries/product/badia-pure-vanilla-extract-2-oz-btl/164202	Badia Pure Vanilla Extract		perl	7.99	
+/groceries/product/natures-promise-organic-vanilla-extract-2-oz-btl/213341	Nature's Promise Organic Vanilla Extract		perl	9.49	
+/groceries/product/simply-organic-pure-madagascar-vanilla-extract-2-oz-btl/174648	Simply Organic Pure Madagascar Vanilla Extract		perl	9.99	
+/groceries/product/simply-organic-pure-madagascar-vanilla-extract-4-oz-btl/172819	Simply Organic Pure Madagascar Vanilla Extract		perl	17.99	
+/groceries/product/eos-organic-vanilla-bean-shea-lip-balm-2-ct-0-28-oz-pkg/330893	eos Organic Vanilla Bean Shea Lip Balm - 2 ct		perl	4.99	
+/groceries/product/downy-ultra-soft-calm-lavender-vanilla-bean-fabric-softener-56-oz-jug/371523	Downy Fresh + Calm Lavender & Vanilla Bean Liquid Fabric Softener		perl	10.99	
+/groceries/product/chesters-fries-flamin-hot-5-25-oz-bag/249340	Chester's Fries Flamin' Hot Corn Snacks		perl	2.99	
+/groceries/product/companion-rawhide-chips-dog-chews-16-oz-bag/309691	Companion Rawhide Chips Dog Chews		perl	9.49	
+/groceries/product/goya-lime-tostones-chips-7-oz-pkg/385180	Goya Lime Tostones Chips		perl	4.99	
+/groceries/product/lays-classic-potato-chips-1-oz-bag/283024	Lay's Gluten Free Classic Potato Chips		perl	0.66	
+/groceries/product/lays-potato-chips-classic-10-ct-10-oz-box/200782	Lay's Classic Potato Chips Multipack - 10 ct		perl	6.99	
+/groceries/product/little-debbie-oatmeal-creme-pies-big-pack-12-ct-30-oz-pkg/159054	Little Debbie Oatmeal Creme Pies Big Pack - 12 ct		perl	5.49	
+# 13 not read

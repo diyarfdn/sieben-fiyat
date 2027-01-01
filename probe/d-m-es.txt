@@ -1,0 +1,96 @@
+/producto/cebolla-601964900.html	Cebolla				
+/producto/cebolla-987000.html	Cebolla				
+/producto/cebollas-980300.html	Cebollas				
+/producto/cebolla-dulce-986000.html	Cebolla dulce				
+/producto/cebolla-ecologica-318300.html	Cebolla ecológica				
+/producto/cebolla-guarnicion-388000.html	Cebolla guarnición	250 g unidad	kg = 5.96	1.49	
+/producto/ajos-17000.html	Ajos				
+/producto/ajo-tierno-452300.html	Ajo tierno				
+/producto/ajos-ecologicos-985300.html	Ajos ecológicos				
+/producto/ajo-blanco-250gr-602228200.html	Ajo blanco 250gr				
+/producto/puerros-601226100.html	Puerros				
+/producto/puerros-94700.html	Puerros				
+/producto/puerro-ecologico-368200.html	Puerro ecológico				
+/producto/cebollino-fresco-602155900.html	Cebollino fresco				
+/producto/patatas-979900.html	Patatas				
+/producto/patatas-980100.html	Patatas				
+/producto/patatas-987900.html	Patatas				
+/producto/patatas-988000.html	Patatas				
+/producto/patata-roja-911000.html	Patata roja				
+/producto/patatas-ecologicas-993500.html	Patatas ecológicas				
+/producto/tomate-ensalada-980700.html	Tomate ensalada				
+/producto/tomate-pera-601183400.html	Tomate pera				
+/producto/tomate-pera-989400.html	Tomate pera				
+/producto/tomate-en-rama-980600.html	Tomate en rama				
+/producto/tomate-rama-ecologico-997200.html	Tomate rama ecológico				
+/producto/pepino-983000.html	Pepino				
+/producto/pepino-holandes-981000.html	Pepino holandés				
+/producto/calabacin-982500.html	Calabacín				
+/producto/calabacin-blanco-985700.html	Calabacín blanco				
+/producto/calabacines-ecologicos-997800.html	Calabacines ecológicos				
+/producto/berenjena-982700.html	Berenjena				
+/producto/brocoli-594900.html	Brócoli				
+/producto/brocoli-989700.html	Brócoli				
+/producto/floretas-brocoli-601191900.html	Floretas brócoli				
+/producto/coliflor-997600.html	Coliflor				
+/producto/col-310400.html	Col				
+/producto/col-600916000.html	Col				
+/producto/colirrabano-600153800.html	Colirrábano				
+/producto/coles-de-bruselas-450500.html	Coles de Bruselas				
+/producto/calabaza-987700.html	Calabaza				
+/producto/calabaza-ecologica-16200.html	Calabaza ecológica				
+/producto/panecillo-de-calabaza-y-nueces-600025900.html	Panecillo de calabaza y nueces	90 g aprox. unidad	kg = 7.67	0.69	
+/producto/preparado-de-pure-con-calabaza-601544500.html	Preparado de puré con calabaza				
+/producto/apio-986300.html	Apio				
+/producto/remolacha-ecologica-588800.html	Remolacha ecológica				
+/producto/rabanos-601000.html	Rábanos				
+/producto/jengibre-ecologico-600097400.html	Jengibre ecológico				
+/producto/limas-215200.html	Limas				
+/producto/albahaca-fresca-602155800.html	Albahaca fresca				
+/producto/cilantro-fresco-601949500.html	Cilantro fresco				
+/producto/hierbabuena-fresca-601949200.html	Hierbabuena fresca				
+/producto/leche-fermentada-con-azucar-de-cana-600908601.html	Leche fermentada con azúcar de caña	pack de 12x100 g	kg = 1.63	1.95	
+/producto/chicles-en-bote-de-hierbabuena-601584201.html	Chicles en bote de hierbabuena	100 g unidad	kg = 18.90	1.89	
+/producto/kefir-de-cabra-con-menta-y-limon-882604.html	Kéfir de cabra con menta y limón	250 ml unidad	l = 6.76	1.69	
+/producto/panceta-fileteada-600281500.html	Panceta fileteada				
+/producto/cuartos-traseros-premium-32900.html	Cuartos traseros prémium				
+/producto/jamoncitos-de-pollo-blanco-familiar-601725600.html	Jamoncitos de pollo blanco familiar				
+/producto/contramuslo-de-pollo-deshuesado-sin-piel-661400.html	Contramuslo de pollo deshuesado sin piel				
+/producto/muslo-de-pato-con-guarnicion-trufa-602161102.html	Muslo de pato con guarnición trufa	400 g unidad	kg = 14.98	5.99	6.49
+/producto/muslo-de-pavo-braseado-y-ahumado-146400.html	Muslo de pavo braseado y ahumado	100 g unidad	kg = 22.90	2.29	
+/producto/carne-picada-de-vacuno-ecologica-115500.html	Carne picada de vacuno ecológica				
+/producto/carne-de-cerdo-troceada-600281400.html	Carne de cerdo troceada				
+/producto/suavizante-concentrado-talco-601304803.html	Suavizante concentrado talco	80 lavados unidad	lavado = 0.02	1.69	
+/producto/lavavajillas-concentrado-a-mano-301200.html	Lavavajillas concentrado a mano	500 ml unidad	l = 1.64	0.82	
+/producto/suavizante-concentrado-azul-mediterraneo-601259900.html	Suavizante concentrado azul mediterráneo	80 lavados unidad	lavado = 0.02	1.69	
+/producto/almendras-tostadas-con-sal-451401.html	Almendras tostadas con sal	200 g unidad	kg = 11.95	2.39	
+/producto/almendras-tostadas-sin-sal-451402.html	Almendras tostadas sin sal	200 g unidad	kg = 11.95	2.39	
+/producto/bebida-de-almendra-ecologica-671000.html	Bebida de almendra ecológica	1 l unidad		1.69	
+/producto/jabon-de-manos-almendras-601475204.html	Jabón de manos Almendras	500 ml unidad	100-ml = 0.25	1.25	
+/producto/almendra-frita-con-sal-clasica-600628900.html	Almendra frita con sal clásica	200 g unidad	kg = 13.95	2.79	
+/producto/aceite-corporal-de-almendras-600383200.html	Aceite corporal de almendras	200 ml unidad	100-ml = 1.40	2.79	
+/producto/yogur-liquido-con-azucar-de-cana-11101.html	Yogur líquido con azúcar de caña	1 kg unidad		1.39	
+/producto/yogur-natural-con-azucar-moreno-de-cana-600027900.html	Yogur natural con azúcar moreno de caña	pack de 8 x 125 g		1.29	
+/producto/copos-de-maiz-0percent-azucares-anadidos-600375100.html	Copos de maíz 0% azúcares añadidos	500 g unidad	kg = 2.90	1.45	
+/producto/mermelada-de-ciruela-0percent-azucares-anadidos-601642803.html	Mermelada de ciruela 0% azúcares añadidos	330 g unidad	kg = 4.21	1.39	
+/producto/turron-de-crema-de-almendras-sin-azucar-863801.html	Turrón de crema de almendras sin azúcar	200 g unidad	kg = 14.95	2.99	
+/producto/col-lombarda-600916600.html	Col lombarda				
+/producto/boniato-ecologico-600034900.html	Boniato ecológico				
+/producto/boniato-microondas-600574400.html	Boniato microondas				
+/producto/manzana-43000.html	Manzana				
+/producto/manzana-600237700.html	Manzana				
+/producto/manzana-601591500.html	Manzana				
+/producto/manzana-982400.html	Manzana				
+/producto/manzana-983500.html	Manzana				
+/producto/manzana-988300.html	Manzana	1,5 kg unidad	kg = 1.33	1.99	2.49
+/producto/banana-982900.html	Banana				
+/producto/platano-de-canarias-igp-989800.html	Plátano de Canarias IGP				
+/producto/smoothie-de-pina-platano-y-coco-170219.html	Smoothie de piña, plátano y coco	250 ml unidad	l = 5.96	1.49	
+/producto/tarrito-de-melocoton-y-platano-600720903.html	Tarrito de melocotón y plátano	190 g unidad	kg = 6.79	1.29	
+/producto/bolsita-de-platano-pera-y-naranja-ecologicos-328401.html	Bolsita de plátano, pera y naranja ecológicos	100 g unidad	kg = 11.90	1.19	
+/producto/smoothie-de-platano-mango-naranja-y-maracuya-170220.html	Smoothie de plátano, mango, naranja y maracuyá	250 ml unidad	l = 5.96	1.49	
+/producto/pera-984500.html	Pera				
+/producto/pera-984700.html	Pera				
+/producto/pera-elliot-601645000.html	Pera elliot				
+/producto/pera-ercolina-dop-jumilla-601346400.html	Pera ercolina DOP Jumilla				
+# 2 not read

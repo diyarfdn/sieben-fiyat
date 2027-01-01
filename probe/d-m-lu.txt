@@ -1,0 +1,47 @@
+/product/oignons-1067.html	Oignons				
+/product/oignons-3005398.html	Oignons				
+/product/gros-oignons-8277.html	Gros oignons				
+/product/oignons-bio-1038.html	Oignons bio				
+/product/oignons-nouveaux-8374.html	Oignons nouveaux				
+/product/oignons-rouges-4130.html	Oignons rouges				
+/product/poivrons-pointus-7038.html	Poivrons pointus				
+/product/poivrons-rouges-3003546.html	Poivrons rouges				
+/product/poivrons-rouges-9180.html	Poivrons rouges				
+/product/melange-de-poivrons-6212.html	Mélange de poivrons				
+/product/melange-de-poivrons-pointus-3015950.html	Mélange de poivrons pointus				
+/product/brochette-de-poulet-au-poivron-4-pcs-3013817.html	Brochette de poulet au poivron, 4 pcs	600 g	par kg = 14.98	8.99	
+/product/concombre-6211.html	Concombre				
+/product/concombre-bio-4006.html	Concombre bio				
+/product/courgettes-3005491.html	Courgettes				
+/product/courgettes-9182.html	Courgettes				
+/product/aubergines-9174.html	Aubergines				
+/product/betterave-bio-6137.html	Betterave bio				
+/product/jeunes-pousses-depinards-3012528.html	Jeunes pousses d'épinards				
+/product/gingembre-3012344.html	Gingembre				
+/product/gingembre-bio-3011860.html	Gingembre bio				
+/product/citrons-bio-9157.html	Citrons bio				
+/product/citrons-verts-3002173.html	Citrons verts				
+/product/persil-plat-3009577.html	Persil plat				
+/product/persil-bio-ou-ciboulette-bio-3812.html	Persil bio ou ciboulette bio				
+/product/fusilli-3004404.html	Fusilli				
+/product/nouilles-pour-wok-3001969.html	Nouilles pour wok				
+/product/chou-rouge-6206.html	Chou rouge				
+/product/patates-douces-9172.html	Patates douces				
+/product/pommes-jonagold-8134.html	Pommes Jonagold				
+/product/pommes-golden-delicious-9171.html	Pommes Golden Delicious				
+/product/pommes-granny-smith-6102.html	Pommes Granny Smith				
+/product/pommes-granny-smith-9159.html	Pommes Granny Smith				
+/product/pommes-pink-lady-3008982.html	Pommes Pink Lady				
+/product/pommes-pink-lady-3010985.html	Pommes Pink Lady				
+/product/poireaux-6897.html	Poireaux				
+/product/poires-conference-3011855.html	Poires Conférence				
+/product/poires-conference-6209.html	Poires Conférence				
+/product/poires-conference-8144.html	Poires Conférence				
+/product/poires-doyenne-3004551.html	Poires Doyenné				
+/product/blanc-de-poireau-3014149.html	Blanc de poireau				
+/product/gaufres-aux-oeufs-pack-de-6-2230.html	Gaufres aux œufs, pack de 6	6 x 50 g	par kg = 6.63	1.99	
+/product/oeufs-de-poules-elevees-au-sol-3002727.html	Œufs de poules élevées au sol	6 pcs	par pce = 0.25	1.49	
+/product/oeufs-de-poules-elevees-au-sol-3002728.html	Œufs de poules élevées au sol	12 pcs	par pce = 0.22	2.59	
+/product/oeufs-de-poules-elevees-au-sol-15-pcs-3011526.html	Œufs de poules élevées au sol, 15 pcs	15 pcs	par pce = 0.32	4.85	
+/product/pate-feuilletee-6632.html	Pâte feuilletée	230 g	par kg = 3.26	0.75	
+# 0 not read

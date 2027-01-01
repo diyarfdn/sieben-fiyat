@@ -1,0 +1,67 @@
+/product/wortelen-3003330.html	Wortelen				
+/product/wortelen-6216.html	Wortelen				
+/product/wortelen-8275.html	Wortelen		per kg		
+/product/erwten-en-wortelen-4305.html	Erwten en wortelen	530 g	per kg = 1.87	0.99	
+/product/erwten-en-wortelen-4364.html	Erwten en wortelen	450 g	per kg = 2.56	1.15	
+/product/wortelen-met-loof-5322.html	Wortelen met loof				
+/product/uien-1067.html	Uien				
+/product/uien-3005398.html	Uien				
+/product/bio-uien-1038.html	Bio-uien				
+/product/dikke-uien-8277.html	Dikke uien		per kg		
+/product/rode-uien-4130.html	Rode uien				
+/product/uien-2-st-3005015.html	Uien, 2 st.				
+/product/prei-6897.html	Prei		per kg		
+/product/lente-uitjes-8374.html	Lente-uitjes				
+/product/aardappelen-6123.html	Aardappelen				
+/product/nicola-aardappelen-6122.html	Nicola-aardappelen				
+/product/extra-vastkokende-aardappelen-6148.html	Extra vastkokende aardappelen				
+/product/extra-vastkokende-aardappelen-8279.html	Extra vastkokende aardappelen		per kg		
+/product/paprikamix-3006787.html	Paprikamix				
+/product/paprikamix-6212.html	Paprikamix				
+/product/rode-paprika-3015458.html	Rode paprika				
+/product/rode-paprikas-3003546.html	Rode paprika's				
+/product/rode-paprikas-9180.html	Rode paprika's		per kg		
+/product/frites-sticks-paprika-3009583.html	Frites sticks paprika	150 g	per kg = 6.33	0.95	
+/product/komkommer-6211.html	Komkommer				
+/product/courgettes-3005491.html	Courgettes		per kg		
+/product/courgettes-9182.html	Courgettes		per kg		
+/product/aubergines-9174.html	Aubergines		per kg		
+/product/bloemkool-6208.html	Bloemkool				
+/product/wittekool-1638.html	Wittekool				
+/product/witte-spitskool-4871.html	Witte spitskool				
+/product/butternutpompoen-3002091.html	Butternutpompoen		per kg		
+/product/pompoen-3013091.html	Pompoen		per kg		
+/product/spinazie-6167.html	Spinazie				
+/product/jonge-spinazie-3012528.html	Jonge spinazie				
+/product/biogember-3011860.html	Biogember				
+/product/biogembersap-3001479.html	Biogembersap				
+/product/gember-3012344.html	Gember				
+/product/citroenen-3014925.html	Citroenen				
+/product/citroenen-6210.html	Citroenen				
+/product/limoenen-3002173.html	Limoenen		per kg		
+/product/platte-peterselie-3009577.html	Platte peterselie				
+/product/biopeterselie-of-biobieslook-3812.html	Biopeterselie of biobieslook				
+/product/frambozen-6197.html	Frambozen				
+/product/rijstgerecht-3012353.html	Rijstgerecht				
+/product/rijstkoker-1382.html	Rijstkoker	per stuk		17.99	
+/product/rijstpap-3003735.html	Rijstpap	200 g	per kg = 1.75	0.35	
+/product/rijstpap-3015165.html	Rijstpap	8 x 100 g	per kg = 2.99	2.39	
+/product/rijstpap-3210.html	Rijstpap	500 g	per kg = 3.90	1.95	
+/product/rijstwafels-5140.html	Rijstwafels	95 g	per kg = 15.68	1.49	
+/product/belgische-kersen-6237.html	Belgische kersen				
+/product/pepermix-3011595.html	Pepermix				
+/product/witte-gemalen-peper-3001214.html	Witte gemalen peper	50 g	per kg = 19.00	0.95	
+/product/zwarte-gemalen-peper-3005065.html	Zwarte gemalen peper	50 g	per kg = 19.00	0.95	
+/product/zout-en-pepermolen-of-kruidenmolen-2-st-3012616.html	Zout- en pepermolen of kruidenmolen, 2 st.	per set		5	6.99
+/product/rodekool-6206.html	Rodekool				
+/product/zoete-aardappelen-9172.html	Zoete aardappelen		per kg		
+/product/kerstomaatjes-3002164.html	Kerstomaatjes				
+/product/kerstomaatjes-3007434.html	Kerstomaatjes				
+/product/snoeptomaatjes-1066.html	Snoeptomaatjes				
+/product/bergsinaasappels-3014144.html	Bergsinaasappels				
+/product/boskoopappels-6179.html	Boskoopappels				
+/product/chocosinaasappelen-3014154.html	Chocosinaasappelen				
+/product/eetappels-3004213.html	Eetappels				
+/product/frietaardappelen-3005502.html	Frietaardappelen				
+/product/bananen-8272.html	Bananen		per kg		
+# 0 not read

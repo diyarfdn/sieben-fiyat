@@ -1,0 +1,22 @@
+/product/ready-set-cook-garlic-squeezy-tube-000000000710783001	Garlic Squeezy Tube	75 g (£11.33/1 KG)	(£11.33/1 KG)	0.85	
+/product/nature-s-pick-loose-garlic-000000000000618715	Loose Garlic	1 Each (£0.39/1 Each)	(£0.39/1 Each)	0.39	
+/product/nature-s-pick-aubergine-each-000000000000334366	Aubergine each	1 Each			
+/product/golden-bridge-apple-blueberry-porridge-sachets-000000000667095001	Apple & Blueberry Porridge Sachets	2.88 kg (£0.34/1 KG)	(£0.34/1 KG)	0.99	
+/product/nature-s-pick-bramley-apple-each-000000000000339769	Bramley Apple Each	1 Each (£0.59/1 Each)	(£0.59/1 Each)	0.59	
+/product/nature-s-pick-golden-delicious-apples-000000000000305666	Golden Delicious Apples	6 Each (£0.27/1 Each)	(£0.27/1 Each)	1.59	
+/product/nature-s-pick-granny-smith-apples-000000000000305866	Granny Smith Apples	6 Each (£0.27/1 Each)	(£0.27/1 Each)	1.59	
+/product/nature-s-pick-red-apples-2kg-000000000000339911	Red Apples 2kg	2 kg (£1.50/1 KG)	(£1.50/1 KG)	2.99	
+/product/nature-s-pick-best-of-british-apples-000000000000339771	Best of British Apples	6 Each (£0.23/1 Each)	(£0.23/1 Each)	1.39	
+/product/belletti-bucks-fizz-orange-000000000000655939	Bucks Fizz Orange	750 ml (£1.32/1 L)	(£1.32/1 L)	0.99	
+/product/golden-bridge-munchy-light-bars-orange-000000000670736002	Munchy Light Bars Orange	130 g (£7.62/1 KG)	(£7.62/1 KG)	0.99	1.09
+/product/specially-selected-seville-orange-persian-lime-gin-000000000567314001	Seville Orange & Persian Lime Gin	700 ml (£21.41/1 L)	(£21.41/1 L)	14.99	
+/product/licensed-gift-wrap-5-metres-grinch-000000000758327003	Gift Wrap 5 Metres Grinch	1 Each (£0.39/1 Each)	(£0.39/1 Each)	0.39	
+/product/licensed-gift-wrap-5-metres-marvel-000000000758327002	Gift Wrap 5 Metres marvel	1 Each (£0.39/1 Each)	(£0.39/1 Each)	0.39	
+/product/licensed-gift-wrap-5-metres-princess-000000000758327004	Gift Wrap 5 Metres Princess	1 Each (£0.39/1 Each)	(£0.39/1 Each)	0.39	
+/product/specially-selected-pesto-tomato-mozzarella-wrap-000000000702427002	Pesto Tomato Mozzarella Wrap	1 Each (£2.99/1 Each)	(£2.99/1 Each)	2.99	
+/product/specially-selected-yorkshire-pudding-beef-wrap-000000000761581002	Yorkshire Pudding Beef Wrap	325 g (£10.74/1 KG)	(£10.74/1 KG)	3.49	
+/product/specially-selected-yorkshire-pudding-christmas-dinner-wrap-000000000761581006	Yorkshire Pudding Christmas Dinner Wrap	325 g (£10.74/1 KG)	(£10.74/1 KG)	3.49	
+/product/crestwood-puff-pastry-cheesy-bean-slices-2-pack-000000000595729002	Puff Pastry Cheesy Bean Slices 2 Pack	300 g (£5.50/1 KG)	(£5.50/1 KG)	1.65	
+/product/specially-selected-cranberry-sauce-000000000528365002	Cranberry Sauce	215 g (£3.67/1 KG)	(£3.67/1 KG)	0.79	1.49
+/product/specially-selected-port-cranberry-sauce-000000000528365001	Port Cranberry Sauce	215 g (£3.67/1 KG)	(£3.67/1 KG)	0.79	1.49
+# 0 not read

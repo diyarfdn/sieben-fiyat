@@ -1,0 +1,29 @@
+/produkt/gutes-aus-der-region-gurken-im-glas-knoblauchgurken-000000000673007002	Gurken im Glas, Knoblauchgurken	0,36 KG/ATG per Stück			
+/produkt/choceur-grosstafeln-cookie-cream-000000000169570002	Großtafeln, Cookie & Cream	300 g per Stück			
+/produkt/choceur-grosstafeln-crispy-joghurt-000000000169570003	Großtafeln, Crispy joghurt	290 g per Stück			
+/produkt/choceur-grosstafeln-peanut-caramel-000000000169570001	Großtafeln, Peanut Caramel	295 g per Stück			
+/produkt/choceur-grosstafeln-schoko-keks-000000000169570005	Großtafeln, Schoko & Keks	300 g per Stück			
+/produkt/choceur-grosstafeln-toffee-ganznuss-000000000169570004	Großtafeln, Toffee Ganznuss	300 g per Stück			
+/produkt/aqua-sparkling-birne-melisse-000000000594151001	Sparkling, Birne-Melisse	500 ml			
+/produkt/aqua-sparkling-water-birne-melisse-000000000593949001	Sparkling Water, Birne-Melisse	1,5 l			
+/produkt/aqua-sportgetraenk-orange-000000000597646001	Sportgetränk, Orange	500 ml			
+/produkt/zurueck-zum-ursprung-zurueck-zum-ursprung-bio-wuerstel-sortiment-frankfurter-000000000112307004	ZURÜCK ZUM URSPRUNG BIO-Würstel Sortiment, Frankfurter	220 g per Stück			
+/produkt/pizz-ah-picco-belli-spinat-000000000192110002	Picco Belli, Spinat	360 g per Stück			
+/produkt/no-brand-gruener-veltliner-000000000000152852	Grüner Veltliner	750 ml			
+/produkt/domaene-wachau-gruener-veltliner-smaragd-000000000000154977	Grüner Veltliner Smaragd	750 ml (€ 7,32/1 l)	(€ 7,32/1 l)	5.49	10.99
+/produkt/franz-anton-mayer-gruener-veltliner-000000000000154238	Grüner Veltliner	750 ml			
+/produkt/graf-von-kreuzen-gruener-veltliner-000000000000152832	Grüner Veltliner	750 ml			
+/produkt/no-brand-bio-gruener-veltliner-000000000000731993	BIO Grüner Veltliner	750 ml			
+/produkt/no-brand-gruener-veltliner-privat-000000000000154896	Grüner Veltliner Privat	750 ml			
+/produkt/power-force-backpapier-fuer-heissluftfritteuse-16-cm-rund-000000000759253001	Backpapier für Heißluftfritteuse, 16 cm/rund	50 Stück per Packung			
+/produkt/power-force-backpapier-fuer-heissluftfritteuse-24-cm-rund-000000000759253002	Backpapier für Heißluftfritteuse, 24 cm/rund	50 Stück per Packung			
+/produkt/bio-bio-passierte-tomaten-000000000000617847	BIO-Passierte Tomaten	700 g per Stück			
+/produkt/up2fashion-women-damen-muetze-handschuhe-schal-set-schwarz-000000000755937001	Damen-Mütze/Handschuhe/Schal-Set, Schwarz	per Stück		9.99	
+/produkt/monzana-schwerlast-eckregal-180-x-70-x-40-cm-schwarz-premium-mzel6-000000000000733863	Schwerlast-Eckregal 180 x 70 x 40 cm schwarz Premium MZEL6	per Stück		54.99	
+/produkt/gutes-aus-der-region-gurken-im-glas-delikatessgurken-000000000673007001	Gurken im Glas, Delikatessgurken	0,36 KG/ATG per Stück			
+/produkt/heinz-ketchup-000000000000658751	Ketchup	400 ml per Stück			
+/produkt/bio-ketchup-classic-000000000171732001	Ketchup, classic	545 g per Stück			
+/produkt/wiesbauer-aufschnitt-sonntags-aufschnitt-000000000204685001	Aufschnitt, Sonntags-Aufschnitt	200 g per Packung (€ 14,95/1 kg)	(€ 14,95/1 kg)	2.99	
+/produkt/bbq-tk-steakhouse-pommes-classic-000000000676580001	TK Steakhouse Pommes, Classic	750 g per Stück			
+/produkt/bbq-tk-steakhouse-pommes-rustikal-000000000676580002	TK Steakhouse Pommes, Rustikal	750 g per Stück			
+# 0 not read

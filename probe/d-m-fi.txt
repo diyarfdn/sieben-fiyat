@@ -1,0 +1,419 @@
+/tuote/porkkananippu/6405772014608	Porkkananippu		7.97/KG	2.39	
+/tuote/porkkananippu/6438460192227	Porkkananippu		2.69/PCE	2.69	
+/tuote/porkkanapiirakka/2006077000002	Porkkanapiirakka		6.77/KG	0.42	
+/tuote/porkkanapussi/6416751271158	PORKKANAPUSSI		1.94/KG	1.94	
+/tuote/porkkanapussi/6429830069607	Porkkanapussi		1.19/KG	1.19	
+/tuote/porkkanasampyla/2000166700002	Porkkanasämpylä		17.8/KG	0.89	
+/tuote/valkosipulikermaperunat/2006396600006	Valkosipulikermaperunat		9.9/KG	9.9	
+/tuote/valkosipulikroketit/7310240073300	Valkosipulikroketit		6.52/KG	4.89	
+/tuote/valkosipulimuikku/6405317000127	Valkosipulimuikku		28.95/KG	5.5	
+/tuote/valkosipulinauta/2001729200007	Valkosipulinauta		30.9/KG	30.9	
+/tuote/valkosipuliperunat/2002881600001	Valkosipuliperunat		7.95/KG	7.95	
+/tuote/valkosipuliperunat/2009463900009	Valkosipuliperunat		10.9/KG	10.9	
+/tuote/deliverde-kevatsipulinippu/6430021747303	Deliverde kevätsipulinippu		2.8/PCE	2.8	
+/tuote/kotimaista-ruohosipuli/6414893388239	Kotimaista ruohosipuli		1.28/PCE	1.28	
+/tuote/maustemesta-ruohosipuli/6405015005431	MAUSTEMESTA RUOHOSIPULI		11.8/KG	6.49	
+/tuote/ruohosipuli-luomu/6415350003276	Ruohosipuli Luomu		2.59/PCE	2.59	
+/tuote/ruohosipuliruukku-oksanen/6416581000157	Ruohosipuliruukku Oksanen		8/KG	1.8	
+/tuote/varpio-ruohosipuli/6430050459406	Varpio Ruohosipuli		2.44/PCE	2.44	
+/tuote/perunalaatikko/2002273100003	Perunalaatikko		12.9/KG	12.9	
+/tuote/perunalaatikko/2005532800003	PERUNALAATIKKO		13.9/KG	13.9	
+/tuote/perunalaukkamakkara/6440001900796	Perunalaukkamakkara		11.9/KG	5.95	
+/tuote/perunaleivos/2003198700002	Perunaleivos		3.5/PCE	3.5	
+/tuote/perunalimppu/6416176000029	perunalimppu		7.78/KG	4.55	
+/tuote/perunalimppu/6420615130093	Perunalimppu		6.11/KG	3.97	
+/tuote/koristekurpitsa/2006848500007	Koristekurpitsa		3.67/KG	3.76	
+/tuote/kurpitsa/2003891100000	Kurpitsa		1.99/KG	2.04	
+/tuote/myskikurpitsa/2000632900004	Myskikurpitsa		2.89/KG	2.92	
+/tuote/myskikurpitsa/2001785100006	MYSKIKURPITSA		2.99/KG	3.06	
+/tuote/myskikurpitsa/2002056600003	Myskikurpitsa		2.89/KG	2.96	
+/tuote/myskikurpitsa/2005299300006	MYSKIKURPITSA		3.3/KG	3.38	
+/tuote/fresh-hetki-retiisiverso-mix-30g/6406510042402	Fresh Hetki Retiisiverso mix 30g		7.93/KG	2.38	
+/tuote/husulan-puutarha-retiisinverso-10-g/6430062200102	Husulan Puutarha retiisinverso 10 g		229/KG	2.29	
+/tuote/urban-garden-retiisinversomix-40-g/6429830309345	Urban Garden Retiisinversomix 40 g		109.75/KG	4.39	
+/tuote/nelson-garden-siemen-retiisienversot/7312600935921	Nelson Garden siemen retiisienversot		4.95/PCE	4.95	
+/tuote/lapin-krassi-pippuriharkaa/2003670500007	Lapin Krassi pippurihärkää		24.3/KG	24.3	
+/tuote/lapin-krassi-rossypottu/2008730300009	Lapin Krassi rössypottu		10.9/KG	10.9	
+/tuote/lapin-krassi-sienirisotto/2000705600008	Lapin Krassi sienirisotto		24.3/KG	24.3	
+/tuote/lapin-krassi-sipuliperunasose/2007724600002	Lapin Krassi sipuliperunasose		6.95/KG	6.95	
+/tuote/lapin-krassin-riistakastike/2007082100008	Lapin Krassin riistakastike		8.5/KG	8.5	
+/tuote/riisipuuro-lapin-krassi/2009180700005	Riisipuuro; Lapin Krassi		7.9/KG	7.9	
+/tuote/hoviruoka-195g-pita-kebab/6430043243074	HoviRuoka 195g Pita Kebab		12.05/KG	2.35	
+/tuote/papu-seitan-pita-195g/6409490001322	Papu Seitan Pita 195g		11.49/KG	2.24	
+/tuote/pitaleipa-savo-karjalan-liha/2005758600005	Pitaleipä Savo-Karjalan Liha		21.67/KG	6.5	
+/tuote/coop-pitaleipa-265-g-4-kpl/7340191167476	Coop pitaleipä 265 g 4 kpl		7.13/KG	1.89	
+/tuote/chef-x-pita-kebab-300g/6430078471275	Chef X, Pita Kebab, 300g		25.5/KG	7.65	
+/tuote/helsingin-bbq-pita-175-g/6405366000017	Helsingin BBQ pita 175 g		12.51/KG	2.19	
+/tuote/bagel-poro/6416887070793	Bagel poro		25.96/KG	6.49	
+/tuote/juusto-bagel/2006358100001	Juusto bagel		14.36/KG	3.95	
+/tuote/rukiinen-bagel/2003180100001	Rukiinen bagel		15.45/KG	0.85	
+/tuote/sipulibagel-60g/2007325000003	Sipulibagel 60g		14.17/KG	0.85	
+/tuote/bagel-mango-kana/2006102500002	Bagel Mango-kana		3.95/KG	3.95	
+/tuote/bagel-sweetchili-kana/2006358000004	Bagel Sweetchili-kana		14.36/KG	3.95	
+/tuote/coop-voicroissant-55g/2001302800006	Coop voicroissant 55g		10.73/KG	0.59	
+/tuote/croissant-lohella/6429830305910	croissant lohella		43.33/KG	6.5	
+/tuote/juusto-croissant/2002990700005	Juusto croissant		16.17/KG	1.94	
+/tuote/kahvi-suklaacroissant/2007099600003	Kahvi-suklaacroissant		2.95/PCE	2.95	
+/tuote/kana-ceasarcroissant/2007640500004	Kana-ceasarcroissant		3.95/PCE	3.95	
+/tuote/kinkku-croissant/2002990800002	Kinkku croissant		16.17/KG	1.94	
+/tuote/broiler-ananaspretzel/2007100300007	Broiler-ananaspretzel		4.99/PCE	4.99	
+/tuote/broiler-aurapretzel/2006631400002	Broiler-aurapretzel		4.99/PCE	4.99	
+/tuote/halloum-mansikkapretzel/2006624500009	Halloum-mansikkapretzel		4.99/PCE	4.99	
+/tuote/kasvis-fetapretzel/2007639400001	Kasvis-fetapretzel		4.99/PCE	4.99	
+/tuote/kinkku-kananmunapretzel/2007641300009	Kinkku-kananmunapretzel		4.99/PCE	4.99	
+/tuote/savulohi-pretzel/2006627900004	Savulohi pretzel		4.99/PCE	4.99	
+/tuote/maitotekstisuklaa/6430037551062	Maitotekstisuklaa		32.9/KG	3.29	
+/tuote/brebirousse-lampaanmaito/2002180300008	Brebirousse Lampaanmaito		49.73/KG	49.73	
+/tuote/herkku-vuohenmaitojuusto/2396004800004	Herkku Vuohenmaitojuusto		28.5/KG	5.42	
+/tuote/lampaanmaitojuusto-tryffelilla/2002168400003	Lampaanmaitojuusto tryffelillä		42.3/KG	42.3	
+/tuote/tryffeli-lampaanmaitojuusto/2005630000008	Tryffeli lampaanmaitojuusto		59.95/KG	59.95	
+/tuote/coop-maitohappobakteerivalmiste-100-tablettia/7340191169876	Coop maitohappobakteerivalmiste 100 tablettia		0.12/PCE	11.89	
+/tuote/kreikkalainen-salaatti/2004296400009	Kreikkalainen salaatti		21.67/KG	6.5	
+/tuote/kreikkalainen-salaatti/2004314200000	Kreikkalainen salaatti		16.87/KG	16.87	
+/tuote/kreikkalainen-salaatti/2006139500006	Kreikkalainen salaatti		15.9/KG	15.9	
+/tuote/kreikkalainen-salaatti/2006221600003	KREIKKALAINEN SALAATTI		16.9/KG	16.9	
+/tuote/kreikkalainen-salaatti/2007643400004	Kreikkalainen salaatti		6.5/PCE	6.5	
+/tuote/kreikkalainen-salaatti/2010020200005	Kreikkalainen salaatti		23.25/KG	23.25	
+/tuote/luumurahkapulla/2006203800001	Luumurahkapulla		17.9/KG	1.79	
+/tuote/mangorahka/2006822500009	Mangorahka		16.9/KG	16.9	
+/tuote/mangorahka/2007114900002	Mangorahka		15.5/KG	15.5	
+/tuote/mansikkarahka/2003385100004	MANSIKKARAHKA		72.33/KG	10.85	
+/tuote/mariannerahka/2007115700007	Mariannerahka		15.5/KG	15.5	
+/tuote/marjarahka/2002640200008	Marjarahka		12.9/KG	12.9	
+/tuote/isey-skyr-mansikka-maitovalmiste-400g/5690845002779	Isey Skyr Mansikka maitovalmiste 400g		7.38/KG	2.95	
+/tuote/isey-skyr-persikka-maitovalmiste-170g/5690845000300	Isey Skyr Persikka maitovalmiste 170g		8.76/KG	1.49	
+/tuote/isey-skyr-pohjoisen-marjat-maitovalmiste-400g/5690845003745	Isey Skyr Pohjoisen marjat maitovalmiste 400g		7.38/KG	2.95	
+/tuote/isey-skyr-suolainen-kinuski-maitovalmiste-170g/5690527994408	Isey Skyr Suolainen kinuski maitovalmiste 170g		8.76/KG	1.49	
+/tuote/isey-skyr-vanilja-suklaamuru-maitovalmiste-170g/5690527983006	Isey Skyr Vanilja-suklaamuru maitovalmiste 170g		8.76/KG	1.49	
+/tuote/isey-skyr-air-kirsikka-laktoositon-maitovalmiste-125g/5690845003837	Isey Skyr Air Kirsikka laktoositon maitovalmiste 125g		10.8/KG	1.35	
+/tuote/talon-smetanalohi/2003239200003	Talon smetanalohi		35.9/KG	35.9	
+/tuote/asema-x-smetanalohi/2009070600002	Asema X smetanalohi		24.9/KG	24.9	
+/tuote/creme-fraiche-34/6407204009268	CREME FRAICHE 34%.		10.95/KG	2.19	
+/tuote/kalavaltanen-smetanasilli-480g/6405383680001	KalaValtanen smetanasilli 480g		15.38/KG	7.69	
+/tuote/lapin-krassin-smetanabroilervuoka/6430040334614	Lapin Krassin Smetanabroilervuoka		18.54/KG	6.49	
+/tuote/ravintola-manyt-smetanapossu/2006893900005	Ravintola Mänyt Smetanapossu		19.9/KG	19.9	
+/tuote/roule-tuorejuusto/2005670600008	Roule tuorejuusto		45.95/KG	45.95	
+/tuote/sweetpepper-tuorejuusto/2000735900000	SweetPepper tuorejuusto		29.95/KG	29.95	
+/tuote/tropical-tuorejuusto/2000736000006	Tropical tuorejuusto		29.95/KG	29.95	
+/tuote/tuorejuusto-minipaprika/2006340300006	Tuorejuusto minipaprika		36.95/KG	36.95	
+/tuote/vuohen-tuorejuusto/2001228600001	Vuohen tuorejuusto		29.95/KG	29.95	
+/tuote/vuohen-tuorejuusto/6430010960072	Vuohen tuorejuusto		25.8/KG	6.45	
+/tuote/parmigiano-reggiano/2005812700009	PARMIGIANO REGGIANO		27.78/KG	27.78	
+/tuote/parmigiano-reggiano/2006965200002	Parmigiano Reggiano		54.9/KG	54.9	
+/tuote/talon-parmesanlohi/2003229900005	Talon parmesanlohi		35.9/KG	35.9	
+/tuote/yrttiset-parmesanperunat/2006293200002	Yrttiset parmesanperunat		9.9/KG	9.9	
+/tuote/yrttiset-parmesanperunat/2006397400001	Yrttiset parmesanperunat		12.9/KG	12.9	
+/tuote/castelli-parmesanjuusto-reggiano/2004028400000	Castelli parmesanjuusto Reggiano		34.9/KG	34.9	
+/tuote/coop-porkkanaraaste-200-g/6438574410057	Coop Porkkanaraaste 200 g		4.95/KG	0.99	
+/tuote/ahvenanmaan-pizzajuustoraaste-150g/6407204003013	Ahvenanmaan Pizzajuustoraaste 150g		11.93/KG	1.79	
+/tuote/kasvishovi-raastekimara-2kg/2002094400009	Kasvishovi Raastekimara 2kg		8.86/KG	8.86	
+/tuote/kasvishovi-raastekimara-700g/6405019064137	Kasvishovi Raastekimara 700g		6.81/KG	4.77	
+/tuote/special-raaste-200g/6407204000814	SPECIAL RAASTE 200G		21.9/KG	4.38	
+/tuote/coop-cheddar-juustoraaste-150-g/7340191149373	Coop cheddar juustoraaste 150 g		10.6/KG	1.59	
+/tuote/aurajuustoperunat/2006701600004	Aurajuustoperunat		10.5/KG	10.5	
+/tuote/broilervuohenjuustolasagne/2003613700006	Broilervuohenjuustolasagne		16.9/KG	16.9	
+/tuote/chiligouda/2004935200007	Chiligouda		27.5/KG	27.5	
+/tuote/emmental/2006523400004	Emmental		22.9/KG	22.9	
+/tuote/herajuusto/2006114800008	Herajuusto		16.95/KG	16.95	
+/tuote/jalopenogouda/2002045800001	Jalopenogouda		26.95/KG	26.95	
+/tuote/coop-salaattijuustokuutiot-380175-g/7340191155817	Coop salaattijuustokuutiot 380/175 g		13.43/KG	2.35	
+/tuote/feta-paprika-poppers/2007275300000	Feta-Paprika Poppers		19.9/KG	19.9	
+/tuote/feta-pasta-ateria/2006217600000	FETA-PASTA ATERIA		15.9/KG	15.9	
+/tuote/herkku-uunifetapasta-350g/6438574658237	Herkku uunifetapasta 350g		15.69/KG	5.49	
+/tuote/herkun-broiler-fetakiusus/2001647500005	Herkun Broiler-fetakiusus		14.9/KG	14.9	
+/tuote/herkun-feta-pinaattipasta/2003950300006	Herkun feta-pinaattipasta		14.83/KG	14.83	
+/tuote/tomaatti-mozzarelladonitsi/2006318100003	Tomaatti-mozzarelladonitsi		2.69/KG	2.69	
+/tuote/tomaatti-mozzarellapatonki/2006561300007	Tomaatti-mozzarellapatonki		3.99/PCE	3.99	
+/tuote/coop-mozzarella-220125-g/7340191148918	Coop mozzarella 220/125 g		11.04/KG	1.38	
+/tuote/herkku-mozzarellaciabatta-250g/6438574278695	Herkku Mozzarellaciabatta 250g		18.36/KG	4.59	
+/tuote/herkku-mozzarellapestopasta-350g/6438574658244	Herkku mozzarellapestopasta 350g		15.69/KG	5.49	
+/tuote/ravintola-manty-mozzarellacroissant/2006089200001	Ravintola Mänty mozzarellacroissant		4.9/PCE	4.9	
+/tuote/brie-cremiere/2002178600004	Brie Cremiere		15.9/KG	15.9	
+/tuote/brie-excellence/2007299500004	Brie excellence		43.95/KG	43.95	
+/tuote/brie-shampanja/2005349000009	Brie shampanja		41.1/KG	41.1	
+/tuote/camembert-brie/2003956500004	Camembert Brie		25.95/KG	25.95	
+/tuote/camembert-frenchy/2006376400008	Camembert Frenchy		23.48/KG	5.87	
+/tuote/herkku-brie/2396004400006	Herkku Brie		21.5/KG	4.09	
+/tuote/coop-grillijuusto-150-g/7340191187009	Coop grillijuusto 150 g		10.6/KG	1.59	
+/tuote/coop-halloumijuusto-200-g/7340191149090	Coop halloumijuusto 200 g		13.3/KG	2.66	
+/tuote/ravintola-manty-halloumihampurilaisateria/6438574261659	Ravintola Mänty halloumihampurilaisateria		13.5/PCE	13.5	
+/tuote/saarioinen-halloumiruukku-300g/6412000033577	Saarioinen Halloumiruukku 300g		11.63/KG	3.49	
+/tuote/coop-grillijuusto-laktoositon-200-g/7340191149120	Coop grillijuusto laktoositon 200 g		9.45/KG	1.89	
+/tuote/coop-viipaloitu-halloumijuusto-200-g/7340191167216	Coop viipaloitu halloumijuusto 200 g		16.2/KG	3.24	
+/tuote/luomu-perunarieska/6417828000664	Luomu perunarieska		2.59/PCE	2.59	
+/tuote/natusen-kaurarieska/6420612481808	Natusen Kaurarieska		6.98/KG	3.49	
+/tuote/natusen-ohrarieska/6420612480412	Natusen Ohrarieska		6.98/KG	3.49	
+/tuote/natusen-porkkanarieska/6420612488111	Natusen Porkkanarieska		7.76/KG	3.49	
+/tuote/ohrarieska-220g/6430058250012	Ohrarieska 220g		9/KG	1.98	
+/tuote/puustellin-rieskapitko/6419445002120	Puustellin rieskapitko		10.17/KG	5.29	
+/tuote/palvikinkku-1kg/2000869100000	Palvikinkku 1kg		22.9/KG	22.9	
+/tuote/palvikinkku-pala/2357881100007	PALVIKINKKU PALA		20.9/KG	6.27	
+/tuote/saunapalvikinkku-pala/2354360800007	SAUNAPALVIKINKKU PALA		26.9/KG	26.9	
+/tuote/saunapalvikinkku-siivu/2354360300002	SAUNAPALVIKINKKU SIIVU		27.95/KG	27.95	
+/tuote/vaharasvainen-palvikinkku/2006153400009	Vähärasvainen palvikinkku		19.9/KG	19.9	
+/tuote/coop-keittokinkku-300-g/6438574025749	Coop keittokinkku 300 g		8.47/KG	2.54	
+/tuote/meetvurstipatonki/6429810274403	Meetvurstipatonki		6.15/PCE	6.15	
+/tuote/meetvurstitaytesampyla/2003179700007	Meetvurstitäytesämpylä		18.9/KG	1.89	
+/tuote/naudanlihasalami/2003811600009	Naudanlihasalami		31.74/KG	31.74	
+/tuote/porosalami/2355459000001	Porosalami		69.9/KG	11.88	
+/tuote/salami/2001161700004	Salami		39.95/KG	39.95	
+/tuote/salami/2004060500003	Salami		24.9/KG	24.9	
+/tuote/kivikylan-broilerin-koipireisi/2001585700000	Kivikylän broilerin koipireisi		6.9/KG	6.9	
+/tuote/kivikylan-broilerin-reisipala/2006967000006	Kivikylän broilerin reisipala		8.9/KG	8.9	
+/tuote/atria-kanan-koipi-tilajaljitettava/2001527500002	Atria Kanan Koipi tilajäljitettävä		6.85/KG	6.85	
+/tuote/broilerin-koipireisi-miedosti-suolattu/2000141200008	Broilerin koipireisi miedosti suolattu		6.95/KG	6.95	
+/tuote/kanan-koipipala-lime-chili/6406300020344	Kanan koipipala lime-chili		3.5/KG	3.5	
+/tuote/asema-x-broilerin-koipi-reisi/2009158700006	Asema X broilerin koipi-reisi		25.2/KG	25.2	
+/tuote/aurachili-grillimakkara/6405282000276	Aurachili grillimakkara		15.57/KG	4.67	
+/tuote/auragrillimakkara-340g/6429810072085	Auragrillimakkara 340g		17.62/KG	5.99	
+/tuote/choritzo-grillimakkara/6405712000463	Choritzo grillimakkara		17.9/KG	5.19	
+/tuote/currywurst-raakamakkara/2006731000003	Currywurst raakamakkara		15.9/KG	15.9	
+/tuote/juustogrillimakkara-340g/6429810072092	Juustogrillimakkara 340g		18.15/KG	5.99	
+/tuote/kivikylan-bratwursti/2003969300004	Kivikylän bratwursti		12.9/KG	12.9	
+/tuote/herkkunakki/2003739700003	Herkkunakki		21.95/KG	21.95	
+/tuote/herkkunakki/2352820300005	HERKKUNAKKI		15.83/KG	15.83	
+/tuote/hovinakki/2004486200006	Hovinakki		18.95/KG	18.95	
+/tuote/juustonakki/2004060900001	Juustonakki		17.95/KG	17.95	
+/tuote/mestarinnakki/2000710800004	Mestarinnakki		14.4/KG	14.4	
+/tuote/nakki/2007089300005	Nakki		16.9/KG	16.9	
+/tuote/porsaan-kasslerpihvi/2006802100007	Porsaan Kasslerpihvi		11.9/KG	11.9	
+/tuote/porsaan-kinkkupihvi/2006803600001	Porsaan Kinkkupihvi		13.84/KG	13.84	
+/tuote/porsaan-kyljys/2001099300000	Porsaan kyljys		19.9/KG	19.9	
+/tuote/porsaan-kyljys/2006314600002	Porsaan kyljys		13.9/KG	13.9	
+/tuote/porsaan-kyljys/2006595500008	Porsaan kyljys		11.9/KG	11.9	
+/tuote/porsaan-kyljys/2006806700005	Porsaan Kyljys		13.9/KG	13.9	
+/tuote/kylmasavugraavilohipala/2001850900005	Kylmäsavugraavilohipala		57.8/KG	57.8	
+/tuote/kylmasavugraavilohipala/2370790100005	Kylmäsavugraavilohipala		57.8/KG	57.8	
+/tuote/kylmasavulohifile/2006733800007	Kylmäsavulohifile		55.9/KG	55.9	
+/tuote/kylmasavulohifileesiivu/2004276700006	Kylmäsavulohifileesiivu		35.9/KG	35.9	
+/tuote/lohifilee/2003154000009	Lohifilee		20.9/KG	20.9	
+/tuote/lohimedaljonki/2001888400003	Lohimedaljonki		27.78/KG	27.78	
+/tuote/kuhafilee/2000651200000	Kuhafilee		29.82/KG	29.82	
+/tuote/kuhafilee/2006198200008	Kuhafilee		34.9/KG	34.9	
+/tuote/kuhafilee/2006519500008	Kuhafilee		42.8/KG	42.8	
+/tuote/turskafile/2005872900005	Turskafile		28.77/KG	28.77	
+/tuote/turskafilee/2006001500004	Turskafilee		40.65/KG	40.65	
+/tuote/jernstrom-kuhafilee/2005403800002	Jernström kuhafilee		35.9/KG	35.9	
+/tuote/katkarapuleipa/2002588100002	Katkarapuleipä		24.95/KG	4.99	
+/tuote/katkarapuleipa/2006590200002	Katkarapuleipä		5.95/PCE	5.95	
+/tuote/katkarapupatonki/2002368500008	Katkarapupatonki		17.97/KG	5.75	
+/tuote/katkarapupatonki/2006560900000	Katkarapupatonki		3.99/PCE	3.99	
+/tuote/katkarapusalaatti/2001654000000	Katkarapusalaatti		21.9/KG	21.9	
+/tuote/katkarapusalaatti/2002795200007	Katkarapusalaatti		24.79/KG	24.79	
+/tuote/mannafrutti-metsamarja-mannavalipala-165g/7310090786627	Mannafrutti metsämarja mannavälipala 165g		6.97/KG	1.15	
+/tuote/seeberger-pahkina-marjasekoitus-150g/4008258051030	Seeberger pähkinä-marjasekoitus 150g		25/KG	3.75	
+/tuote/xtra-marjasekoitus-1-kg/7340191193345	Xtra marjasekoitus 1 kg		6.69/KG	6.69	
+/tuote/bliw-metsamarja-pumppupullo-nestesaippua-300ml/7310618429043	Bliw Metsämarja pumppupullo nestesaippua 300ml	300 ml	5.97/l	1.79	
+/tuote/bliw-metsamarja-tayttopussi-nestesaippua-600ml/7310610030278	Bliw Metsämarja täyttöpussi nestesaippua 600ml	600 ml	4.08/l	2.45	
+/tuote/chjoko-80g-metsamarja-6-tummasuklaa/6430059850075	Chjoko 80g Metsämarja 6% tummasuklaa		97.75/KG	7.82	
+/tuote/vadelmaleivos/6413410082629	Vadelmaleivos		40.27/KG	8.86	
+/tuote/vadelmalimonaadi/6430067501068	Vadelmalimonaadi	275 ml	10.15/l	2.79	
+/tuote/vadelmamunkki/2006524100002	Vadelmamunkki		16.56/KG	1.49	
+/tuote/vadelmamunkki/6416568006011	Vadelmamunkki		18.63/KG	1.49	
+/tuote/vadelmarahka/2004296900004	Vadelmarahka		17.5/KG	3.5	
+/tuote/vadelmataytepiiras/2003182300003	Vadelmatäytepiiras		19/KG	2.09	
+/tuote/coop-spagettikastikejauhe-52-g/7340191153202	Coop spagettikastikejauhe 52 g		19.04/KG	0.99	
+/tuote/coop-spaghetti-1-kg/7340191177314	Coop spaghetti 1 kg		1.99/KG	1.99	
+/tuote/xtra-spaghetti-1kg/7340191156159	Xtra Spaghetti 1kg		0.75/KG	0.75	
+/tuote/coop-spaghetti-pasta-luomu-500-g/7340191165809	Coop Spaghetti pasta luomu 500 g		3.1/KG	1.55	
+/tuote/coop-spaghetti-pasta-luomu-500-g/7340191188013	Coop Spaghetti pasta luomu 500 g		3.1/KG	1.55	
+/tuote/chef-x-spagettia-jauhelihakastikkeella-350g/6430078470421	Chef X Spagettia jauhelihakastikkeella 350g		25.43/KG	8.9	
+/tuote/niemisen-makaronilaatikko-400g/6409080000001	Niemisen Makaronilaatikko 400g		10.63/KG	4.25	
+/tuote/torino-400g-makaroni/6416597115609	Torino 400g makaroni		0.98/KG	0.39	
+/tuote/jauheliha-makaronilaatikko-1-kg/2002625000005	Jauheliha-makaronilaatikko 1 kg		13.9/KG	13.9	
+/tuote/myllyn-paras-makaroni-1kg/6417700051722	Myllyn Paras Makaroni 1kg		2.09/KG	2.09	
+/tuote/myllyn-paras-makaroni-400g/6417700050725	Myllyn Paras Makaroni 400g		1.38/KG	0.55	
+/tuote/rummo-gluteeniton-makaroni-400g/8008343881609	Rummo Gluteeniton makaroni 400g		8.73/KG	3.49	
+/tuote/coop-fusilli-pasta-500-g/7340191177482	Coop Fusilli pasta 500 g		1.98/KG	0.99	
+/tuote/coop-fusilli-taysjyvapasta-500-g/7340191177499	Coop Fusilli täysjyväpasta 500 g		2.7/KG	1.35	
+/tuote/burde-dotnotes-a5-kierresidottu/7392620739907	Burde DotNotes A5 kierresidottu		5.95/PCE	5.95	
+/tuote/kierrevihko-a560-fashion-lajitelma/6416344213565	Kierrevihko A5/60 Fashion lajitelma		3.8/PCE	3.8	
+/tuote/priot-kierrekorkinavaaja-spinner-punainen/6430034425137	Priot kierrekorkinavaaja Spinner punainen		5.5/PCE	5.5	
+/tuote/rosten-kierrepulla-taytepulla-6x45g/6409770022191	Rosten Kierrepulla täytepulla 6x45g		11.44/KG	3.09	
+/tuote/coop-mustapippurirouhe-70g/7340191158726	Coop mustapippurirouhe 70g		21.43/KG	1.5	
+/tuote/herkku-mustapippurituorejuusto-90g/6438574405664	Herkku Mustapippurituorejuusto 90g		27.67/KG	2.49	
+/tuote/herkkumestarit-mustapippuri-gouda/2001227000000	Herkkumestarit mustapippuri Gouda		31.79/KG	31.79	
+/tuote/hoviruoka-mustapapupihvi-220g4kpl/6430043247539	HoviRuoka Mustapapupihvi 220g/4kpl		10.18/KG	2.24	
+/tuote/sushi-hot-mustapippurinaudanliha/2007622000003	Sushi Hot mustapippurinaudanliha		8.9/PCE	8.9	
+/tuote/capsi-mustapippuri-rouhittu-400g/6430025640730	Capsi Mustapippuri rouhittu 400g		23.98/KG	9.59	
+/tuote/luomu-valkosipulinippu-3-kpl/6405165000164	Luomu valkosipulinippu 3 kpl		1.23/PCE	3.69	
+/tuote/reiposen-valkosipuli-pippurigrillimakkara-400g/6429830264828	Reiposen Valkosipuli pippurigrillimakkara 400g		14.72/KG	5.89	
+/tuote/salliselta-valkopippuri-jauhettu-380g/6436501005383	Salliselta Valkopippuri jauhettu 380g		46.87/KG	17.81	
+/tuote/salliselta-valkopippuri-kokonainen-480g/6436501005376	Salliselta Valkopippuri kokonainen 480g		38.1/KG	18.29	
+/tuote/salliselta-valkopippuri-rouhittu-450g/6436501005390	Salliselta Valkopippuri rouhittu 450g		40.64/KG	18.29	
+/tuote/sipila-v-valkosipulinippu-tuore/6429830069751	Sipilä V. valkosipulinippu, tuore		3.27/PCE	3.27	
+/tuote/maustekurkku-kokonainen/6418013002227	Maustekurkku kokonainen		5.95/KG	5.95	
+/tuote/valkosipulinen-suolakurkku/6418013002197	Valkosipulinen suolakurkku		6.16/KG	9.85	
+/tuote/coop-suolakurkku-670350-g/6438574235810	Coop suolakurkku 670/350 g		8.14/KG	2.85	
+/tuote/felix-maustekurkkukuutio-410250g/6424908114692	Felix maustekurkkukuutio 410/250g		9.8/KG	2.45	
+/tuote/herkkumaa-maustekurkku-irto/2008298800003	Herkkumaa maustekurkku irto		4.35/KG	0.43	
+/tuote/kurkkumestarit-suolakurkku-sokeroimaton/2005172000009	Kurkkumestarit suolakurkku sokeroimaton		3.85/KG	0.54	
+/tuote/puolukkataysmehu/6419461040083	Puolukkatäysmehu	500 ml	10.8/l	5.4	
+/tuote/puolukkataytepiiras/2003178900002	Puolukkatäytepiiras		19/KG	2.09	
+/tuote/puolukkavaahto/2006137200007	PUOLUKKAVAAHTO		16.9/KG	3.38	
+/tuote/puolukkavispipuuro/2004280900003	Puolukkavispipuuro		10.9/KG	2.18	
+/tuote/bob-puolukkahillo/7310090253228	Bob puolukkahillo		15.56/KG	5.99	
+/tuote/gl-puolukkalatyt/6429830149385	GL puolukkalätyt		60.77/KG	7.9	
+/tuote/coop-mansikkahillo-400g/7340191188846	Coop mansikkahillo 400g		3.23/KG	1.29	
+/tuote/portaanperan-mansikkahillo/6410481014788	Portaanperän mansikkahillo		31.39/KG	8.79	
+/tuote/vadelmahillo-vahakalorinen/7310770219421	Vadelmahillo vähäkalorinen		16.64/KG	5.99	
+/tuote/coop-aprikoosihillo-350-g/7340191180260	Coop aprikoosihillo 350 g		4.26/KG	1.49	
+/tuote/coop-aprikoosihillo-400-g/7340191188730	Coop aprikoosihillo 400 g		3.98/KG	1.59	
+/tuote/coop-vadelmahillo-400-g/7340191188785	Coop vadelmahillo 400 g		4.75/KG	1.9	
+/tuote/hunajanaurisnippu/6430058080077	Hunajanaurisnippu		5.76/PCE	5.76	
+/tuote/hunajanaurisnippu/6438460544132	Hunajanaurisnippu		4.69/PCE	4.69	
+/tuote/hunajapomelo/2003740400008	Hunajapomelo		1.89/KG	2.26	
+/tuote/hunajayrttikynnet/6430021716002	HUNAJAYRTTIKYNNET		20.48/KG	6.45	
+/tuote/kuningatarhunaja/6429830107002	Kuningatarhunaja		14.36/KG	6.46	
+/tuote/kuningatarhunaja/6429830129509	KUNINGATARHUNAJA		15.44/KG	6.95	
+/tuote/coop-karkea-maapahkinavoi-350-g/7340191178267	Coop karkea maapähkinävoi 350 g		7/KG	2.45	
+/tuote/coop-maapahkinavoi-crunchy-350-g/7340191182547	Coop maapähkinävoi crunchy 350 g		6.83/KG	2.39	
+/tuote/coop-maapahkinavoi-smooth-350-g/7340191182530	Coop maapähkinävoi smooth 350 g		6.83/KG	2.39	
+/tuote/coop-silea-maapahkinavoi-350-g/7340191178212	Coop sileä maapähkinävoi 350 g		7/KG	2.45	
+/tuote/skippy-creamy-maapahkinavoi-340g/0037600160421	Skippy Creamy Maapähkinävoi 340g		13.03/KG	4.43	
+/tuote/amona-maapahkinavoi-100-crunchy-350g/6423400008355	Amona maapähkinävoi 100% crunchy 350g		11.97/KG	4.19	
+/tuote/herkkumestarit-pesto-gouda/2008975100006	Herkkumestarit Pesto gouda		34.95/KG	34.95	
+/tuote/pesto-verde-basiron/2004898300004	Pesto Verde Basiron		35.95/KG	35.95	
+/tuote/pestobroiler-ja-riisi/2007640600001	Pestobroiler ja riisi		6.9/PCE	6.9	
+/tuote/talon-pesto-kermaperunat/2003229800008	Talon pesto-kermaperunat		9.95/KG	9.95	
+/tuote/coop-basilikapesto-vegaaninen-190-g/7340191182493	Coop basilikapesto vegaaninen 190 g		10.47/KG	1.99	
+/tuote/asema-x-pesto-broilerlasagne/2008883300000	Asema X pesto-broilerlasagne		16.9/KG	16.9	
+/tuote/tonnikalapatonki/2006732600004	Tonnikalapatonki		3.99/PCE	3.99	
+/tuote/tonnikalapatonki/2007101300006	Tonnikalapatonki		5.95/PCE	5.95	
+/tuote/tonnikalapatonki/6429810274472	Tonnikalapatonki		6.15/PCE	6.15	
+/tuote/tonnikalapiirakka/2006627200005	Tonnikalapiirakka		18.95/KG	18.95	
+/tuote/tonnikalapizza/2000166000003	Tonnikalapizza		28.18/KG	4.79	
+/tuote/tonnikalarulla/2007651100002	Tonnikalarulla		9.9/PCE	9.9	
+/tuote/sarpi-mantelipitko/6434300625771	Sarpi mantelipitko		12.23/KG	3.67	
+/tuote/coop-mantelijauhe-80-g/7340191148536	Coop mantelijauhe 80 g		14/KG	1.12	
+/tuote/coop-mantelilastu-80-g/7340191188440	Coop mantelilastu 80 g		18.13/KG	1.45	
+/tuote/coop-mantelit-200-g/7340191148307	Coop mantelit 200 g		15.75/KG	3.15	
+/tuote/gluteeniton-mantelinen-pikkuleipa/6429830114840	Gluteeniton mantelinen pikkuleipä.		54.33/KG	6.52	
+/tuote/kauraston-pakari-mantelileipanen/6430065890195	Kauraston Pakari Mantelileipänen		34.75/KG	6.95	
+/tuote/coop-maapahkina-suolaamaton-250g/7340191168541	Coop maapähkinä suolaamaton 250g		3.92/KG	0.98	
+/tuote/coop-maapahkinapikkuleipa-150-g/7340191146051	Coop maapähkinäpikkuleipä 150 g		9.93/KG	1.49	
+/tuote/osku-2kg-maapahkina/6418333005113	Osku 2kg maapähkinä		3.5/KG	6.99	
+/tuote/sallinen-maapahkina-1kg/6436501000234	Sallinen maapähkinä 1kg		4.95/KG	4.95	
+/tuote/salliselta-maapahkina-250g/6436501000210	Salliselta Maapähkinä 250g		5.96/KG	1.49	
+/tuote/coop-suklaarusinat-150g/6438574274444	Coop suklaarusinat 150g		15.67/KG	2.35	
+/tuote/rusinamakkara-irto/2003931100007	RUSINAMAKKARA IRTO		15.9/KG	15.9	
+/tuote/rusinapitko-500g/6420611663021	Rusinapitko 500g		14.1/KG	7.05	
+/tuote/coop-rusinat-250-g/7340191178564	Coop rusinat 250 g		6.36/KG	1.59	
+/tuote/coop-valkosuklaarusinat-150-g/7340191168282	Coop valkosuklaarusinat 150 g		17.93/KG	2.69	
+/tuote/herkkuset-suklaarusinamix-300g/6438448003019	Herkkuset Suklaarusinamix 300g		16.5/KG	4.95	
+/tuote/coop-omenasose-500-ml/6438574172313	Coop omenasose 500 ml	500 ml	3.5/l	1.75	
+/tuote/saarioinen-omenahillo-500g/6412000016518	Saarioinen Omenahillo 500g		6.68/KG	3.34	
+/tuote/coop-mansikkainen-omenasose-500-ml/6438574567676	Coop mansikkainen omenasose 500 ml	500 ml	3.7/l	1.85	
+/tuote/coop-omenahillo-inkivaarilla-85-g/7340191161634	Coop omenahillo inkiväärillä 85 g		18.71/KG	1.59	
+/tuote/coop-viikuna-omenahillo-85-g/7340191161603	Coop viikuna-omenahillo 85 g		18.71/KG	1.59	
+/tuote/bonne-omenasose-0-5l/6420610111981	Bonne Omenasose 0,5L	500 ml	5.9/l	2.95	
+/tuote/ananaskirsikka-100g/8718366803136	Ananaskirsikka 100g		19.9/KG	1.99	
+/tuote/bq-kirsikka/7026240152203	Bq Kirsikka		6.95/PCE	6.95	
+/tuote/hapankirsikka-lonkero/6430082891083	Hapankirsikka lonkero	448 ml	17.82/l	7.99	
+/tuote/kimppu-kirsikka/7026240153309	Kimppu Kirsikka		6.95/PCE	6.95	
+/tuote/kirsikka-irto/2006612200003	Kirsikka irto		14.88/KG	14.88	
+/tuote/kirsikkatomaatti-irto/2003709000003	Kirsikkatomaatti irto		5.49/KG	5.64	
+/tuote/coop-ananasmurska-taysmehussa-227140-g/7340191147690	Coop ananasmurska täysmehussa 227/140 g		5.71/KG	0.8	
+/tuote/coop-ananaspalat-250-g-pakaste/7340011429203	Coop ananaspalat 250 g pakaste		11.56/KG	2.89	
+/tuote/coop-ananaspalat-ananasmehussa-113-g/7340191190160	Coop ananaspalat ananasmehussa 113 g		7.88/KG	0.89	
+/tuote/valio-ananastaysmehu-1-l/6408430006014	Valio ananastäysmehu 1 l	1000 ml	3.15/l	3.15	
+/tuote/xtra-ananasviipaleet-mehussa-567340g/7340191155671	Xtra ananasviipaleet mehussa 567/340g		3.68/KG	1.25	
+/tuote/coop-ananas-paloina-taysmehussa-227140-g/7340191147713	Coop ananas paloina täysmehussa 227/140 g		6.07/KG	0.85	
+/tuote/coop-merisuolahiutaleet-170g/7340191150416	Coop merisuolahiutaleet 170g		17.59/KG	2.99	
+/tuote/hirven-suolaliha/2001774100000	Hirven suolaliha		69.95/KG	69.95	
+/tuote/liepuskan-suolakinuskipulla/2005280600009	Liepuskan suolakinuskipulla		16.56/KG	1.49	
+/tuote/luomulipstikka-suola/6429830173700	Luomulipstikka suola		8.9/PCE	8.9	
+/tuote/naudan-suolaliha/2004056600007	Naudan suolaliha		44.95/KG	44.95	
+/tuote/poropojat-suolasieni/2005652600002	Poropojat suolasieni		30.5/KG	30.5	
+/tuote/golden-star-370g-mustapippurirouhe/6434800005561	Golden Star 370g Mustapippurirouhe		27.7/KG	10.25	
+/tuote/kotimaista-oregano/6414893388314	Kotimaista oregano		1.48/PCE	1.48	
+/tuote/luomu-oregano/6415151100136	LUOMU OREGANO		2450/KG	2.45	
+/tuote/maustemesta-oregano/6405015005141	MAUSTEMESTA OREGANO		49.92/KG	6.49	
+/tuote/oregano-luomu/6405165000805	Oregano luomu		1.89/PCE	1.89	
+/tuote/oreganoruukku-oksanen/6416581000096	Oreganoruukku Oksanen		8.44/KG	1.9	
+/tuote/coop-kuivattu-oregano-15g/7340191158924	Coop kuivattu oregano 15g		86/KG	1.29	
+/tuote/iso-timjami/6430047720267	Iso timjami		14.85/KG	2.97	
+/tuote/kotimaista-timjami/6414893388260	Kotimaista timjami		1.48/PCE	1.48	
+/tuote/luomu-timjami/6405165000829	Luomu timjami		1.89/PCE	1.89	
+/tuote/timjami-rasia/6430027070269	Timjami rasia		129/KG	2.58	
+/tuote/timjamiruukku-oksanen/6416581000225	Timjamiruukku Oksanen		8.44/KG	1.9	
+/tuote/annikan-timjami-ruukku/6430027070092	Annikan Timjami ruukku		1.65/PCE	1.65	
+/tuote/kotimaista-rosmariini/6414893388369	Kotimaista rosmariini		2.98/PCE	2.98	
+/tuote/rosmariini-ruukku/6430013830419	Rosmariini ruukku		4.4/PCE	4.4	
+/tuote/rosmariiniruukku-oksanen/6416581000140	Rosmariiniruukku Oksanen		17.73/KG	3.99	
+/tuote/annikan-rosmariini-ruukku/6430027070160	Annikan Rosmariini ruukku		4.29/PCE	4.29	
+/tuote/dried-buddy-rosmariinilammasmakkara/2007989200009	Dried Buddy rosmariinilammasmakkara		29.8/KG	29.8	
+/tuote/herkku-rosmariini-ruukussa/6438574198849	Herkku rosmariini ruukussa		3.99/PCE	3.99	
+/tuote/kanelipitko/6416617000243	Kanelipitko		11.76/KG	5.29	
+/tuote/kanelipulla/6416568007209	Kanelipulla		24.8/KG	1.24	
+/tuote/kanelitanko/6410780004527	Kanelitanko		15.53/KG	6.99	
+/tuote/kaneli-canapee/6419679000282	Kaneli-canapee		24.63/KG	7.39	
+/tuote/kanelikieppu-irto/6438574531561	Kanelikieppu irto		27.5/KG	1.65	
+/tuote/kanelimuroleivat-250g/6430042860289	Kanelimuroleivät 250g		31.92/KG	7.98	
+/tuote/jallu-sinappi/6430069740229	Jallu sinappi		44.07/KG	6.17	
+/tuote/kalavaltanen-sinappisilakka/2004768200007	KalaValtanen sinappisilakka		26.9/KG	26.9	
+/tuote/klubin-sinappikastike/0200047352333	Klubin sinappikastike		22/KG	4.4	
+/tuote/lassen-hunajasinappi/6408780000205	Lassen Hunajasinappi		17.83/KG	5.35	
+/tuote/lassen-kinkkusinappi/6408780000359	Lassen Kinkkusinappi		18.4/KG	4.6	
+/tuote/lassen-makkarasinappi/6408780000021	Lassen Makkarasinappi		15.3/KG	4.59	
+/tuote/coop-sitruunamajoneesi-260g/7340191177413	Coop sitruunamajoneesi 260g		7.65/KG	1.99	
+/tuote/kesatryffelimajoneesi-180g/3444930000742	Kesätryffelimajoneesi 180g​		60.56/KG	10.9	
+/tuote/lasses-sinappimajoneesi/6408780000342	Lasses Sinappimajoneesi		15.29/KG	5.35	
+/tuote/majoneesi-poisto/6438574768851	Majoneesi poisto		8/KG	20	
+/tuote/oljypuu-chilimajoneesi/6416677100112	Öljypuu Chilimajoneesi		21.3/KG	6.39	
+/tuote/asema-x-chilimajoneesi/2006802700009	Asema X chilimajoneesi		9.9/KG	9.9	
+/tuote/sokeriton-pitko/6416969000588	SOKERITON PITKO		13.3/KG	5.72	
+/tuote/tiihosen-sokerikorppu/6430018133744	Tiihosen sokerikorppu		21.33/KG	6.4	
+/tuote/voyrinpoika-sokerimunkki/2005626600007	Vöyrinpoika Sokerimunkki		0.79/PCE	0.79	
+/tuote/coop-kidesokeri-1-kg/7340191187856	Coop kidesokeri 1 kg		1.09/KG	1.09	
+/tuote/coop-tomusokeri-250-g/7340191173736	Coop tomusokeri 250 g		2.08/KG	0.52	
+/tuote/aito-hienosokeri-1kg/8710437001700	AITO Hienosokeri 1kg		0.78/KG	0.78	
+/tuote/coop-omenasiiderietikka-250-ml/7340191189065	Coop omenasiiderietikka 250 ml	250 ml	6.76/l	1.69	
+/tuote/coop-punaviinietikka-250-ml/7340191189072	Coop punaviinietikka 250 ml	250 ml	6.36/l	1.59	
+/tuote/coop-valkoviinietikka-250-ml/7340191169999	Coop valkoviinietikka 250 ml	250 ml	6.76/l	1.69	
+/tuote/coop-valkoviinietikka-250-ml/7340191189089	Coop valkoviinietikka 250 ml	250 ml	6.36/l	1.59	
+/tuote/brunneby-omenasiiderietikka-0-5l/7391603509919	Brunneby Omenasiiderietikka 0,5L	500 ml	9.86/l	4.93	
+/tuote/foodin-omenasiiderietikka-luomu-500ml/6430055218091	Foodin Omenasiiderietikka luomu 500ml	500 ml	8.3/l	4.15	
+/tuote/leonardi-balsamico-helmet-50g/8053676823598	Leonardi Balsamico helmet 50g		296.6/KG	14.83	
+/tuote/leonardi-bbq-balsamico-kastike/8053676827220	Leonardi BBQ Balsamico kastike		40.68/KG	8.95	
+/tuote/leonardi-mansikka-balsamico-kastike/8033378344997	Leonardi Mansikka Balsamico kastike		40.68/KG	8.95	
+/tuote/mussini-vaalea-balsamiviinietikka-500ml/8032181047071	Mussini Vaalea balsamiviinietikka 500ml	500 ml	17.9/l	8.95	
+/tuote/brezzo-modenan-balsamico-igp-250ml/8000571071548	Brezzo Modenan balsamico IGP 250ml	250 ml	47.6/l	11.9	
+/tuote/filos-250ml-tumma-balsamico-balsamietikka/6416710510014	Filos 250ml tumma balsamico balsamietikka	250 ml	11.96/l	2.99	
+/tuote/ranskalainen-suklaakakku-pala/2007120000000	Ranskalainen suklaakakku pala		26/KG	2.99	
+/tuote/coop-ranskalaiset-pastillit-150-g/7340191176638	Coop ranskalaiset pastillit 150 g		19.67/KG	2.95	
+/tuote/aaria-65g-ranskanperunamauste-sourcreamandonion/6424800514682	Aaria 65g Ranskanperunamauste Sourcream&Onion		44.46/KG	2.89	
+/tuote/aaria-70g-ranskanperunamauste-grilli/6424800514743	Aaria 70g Ranskanperunamauste Grilli		41.29/KG	2.89	
+/tuote/aaria-75g-ranskanperunamauste-pekoni/6424800514750	Aaria 75g Ranskanperunamauste Pekoni		38.53/KG	2.89	
+/tuote/cambaillou-ranskalainen-maalaisleipa-460g/6416192026355	Cambaillou ranskalainen maalaisleipä 460g		8.43/KG	3.88	
+/tuote/filos-deluxe-240g-appelsiinimarmeladi/6416710150074	Filos Deluxe 240g appelsiinimarmeladi		9.38/KG	2.25	
+/tuote/filos-kalamon-kiveton-oliivi/2007767700004	Filos Kalamon kivetön oliivi		24.9/KG	24.9	
+/tuote/filos-laktoositon-tzatziki-200g/6416710300929	Filos laktoositon tzatziki 200g		11.75/KG	2.35	
+/tuote/filos-neitsytseesamioljy-250-ml/5201049228003	Filos neitsytseesamiöljy 250 ml	250 ml	31/l	7.75	
+/tuote/filos-tahini-seesamitahna-300g/5201049211401	Filos tahini seesamitahna 300g		16.5/KG	4.95	
+/tuote/filos-valkosipulitaytetty-vihrea-oliivi/2007766500001	Filos valkosipulitäytetty vihreä oliivi		21.9/KG	21.9	
+/tuote/juustopatonki/2002379800005	Juustopatonki		17.97/KG	5.75	
+/tuote/juustopatonki/2006355600009	Juustopatonki		7.81/KG	1.25	
+/tuote/juustopatonki/6414170001462	JUUSTOPATONKI		8.75/KG	2.45	
+/tuote/juustopatonki/6430013263859	Juustopatonki		16.75/KG	3.35	
+/tuote/kalkkunapatonki/2006625600005	Kalkkunapatonki		5.95/PCE	5.95	
+/tuote/kanapatonki/2002377400009	Kanapatonki		17.97/KG	5.75	
+/tuote/finnsweet-ruohomunia-275g/6438448007116	Finnsweet Ruohomunia 275g		10.73/KG	2.95	
+/tuote/kananmuna10-kpl-kananmuniavirikehakkimunia/6430035891870	kananmuna+10 kpl kananmunia+virikehäkkimunia		3.82/KG	2.48	
+/tuote/mantymaen-luomukananmuna-m6/6430061110006	Mäntymäen luomukananmuna M6		11.75/KG	4.09	
+/tuote/oinon-kananmunat-10kpl/6429830063704	Oinon kananmunat 10kpl		4.47/KG	2.59	
+/tuote/vapaan-kanan-kananmunia/6430010172970	VAPAAN KANAN KANANMUNIA		3.6/KG	2.09	
+/tuote/daloplast-kananmunaleikkuri-130x90x35-mm/7315340001307	Daloplast kananmunaleikkuri 130x90x35 mm		5.95/PCE	5.95	
+/tuote/coop-leivontasuklaa-valkoinen-100-g/7340191149885	Coop leivontasuklaa valkoinen 100 g		15.4/KG	1.54	
+/tuote/fazer-taloussuklaa-suklaalevy-180g/6416453095021	Fazer Taloussuklaa suklaalevy 180g		21.39/KG	3.85	
+/tuote/foodin-raakasuklaainkivaari-luomu-70g/6430055215335	Foodin Raakasuklaainkivääri luomu 70g		41.29/KG	2.89	
+/tuote/panda-tumma-suklaalevy-145g/6412500002134	Panda tumma suklaalevy 145g		18.55/KG	2.69	
+/tuote/suklaamunkkirinkeli-karamellinmakuinen-70-g/2005466700004	Suklaamunkkirinkeli karamellinmakuinen 70 g		29.71/KG	2.08	
+/tuote/suklaamunkkirinkeli-mansikanmakuinen-70-g/2005466900008	Suklaamunkkirinkeli mansikanmakuinen 70 g		29.71/KG	2.08	
+/tuote/best-in-kaura-kalkkuna-koiran-tuoreruoka-400g/6438019001642	Best-In Kaura-Kalkkuna Koiran Tuoreruoka 400g		6.73/KG	2.69	
+/tuote/best-in-liha-kasvispata-koiran-tuoreruoka-260g/6438019001024	Best-In Liha-kasvispata koiran tuoreruoka 260g		11.35/KG	2.95	
+/tuote/fazer-aito-kauraruoka-2-5dl-kauravalmiste-ruoanlaittoon/6410222010505	Fazer Aito Kauraruoka 2,5dl kauravalmiste ruoanlaittoon	250 ml	4.36/l	1.09	
+/tuote/helppoa-ja-herkullista-kasvispihvi-ja-kermaperuna/2006926800005	Helppoa ja herkullista kasvispihvi ja kermaperuna		11.85/KG	11.85	
+/tuote/piltti-190g-omena-mango-kauraherkku-jalkiruoka-8kk/6417902000245	PILTTI 190g Omena-mango-kauraherkku jälkiruoka 8kk		6.58/KG	1.25	
+/tuote/kantolan-valitut-kaura-and-linssikeksi-kermaviili-ja-sipuli-100g/6410380046132	Kantolan Valitut Kaura & Linssikeksi kermaviili ja sipuli 100g		27.8/KG	2.78	
+# 0 not read
