@@ -42,10 +42,11 @@ export const stems = (names) => [...new Set(names.flatMap((n) => plain(n).replac
 const inBio = (p) => /\bbio\b|gut bio|nur nur natur/.test(p.name);
 const size = (label) => { const [k, v] = label.split(':'); return { jar: /jar|can/.test(k), n: Number(v), u: k === 'g' ? 'g' : k === 'pc' || k === 'bunch' ? 'pc' : 'ml' }; };
 /** nothing in the product's name speaks against it */
-export const suits = (item, p) => !item.not || !new RegExp(item.not).test(plain(p.slug));
+export const suits = (item, p) => item.pin ? new RegExp(item.pin).test(p.slug) : !item.not || !new RegExp(item.not).test(plain(p.slug));
 /** finds the product an old price came from: same pack, right word, almost the same price */
 export function find(item, col, list) {
   const [, label, base] = item.sell[col], s = size(label), st = stems(item.names);
+  if (item.pin && col === 0) return list.find((p) => suits(item, p)) ?? null;
   const fit = list.filter((p) => { const n = plain(p.slug); return suits(item, p) && st.some((w) => n.includes(w)) && Math.abs(p.price / base - 1) <= (s.jar ? 0.004 : 0.12) && (s.jar || s.u === 'pc' || p.packs.some(([v, u]) => u === s.u && Math.abs(v / s.n - 1) < 0.02)) && (col === 2 ? inBio(p) || Math.abs(p.price - base) < 0.005 : true); });
   const cost = (p) => Math.abs(p.price - base) * 10 + (col === 0 && inBio(p) ? 1 : 0) - st.filter((w) => plain(p.slug).includes(w)).length * 0.5 + p.slug.length / 200;
   return fit.sort((a, b) => cost(a) - cost(b))[0] ?? null;

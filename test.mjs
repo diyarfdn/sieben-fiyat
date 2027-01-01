@@ -27,3 +27,11 @@ test('a day later: the tracked product moves, the rest follows the index', () =>
   const d = build(basis, [], cpi, '2027-04-25', b.map); assert.equal(d.file.p.mozzarella[0][1], 'AS~');
   const wild = build(basis, products(PAGE.replace('0,89', '9,89')), cpi, '2027-02-26', b.map); assert.equal(wild.file.p.mozzarella[0][0], 0.95);
 });
+
+test('a word alone is not enough, and a product looked up by hand is taken as it is', () => {
+  const P = (slug, price, packs) => ({ id: slug, slug, name: slug.replace(/-/g, ' '), price, packs });
+  const speck = { names: ['Schinkenwürfel'], not: 'salat|wuerst', sell: [['', 'g:250', 1.99, 'AS']] };
+  assert.equal(find(speck, 0, [P('landbeck-schinken-bockwuerstchen-250-g', 1.99, [[250, 'g']])]), null);
+  const mayo = { names: ['Mayonnaise'], pin: '^delikato-mayonnaise-500-ml', sell: [['', 'g:500', 1.69, 'AS']] };
+  assert.equal(find(mayo, 0, [P('heinz-mayonnaise-800-ml', 1.69, []), P('delikato-mayonnaise-500-ml', 1.99, [[500, 'ml']])]).price, 1.99);
+});
