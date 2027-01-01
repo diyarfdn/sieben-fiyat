@@ -15,5 +15,7 @@ export function page(t) {
   else if (t.includes('product-details__')) { const a = t.indexOf('product-details__buying-area'), d = t.slice(Math.max(0, a), a + 9000), q = (re) => { const m = re.exec(d); return m ? strip(m[1]) : ''; }; size = q(/unit-of-measurement">([\s\S]*?)<\/span>/); unit = q(/comparison-price"?[^>]*>([\s\S]*?)<\/(?:span|p)>/); was = num(q(/<del[^>]*>([\s\S]*?)<\/del>/)); price ??= num(q(/base-price__(?:regular|discounted)[^>]*>([\s\S]*?)<\/(?:ins|span)>/)); }
   else if (/"comparisonPrice":/.test(t)) { const c = num(/"comparisonPrice":([\d.]+)/.exec(t)?.[1]), u = /"comparisonUnit":"(\w+)"/.exec(t)?.[1]; price = num(/"comparisonUnit":"\w+","price":([\d.]+)/.exec(t)?.[1]) ?? price; unit = `${c}/${u === 'KGM' ? 'kg' : u === 'LTR' ? 'l' : u}`; if (c && price && /KGM|LTR/.test(u)) size = `${Math.round((price / c) * 1000)} ${u === 'KGM' ? 'g' : 'ml'}`; name = h1 || name; }
   else unit = strip(/(?:per|pr\.?)\s*(?:kg|l|stk)|[\d.,]+\s*(?:kr|€|\$)?\s*\/\s*(?:kg|l|lb|oz)\b/i.exec(t.replace(/<script[\s\S]*?<\/script>/g, ''))?.[0] ?? '');
+  // the line under the name: "120 g, Blue Dragon"
+  if (!size) size = g(/<h1[^>]*>[\s\S]{0,400}?<\/h1>(?:\s*<div[^>]*>\s*<\/div>)*\s*<p[^>]*>([\s\S]{0,160}?)<\/p>/) || g(/"packageSize":"([^"]{1,60})"/) || g(/package-size[^>]*>([\s\S]{0,120}?)<\//) || g(/\\"packageSize\\":\\"([^"\\]{1,60})/);
   return { name, size, unit, price, was: was && price && was > price ? was : null };
 }
