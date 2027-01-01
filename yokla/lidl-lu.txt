@@ -1,0 +1,44 @@
+www.lidl.lu 817 218
+https://www.lidl.lu/h/fruits-legumes/h10071012
+https://www.lidl.lu/h/aliments-surgeles-aliments-congeles/h10071049
+https://www.lidl.lu/h/poissons-et-fruits-de-mer/h10071050
+https://www.lidl.lu/h/fruits/h10095592
+https://www.lidl.lu/h/legumes/h10095593
+https://www.lidl.lu/h/viande-volaille/h10095752
+https://www.lidl.lu/h/viande-de-boeuf/h10095754
+https://www.lidl.lu/h/viande-de-porc/h10095755
+https://www.lidl.lu/h/viande-d-agneau/h10095756
+https://www.lidl.lu/h/autres-viandes/h10095757
+https://www.lidl.lu/h/substituts-de-viande/h10095759
+https://www.lidl.lu/h/fromages-produits-laitiers-oeufs/h10095761
+https://www.lidl.lu/h/lait-et-creme/h10096075
+https://www.lidl.lu/h/fromage/h10096077
+https://www.lidl.lu/h/du-pain-frais/h10096088
+https://www.lidl.lu/h/petits-pains-et-viennoiseries/h10096090
+https://www.lidl.lu/h/epicerie/h10096095
+https://www.lidl.lu/h/conserves-de-fruits-et-legumes/h10096100
+https://www.lidl.lu/h/conserves-de-viande-et-de-poisson/h10096102
+https://www.lidl.lu/h/salades-fruits-et-antipasti-a-emporter/h10096150
+https://www.lidl.lu/h/pizzas-et-snacks-surgeles/h10096197
+https://www.lidl.lu/h/plats-cuisines-surgeles/h10096201
+https://www.lidl.lu/h/poissons-et-fruits-de-mer-surgeles/h10096202
+https://www.lidl.lu/h/fruits-et-legumes-surgeles/h10096203
+https://www.lidl.lu/h/viande-et-volaille-surgelees/h10096204
+https://www.lidl.lu/h/bonbons-et-bonbons-gelifies-aux-fruits/h10096208
+https://www.lidl.lu/h/fruits-secs-et-noix/h10096210
+https://www.lidl.lu/h/jus-de-fruits/h10096233
+https://www.lidl.lu/h/aliments-pour-bebes-et-lait-en-poudre/h10096284
+https://www.lidl.lu/h/nourriture-pour-poissons/h10103234
+PAGE https://www.lidl.lu/h/fromages-produits-laitiers-oeufs/h10095761 304379
+
+8374%2F10095761",{"type":125,"filter":135,"sort":131,"categoryPath":122,"pageId":136},{},"10068374\u002F10095761",{"code":138,"label":139,"url":140,"link":141},"price","Prix par ordre croissant","\u002Fq\u002Fapi\u002Fcategory\u002Fh\u002Ffromages-produits-laitiers-oeufs\u002Fh10095761?assortment=LU&locale=fr_LU&version=v2.0.0&sort=price&pageId=10068374%2F10095761",{"type":125,"filter":142,"sort":138,"categoryPath":1
+---
+gory":310,"cutoutimageV2":311,"dealOfDay":312,"designTheme":304,"disclaimers":313,"displayFreeDelivery":104,"energyLabels":318,"erpNumber":300,"flashSales":104,"fullTitle":319,"gs1Attributes":320,"guaranteeLabels":321,"havingPrice":5,"havingThreesixty":104,"havingVideos":104,"highlightedSeals":263,"ians":322,"image":324,"image_V1":325,"isLidlGiftCard":104,"isUsedProduct":104,"itemId":327,"imageList":328,"imageList_V1
+---
+ftCard":104,"isUsedProduct":104,"itemId":327,"imageList":328,"imageList_V1":329,"keyfacts":331,"lidlPlus":336,"multipack":104,"online":104,"preventSelling":104,"price":337,"productId":327,"productType":345,"productOrigin":346,"quickAddToCart":104,"regionsPrices":347,"ribbons":348,"renderedTs":349,"seals":350,"stockAvailability":351,"store":5,"title":333,"timezoneId":361,"zones":362,"relevancyScore":363,"keywordScore"
+---
+y":326},"Carton de crème UHT Milbona avec au moins 30% de matière grasse, 200g",10002192,[324],[330],{"image":324,"accessibility":326},{"analyticsCategory":310,"fullTitle":319,"moreDetails":332,"title":333,"wonCategoryPrimary":334,"wonCategoryPrimaryPath":335},"Plus de détails sur le produit","Crème fraîche","Mondes de besoins\u002FFood et Near Food\u002FFromages, produits laitiers et œufs\u002FLait et crème","0\u002
+---
+3910",[],{"currencyCode":338,"currencyCodeSecond":339,"currencySymbol":257,"currencySymbolSecond":339,"hasStar":104,"hasVat":104,"oldPrice":263,"packaging":340,"price":342,"priceTheme":343,"specialTaxes":344,"variantsHaveDifferentPrices":104},"EUR","",{"text":341},"200 ml",0.76,"white_red",[],"RETAIL","progress_event",{},[],1793609170,[],{"availabilityIndicator":263,"badgeInfo":352,"badgeInfoV2":357,"onlineAvailable"
+---
+gory":310,"cutoutimageV2":381,"dealOfDay":382,"designTheme":304,"disclaimers":383,"displayFreeDelivery":104,"energyLabels":386,"erpNumber":375,"flashSales":104,"fullTitle":387,"gs1Attributes":388,"guaranteeLabels":389,"havingPrice":5,"havingThreesixty":104,"havingVideos":104,"highlightedSeals":263,"ians":390,"image":392,"image_V1":393,"isLidlGiftCard":104,"isUsedProduct":104,"itemId":395,"imageList":396,"imageList_V1

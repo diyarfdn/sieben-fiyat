@@ -1,0 +1,71 @@
+https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/c/L2020 200 163661
+{"name":"Bacalao desmigado salado MSC Selección de Dia 250 g","size":"","unit":"","price":5.99,"was":null}
+
+        {
+  "@context": "http://schema.org",
+  "@type": "ItemList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "item": {
+        "@type": "Product",
+        "image": "https://www.dia.es/product_images/263686/263686_ISO_0_ES.jpg",
+        "name": "Salmón ahumado noruego Dia Selección Mundial 100 g",
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStock",
+          "price": 3.69,
+          "priceCurrency": "EUR"
+        }
+      },
+      "position": 1,
+      "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/263686"
+    },
+    {
+      "@type": "ListItem",
+      "item": {
+        "@type": "Product",
+        "image": "https://www.dia.es/product_images/302187/302187_ISO_0_ES.jpg",
+        "name": "Salmón ahumado reducido en sal Dia Selección Mundial 100 g",
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStock",
+          "price": 3.7,
+          "priceCurrency": "EUR"
+        }
+      },
+      "position": 2,
+      "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/302187"
+    },
+    {
+      "@type": "ListItem",
+      "item": {
+        "@type":
+=====
+humado noruego Dia Selección Mundial 100 g", "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "price": 3.69, "priceCurrency": "EUR" } }, "position": 1, "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/263686" }, { "@type": "ListItem", "item": { "@type": "Product", 
+---
+educido en sal Dia Selección Mundial 100 g", "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "price": 3.7, "priceCurrency": "EUR" } }, "position": 2, "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/302187" }, { "@type": "ListItem", "item": { "@type": "Product", "
+---
+e": "Trucha ahumada Dia Mari Marinera 80 g", "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "price": 2.99, "priceCurrency": "EUR" } }, "position": 3, "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/233894" }, { "@type": "ListItem", "item": { "@type": "Product", 
+---
+a Selección Mundial 2 x 125 g", "offers": { "@type": "AggregateOffer", "availability": "https://schema.org/InStock", "highPrice": 8.99, "lowPrice": 7.19, "priceCurrency": "EUR" } }, "position": 4, "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/311362" }, { "@type": "ListItem", "item": { 
+---
+ vinagre con ajo y perejil Arteiñaki 250 g", "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "price": 5.59, "priceCurrency": "EUR" } }, "position": 5, "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/308655" }, { "@type": "ListItem", "item": { "@type": "Product", 
+---
+ones en vinagre MSC Dia Mari Marinera 80 g", "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "price": 2.39, "priceCurrency": "EUR" } }, "position": 6, "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/267319" }, { "@type": "ListItem", "item": { "@type": "Product", 
+---
+": "Filetes de sardina anchoada Kiele 50 g", "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "price": 1.99, "priceCurrency": "EUR" } }, "position": 7, "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/181667" }, { "@type": "ListItem", "item": { "@type": "Product", 
+---
+me": "Huevas de Islandia negras Royal 50 g", "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "price": 2.09, "priceCurrency": "EUR" } }, "position": 8, "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/179044" }, { "@type": "ListItem", "item": { "@type": "Product", 
+---
+e": "Salmón ahumado en dados Skandia 100 g", "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "price": 3.99, "priceCurrency": "EUR" } }, "position": 9, "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/308085" }, { "@type": "ListItem", "item": { "@type": "Product", 
+---
+e": "Gilda de anchoa doble Arteiñaki 100 g", "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "price": 3.32, "priceCurrency": "EUR" } }, "position": 10, "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/308615" }, { "@type": "ListItem", "item": { "@type": "Product", 
+---
+aceite de oliva Dia Mari Marinera 3 x 25 g", "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "price": 2.99, "priceCurrency": "EUR" } }, "position": 11, "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/293674" }, { "@type": "ListItem", "item": { "@type": "Product", 
+---
+ en aceite de oliva Dia Mari Marinera 50 g", "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "price": 3.65, "priceCurrency": "EUR" } }, "position": 12, "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/184569" }, { "@type": "ListItem", "item": { "@type": "Product", 
+---
+eite de girasol alto oleico Consorcio 23 g", "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "price": 2.45, "priceCurrency": "EUR" } }, "position": 13, "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/303326" }, { "@type": "ListItem", "item": { "@type": "Product", 
+---
+Anchoas en aceite de girasol Caprimar 52 g", "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "price": 2.09, "priceCurrency": "EUR" } }, "position": 14, "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/264138" }, { "@type": "ListItem", "item": { "@type": "Product", 

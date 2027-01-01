@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: */checkout*
+Disallow: */404
+Disallow: */mon-compte
+User-agent: Googlebot-image
+Disallow:

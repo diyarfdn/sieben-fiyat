@@ -1,0 +1,33 @@
+https://spesaonline.conad.it/c/frutta-e-verdura--01 200 924205
+{"name":"Frutta e verdura","size":"","unit":"per l","price":null,"was":null}
+
+            {"@context":"https://schema.org","@type":"Organization","name":"Conad Spesa Online","url":"https://spesaonline.conad.it","logo":"https://spesaonline.conad.it/assets/icons/base/logo-mobile.svg","contactPoint":[{ "@type": "ContactPoint",    "telephone": "800 740 495",    "contactType": "customer service"  }],"sameAs":["https://www.facebook.com/Conad/","https://twitter.com/conad","https://www.youtube.com/channel/UC0pjS6lNq1yvANCAMEpFnPQ","https://www.instagram.com/conad"]}
+        
+=====
+ <script src="//assets.adobedtm.com/000568e69018/d3ec41272f7a/launch-ced757a2ab1b.min.js"></script> <title>Frutta e Verdura di Stagione in vendita online | Conad</title> <meta name="description" property="description" content="Scopri subito l&#39;assortimento di Frutta e Verdura di Conad: spesa online a domicilio o ritiro in negozio? Scegli il servizio che preferisci!"/> <l
+---
+ Conad: spesa online a domicilio o ritiro in negozio? Scegli il servizio che preferisci!"/> <link rel="canonical" href="https://spesaonline.conad.it/c/frutta-e-verdura--01"/> <meta name="robots" content="noindex"/> <meta name="og:title" property="og:title" content="Frutta e Verdura di Stagione in vendita online"/> <meta name="og:description" property="og:description" content="Scopri subito l&#39;assortimento di Fru
+---
+e a domicilio o ritiro in negozio? Scegli il servizio che preferisci!"/> <meta name="og:url" property="og:url" content="https://spesaonline.conad.it/c/frutta-e-verdura--01"/> <meta name="og:type" property="og:type" content="category"/> <meta name="og:image" property="og:image" content="https://spesaonline.conad.it/assets/categories/01/main.png/renditions/originwp.webp?_u=06a8fbedf9af03a7f2dd5bb1216832fc8d4041a7"/> <m
+---
+egories/01/main.png/renditions/originwp.webp?_u=06a8fbedf9af03a7f2dd5bb1216832fc8d4041a7"/> <meta name="og:image:alt" property="og:image:alt" content="Frutta e Verdura di Stagione in vendita online"/> <meta name="twitter:card" content="summary"/> <link rel="icon" type="image/vnd.microsoft.icon" href="/etc.clientlibs/conad-ecommerce/clientlibs/clientlib-resources/resources/favicons/favicon.ico"/> 
+---
+ <a data-target="01" href="javascript:;" onclick="Header.showSubcatDesktop(this)"> Frutta e verdura </a> </li> <li class="cat"> <a data-target="02" href="javascript:;" onclick="H
+---
+ropdown-nav subcatList uk-animation-slide-left-small "> <li class="all"><a onclick="Header.trackFirstLevel(this)" href="/c/frutta-e-verdura--01">Frutta e verdura</a></li> <li><a onclick="Header.trackSecondLevel(this)" href="/c/frutta-fresca--0101">Frutta fresca</a></li> 
+---
+/frutta-secca--0102">Frutta secca</a></li> <li><a onclick="Header.trackSecondLevel(this)" href="/c/verdura-fresca--0103">Verdura fresca</a></li> <li><a onclick="Header.trackSecondLevel(this)" href="/c/semi-alimentari--0104">Semi</a></li> 
+---
+ <a data-target="01" href="#" class="item uk-flex uk-flex-middle" onclick="Header.showSecondSubmenu(this)"> <div class="label">Frutta e verdura</div> <i class="icon-chevron-right uk-margin-auto-left"></i> </a> <a data-target="02" href="#" class="item uk-flex uk-flex-middle" onclick="Header.showSecondSubmenu(this)"> 
+---
+<div data-target="01" class="menu-container uk-hidden category-second-submenu block-minibanner-promozioni"> <h4 class="category-title">Frutta e verdura</h4> <div class="category-menu"> <a href="/c/frutta-e-verdura--01" onclick="Header.trackFirstLevel(this)" class="item all-item uk-flex uk-flex-middle"> <div class="label">Frutta e verdura</div
+---
+ <div class="label">Frutta secca</div> </a> <a href="/c/verdura-fresca--0103" onclick="Header.trackSecondLevel(this)" class="item uk-flex uk-flex-middle"> <div class="label">Verdura fresca</div> </a> 
+---
+="uk-breadcrumb"> <li><a href="/home"> Home </a></li> <li><span href="/c/frutta-e-verdura--01"> Frutta e verdura </span></li> </ul> </div> </div></div> <div class="listing-header uk-width-1-1 uk-width-3-5@xl"> <h1 class="header-title">Frutta e verdura</h
+---
+h1> <div class="header-desc"> <p>Scopri il nostro <strong>assortimento online di frutta e verdura di stagione</strong> e lasciati incantare dal reparto ortofrutta di Conad: la spesa online non è mai stata così... &#34;Freschissima&#34;!</p> </div> <a href="#learn-more" class="link-approfondisci" uk-scroll="offset: 7
+---
+ <div class="swiper-slide"> <div nkPage="CardCategory" class="component-CardCategory"> <a href="/c/verdura-fresca--0103" class="uk-card uk-card-body uk-flex uk-flex-middle" onclick="Listinglevel1.sendAnalytics('ctaScopriCategoria', this)"> <div class="image"> <img class="primary-img" data-src="https://spesaonline.conad.it/assets/categori
+---
+nline.conad.it/assets/categories/01/03/left.svg?_u=6201b1c6473ace43d3f8dd1b223d30118a0f983b" alt="image-left" uk-img/> </div> <div class="text">Verdura fresca</div> </a> </div> </div> <div class="swiper-slide"> <div nkPage="CardCategory" class="component-CardCategory"> <a href="/c/semi-alimentari-

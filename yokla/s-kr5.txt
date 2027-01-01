@@ -1,0 +1,11 @@
+200 User-agent: Googlebot
+Allow: /cart/v1/cart
+Allow: /search/v4/sites/market/normal-search
+Allow: /search/v4/sites/beauty/normal-search
+Allow: /collection/v2/home/product-categories/
+Allow: /collection/v2/home/sites/market/product-categories/
+Allow: /collection/v2/home/sites/beauty/product-categories/
+Allow: /collection/v2/home/product-collections/
+Allow: /collection/v2/home/sites/market/product-collections/
+Allow: /collection/v2/home/sites/beauty/product-collections/
+Allow: /collection/v2/home/pro

@@ -1,0 +1,16 @@
+/ilgigante/sitemap.xml
+/sole365/sitemap.xml
+/spesa-online/sitemap.xml
+/familanordest/sitemap.xml
+/italmark/sitemap.xml
+/famila/sitemap.xml
+/familacentro/sitemap.xml
+/familaadriatica/sitemap.xml
+/familanord/sitemap.xml
+/dok/sitemap.xml
+/familasud/sitemap.xml
+/galassia/sitemap.xml
+/pan/sitemap.xml
+/emi/sitemap.xml
+/emisfero/sitemap.xml
+/mercato/sitemap.xml
