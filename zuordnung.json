@@ -593,12 +593,6 @@
   "price": 2.99,
   "day": "2027-01-01"
  },
- "speck.0": {
-  "id": "000000000000330686",
-  "slug": "landbeck-schinken-bockwuerstchen-5-stueck-250-g",
-  "price": 1.99,
-  "day": "2027-01-01"
- },
  "sgulasch.0": {
   "id": "000000000000211993",
   "slug": "meine-metzgerei-gulasch-vom-schwein-500-g",
@@ -629,12 +623,6 @@
   "price": 1.29,
   "day": "2027-01-01"
  },
- "trockentomaten.0": {
-  "id": "000000000211994001",
-  "slug": "cucina-pizzateig-mit-tomatensosse-600-g-classic",
-  "price": 1.99,
-  "day": "2027-01-01"
- },
  "pesto.0": {
   "id": "000000000603835002",
   "slug": "cucina-pesto-190-g-genovese",
@@ -650,12 +638,6 @@
  "zimt.0": {
   "id": "000000000000710971",
   "slug": "le-gusto-zimt-68-g",
-  "price": 0.99,
-  "day": "2027-01-01"
- },
- "meerrettich.0": {
-  "id": "000000000640711004",
-  "slug": "almette-frischkaese-fass-150-g-meerrettich",
   "price": 0.99,
   "day": "2027-01-01"
  },
@@ -687,6 +669,60 @@
   "id": "000000000000186912",
   "slug": "back-family-trockenbackhefe-42-g",
   "price": 0.49,
+  "day": "2027-01-01"
+ },
+ "baguette.0": {
+  "id": "000000000000334712",
+  "slug": "meine-backwelt-rustikales-baguette-250-g",
+  "price": 0.49,
+  "day": "2027-01-01"
+ },
+ "sahne.0": {
+  "id": "000000000000555154",
+  "slug": "milsani-schlagsahne-200-g",
+  "price": 0.89,
+  "day": "2027-01-01"
+ },
+ "speck.0": {
+  "id": "000000000665190004",
+  "slug": "cucina-gourmet-tortelloni-250-g-rohschinken",
+  "price": 1.79,
+  "day": "2027-01-01"
+ },
+ "bandnudeln.0": {
+  "id": "000000000000489111",
+  "slug": "landfreude-bandnudeln-500-g",
+  "price": 1.19,
+  "day": "2027-01-01"
+ },
+ "trockentomaten.0": {
+  "id": "000000000193981010",
+  "slug": "gourmet-finest-cuisine-pesto-190-g-tomate-burrata",
+  "price": 1.99,
+  "day": "2027-01-01"
+ },
+ "senf.0": {
+  "id": "000000000000194108",
+  "slug": "delikato-delikatess-senf-mittelscharf-200-ml",
+  "price": 0.59,
+  "day": "2027-01-01"
+ },
+ "meerrettich.0": {
+  "id": "000000000193921001",
+  "slug": "delikato-meerrettich-tafel-meerrettich-190-g",
+  "price": 0.99,
+  "day": "2027-01-01"
+ },
+ "ketchup.0": {
+  "id": "000000000000575313",
+  "slug": "delikato-tomaten-ketchup-500-ml",
+  "price": 0.89,
+  "day": "2027-01-01"
+ },
+ "mayo.0": {
+  "id": "000000000000706943",
+  "slug": "delikato-mayonnaise-500-ml",
+  "price": 1.69,
   "day": "2027-01-01"
  }
 }
