@@ -1,20 +1,21 @@
 2027-01-01
-at: 49 of 49 read
-au: 157 of 157 read
-be: 117 of 117 read
-ca: 0 of 170 read
-ca: 403 https://www.realcanadiansuperstore.ca/en/food/fruits-vegetables/c/28000
-ch: 128 of 128 read
-dk: 163 of 163 read
-es: 113 of 113 read
-fi: 146 of 146 read
-fr: 109 of 109 read
-gb: 148 of 148 read
-ie: 154 of 154 read
-it: 61 of 61 read
-lu: 117 of 117 read
-nl: 146 of 146 read
-no: 152 of 152 read
-se: 176 of 176 read
-tr: 305 of 305 read
-us: 157 of 157 read
+at: 186 of 186 read
+au: 189 of 189 read
+be: 137 of 137 read
+ca: 164 of 165 read, 1 not found
+ch: 159 of 159 read
+dk: 161 of 161 read
+es: 170 of 170 read
+fi: 178 of 178 read
+fr: 178 of 178 read
+gb: 165 of 170 read, 5 not found
+ie: 169 of 170 read, 1 not found
+it: 161 of 161 read
+jp: 55 of 67 read, 12 not found
+lu: 189 of 189 read
+nl: 184 of 184 read
+no: 180 of 180 read
+se: 195 of 195 read
+sg: 156 of 156 read
+tr: 298 of 298 read
+us: 177 of 177 read
