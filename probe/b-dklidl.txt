@@ -1,0 +1,29 @@
+robots 200 User-agent: *
+Disallow: /q/search?id=*
+Disallow: /cc.js*
+Disallow: /1*
+Disallow: /2*
+Disallow: /3*
+Disallow: /4*
+Disallow: /5*
+Disallow: /6*
+Disallow: /7*
+Disallow: /8*
+Disallow: /9*
+Disallow: /cdn/assets/cwv/
+
+Sitemap: https://www.lidl.dk/static/sitemap.xml
+
+map https://www.lidl.dk/static/sitemap.xml 200 3 https://www.lidl.dk/p/export/DK/da/product_sitemap.xml.gz https://www.lidl.dk/explore/assets/s/pages_da-DK_dk.xml.gz
+map https://www.lidl.dk/p/export/DK/da/product_sitemap.xml.gz 200 268 https://www.lidl.dk/p/sportyfeel-proteinpulver/p11000044 https://www.lidl.dk/p/sportyfeel-clear-whey/p11000045
+map https://www.lidl.dk/s/da-DK/findbutik/sitemap.xml 200 202 https://www.lidl.dk/s/ https://www.lidl.dk/s/da-DK/findbutik/
+products 268
+
+PAGE https://www.lidl.dk/p/crivit-traeningselastikker/p11083650 200 403640
+["price"\s*:] ","currency":"DKK","copyrightTax":null,"energyClass":null,"tradeType":"retail","environmentTax":null,"forwardingSurcharge":null,"id":"11083650","listId":null,"listName":null,"name":"Træningselastikker","netPrice":null,"parentId":null,"position":null,"price":40,"productDeliveryTime":null,"quantity":null,"ranking":null,"ratingAverage":null,"sapId":null,"shippingCostHomeDeliveryCharge":null,"shippingCostHomeDeliveryXlCharge":null,"shippingCostParcelShopDeliveryCharge":null,"shippingCostParcelLockerDeliveryCharge":null,"status":"main-product","type":"v_pdp","variantId":null,"variantGroupId":null,"variantAttributes":null}</script> <link rel="stylesheet" type="text/css" href="https://asset.schwarz
+
+PAGE https://www.lidl.dk/p/neophos-opvasketabs/p11255575 200 351295
+["price"\s*:] 0","currency":"DKK","copyrightTax":null,"energyClass":null,"tradeType":"retail","environmentTax":null,"forwardingSurcharge":null,"id":"11255575","listId":null,"listName":null,"name":"Opvasketabs","netPrice":null,"parentId":"11255575","position":null,"price":79,"productDeliveryTime":null,"quantity":null,"ranking":null,"ratingAverage":null,"sapId":null,"shippingCostHomeDeliveryCharge":null,"shippingCostHomeDeliveryXlCharge":null,"shippingCostParcelShopDeliveryCharge":null,"shippingCostParcelLockerDeliveryCharge":null,"status":"main-product","type":"v_pdp","variantId":"11255575001","variantGroupId":null,"variantAttributes":"(P_ART|power essential 70 stk.)"}</script> <link rel="stylesheet" type=
+
+PAGE https://www.lidl.dk/p/solevita-smoothie-med-mango-passionsfrugt-appelsin/p11332615 200 386976
+["price"\s*:] yrightTax":null,"energyClass":null,"tradeType":"retail","environmentTax":null,"forwardingSurcharge":null,"id":"11332615","listId":null,"listName":null,"name":"Smoothie med mango-passionsfrugt-appelsin","netPrice":null,"parentId":null,"position":null,"price":null,"productDeliveryTime":null,"quantity":null,"ranking":null,"ratingAverage":null,"sapId":null,"shippingCostHomeDeliveryCharge":null,"shippingCostHomeDeliveryXlCharge":null,"shippingCostParcelShopDeliveryCharge":null,"shippingCostParcelLockerDeliveryCharge":null,"status":"main-product","type":"p_pdp","variantId":null,"variantGroupId":null,"variantAttributes":null}</script> <link rel="stylesheet" type="text/css" href="https://asset.schwa

@@ -1,0 +1,32 @@
+robots 200 User-agent: *
+Disallow: /company/live-event.aspx
+Disallow: /company/mobile-alerts.aspx
+Disallow: /health/pharmacy/prescription-refills/prescription-refills.aspx
+Disallow: /health/pharmacy/prescription-refills/refills-prescription.aspx
+Disallow: /shop/coupons/vendor-test.aspx
+Disallow: /resources/saver-fuel.aspx
+Disallow: /grocery/search
+Disallow: /grocery/search*
+Disallow: /meal-solutions/
+Disallow: /aisles-online/p/4117014
+Disallow: /aisles-online/search
+Disallow: /aisles-online/search*
+Disallow: /aisles-online/collections/17284
+Disallow: /*/login
+Disallow: /*/api/auth/
+
+Sitemap: https://www.hy-vee.com/sitemap.xml
+
+map https://www.hy-vee.com/sitemap.xml 200 7 https://www.hy-vee.com/sitemap-company.xml https://www.hy-vee.com/sitemap-curated.xml
+map https://www.hy-vee.com/sitemap-company.xml 200 922 https://www.hy-vee.com/corporate/ https://www.hy-vee.com/corporate/appetizers-heating-instructions/
+map https://www.hy-vee.com/sitemap-curated.xml 200 114 https://www.hy-vee.com/ https://www.hy-vee.com/deals
+map https://www.hy-vee.com/sitemap-locations.xml 200 298 https://www.hy-vee.com/stores/1007 https://www.hy-vee.com/stores/1009
+products 1
+
+PAGE https://www.hy-vee.com/corporate/news-events/promotions/shop-hstv-giveaway-sweepstakes/ 200 45766
+
+
+PAGE https://www.hy-vee.com/corporate/news-events/promotions/shop-hstv-giveaway-sweepstakes/ 200 45766
+
+
+PAGE https://www.hy-vee.com/corporate/news-events/promotions/shop-hstv-giveaway-sweepstakes/ 200 45766

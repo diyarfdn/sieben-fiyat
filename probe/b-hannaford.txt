@@ -1,0 +1,60 @@
+robots 200 # ==========================================
+# GROUP 0: Ad Crawlers (HIGH PRIORITY)
+# Strategy: Full access for landing page evaluation, rendering, and scoring
+# ==========================================
+
+User-agent: AdsBot-Google
+User-agent: AdsBot-Google-Mobile
+User-agent: AdIdxBot
+
+# Give Ad Bots full access to ensure proper rendering and evaluation
+Disallow:
+
+Allow: /
+
+# ==========================================
+
+# GROUP 1: AI / Answer Engine Crawlers
+
+# Strategy: Allow curated public content
+
+# Do not include: Disallow product ID pages that are linked from the best price buttons,
+# but keep it in Google Storebot for the Google Merchant Crawler
+
+# ==========================================
+
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+Allow: /groceries/
+Allow: /savings/
+Allow: /pharmacy/
+Allow: /pages/
+Disallow: /product/
+Disallow: /product-search/
+Disallow: /browse-aisles/
+Disallow: /*returnurl=
+Disallow: /*searchRef=
+
+
+# ==========================================
+
+# GROUP 2: Traditional Search Engines
+
+# Strategy: Full SEO crawl with technical restrictions
+
+# =========================================
+map https://hannaford.com/groceries/sitemap.xml 200 6 https://hannaford.com/groceries/sitemaps/products-0.xml https://hannaford.com/groceries/sitemaps/products-1.xml
+map https://hannaford.com/groceries/sitemaps/products-0.xml 200 10000 https://hannaford.com/groceries/product/reynolds-wrap-aluminum-foil-12-inch-wide-30-sq-ft/230 https://hannaford.com/groceries/product/reynolds-wrap-aluminum-foil-12-inch-wide-75-sq-ft/231
+products 10000
+
+PAGE https://hannaford.com/groceries/product/ghirardelli-milk-chocolate-baking-morsel-chips-11-5-oz-bag/29650 200 161615
+["price"\s*:] .com/groceries/product/ghirardelli-milk-chocolate-baking-morsel-chips-11-5-oz-bag/29650#BreadcrumbList"},{"@type":"Product","name":"Ghirardelli Milk Chocolate Baking Morsel Chips","offers":{"@type":"Offer","availability":"https://schema.org/InStock","price":"5.99","priceCurrency":"USD","url":"https://hannaford.com/groceries/product/ghirardelli-milk-chocolate-baking-morsel-chips-11-5-oz-bag/29650","seller":{"@type":"GroceryStore","@id":"https://hannaford.com/groceries/#GroceryStore","name":"Hannaford"},"priceValidUntil":"2026-12-31","itemCondition":"https://schema.org/NewCondition"},"brand":{"@type":"Brand","name":"Ghirardelli","@id":"https://www.wikidata.org/wiki/Q29370762","sameAs":["https:
+
+PAGE https://hannaford.com/groceries/product/hillshire-farm-oven-roasted-turkey-breast-ultra-thin-sliced-family-size-16-oz-tub/155196 200 156510
+["price"\s*:] d-turkey-breast-ultra-thin-sliced-family-size-16-oz-tub/155196#BreadcrumbList"},{"@type":"Product","name":"Hillshire Farm Oven Roasted Turkey Breast Ultra Thin Sliced Family Size","offers":{"@type":"Offer","availability":"https://schema.org/InStock","price":"8.49","priceCurrency":"USD","url":"https://hannaford.com/groceries/product/hillshire-farm-oven-roasted-turkey-breast-ultra-thin-sliced-family-size-16-oz-tub/155196","seller":{"@type":"GroceryStore","@id":"https://hannaford.com/groceries/#GroceryStore","name":"Hannaford"},"priceValidUntil":"2026-12-31","itemCondition":"https://schema.org/NewCondition"},"brand":{"@type":"Brand","name":"Hillshire Farm","@id":"https://www.wikidata.org/wiki/Q
+
+PAGE https://hannaford.com/groceries/product/delallo-imported-potato-gnocchi-16-oz-box/205798 200 142937
+["price"\s*:] n":3}],"@id":"https://hannaford.com/groceries/product/delallo-imported-potato-gnocchi-16-oz-box/205798#BreadcrumbList"},{"@type":"Product","name":"DeLallo Imported Potato Gnocchi","offers":{"@type":"Offer","availability":"https://schema.org/InStock","price":"2.99","priceCurrency":"USD","url":"https://hannaford.com/groceries/product/delallo-imported-potato-gnocchi-16-oz-box/205798","seller":{"@type":"GroceryStore","@id":"https://hannaford.com/groceries/#GroceryStore","name":"Hannaford"},"priceValidUntil":"2026-12-31","itemCondition":"https://schema.org/NewCondition"},"brand":{"@type":"Brand","name":"DeLallo"},"image":["https://i5.peapod.com/c/N9/N9S14.png","https://i5.peapod.com/c/8F/8FPJC.pn

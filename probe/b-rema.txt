@@ -1,0 +1,20 @@
+robots 200 # START nuxt-robots (indexable)
+User-agent: *
+Disallow: 
+
+Sitemap: https://shop.rema1000.dk/sitemap_index.xml
+# END nuxt-robots
+map https://shop.rema1000.dk/sitemap_index.xml 200 7 https://shop.rema1000.dk/__sitemap__/pages.xml https://shop.rema1000.dk/__sitemap__/department-categories.xml
+map https://shop.rema1000.dk/__sitemap__/pages.xml 200 3 https://shop.rema1000.dk/ https://shop.rema1000.dk/favoritter
+map https://shop.rema1000.dk/__sitemap__/department-categories.xml 200 181 https://shop.rema1000.dk/varer/baby-og-smaborn https://shop.rema1000.dk/varer/brod-bavinchi
+map https://shop.rema1000.dk/__sitemap__/product-collections.xml 200 33 https://shop.rema1000.dk/varer/samling/det-gode https://shop.rema1000.dk/varer/samling/easis
+products 214
+
+PAGE https://shop.rema1000.dk/varer/drikkevarer/kaffetilbehor 200 202821
+["price"\s*:] 02F247182\u002F1-small-MBoNpK8D9v.webp","https:\u002F\u002Frema-product-images.digital.rema1000.dk\u002F247182\u002F1-medium-MBoNpK8D9v.webp","https:\u002F\u002Frema-product-images.digital.rema1000.dk\u002F247182\u002F1-large-MBoNpK8D9v.webp",[353],{"price":354,"price_over_max_quantity":6,"max_quantity":6,"is_advertised":14,"is_campaign":14,"starting_at":355,"ending_at":356,"deposit":6,"compare_unit":357,"compare_unit_price":358,"consumption_unit":6,"consumption_quantity":6},12.14,"2025-10-09T00:00:00+00:00","2099-12-31T00:00:00+00:00","kg",48.56,[],{"id":361,"name":362,"underline":363,"department":364,"category":365,"age_limit":6,"hazard_precaution_statements":366,"labels":367,"description"
+
+PAGE https://shop.rema1000.dk/varer/kol/faerdigretter 200 379289
+["price"\s*:] 02F419939\u002F1-small-zOPlyAAmoR.webp","https:\u002F\u002Frema-product-images.digital.rema1000.dk\u002F419939\u002F1-medium-zOPlyAAmoR.webp","https:\u002F\u002Frema-product-images.digital.rema1000.dk\u002F419939\u002F1-large-zOPlyAAmoR.webp",[336],{"price":337,"price_over_max_quantity":6,"max_quantity":6,"is_advertised":14,"is_campaign":14,"starting_at":338,"ending_at":339,"deposit":6,"compare_unit":340,"compare_unit_price":341,"consumption_unit":6,"consumption_quantity":6},17.95,"2026-04-23T00:00:00+00:00","2027-01-01T00:00:00+00:00","kg",74.79,"refrigerated_5_degrees_celsius",[],{"id":345,"name":346,"underline":347,"department":348,"category":349,"age_limit":6,"hazard_precaution_statement
+
+PAGE https://shop.rema1000.dk/varer/slik/skum 200 213272
+["price"\s*:] \u002F86456\u002F1-small-18oXzynL9k.webp","https:\u002F\u002Frema-product-images.digital.rema1000.dk\u002F86456\u002F1-medium-18oXzynL9k.webp","https:\u002F\u002Frema-product-images.digital.rema1000.dk\u002F86456\u002F1-large-18oXzynL9k.webp",[314],{"price":315,"price_over_max_quantity":6,"max_quantity":6,"is_advertised":14,"is_campaign":14,"starting_at":316,"ending_at":317,"deposit":6,"compare_unit":318,"compare_unit_price":319,"consumption_unit":6,"consumption_quantity":6},14.95,"2024-07-09T00:00:00+00:00","2027-01-20T00:00:00+00:00","kg",249.17,[],{"id":322,"name":323,"underline":324,"department":325,"category":326,"age_limit":6,"hazard_precaution_statements":327,"labels":328,"description

@@ -1,0 +1,27 @@
+robots 200 
+User-agent: *
+
+Disallow: /locations/
+Disallow: /account/
+Disallow: /email/
+Disallow: /login/
+Disallow: /logout/
+Disallow: /preview
+Disallow: /cart
+Disallow: /grocery/cart
+Disallow: /catering/cart
+
+Sitemap: https://wholefoodsmarket.com/sitemap.xml
+map https://wholefoodsmarket.com/sitemap.xml 200 5 https://www.wholefoodsmarket.com/sitemap/sitemap-cms.xml https://www.wholefoodsmarket.com/sitemap/sitemap-stores.xml
+map https://www.wholefoodsmarket.com/sitemap/sitemap-cms.xml 200 4798 https://www.wholefoodsmarket.com/company-info/newsroom/news-releases/new-whole-foods-market-in-san-diego-california-to-open-september-23 https://www.wholefoodsmarket.com/company-info/newsroom/news-releases/new-whole-foods-market-in-elk-grove-california-to-open-september-16
+map https://www.wholefoodsmarket.com/sitemap/sitemap-stores.xml 200 561 https://www.wholefoodsmarket.com/stores/albany https://www.wholefoodsmarket.com/stores/arabellastation
+map https://www.wholefoodsmarket.com/sitemap/sitemap-static.xml 200 4 https://www.wholefoodsmarket.com/amazon https://www.wholefoodsmarket.com/app
+products 3
+
+PAGE https://www.wholefoodsmarket.com/tips-and-ideas/archive/products-japan 200 92364
+
+
+PAGE https://www.wholefoodsmarket.com/legal/product-recalls 200 259370
+
+
+PAGE https://www.wholefoodsmarket.com/legal/product-recalls 200 259370

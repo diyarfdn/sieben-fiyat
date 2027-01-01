@@ -1,0 +1,41 @@
+robots 200 # robots.txt for https://www.costco.com
+
+User-agent: *
+# Disallow: /*AboutUsView*
+# Disallow: /*CTOProductChooserView*
+# Disallow: /*CTOProductConfigurationView*
+# Disallow: /*CTOProductSummaryView*
+# Disallow: /*CashCardBalanceDisplayView*
+# Disallow: /*CashCardBalanceInquiry*
+# Disallow: /*CatalogAttachmentView*
+# Disallow: /*CatalogSearch*
+# Disallow: /*CatalogSearchInkJsonView*
+# Disallow: /*CatalogSearchResultView*
+# Disallow: /*CategoryDisplay*
+# Disallow: /*CategoryDisplayView*
+# Disallow: /*CategoryOnlyResultsDisplayView*
+# Disallow: /*ClickInfo*
+# Disallow: /*CompareProductsDisplay*
+# Disallow: /*ContactUsSendMessageView*
+# Disallow: /*ContactUsView*
+# Disallow: /*CostcoCashCardProcess*
+# Disallow: /*CostcoWarehouseListDisplayView*
+# Disallow: /*CreateStoreView*
+# Disallow: /*DefaultSitemapView*
+# Disallow: /*FaqView*
+# Disallow: /*GetCatalogEntryDetailsByID*
+# Disallow: /*GetCatalogEntryInventoryData*
+# Disallow: /*HelpContactUsView*
+# Disallow: /*NavigationView*
+# Disallow: /*OrderByItemsDisplayView*
+# Disallow: /*PrivacyView*
+# Disallow: /*ProductDisplay*
+# Disallow: /*ProductDisplayErrorView*
+# Disallow: /*ProductDisplayView*
+# Disallow: /*SharedWishListView*
+# Disallo
+map https://www.costco.com/sitemap_lw_index.xml 200 15 https://www.costco.com/sitemap_lw_r_000.xml https://www.costco.com/sitemap_lw_r_mod_000.xml
+map https://www.costco.com/sitemap_lw_r_000.xml 200 16348 https://www.costco.com/home-alarm-systems-automation.html?brand=asus&refine=||Brand_attr-ASUS https://www.costco.com/home-alarm-systems-automation.html?brand=apple&refine=||Brand_attr-Apple
+map https://www.costco.com/sitemap_lw_r_mod_000.xml 200 50000 https://www.costco.com/c/-/gaming-monitors?brands=acer&refinement=||brands-Acer https://www.costco.com/c/-/gaming-monitors?brands=asus&refinement=||brands-ASUS
+map https://www.costco.com/sitemap_lw_l_mod_001.xml 200 661 https://www.costco.com/w/-/locations https://www.costco.com/w/-/fl/jacksonville/1294
+products 0

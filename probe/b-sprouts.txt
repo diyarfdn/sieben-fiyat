@@ -1,0 +1,54 @@
+robots 200 ### Any bot scraping or crawling this site must abide by
+### Terms of Service https://shop.sprouts.com/terms
+### Last Updated 02-17-2026
+
+### Rules for Google search ###
+User-Agent: Googlebot
+Allow: /
+Disallow: /accounts/unlock
+Disallow: /api/
+Disallow: /ex/
+Disallow: /orders/
+Disallow: /store/orders/
+Disallow: /redeem_coupon_token
+Disallow: /store/order_changes/
+Disallow: /store/*/browse_departments*
+Disallow: /store/*/ng/l/*
+Disallow: /store/referrals*
+Disallow: /store/item*
+Disallow: /store/pickup/status/*
+Disallow: /store/*/buy_it_again*
+Disallow: /store/*/l/*
+Disallow: /widgets/*
+Disallow: /client-side-redirect/*
+Disallow: /track/*
+Disallow: /affiliate-program*
+Disallow: /family/invite/*
+Disallow: /family/accept/*
+Disallow: /rate/orders/*
+Disallow: /store_manager_admin
+Disallow: /rest/v8/
+Disallow: /login?next=
+Disallow: /*?*interaction_id=
+Disallow: /*?*item_detail_product_id=
+Disallow: /store/*/collections/*?*sisid=
+Disallow: /store/*/*?*xrs_id=
+
+User-Agent: Googlebot-Image
+Allow: /
+Disallow: /accounts/unlock
+Disallow: /api/
+Disallow: /ex/
+Disallow: /orders/
+Disallow: /store/orders/
+Disallow: /redeem_coupon_token
+Disallow: /store/order_changes/
+Disallow: /store/*/browse_depa
+map https://shop.sprouts.com/sitemaps/storefront_pro/shop_sprouts_com/sitemap.xml 200 6 https://shop.sprouts.com/sitemaps/storefront_pro/shop_sprouts_com/content_pages/sitemap0.xml https://shop.sprouts.com/sitemaps/storefront_pro/shop_sprouts_com/departments_collections/sitemap0.xml
+map https://shop.sprouts.com/sitemaps/storefront_pro/shop_sprouts_com/content_pages/sitemap0.xml 200 172 https://shop.sprouts.com/store/sprouts/pages/glp1-prep-shopper https://shop.sprouts.com/store/sprouts/pages/family-holiday-fun-froth
+map https://shop.sprouts.com/sitemaps/storefront_pro/shop_sprouts_com/departments_collections/sitemap0.xml 200 409 https://shop.sprouts.com/store/sprouts/collections/n-beer-wine https://shop.sprouts.com/store/sprouts/collections/rc-beer-wine-beer-malts
+map https://shop.sprouts.com/sitemaps/storefront_pro/shop_sprouts_com/products/sitemap0.xml 200 49498 https://shop.sprouts.com/store/sprouts/products/26286161-sprouts-frozen-organic-broccoli-cuts-12-oz https://shop.sprouts.com/store/sprouts/products/69067581-sprouts-organic-grassfed-2-milk-1-gal
+products 49499
+not allowed https://shop.sprouts.com/store/sprouts/products/18211414-jackfruit-1-each
+not allowed https://shop.sprouts.com/store/sprouts/products/243410-franz-bread-lake-washington-honey-oat-nut-24-oz
+not allowed https://shop.sprouts.com/store/sprouts/products/1230735-pukka-herbal-tea-organic-three-ginger-sachets-20-ct

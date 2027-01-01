@@ -1,0 +1,60 @@
+robots 200 # ==========================================
+# GROUP 0: Ad Crawlers (HIGH PRIORITY)
+# Strategy: Full access for landing page evaluation, rendering, and scoring
+# ==========================================
+
+User-agent: AdsBot-Google
+User-agent: AdsBot-Google-Mobile
+User-agent: AdIdxBot
+
+# Give Ad Bots full access to ensure proper rendering and evaluation
+Disallow:
+
+Allow: /
+
+# ==========================================
+
+# GROUP 1: AI / Answer Engine Crawlers
+
+# Strategy: Allow curated public content
+
+# Do not include: Disallow product ID pages that are linked from the best price buttons,
+# but keep it in Google Storebot for the Google Merchant Crawler
+
+# ==========================================
+
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+Allow: /groceries/
+Allow: /savings/
+Allow: /pharmacy/
+Allow: /pages/
+Disallow: /product/
+Disallow: /product-search/
+Disallow: /browse-aisles/
+Disallow: /*returnurl=
+Disallow: /*searchRef=
+
+
+# ==========================================
+
+# GROUP 2: Traditional Search Engines
+
+# Strategy: Full SEO crawl with technical restrictions
+
+# =========================================
+map https://foodlion.com/groceries/sitemap.xml 200 5 https://foodlion.com/groceries/sitemaps/products-0.xml https://foodlion.com/groceries/sitemaps/products-1.xml
+map https://foodlion.com/groceries/sitemaps/products-0.xml 200 10000 https://foodlion.com/groceries/product/palmers-cocoa-butter-formula-cream-with-vitamin-e-3-5-oz-jar/206 https://foodlion.com/groceries/product/reynolds-wrap-aluminum-foil-12-inch-wide-30-sq-ft/230
+products 10000
+
+PAGE https://foodlion.com/groceries/product/filippo-berio-olive-oil-for-sauteing-grilling-25-3-oz-btl/35160 200 159172
+["price"\s*:] .com/groceries/product/filippo-berio-olive-oil-for-sauteing-grilling-25-3-oz-btl/35160#BreadcrumbList"},{"@type":"Product","name":"Filippo Berio Olive Oil for Sauteing & Grilling","offers":{"@type":"Offer","availability":"https://schema.org/InStock","price":"10.29","priceCurrency":"USD","url":"https://foodlion.com/groceries/product/filippo-berio-olive-oil-for-sauteing-grilling-25-3-oz-btl/35160","seller":{"@type":"GroceryStore","@id":"https://foodlion.com/groceries/#GroceryStore","name":"Food Lion"},"priceValidUntil":"2026-12-31","itemCondition":"https://schema.org/NewCondition"},"brand":{"@type":"Brand","name":"Filippo Berio","@id":"https://www.wikidata.org/wiki/Q5448701","sameAs":["https:/
+
+PAGE https://foodlion.com/groceries/product/el-monterey-burritos-bean-cheese-family-pack-8-ct-frozen-meal-32-oz-pkg/167043 200 152560
+["price"\s*:] y-burritos-bean-cheese-family-pack-8-ct-frozen-meal-32-oz-pkg/167043#BreadcrumbList"},{"@type":"Product","name":"El Monterey Burritos Bean & Cheese Family Pack - 8 ct Frozen Meal","offers":{"@type":"Offer","availability":"https://schema.org/InStock","price":"5.99","priceCurrency":"USD","url":"https://foodlion.com/groceries/product/el-monterey-burritos-bean-cheese-family-pack-8-ct-frozen-meal-32-oz-pkg/167043","seller":{"@type":"GroceryStore","@id":"https://foodlion.com/groceries/#GroceryStore","name":"Food Lion"},"priceValidUntil":"2026-12-31","itemCondition":"https://schema.org/NewCondition"},"brand":{"@type":"Brand","name":"El Monterey"},"image":["https://i5.peapod.com/c/XH/XH8BB.png","htt
+
+PAGE https://foodlion.com/groceries/product/starkist-evoo-wild-solid-white-albacore-tuna-4-5-oz-can/230488 200 151892
+["price"\s*:] te-albacore-tuna-in-extra-virgin-olive-oil-4-5-oz-can/230488#BreadcrumbList"},{"@type":"Product","name":"StarKist Selects Wild Solid White Albacore Tuna in Extra Virgin Olive Oil","offers":{"@type":"Offer","availability":"https://schema.org/InStock","price":"2.39","priceCurrency":"USD","url":"https://foodlion.com/groceries/product/starkist-selects-wild-solid-white-albacore-tuna-in-extra-virgin-olive-oil-4-5-oz-can/230488","seller":{"@type":"GroceryStore","@id":"https://foodlion.com/groceries/#GroceryStore","name":"Food Lion"},"priceValidUntil":"2026-12-31","itemCondition":"https://schema.org/NewCondition"},"brand":{"@type":"Brand","name":"StarKist"},"image":["https://i5.peapod.com/c/JU/JU4PS
