@@ -1,5 +1,5 @@
 2027-01-01
-121 of 141 read
+120 of 141 read
 
 
 no product found yet:
@@ -14,6 +14,7 @@ blattspinat.0 TK-Blattspinat g:450 0.89  <  bio-bio-gemuesesortiment-750-g-blatt
 fusilli.2 Fusilli g:500 0.85  <  cucina-fusilli-500-g 0.59 | cucina-bronze-fusilli-500-g 1.29 | bio-bio-gemuese-pasta-250-g-kichererbse-fusilli 1.45
 kokosmilch.0 Kokosmilch canml:400 1.19  <  
 kidneybohnen.0 Kidneybohnen can:255 0.69  <  
+trockentomaten.0 getrocknete Tomaten jar:150 1.99  <  
 rotkohl.0 Apfelrotkohl (Glas) g:400 0.89  <  nur-nur-natur-bio-apfelrotkohl-520-g 1.49
 gewuerzgurken.0 Gewürzgurke jar:850 2.19  <  hela-gewuerzketchup-0-8-l-leicht-scharf 1.99 | hela-gewuerzketchup-0-8-l-delikat 1.99 | king-s-crown-eingelegte-gewuerzgurken-360-g-mixed-pickles 1.79 | king-s-crown-eingelegte-gewuerzgurken-360-g-silberzwiebeln 1.79 | nur-nur-natur-bio-gewuerzgurken-360-g 2.65 | nur-nur-natur-bio-landhaehnchen-fluegel-350-g-gewuerzt 2.99
 konfituere.0 Konfitüre jar:300 1.29  <  grandessa-erdbeerkonfituere-450-g 1.59 | bio-bio-konfituere-340-g-erdbeere 1.75 | bio-bio-konfituere-340-g-aprikose 1.75 | bio-bio-konfituere-340-g-himbeere 1.75 | grandessa-aprikosenkonfituere-450-g 1.79
@@ -144,5 +145,4 @@ senf.0 0.59 delikato-delikatess-senf-mittelscharf-200-ml
 meerrettich.0 0.99 delikato-meerrettich-tafel-meerrettich-190-g
 ketchup.0 0.89 delikato-tomaten-ketchup-500-ml
 mayo.0 1.69 delikato-mayonnaise-500-ml
-speck.0 1.89 feinkost-popp-brotaufstrich-250-g-ei-bacon
-trockentomaten.0 2.19 bio-bio-antipasti-getrocknete-tomaten-120-g
+speck.0 1.99 bio-bio-schinkenwuerfel-80-g

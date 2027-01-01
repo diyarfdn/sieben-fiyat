@@ -714,15 +714,9 @@
   "day": "2027-01-01"
  },
  "speck.0": {
-  "id": "000000000202306003",
-  "slug": "feinkost-popp-brotaufstrich-250-g-ei-bacon",
-  "price": 1.89,
-  "day": "2027-01-01"
- },
- "trockentomaten.0": {
-  "id": "000000000459212001",
-  "slug": "bio-bio-antipasti-getrocknete-tomaten-120-g",
-  "price": 2.19,
+  "id": "000000000204066002",
+  "slug": "bio-bio-schinkenwuerfel-80-g",
+  "price": 1.99,
   "day": "2027-01-01"
  }
 }
