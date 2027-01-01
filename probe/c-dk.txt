@@ -1,0 +1,3 @@
+7 https://shop.rema1000.dk/__sitemap__/pages.xml https://shop.rema1000.dk/__sitemap__/department-categories.xml https://shop.rema1000.dk/__sitemap__/product-collections.xml https://shop.rema1000.dk/__sitemap__/products-0.xml
+
+0

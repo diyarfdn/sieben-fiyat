@@ -1,0 +1,203 @@
+/produkt/rettenswert-salate-zwiebelsalat-000000000508752001	Salate, Zwiebelsalat	0,2 KG/ATG per Stück (€ 6,45/1 KG/ATG)	(€ 6,45/1 KG/ATG)	1.29	
+/produkt/gourmet-finest-cuisine-borettane-zwiebeln-weissweinessig-000000000272309003	Borettane Zwiebeln, Weißweinessig	0,17 KG/ATG per Stück (€ 10,29/1 KG/ATG)	(€ 10,29/1 KG/ATG)	1.75	
+/produkt/gourmet-finest-cuisine-borettane-zwiebeln-aceto-balsamico-000000000272309001	Borettane Zwiebeln, Aceto Balsamico	0,17 KG/ATG per Stück (€ 10,29/1 KG/ATG)	(€ 10,29/1 KG/ATG)	1.75	
+/produkt/gourmet-finest-cuisine-borettane-zwiebeln-rotweinessig-000000000272309002	Borettane Zwiebeln, Rotweinessig	0,17 KG/ATG per Stück (€ 10,29/1 KG/ATG)	(€ 10,29/1 KG/ATG)	1.75	
+/produkt/bbq-grillzeiten-saucen-knoblauch-000000000497132003	Grillzeiten-Saucen, Knoblauch	300 ml			
+/produkt/sonnhof-feines-duett-parmesan-knoblauch-000000000493935003	Feines Duett, Parmesan / Knoblauch	150 g per Packung (€ 19,93/1 kg)	(€ 19,93/1 kg)	2.99	
+/produkt/gutes-aus-der-region-gurken-im-glas-knoblauchgurken-000000000673007002	Gurken im Glas, Knoblauchgurken	0,36 KG/ATG per Stück			
+/produkt/rettenswert-bio-gefuellte-ravioli-champignon-lauch-000000000757377002	BIO-Gefüllte Ravioli, Champignon-Lauch	250 g per Stück (€ 9,96/1 kg)	(€ 9,96/1 kg)	2.49	
+/produkt/just-taste-bio-suesskartoffel-spaghetti-000000000000714859	BIO-Süßkartoffel Spaghetti	250 g per Stück (€ 9,96/1 kg)	(€ 9,96/1 kg)	2.49	
+/produkt/brunch-paprika-000000000470199001	Paprika	185 g per Stück (€ 1,40/100 g)	(€ 1,40/100 g)	2.59	
+/produkt/snack-fun-riffel-chips-paprika-000000000155859001	Riffel Chips, Paprika	200 g per Packung			
+/produkt/snack-fun-erdnuesse-im-teigmantel-paprika-000000000156924001	Erdnüsse im Teigmantel, Paprika	200 g			
+/produkt/meine-kaesetheke-frischkaesezubereitung-tomate-000000000205889002	Frischkäsezubereitung, Tomate	125 g per Stück (€ 1,59/100 g)	(€ 1,59/100 g)	1.99	
+/produkt/rettenswert-bio-gefuellte-ravioli-tomate-paprika-000000000757377001	BIO-Gefüllte Ravioli, Tomate-Paprika	250 g per Stück (€ 9,96/1 kg)	(€ 9,96/1 kg)	2.49	
+/produkt/no-brand-fraicho-kirschtomaten-000000000463875004	Fraicho, Kirschtomaten	150 g per Stück (€ 0,66/100 g)	(€ 0,66/100 g)	0.99	
+/produkt/somat-klarspueler-zitrone-000000000000713354	Klarspüler Zitrone	750 ml per Stück (€ 3,99/1 l)	(€ 3,99/1 l)	2.99	
+/produkt/meine-kuchenwelt-mini-gugelhupf-zitrone-000000000263550001	Mini Gugelhupf, Zitrone	250 g per Stück (€ 5,96/1 kg)	(€ 5,96/1 kg)	1.49	
+/produkt/rio-d-oro-johannisbeere-zitronen-sirup-000000000000543530	Johannisbeere-Zitronen Sirup	1,5 l			
+/produkt/gourmet-finest-cuisine-aromatische-linguine-zitrone-und-kurkuma-000000000519017002	Aromatische Linguine, Zitrone und Kurkuma	500 g per Stück (€ 3,78/1 kg)	(€ 3,78/1 kg)	1.89	
+/produkt/aqua-sparkling-water-brombeer-limette-000000000593949003	Sparkling Water, Brombeer-Limette	1,5 l			
+/produkt/le-gusto-basis-sugo-basilikum-000000000284292002	Basis Sugo, Basilikum	500 g per Stück			
+/produkt/golden-seafood-garnelen-000000000000191673	Garnelen	720 g per Stück (€ 13,88/1 kg)	(€ 13,88/1 kg)	9.99	
+/produkt/golden-seafood-lachsfiletportionen-000000000000309956	Lachsfiletportionen	500 g per Stück (€ 21,98/1 kg)	(€ 21,98/1 kg)	10.99	11.49
+/produkt/haribo-spaghetti-apfel-000000000504645005	Spaghetti, Apfel	200 g per Stück (€ 0,75/100 g)	(€ 0,75/100 g)	1.49	
+/produkt/choceur-grosstafeln-cookie-cream-000000000169570002	Großtafeln, Cookie & Cream	300 g per Stück			
+/produkt/choceur-grosstafeln-crispy-joghurt-000000000169570003	Großtafeln, Crispy joghurt	290 g per Stück			
+/produkt/all-seasons-smoothie-erdbeer-banane-000000000762231004	Smoothie, Erdbeer & Banane	per Stück		2.99	
+/produkt/milsani-fruchtjoghurt-quetschi-erdbeer-banane-000000000541924002	Fruchtjoghurt Quetschi, Erdbeer-Banane	100 g per Stück (€ 6,50/1 kg)	(€ 6,50/1 kg)	0.65	
+/produkt/aqua-sparkling-birne-melisse-000000000594151001	Sparkling, Birne-Melisse	500 ml			
+/produkt/aqua-sparkling-water-birne-melisse-000000000593949001	Sparkling Water, Birne-Melisse	1,5 l			
+/produkt/aqua-sportgetraenk-orange-000000000597646001	Sportgetränk, Orange	500 ml			
+/produkt/rio-d-oro-sirup-orange-000000000000543572	Sirup Orange	1,5 l			
+/produkt/zurueck-zum-ursprung-bio-roggenvollkornbrot-000000000000100765	BIO-Roggenvollkornbrot	500 g per Stück (€ 5,50/1 kg)	(€ 5,50/1 kg)	2.75	
+/produkt/happy-harvest-toastbrot-000000000000100778	Toastbrot	500 g per Packung (€ 1,88/1 kg)	(€ 1,88/1 kg)	0.94	
+/produkt/sonnhof-toast-duo-000000000000753141	Toast-Duo	300 g per Packung (€ 13,30/1 kg)	(€ 13,30/1 kg)	3.99	
+/produkt/goldaehren-kleiner-sandwichtoast-saaten-harmonie-000000000000186872	Kleiner Sandwichtoast, Saaten-Harmonie	375 g per Stück (€ 3,97/1 kg)	(€ 3,97/1 kg)	1.49	
+/produkt/backbox-kaisersemmel-000000000000100932	Kaisersemmel	per Stück		0.23	
+/produkt/backbox-kartoffelweckerl-000000000000524007	Kartoffelweckerl	per Stück		0.69	
+/produkt/backbox-proteinweckerl-000000000000101603	Proteinweckerl	per Stück		0.69	
+/produkt/backbox-nussbaguette-000000000000101659	Nussbaguette	300 g per Stück (€ 6,63/1 kg)	(€ 6,63/1 kg)	1.99	
+/produkt/backbox-jumbo-baguette-000000000000101635	Jumbo Baguette	400 g per Stück (€ 3,73/1 kg)	(€ 3,73/1 kg)	1.49	
+/produkt/backbox-rustikales-landbaguette-000000000000712760	Rustikales Landbaguette	250 g per Stück (€ 2,76/1 kg)	(€ 2,76/1 kg)	0.69	0.94
+/produkt/happy-harvest-protein-wraps-000000000000567323	Protein Wraps	320 g per Packung			
+/produkt/american-hamburger-broetchen-bun-000000000537050001	Hamburger Brötchen, Bun	300 g per Stück (€ 4,97/1 kg)	(€ 4,97/1 kg)	1.49	
+/produkt/bbq-brioche-burger-broetchen-000000000000309002	Brioche Burger Brötchen	300 g per Stück (€ 6,30/1 kg)	(€ 6,30/1 kg)	1.89	
+/produkt/finest-bakery-brioche-milchbroetchen-natur-000000000522010002	Brioche Milchbrötchen, Natur	480 g per Stück (€ 3,85/1 kg)	(€ 3,85/1 kg)	1.85	
+/produkt/happy-harvest-knaeckebrot-roggen-000000000101968001	Knäckebrot, Roggen	250 g per Packung (€ 6,36/1 kg)	(€ 6,36/1 kg)	1.59	
+/produkt/happy-harvest-knaeckebrot-sesam-000000000101968002	Knäckebrot, Sesam	250 g per Packung (€ 6,36/1 kg)	(€ 6,36/1 kg)	1.59	
+/produkt/backbox-butter-croissant-000000000000187441	Butter-Croissant	per Stück		0.49	
+/produkt/finest-bakery-croissant-gefuellt-milk-cream-000000000663815001	Croissant gefüllt, Milk Cream	240 g per Stück (€ 7,88/1 kg)	(€ 7,88/1 kg)	1.89	
+/produkt/backbox-laugenbrezel-000000000000100792	Laugenbrezel	per Stück		0.46	
+/produkt/backbox-laugenstangerl-000000000000100781	Laugenstangerl	per Stück		0.46	
+/produkt/fairhof-laenger-frisch-vollmilch-000000000000109155	Länger frisch Vollmilch	per Stück		1.51	
+/produkt/milsani-vollmilch-laenger-frisch-000000000000106876	Vollmilch Länger frisch	1 l per Stück (€ 1,32/1 l)	(€ 1,32/1 l)	1.32	
+/produkt/milfina-haltbare-vollmilch-3-5-fett-000000000000106976	Haltbare Vollmilch 3,5% Fett	per Stück		0.94	
+/produkt/zurueck-zum-ursprung-bio-haferdrink-000000000000513472	BIO-Haferdrink	970 ml (€ 1,99/970 ml)	(€ 1,99/970 ml)	1.99	
+/produkt/milsani-naturjoghurt-1-8-fett-000000000112360001	Naturjoghurt 1,8% Fett	500 g per Stück (€ 1,88/1 kg)	(€ 1,88/1 kg)	0.94	
+/produkt/milsani-naturjoghurt-3-6-fett-000000000112360002	Naturjoghurt 3,6% Fett	500 g per Stück (€ 1,88/1 kg)	(€ 1,88/1 kg)	0.94	
+/produkt/lyttos-joghurt-griechischer-art-000000000000521541	Joghurt griechischer Art	600 g per Stück (€ 3,15/1 kg)	(€ 3,15/1 kg)	1.89	
+/produkt/backbox-topfenkornweckerl-000000000000571565	Topfenkornweckerl	per Stück		0.79	
+/produkt/milsani-speisetopfen-cremig-000000000110672003	Speisetopfen, Cremig	250 g per Stück (€ 4,76/1 kg)	(€ 4,76/1 kg)	1.19	
+/produkt/backbox-skyr-chia-baguettino-000000000000778233	Skyr-Chia Baguettino	per Stück		0.99	
+/produkt/milsani-schlagobers-000000000000107020	Schlagobers	250 ml per Stück (€ 5,96/1 l)	(€ 5,96/1 l)	1.49	
+/produkt/milsani-schlagobers-000000000000543314	Schlagobers	500 ml per Stück (€ 5,18/1 l)	(€ 5,18/1 l)	2.59	
+/produkt/milsani-rahm-camembert-000000000000106932	Rahm-Camembert	250 g per Stück (€ 1,20/100 g)	(€ 1,20/100 g)	2.99	
+/produkt/milfina-creme-fraiche-laktosefrei-000000000110689001	Créme Fraîche, Laktosefrei	150 g per Stück (€ 7,27/1 kg)	(€ 7,27/1 kg)	1.09	
+/produkt/milfina-creme-fraiche-natur-000000000110689003	Créme Fraîche, Natur	150 g per Stück (€ 7,27/1 kg)	(€ 7,27/1 kg)	1.09	
+/produkt/backbox-butter-topfengolatsche-000000000000100835	Butter-Topfengolatsche	per Stück		1.09	
+/produkt/milsani-butter-laktosefrei-000000000000107104	Butter, laktosefrei	250 g per Stück (€ 7,16/1 kg)	(€ 7,16/1 kg)	1.79	1.99
+/produkt/milsani-butter-standard-000000000110597001	Butter, Standard	250 g per Stück (€ 5,56/1 kg)	(€ 5,56/1 kg)	1.39	1.59
+/produkt/milfina-frischkaese-kren-000000000553077003	Frischkäse, Kren	200 g per Stück (€ 0,57/100 g)	(€ 0,57/100 g)	1.13	
+/produkt/milfina-frischkaese-laktosefrei-000000000553077002	Frischkäse, Laktosefrei	200 g per Stück (€ 0,57/100 g)	(€ 0,57/100 g)	1.13	
+/produkt/philadelphia-natur-20-000000000112411001	Natur 20%	265 g per Stück (€ 1,02/100 g)	(€ 1,02/100 g)	2.69	
+/produkt/milsani-cottage-cheese-natur-0-5-000000000569452003	Cottage Cheese, Natur 0,5%	250 g per Stück (€ 0,60/100 g)	(€ 0,60/100 g)	1.49	
+/produkt/bella-mandeln-gehobelt-000000000000175297	Mandeln gehobelt	100 g (€ 14,90/1 kg)	(€ 14,90/1 kg)	1.49	
+/produkt/sonnhof-high-protein-salami-parmesan-000000000782472002	High Protein Salami, Parmesan	90 g per Packung (€ 27,67/1 kg)	(€ 27,67/1 kg)	2.49	
+/produkt/milsani-pizzakaese-000000000000108256	Pizzakäse	250 g per Stück (€ 0,80/100 g)	(€ 0,80/100 g)	1.99	
+/produkt/schaerdinger-pizzakaese-000000000000731796	Pizzakäse	400 g per Stück (€ 0,75/100 g)	(€ 0,75/100 g)	2.99	
+/produkt/milsani-emmentaler-gerieben-000000000000107122	Emmentaler gerieben	250 g per Stück (€ 1,12/100 g)	(€ 1,12/100 g)	2.79	
+/produkt/milsani-butterkaese-000000000000107081	Butterkäse	350 g per Stück (€ 1,00/100 g)	(€ 1,00/100 g)	3.49	
+/produkt/milsani-gouda-000000000000472048	Gouda	400 g per Stück (€ 0,75/100 g)	(€ 0,75/100 g)	2.99	4.25
+/produkt/milsani-kaeseaufschnitt-000000000000107118	Käseaufschnitt	250 g per Stück (€ 0,80/100 g)	(€ 0,80/100 g)	1.99	
+/produkt/bio-natura-bio-feta-000000000000309165	BIO Feta	200 g per Stück (€ 1,40/100 g)	(€ 1,40/100 g)	2.79	
+/produkt/zurueck-zum-ursprung-bio-weichkaese-weinkaese-000000000114746003	BIO-Weichkäse, Weinkäse	150 g per Stück (€ 2,33/100 g)	(€ 2,33/100 g)	3.49	
+/produkt/roi-de-trefle-pere-michel-weichkaese-cremig-wuerzig-000000000296950001	Père Michel Weichkäse, Cremig-Würzig	180 g per Stück (€ 1,77/100 g)	(€ 1,77/100 g)	3.19	
+/produkt/bio-bio-gnocchi-dinkel-000000000637875002	BIO-Gnocchi, Dinkel	400 g per Stück (€ 4,48/1 kg)	(€ 4,48/1 kg)	1.79	
+/produkt/bio-bio-gnocchi-klassik-000000000637875001	BIO-Gnocchi, Klassik	400 g per Stück (€ 4,48/1 kg)	(€ 4,48/1 kg)	1.79	
+/produkt/bio-bio-gnocchi-vollkorn-000000000637875003	BIO-Gnocchi, Vollkorn	400 g per Stück (€ 4,48/1 kg)	(€ 4,48/1 kg)	1.79	
+/produkt/knorr-kaiserteller-feinschmeckersauce-griessnockerl-000000000155704002	Kaiserteller/Feinschmeckersauce, Grießnockerl	per Stück		1.19	
+/produkt/arlberger-speckstueckchen-speckwuerfel-000000000112265002	Speckstückchen, Speckwürfel	200 g per Packung (€ 19,95/1 kg)	(€ 19,95/1 kg)	3.99	
+/produkt/fairhof-beinschinken-000000000169124001	Beinschinken	125 g per Packung (€ 23,92/1 kg)	(€ 23,92/1 kg)	2.99	
+/produkt/sonnhof-beinschinken-000000000000572992	Beinschinken	175 g per Packung (€ 13,09/1 kg)	(€ 13,09/1 kg)	2.29	2.89
+/produkt/sonnhof-farmerschinken-000000000000572996	Farmerschinken	175 g per Packung (€ 13,09/1 kg)	(€ 13,09/1 kg)	2.29	2.89
+/produkt/sonnhof-gourmet-salami-auswahl-000000000000263154	Salami-Auswahl	180 g per Packung (€ 21,61/1 kg)	(€ 21,61/1 kg)	3.89	
+/produkt/sonnhof-salami-hauchfein-milano-000000000519821002	Salami hauchfein, Milano	150 g per Packung (€ 19,93/1 kg)	(€ 19,93/1 kg)	2.99	
+/produkt/sonnhof-salami-hauchfein-ungherese-000000000519821001	Salami hauchfein, Ungherese	150 g per Packung (€ 19,93/1 kg)	(€ 19,93/1 kg)	2.99	
+/produkt/bio-raeucherlachs-000000000000634004	Räucherlachs	100 g per Stück (€ 39,90/1 kg)	(€ 39,90/1 kg)	3.99	
+/produkt/almare-seafood-raeucherlachs-000000000000107223	Räucherlachs	200 g per Stück (€ 24,95/1 kg)	(€ 24,95/1 kg)	4.99	
+/produkt/fairhof-maishendlfilet-000000000000261586	Maishendlfilet	ungefähr 1 kg/Stück (€ 16,98/1 kg)	(€ 16,98/1 kg)	16.98	
+/produkt/sonnhof-xxl-maishendlfilet-000000000000107060	XXL Maishendlfilet	ungefähr 1 kg/Stück		13.99	
+/produkt/sonnhof-maishendlfilet-im-speckmantel-000000000000553824	Maishendlfilet im Speckmantel	ungefähr 1 kg/Stück (€ 18,99/1 kg)	(€ 18,99/1 kg)	18.99	
+/produkt/fairhof-maishendl-oberkeulen-000000000000594221	Maishendl-Oberkeulen	400 g per Packung (€ 12,48/1 kg)	(€ 12,48/1 kg)	4.99	
+/produkt/fairhof-maishendl-oberkeulenschnitzel-000000000500264002	Maishendl-Oberkeulenschnitzel	350 g per Packung (€ 13,57/1 kg)	(€ 13,57/1 kg)	4.75	
+/produkt/fairhof-maishendl-unterkeulen-natur-000000000595022001	Maishendl-Unterkeulen, natur	400 g per Packung (€ 12,48/1 kg)	(€ 12,48/1 kg)	4.99	
+/produkt/fairhof-putenbrustfilet-000000000000172861	Putenbrustfilet	ungefähr 1 kg/Stück (€ 17,99/1 kg)	(€ 17,99/1 kg)	17.99	
+/produkt/sonnhof-putenbrustfilet-natur-000000000000713188	Putenbrustfilet natur	(€ 13,99/1 kg)	(€ 13,99/1 kg)	7	
+/produkt/sonnhof-putenschnitzel-natur-000000000000574973	Putenschnitzel natur	ungefähr 1 kg/Stück (€ 14,98/1 kg)	(€ 14,98/1 kg)	14.98	
+/produkt/sonnhof-rinderfaschiertes-000000000000108494	Rinderfaschiertes	500 g per Packung (€ 12,98/1 kg)	(€ 12,98/1 kg)	6.49	
+/produkt/sonnhof-rinderfaschiertes-000000000000657777	Rinderfaschiertes	800 g per Packung (€ 11,86/1 kg)	(€ 11,86/1 kg)	9.49	
+/produkt/zurueck-zum-ursprung-bio-rinderfaschiertes-000000000000519920	BIO-Rinderfaschiertes	400 g per Packung (€ 17,45/1 kg)	(€ 17,45/1 kg)	6.98	
+/produkt/sonnhof-schweinefaschiertes-000000000000657520	Schweinefaschiertes	per Packung		6.49	
+/produkt/fairhof-faschiertes-gemischt-000000000000538979	Faschiertes gemischt	400 g per Packung (€ 12,48/1 kg)	(€ 12,48/1 kg)	4.99	
+/produkt/sonnhof-faschiertes-gemischt-000000000000106958	Faschiertes gemischt	500 g per Packung (€ 9,98/1 kg)	(€ 9,98/1 kg)	4.99	
+/produkt/sonnhof-schweinsbratwuerstel-klassik-000000000110619002	Schweinsbratwürstel, Klassik	360 g per Packung (€ 10,53/1 kg)	(€ 10,53/1 kg)	3.79	
+/produkt/zurueck-zum-ursprung-zurueck-zum-ursprung-bio-wuerstel-sortiment-bratwuerstel-000000000112307001	ZURÜCK ZUM URSPRUNG BIO-Würstel Sortiment, Bratwürstel	220 g per Stück			
+/produkt/sonnhof-frankfurter-000000000000445718	Frankfurter	per Packung		7.99	
+/produkt/sonnhof-aufschnitt-krakauer-wiener-pikante-000000000110724001	Aufschnitt, Krakauer-Wiener-Pikante	450 g per Packung (€ 8,87/1 kg)	(€ 8,87/1 kg)	3.99	
+/produkt/zurueck-zum-ursprung-zurueck-zum-ursprung-bio-wuerstel-sortiment-frankfurter-000000000112307004	ZURÜCK ZUM URSPRUNG BIO-Würstel Sortiment, Frankfurter	220 g per Stück			
+/produkt/fairhof-schweinesteaks-karree-000000000534078002	Schweinesteaks, Karree	(€ 12,79/1 kg)	(€ 12,79/1 kg)	6.4	
+/produkt/fairhof-schweinesteaks-schopf-000000000534078001	Schweinesteaks, Schopf	(€ 12,79/1 kg)	(€ 12,79/1 kg)	6.4	
+/produkt/sonnhof-rindsgulasch-000000000000510738	Rindsgulasch	ungefähr 0,5 kg/Stück (€ 18,98/1 kg)	(€ 18,98/1 kg)	9.49	
+/produkt/sonnhof-leberkaese-000000000000526586	Leberkäse			6.99	
+/produkt/sonnhof-leberkaese-classic-000000000110615001	Leberkäse, Classic	400 g per Packung (€ 6,23/1 kg)	(€ 6,23/1 kg)	2.49	
+/produkt/sonnhof-leberkaese-kaese-000000000110615005	Leberkäse, Käse	400 g per Packung (€ 6,23/1 kg)	(€ 6,23/1 kg)	2.49	
+/produkt/bio-bio-lachsfilets-000000000000628894	Bio-Lachsfilets	250 g per Stück (€ 35,96/1 kg)	(€ 35,96/1 kg)	8.99	
+/produkt/bio-frisches-bio-lachsfilet-000000000000635479	Frisches Bio Lachsfilet	200 g per Stück (€ 39,95/1 kg)	(€ 39,95/1 kg)	7.99	
+/produkt/golden-seafood-pangasius-filets-000000000000279506	Pangasius-Filets	900 g per Stück (€ 7,21/1 kg)	(€ 7,21/1 kg)	6.49	
+/produkt/golden-seafood-alaska-seelachsfilets-000000000000444402	Alaska Seelachsfilets	per Stück		6.89	
+/produkt/almare-seafood-regenbogen-forellenfilet-natur-000000000113828003	Regenbogen Forellenfilet, Natur	125 g per Stück (€ 26,32/1 kg)	(€ 26,32/1 kg)	3.29	
+/produkt/bio-bio-garnelen-natur-000000000100126002	BIO-Garnelen, Natur	225 g per Packung (€ 26,62/1 kg)	(€ 26,62/1 kg)	5.99	
+/produkt/almare-seafood-garnelen-sortiment-eismeergarnelen-000000000580827001	Garnelen Sortiment, Eismeergarnelen	100 g per Stück (€ 19,90/1 kg)	(€ 19,90/1 kg)	1.99	
+/produkt/golden-seafood-fischstaebchen-classic-000000000197995002	Fischstäbchen, Classic	450 g per Stück (€ 5,89/1 kg)	(€ 5,89/1 kg)	2.65	
+/produkt/golden-seafood-knusperfilets-spinat-000000000277360003	Knusperfilets, Spinat	400 g per Stück (€ 8,23/1 kg)	(€ 8,23/1 kg)	3.29	
+/produkt/pizz-ah-picco-belli-spinat-000000000192110002	Picco Belli, Spinat	360 g per Stück			
+/produkt/gourmet-finest-cuisine-aromatische-linguine-spinat-und-kurkuma-000000000519017003	Aromatische Linguine, Spinat und Kurkuma	500 g per Stück (€ 3,78/1 kg)	(€ 3,78/1 kg)	1.89	
+/produkt/bbq-feinspitz-kaesekrainer-chili-000000000653344002	Feinspitz-Käsekrainer, Chili	350 g per Packung (€ 8,54/1 kg)	(€ 8,54/1 kg)	2.99	
+/produkt/bbq-feinspitz-kaesekrainer-klassik-000000000653344001	Feinspitz-Käsekrainer, Klassik	350 g per Packung (€ 8,54/1 kg)	(€ 8,54/1 kg)	2.99	
+/produkt/fini-s-feinstes-keksmehl-000000000000677128	Keksmehl	per Packung		1.49	
+/produkt/bio-wildpreiselbeeren-000000000000505659	Wildpreiselbeeren	400 g per Stück (€ 7,48/1 kg)	(€ 7,48/1 kg)	2.99	
+/produkt/flat-lake-beerenauslese-000000000000283342	Beerenauslese	375 ml (€ 7,71/1 l)	(€ 7,71/1 l)	2.89	5.79
+/produkt/gourmet-finest-cuisine-kapernbeeren-000000000000271754	Kapernbeeren	0,18 KG/ATG per Stück (€ 14,94/1 KG/ATG)	(€ 14,94/1 KG/ATG)	2.69	
+/produkt/haribo-balla-stixx-himbeere-brombeere-000000000537385004	Balla Stixx, Himbeere-Brombeere	200 g per Stück (€ 0,75/100 g)	(€ 0,75/100 g)	1.49	
+/produkt/zurueck-zum-ursprung-bio-berglinsen-000000000000780745	BIO-Berglinsen	0,24 KG/ATG per Stück (€ 7,46/1 KG/ATG)	(€ 7,46/1 KG/ATG)	1.79	
+/produkt/haribo-spaghetti-cola-000000000504645006	Spaghetti, Cola	200 g per Stück (€ 0,75/100 g)	(€ 0,75/100 g)	1.49	
+/produkt/la-molisana-pasta-mezzi-rigatoni-000000000689355003	Pasta, Mezzi Rigatoni	500 g per Stück (€ 3,22/1 kg)	(€ 3,22/1 kg)	1.61	
+/produkt/de-cecco-fusilli-000000000000580692	Fusilli	750 g per Stück (€ 3,53/1 kg)	(€ 3,53/1 kg)	2.65	
+/produkt/la-molisana-pasta-fusilli-000000000689355002	Pasta, Fusilli	500 g per Stück (€ 3,22/1 kg)	(€ 3,22/1 kg)	1.61	
+/produkt/no-brand-fadennudeln-000000000000180053	Fadennudeln	per Stück		1.88	
+/produkt/gourmet-finest-cuisine-teigwarenspezialitaet-tagliatelle-zafferano-000000000112071002	Teigwarenspezialität, Tagliatelle Zafferano	500 g per Stück (€ 5,58/1 kg)	(€ 5,58/1 kg)	2.79	
+/produkt/gourmet-finest-cuisine-teigwarenspezialitaet-fettuccine-agli-spinaci-000000000112071001	Teigwarenspezialität, Fettuccine agli Spinaci	500 g per Stück (€ 5,58/1 kg)	(€ 5,58/1 kg)	2.79	
+/produkt/ambiano-combi-zone-heissluftfritteuse-000000000000750469	Combi Zone Heißluftfritteuse	per Stück		59.99	
+/produkt/crofton-zubehoer-fuer-heissluftfritteusen-000000000000758311	Zubehör für Heißluftfritteusen	per Stück		2.49	
+/produkt/power-force-backpapier-fuer-heissluftfritteuse-16-cm-rund-000000000759253001	Backpapier für Heißluftfritteuse, 16 cm/rund	50 Stück per Packung			
+/produkt/power-force-backpapier-fuer-heissluftfritteuse-24-cm-rund-000000000759253002	Backpapier für Heißluftfritteuse, 24 cm/rund	50 Stück per Packung			
+/produkt/no-brand-instant-nudeln-carbonara-000000000629302001	Instant Nudeln, Carbonara	130 g per Stück (€ 19,15/1 kg)	(€ 19,15/1 kg)	2.49	
+/produkt/no-brand-instant-nudeln-kaese-000000000629302003	Instant Nudeln, Käse	140 g per Stück (€ 17,79/1 kg)	(€ 17,79/1 kg)	2.49	
+/produkt/bon-ri-risotto-000000000000488799	Risotto	per Stück		2.46	
+/produkt/bio-bio-passierte-tomaten-000000000000617847	BIO-Passierte Tomaten	700 g per Stück			
+/produkt/zurueck-zum-ursprung-bio-samenmischung-hanfsamen-geschaelt-000000000200804002	BIO-Samenmischung, Hanfsamen geschält	100 g per Stück (€ 25,90/1 kg)	(€ 25,90/1 kg)	2.59	
+/produkt/zurueck-zum-ursprung-bio-huelsenfruechte-kichererbsen-000000000531563003	BIO-Hülsenfrüchte, Kichererbsen	0,25 KG/ATG per Stück (€ 8,76/1 KG/ATG)	(€ 8,76/1 KG/ATG)	2.19	2.29
+/produkt/zurueck-zum-ursprung-bio-huelsenfruechte-weisse-bohnen-000000000531563002	BIO-Hülsenfrüchte, Weiße Bohnen	0,25 KG/ATG per Stück (€ 8,76/1 KG/ATG)	(€ 8,76/1 KG/ATG)	2.19	2.29
+/produkt/sonnhof-schwarzwaelder-wurst-klassik-000000000111916002	Schwarzwälder Wurst, Klassik	80 g per Packung (€ 24,88/1 kg)	(€ 24,88/1 kg)	1.99	
+/produkt/monzana-schwerlastregal-schwarz-premium-mzl6-2-stueck-000000000000733815	Schwerlastregal schwarz Premium MZL6 (2 Stück)	per Stück		69.99	
+/produkt/monzana-schwerlastregal-schwarz-premium-mzlg41-mit-gitterrost-000000000000733876	Schwerlastregal schwarz Premium MZLG41, mit Gitterrost	per Stück		49.99	
+/produkt/gourmet-finest-cuisine-krautspezialitaeten-apfel-rotkraut-mit-maroni-verfeinert-000000000269131002	Krautspezialitäten, Apfel-Rotkraut mit Maroni verfeinert	400 g (€ 3,98/1 kg)	(€ 3,98/1 kg)	1.59	
+/produkt/gutes-aus-der-region-gurken-im-glas-delikatessgurken-000000000673007001	Gurken im Glas, Delikatessgurken	0,36 KG/ATG per Stück			
+/produkt/bio-bio-kapern-000000000000469126	BIO-Kapern	0,06 KG/ATG per Stück (€ 23,17/1 KG/ATG)	(€ 23,17/1 KG/ATG)	1.39	
+/produkt/gourmet-finest-cuisine-thunfisch-mix-in-rapsoel-000000000265092003	Thunfisch Mix, in Rapsöl	0,104 KG/ATG per Stück (€ 28,75/1 KG/ATG)	(€ 28,75/1 KG/ATG)	2.99	
+/produkt/no-brand-meisenknoedel-000000000000687111	Meisenknödel	2,7 kg per Stück (€ 1,85/1 kg)	(€ 1,85/1 kg)	4.99	
+/produkt/gourmet-finest-cuisine-pesto-paprika-walnuss-000000000193981007	Pesto, Paprika-Walnuss	190 g per Stück (€ 10,47/1 kg)	(€ 10,47/1 kg)	1.99	
+/produkt/bella-mandelvariation-gehackt-000000000174979001	Mandelvariation, gehackt	200 g (€ 14,45/1 kg)	(€ 14,45/1 kg)	2.89	2.99
+/produkt/bella-mandelvariation-gestiftet-000000000174979002	Mandelvariation, gestiftet	200 g (€ 14,45/1 kg)	(€ 14,45/1 kg)	2.89	2.99
+/produkt/snack-fun-jumbo-erdnuesse-gesalzen-000000000200649001	Jumbo Erdnüsse, gesalzen	500 g per Stück			
+/produkt/milfina-rollito-kuerbiskerne-000000000110907006	Rollito, Kürbiskerne	150 g per Stück (€ 1,53/100 g)	(€ 1,53/100 g)	2.29	
+/produkt/bio-knusperscheiben-kaese-kuerbiskerne-000000000721691001	Knusperscheiben, Käse-Kürbiskerne	200 g per Stück (€ 9,95/1 kg)	(€ 9,95/1 kg)	1.99	
+/produkt/zurueck-zum-ursprung-bio-samenmischung-leinsamen-ganz-000000000200804001	BIO-Samenmischung, Leinsamen ganz	300 g per Stück (€ 8,63/1 kg)	(€ 8,63/1 kg)	2.59	
+/produkt/manner-kochschokolade-000000000000598870	Kochschokolade	200 g per Stück (€ 2,00/100 g)	(€ 2,00/100 g)	3.99	
+/produkt/alpro-sojadessert-dunkle-schokolade-000000000156790002	Sojadessert, Dunkle Schokolade	500 g per Packung (€ 3,98/1 kg)	(€ 3,98/1 kg)	1.99	
+/produkt/no-brand-kochfeldabzugssystem-kf6-000000000000764451	Kochfeldabzugssystem KF6	per Stück		249	
+/produkt/bella-kokosraspeln-000000000000174554	Kokosraspeln	200 g per Packung (€ 7,95/1 kg)	(€ 7,95/1 kg)	1.59	
+/produkt/no-brand-fraicho-meersalz-000000000463875002	Fraicho, Meersalz	150 g per Stück (€ 0,66/100 g)	(€ 0,66/100 g)	0.99	
+/produkt/sonnhof-feines-duett-bergsalz-lendbraten-000000000493935001	Feines Duett, Bergsalz / Lendbraten	150 g per Packung (€ 19,93/1 kg)	(€ 19,93/1 kg)	2.99	
+/produkt/roi-de-trefle-zarte-scheiben-bunter-pfeffer-000000000113348004	Zarte Scheiben, Bunter Pfeffer	200 g per Stück (€ 1,40/100 g)	(€ 1,40/100 g)	2.79	
+/produkt/nissin-soba-cups-japanisches-curry-000000000490720006	Soba Cups, Japanisches Curry	90 g per Stück (€ 1,54/100 g)	(€ 1,54/100 g)	1.39	
+/produkt/genuss-100-aus-oesterreich-gefluegel-aufschnitt-hauchfein-curry-000000000474500003	Geflügel Aufschnitt hauchfein, Curry	120 g per Packung (€ 24,92/1 kg)	(€ 24,92/1 kg)	2.99	
+/produkt/gourmet-finest-cuisine-ostsee-sardinen-limone-thymian-000000000528032001	Ostsee Sardinen, Limone-Thymian	0,084 KG/ATG per Stück (€ 23,69/1 KG/ATG)	(€ 23,69/1 KG/ATG)	1.99	
+/produkt/no-brand-fraicho-kraeuter-der-provence-000000000463875001	Fraicho, Kräuter der Provence	150 g per Stück (€ 0,66/100 g)	(€ 0,66/100 g)	0.99	
+/produkt/bella-weihnachtsgewuerze-muskatnuss-000000000756675005	Weihnachtsgewürze, Muskatnuss	per Stück		0.63	0.99
+/produkt/heinz-ketchup-000000000000658751	Ketchup	400 ml per Stück			
+/produkt/felix-ketchup-multipack-000000000000307750	Ketchup Multipack	700 g (€ 3,99/1 kg)	(€ 3,99/1 kg)	2.79	
+/produkt/bio-ketchup-classic-000000000171732001	Ketchup, classic	545 g per Stück			
+/produkt/kuner-mayonnaise-25-fett-000000000748743002	Mayonnaise, 25% Fett	250 ml per Stück (€ 7,96/1 l)	(€ 7,96/1 l)	1.99	2.19
+/produkt/kuner-mayonnaise-80-fett-000000000748743001	Mayonnaise, 80% Fett	250 ml per Stück (€ 7,96/1 l)	(€ 7,96/1 l)	1.99	2.19
+/produkt/hellmann-s-hellmann-s-saucen-real-mayo-000000000583641001	HELLMANN'S Saucen, Real Mayo	250 ml per Stück			
+/produkt/bio-backartikel-backpulver-mit-reinweinstein-000000000512799003	Backartikel, Backpulver mit Reinweinstein	68 g per Stück (€ 10,15/1 kg)	(€ 10,15/1 kg)	0.69	
+/produkt/sonnhof-schinkenaufschnitt-000000000000602240	Schinkenaufschnitt	240 g per Packung (€ 12,46/1 kg)	(€ 12,46/1 kg)	2.99	
+/produkt/cucina-nobile-mortadella-000000000000110231	Mortadella	150 g per Packung (€ 0,99/100 g)	(€ 0,99/100 g)	1.49	1.79
+/produkt/wiesbauer-aufschnitt-heurigen-000000000204685002	Aufschnitt, Heurigen	180 g per Packung (€ 16,61/1 kg)	(€ 16,61/1 kg)	2.99	
+/produkt/bbq-tk-steakhouse-pommes-classic-000000000676580001	TK Steakhouse Pommes, Classic	750 g per Stück			
+/produkt/bbq-tk-steakhouse-pommes-rustikal-000000000676580002	TK Steakhouse Pommes, Rustikal	750 g per Stück			
+/produkt/sonnhof-delikatess-schinken-bratl-000000000110663004	Delikatess-Schinken, Bratl	150 g per Packung (€ 16,60/1 kg)	(€ 16,60/1 kg)	2.49	
+/produkt/sonnhof-delikatess-schinken-honig-000000000110663002	Delikatess-Schinken, Honig	150 g per Packung (€ 16,60/1 kg)	(€ 16,60/1 kg)	2.49	
+/produkt/sonnhof-delikatess-schinken-krusten-000000000110663001	Delikatess-Schinken, Krusten	150 g per Packung (€ 16,60/1 kg)	(€ 16,60/1 kg)	2.49	

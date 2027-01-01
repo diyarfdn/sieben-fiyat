@@ -1,0 +1,436 @@
+/product/carottes-1672.html	Carottes				
+/product/carottes-3002376.html	Carottes	1 kg	par kg = 1.19	1.19	
+/product/carottes-3003330.html	Carottes				
+/product/carottes-6216.html	Carottes				
+/product/carottes-8275.html	Carottes				
+/product/oignons-1067.html	Oignons				
+/product/oignons-3005398.html	Oignons				
+/product/gros-oignons-8277.html	Gros oignons				
+/product/oignons-nouveaux-8374.html	Oignons nouveaux				
+/product/oignons-rouges-4130.html	Oignons rouges				
+/product/ail-1986.html	Ail				
+/product/ail-bio-3002669.html	Ail bio				
+/product/salami-sans-ail-6708.html	Salami sans ail	150 g	par kg = 7.67	1.15	
+/product/philadelphia-ail-et-fines-herbes-3002205.html	Philadelphia ail et fines herbes	175 g	par kg = 13.66	2.39	
+/product/poireaux-6897.html	Poireaux				
+/product/poireaux-coupes-3015231.html	Poireaux coupés			1.99	
+/product/blanc-de-poireau-3014149.html	Blanc de poireau				
+/product/pommes-de-terre-6123.html	Pommes de terre				
+/product/pommes-de-terre-epicees-0842.html	Pommes de terre épicées	500 g	par kg = 3.18	1.59	
+/product/pommes-de-terre-extrafermes-8279.html	Pommes de terre extrafermes				
+/product/pommes-de-terre-nicola-6122.html	Pommes de terre Nicola				
+/product/croquettes-de-pommes-de-terre-5332.html	Croquettes de pommes de terre	1 kg	par kg = 1.35	1.35	
+/product/poivrons-pointus-7038.html	Poivrons pointus				
+/product/poivrons-rouges-3003546.html	Poivrons rouges				
+/product/poivrons-rouges-9180.html	Poivrons rouges				
+/product/melange-de-poivrons-6212.html	Mélange de poivrons				
+/product/poivron-rouge-grille-3005075.html	Poivron rouge grillé	660 g	par kg = 3.77	2.49	
+/product/tomates-8276.html	Tomates				
+/product/tomates-cerises-3002164.html	Tomates cerises				
+/product/tomates-cerises-3007434.html	Tomates cerises				
+/product/tomates-charnues-3011856.html	Tomates charnues				
+/product/tomates-roma-6196.html	Tomates Roma				
+/product/concombre-6211.html	Concombre				
+/product/concombre-bio-4006.html	Concombre bio				
+/product/courgettes-3005491.html	Courgettes				
+/product/courgettes-9182.html	Courgettes				
+/product/aubergines-9174.html	Aubergines				
+/product/brocoli-3002381.html	Brocoli				
+/product/brocoli-6255.html	Brocoli	500 g	par kg = 1.98	0.99	1.29
+/product/melange-aux-brocolis-3013267.html	Mélange aux brocolis	1 kg	par kg = 2.59	2.59	
+/product/chou-fleur-6208.html	Chou-fleur				
+/product/choux-fleurs-en-fleurettes-3002383.html	Choux-fleurs en fleurettes	1 kg	par kg = 1.45	1.45	
+/product/chou-blanc-1638.html	Chou blanc				
+/product/chou-pointu-blanc-4871.html	Chou pointu blanc				
+/product/carottes-rapees-ou-chou-blanc-rape-0473.html	Carottes râpées ou chou blanc râpé	400 g	par kg = 2.73	1.09	
+/product/choux-de-bruxelles-6219.html	Choux de Bruxelles	750 g	par kg = 2.65	1.99	
+/product/potiron-3013091.html	Potiron				
+/product/courge-butternut-3002091.html	Courge butternut				
+/product/cubes-de-courge-butternut-3015229.html	Cubes de courge butternut	450 g	par kg = 4.42	1.99	
+/product/celeri-blanc-3007723.html	Céleri blanc				
+/product/celeri-rave-1058.html	Céleri-rave	2 x 1 pce, pièce	par pce = 0.90	1.79	3.58
+/product/celeri-vert-6141.html	Céleri vert				
+/product/sel-de-celeri-3000434.html	Sel de céleri	100 g	par kg = 8.90	0.89	
+/product/betterave-bio-6137.html	Betterave bio				
+/product/laitue-iceberg-2376.html	Laitue iceberg	250 g	par kg = 3.56	0.89	
+/product/laitue-iceberg-6105.html	Laitue iceberg				
+/product/laitue-jeune-2378.html	Laitue jeune	100 g	par kg = 10.90	1.09	
+/product/laitue-multicolore-2713.html	Laitue multicolore				
+/product/laitue-pommee-2379.html	Laitue pommée	150 g	par kg = 5.27	0.79	
+/product/mache-2382.html	Mâche	100 g	par kg = 13.50	1.35	
+/product/mache-3016720.html	Mâche				
+/product/batonnets-a-macher-pour-chats-3013486.html	Bâtonnets à mâcher pour chats	20 pcs		1.99	
+/product/roquette-2370.html	Roquette	75 g	par kg = 7.87	0.59	
+/product/roquette-3006098.html	Roquette				
+/product/croquettes-pour-chats-3001307.html	Croquettes pour chats				
+/product/croquettes-pour-chats-3002281.html	Croquettes pour chats	1.9 kg	par kg = 3.63	6.89	
+/product/croquettes-fraiches-15-pcs-3803.html	Croquettes fraîches, 15 pcs	500 g	par kg = 5.58	2.79	3.99
+/product/jeunes-pousses-depinards-3012528.html	Jeunes pousses d'épinards				
+/product/radis-6230.html	Radis		per l		
+/product/radis-snack-3014159.html	Radis snack	300 g	par kg = 5.30	1.59	
+/product/radis-sans-feuilles-3016699.html	Radis sans feuilles				
+/product/avocat-3015462.html	Avocat				
+/product/avocat-3461.html	Avocat	pièce		0.99	1.29
+/product/avocats-3-pcs-3008680.html	Avocats, 3 pcs	2 x 1 pce	par pce = 2.10	4.19	8.38
+/product/gingembre-3012344.html	Gingembre				
+/product/gingembre-bio-3011860.html	Gingembre bio				
+/product/eau-gazeuse-au-gingembre-et-a-la-citronnelle-6-pcs-3011038.html	Eau gazeuse au gingembre et à la citronnelle, 6 pcs	6 x 50 cl	par l = 0.76	2.29	
+/product/citrons-verts-3002173.html	Citrons verts				
+/product/citrons-bio-9157.html	Citrons bio				
+/product/persil-plat-3009577.html	Persil plat				
+/product/persil-bio-ou-ciboulette-bio-3812.html	Persil bio ou ciboulette bio				
+/product/basilic-3005066.html	Basilic	15 g	par kg = 43.33	0.65	
+/product/basilic-bio-4172.html	Basilic bio				
+/product/des-de-tomates-au-basilic-1850.html	Dés de tomates au basilic	400 g	par kg = 2.00	0.8	
+/product/menthe-original-3008662.html	Menthe original	44 g	par kg = 22.50	0.99	
+/product/bonbons-menthe-100-pcs-3000396.html	Bonbons menthe, 100 pcs	49 g	par kg = 39.80	1.95	
+/product/bonbons-menthe-50-pcs-3000398.html	Bonbons menthe, 50 pcs	35 g	par kg = 74.00	2.59	
+/product/pastilles-a-la-menthe-150-pcs-3009326.html	Pastilles à la menthe, 150 pcs	105 g	par kg = 52.86	5.55	
+/product/pastilles-a-la-menthe-fishermans-friend-3014107.html	Pastilles à la menthe Fisherman's Friend	25 g	par kg = 67.60	1.69	
+/product/orange-9137.html	Orange	1.5 l	par l = 0.90	1.35	
+/product/oranges-3011767.html	Oranges				
+/product/oranges-6109.html	Oranges	2 kg	par kg = 1.00	1.99	3.19
+/product/orangettes-3907.html	Orangettes	200 g	par kg = 8.95	1.79	
+/product/fanta-orange-3012049.html	Fanta orange	1.5 l	par l = 1.10	1.65	
+/product/raisins-sans-pepins-3009818.html	Raisins sans pépins				
+/product/raisins-blancs-sans-pepins-6129.html	Raisins blancs sans pépins	500 g	par kg = 3.58	1.79	1.99
+/product/raisins-noirs-sans-pepins-6128.html	Raisins noirs sans pépins				
+/product/melange-de-raisins-sans-pepins-2995.html	Mélange de raisins sans pépins				
+/product/kiwi-green-8146.html	Kiwi green	pièce		0.65	1.3
+/product/kiwi-rouge-3-pcs-3007805.html	Kiwi rouge, 3 pcs	3 pcs	par pce = 0.83	2.49	
+/product/kiwi-green-jumbo-4-pcs-3013096.html	Kiwi green jumbo, 4 pcs				
+/product/petit-pain-au-seigle-9209.html	Petit pain au seigle	pièce		0.39	
+/product/petits-pains-ou-baguettes-multicereales-3008659.html	Petits pains ou baguettes multicéréales	360 g	par kg = 3.86	1.39	
+/product/pain-de-mie-3007552.html	Pain de mie	550 g	par kg = 3.62	1.99	
+/product/petit-pain-ciabatta-0738.html	Petit pain ciabatta	pièce		0.55	
+/product/petit-pain-muesli-9187.html	Petit pain muesli	pièce		0.45	
+/product/petits-pains-empereur-3009847.html	Petits pains empereur	6 pcs		0.76	
+/product/petit-pain-empereur-blanc-0832.html	Petit pain empereur blanc	pièce		0.39	
+/product/pains-a-pita-4-pcs-2050.html	Pains à pita, 4 pcs	320 g	par kg = 2.16	0.69	
+/product/pita-ou-pita-piquante-200-g-3011511.html	Pita ou pita piquante, 200 g	200 g	par kg = 6.25	1.25	
+/product/viande-de-poulet-pour-pita-3010807.html	Viande de poulet pour pita	500 g	par kg = 11.18	5.59	6.99
+/product/pain-brioche-3006390.html	Pain brioché	500 g	par kg = 3.70	1.85	
+/product/oat-toast-buns-3012123.html	Oat toast buns				
+/product/pain-blanc-suedois-6193.html	Pain blanc suédois	800 g	par kg = 2.86	2.29	
+/product/pain-gris-suedois-3807.html	Pain gris suédois	800 g	par kg = 2.86	2.29	
+/product/pain-suedois-multi-3001568.html	Pain suédois multi	800 g	par kg = 3.44	2.75	
+/product/croissant-brioche-9169.html	Croissant brioché	pièce		0.79	
+/product/croissant-complet-9185.html	Croissant complet	pièce		0.85	
+/product/croissant-au-beurre-1104.html	Croissant au beurre	pièce		0.55	
+/product/croissant-au-chocolat-3002304.html	Croissant au chocolat	pièce		0.79	
+/product/croissant-brioche-chocolat-9168.html	Croissant brioché chocolat	pièce		0.99	
+/product/bretzel-3016163.html	Bretzel	110 g	par kg = 5.18	0.57	
+/product/lait-entier-0601.html	Lait entier	1 l	par l = 0.89	0.89	
+/product/lait-entier-3003331.html	Lait entier	1 l	par l = 1.25	1.25	
+/product/lait-entier-6360.html	Lait entier	1 l	par l = 1.39	1.39	
+/product/lait-demi-ecreme-0602.html	Lait demi-écrémé	1 l	par l = 0.85	0.85	
+/product/lait-demi-ecreme-1266.html	Lait demi-écrémé	1 l	par l = 1.15	1.15	
+/product/boisson-a-lavoine-barista-3012929.html	Boisson à l’avoine barista	1 l	par l = 1.59	1.59	
+/product/boisson-a-lavoine-bio-3014959.html	Boisson à l’avoine bio	1 l	par l = 1.39	1.39	
+/product/yaourt-a-la-grecque-3005314.html	Yaourt à la grecque	4 x 150 g	par kg = 4.82	2.89	
+/product/yaourt-a-la-grecque-3005315.html	Yaourt à la grecque	4 x 150 g	par kg = 4.98	2.99	
+/product/yaourt-a-la-grecque-3006146.html	Yaourt à la grecque	1 kg	par kg = 3.55	3.55	
+/product/yaourt-a-la-grecque-3011789.html	Yaourt à la grecque				
+/product/yaourt-nature-a-la-grecque-3007562.html	Yaourt nature à la grecque	1 kg	par kg = 1.99	1.99	
+/product/squeezie-fromage-blanc-4-pcs-3010029.html	Squeezie fromage blanc, 4 pcs	4 x 80 g	par kg = 5.59	1.79	
+/product/mousse-de-fromage-blanc-aux-fruits-6-pcs-2360.html	Mousse de fromage blanc aux fruits, 6 pcs	6 x 75 g	par kg = 4.64	2.09	
+/product/skyr-nature-2128.html	Skyr nature	500 g	par kg = 2.78	1.39	
+/product/skyr-nature-3016182.html	Skyr nature			2.49	
+/product/skyr-4-pcs-3014288.html	Skyr, 4 pcs	4 x 100 g	par kg = 7.48	2.99	
+/product/skyr-a-boire-3013691.html	Skyr à boire	339 ml	par l = 5.28	1.79	
+/product/skyr-aux-fruits-0127.html	Skyr aux fruits	150 g	par kg = 5.93	0.89	
+/product/creme-entiere-6519.html	Crème entière	250 ml	par l = 4.36	1.09	
+/product/creme-legere-6600.html	Crème légère	250 ml	par l = 3.16	0.79	
+/product/creme-liquide-4023.html	Crème liquide	250 ml	par l = 8.36	2.09	
+/product/creme-epaisse-3002722.html	Crème épaisse	200 g	par kg = 4.20	0.84	
+/product/creme-epaisse-3009888.html	Crème épaisse				
+/product/creme-epaisse-6615.html	Crème épaisse	250 g	par kg = 11.56	2.89	
+/product/creme-fraiche-0619.html	Crème fraîche	200 ml	par l = 3.80	0.76	
+/product/dessert-avec-creme-fraiche-6502.html	Dessert avec crême fraîche	200 g	par kg = 1.50	0.3	
+/product/fromage-frais-1849.html	Fromage frais	200 g	par kg = 7.45	1.49	
+/product/fromage-frais-6746.html	Fromage frais	2 x 500 g	par kg = 6.13	6.13	8.18
+/product/philadelphia-original-3013443.html	Philadelphia original	175 g	par kg = 13.66	2.39	
+/product/fromage-frais-entier-1845.html	Fromage frais entier	500 g	par kg = 2.98	1.49	
+/product/fromage-frais-entier-6512.html	Fromage frais entier	250 g	par kg = 4.76	1.19	
+/product/cottage-cheese-3006091.html	Cottage cheese	450 g	par kg = 9.09	4.09	
+/product/cottage-cheese-8665.html	Cottage Cheese	200 g	par kg = 4.95	0.99	
+/product/fromage-parmesan-6406.html	Fromage parmesan	200 g	par kg = 22.45	4.49	
+/product/copeaux-de-parmigiano-reggiano-3002984.html	Copeaux de Parmigiano Reggiano	125 g	par kg = 19.60	2.45	
+/product/grana-padano-dop-rape-3002980.html	Grana padano DOP râpé	150 g	par kg = 15.00	2.25	
+/product/grana-padano-en-bloc-3004600.html	Grana padano en bloc	200 g	par kg = 19.45	3.89	
+/product/emmental-rape-3001383.html	Emmental râpé	250 g	par kg = 8.36	2.09	
+/product/emmental-rape-3002781.html	Emmental râpé	200 g	par kg = 16.45	3.29	
+/product/emmental-rape-3013059.html	Emmental râpé	500 g	par kg = 6.98	3.49	
+/product/mozzarella-rapee-3001380.html	Mozzarella râpée	250 g	par kg = 9.16	2.29	
+/product/fromage-rape-a-gratiner-6591.html	Fromage râpé à gratiner	2 x 200 g	par kg = 13.25	2.65	
+/product/emmental-3011289.html	Emmental	250 g	par kg = 10.60	2.65	
+/product/cheddar-rape-3009344.html	Cheddar râpé	200 g	par kg = 14.95	2.99	
+/product/comte-tolosan-3015955.html	Comté Tolosan	75 cl	par l = 3.99	2.99	
+/product/feta-grecque-6411.html	Feta grecque	200 g	par kg = 12.25	2.45	
+/product/mozzarella-6586.html	Mozzarella	125 g	par kg = 6.00	0.75	
+/product/minimozzarella-5201.html	Minimozzarella	125 g	par kg = 7.92	0.99	
+/product/mozzarella-de-bufflonne-3012202.html	Mozzarella de bufflonne	125 g	par kg = 13.20	1.65	
+/product/tranches-de-mozzarella-3010105.html	Tranches de mozzarella	200 g	par kg = 14.45	2.89	
+/product/brie-6563.html	Brie	200 g	par kg = 7.45	1.49	
+/product/camembert-6436.html	Camembert	250 g	par kg = 6.36	1.59	
+/product/brie-en-tranches-9841.html	Brie en tranches	150 g	par kg = 19.93	2.99	
+/product/brie-de-meaux-aop-3004176.html	Brie de Meaux AOP	le 100 g		1.99	
+/product/halloumi-3005645.html	Halloumi	225 g	par kg = 13.29	2.99	3.29
+/product/spatzle-3004747.html	Spätzle	500 g	par kg = 5.78	2.89	
+/product/pate-a-pizza-6497.html	Pâte à pizza	260 g	par kg = 4.42	1.15	
+/product/houmous-3009005.html	Houmous	150 g	par kg = 13.27	1.99	
+/product/houmous-4886.html	Houmous	200 g	par kg = 4.45	0.89	
+/product/lardons-3002642.html	Lardons	2 x 125 g	par kg = 9.16	2.29	
+/product/allumettes-longues-7257.html	Allumettes longues	pièce/le lot		1.49	
+/product/frites-allumettes-5330.html	Frites allumettes	1 kg	par kg = 1.29	1.29	
+/product/lardons-pack-de-2-6790.html	Lardons, pack de 2	2 x 100 g	par kg = 8.45	1.69	
+/product/lardons-pack-de-2-9787.html	Lardons, pack de 2	2 x 100 g	par kg = 9.45	1.89	
+/product/cubes-de-jambon-cuit-6767.html	Cubes de jambon cuit	2 x 100 g	par kg = 9.95	1.99	
+/product/salami-1315.html	Salami	400 g	par kg = 9.38	3.75	
+/product/salami-3088.html	Salami	200 g	par kg = 17.45	3.49	
+/product/salami-6773.html	Salami	150 g	par kg = 19.93	2.99	
+/product/salami-aperitif-3998.html	Salami apéritif	100 g	par kg = 20.90	2.09	
+/product/salami-apero-3009004.html	Salami apéro	125 g	par kg = 23.92	2.99	
+/product/saumon-fume-3009862.html	Saumon fumé	100 g	par kg = 32.90	3.29	
+/product/saumon-fume-6652.html	Saumon fumé	200 g	par kg = 22.25	4.45	4.55
+/product/saumon-fume-bio-6623.html	Saumon fumé bio	100 g	par kg = 39.90	3.99	
+/product/filet-de-saumon-fume-a-chaud-3016672.html	Filet de saumon fumé à chaud	125 g	par kg = 27.92	3.49	
+/product/filet-de-poulet-3012730.html	Filet de poulet	150 g	par kg = 19.27	2.89	
+/product/filet-de-poulet-6761.html	Filet de poulet	150 g	par kg = 6.60	0.99	1.05
+/product/filet-de-poulet-premium-0255.html	Filet de poulet premium	150 g	par kg = 16.60	2.49	
+/product/filet-de-poulet-roti-8164.html	Filet de poulet rôti	150 g	par kg = 18.60	2.79	
+/product/filets-de-poulet-prepares-3757.html	Filets de poulet préparés	500 g	par kg = 11.58	5.79	
+/product/cuisses-de-poulet-3002387.html	Cuisses de poulet	2 kg	par kg = 4.50	8.99	
+/product/cuisses-de-poulet-3003276.html	Cuisses de poulet	1 kg	par kg = 5.89	5.89	
+/product/pilons-de-poulet-3002635.html	Pilons de poulet	1 kg	par kg = 4.20	4.2	4.99
+/product/pilons-de-poulet-3015199.html	Pilons de poulet	600 g	par kg = 5.48	3.29	
+/product/cuisses-de-poulet-4-pcs-3001404.html	Cuisses de poulet, 4 pcs	1.1 kg	par kg = 5.45	5.99	
+/product/escalopes-de-dinde-9566.html	Escalopes de dinde	2 x 600 g	par kg = 5.79	6.95	13.9
+/product/filet-de-dinde-3013414.html	Filet de dinde	400 g	par kg = 14.98	5.99	
+/product/filet-de-dinde-light-2558.html	Filet de dinde light	150 g	par kg = 21.27	3.19	
+/product/des-de-filet-de-dinde-3013398.html	Dés de filet de dinde	400 g	par kg = 14.98	5.99	
+/product/escalope-de-dinde-3-pcs-3004647.html	Escalope de dinde, 3 pcs	375 g	par kg = 13.31	4.99	
+/product/steaks-haches-maigres-2-pcs-3011880.html	Steaks hachés maigres, 2 pcs	250 g	par kg = 13.96	3.49	4.49
+/product/chipolata-porcveau-1211.html	Chipolata porc/veau	500 g	par kg = 10.98	5.49	
+/product/saucisse-luxembourgeoise-3002156.html	Saucisse luxembourgeoise	300 g	par kg = 21.63	6.49	
+/product/saucisse-vegetarienne-3003160.html	Saucisse végétarienne	200 g	par kg = 14.95	2.99	
+/product/saucisses-apero-1313.html	Saucisses apéro	120 g	par kg = 22.92	2.75	
+/product/saucisses-viennoises-1310.html	Saucisses viennoises	180 g	par kg = 4.78	0.86	
+/product/knack-original-3016852.html	Knack original				
+/product/saucisses-de-francfort-5-pcs-1311.html	Saucisses de Francfort, 5 pcs	250 g	par kg = 7.96	1.99	
+/product/hot-dog-ou-petit-pain-fricadelle-2-pcs-3896.html	Hot-dog ou petit pain fricadelle, 2 pcs	218 g	par kg = 9.13	1.99	
+/product/escalopes-de-porc-3003029.html	Escalopes de porc	800 g	par kg = 8.74	6.99	
+/product/cote-de-porc-rotie-3006626.html	Côte de porc rôtie	100 g	par kg = 16.90	1.69	
+/product/mini-escalope-de-porc-3005326.html	Mini-escalope de porc	800 g	par kg = 9.99	7.99	
+/product/cotelette-de-porc-2-pcs-3007420.html	Côtelette de porc, 2 pcs	375 g, poids variable	par kg = 6.37	2.39	
+/product/escalope-de-porc-6-pcs-1514.html	Escalope de porc, 6 pcs	500 g	par kg = 11.58	5.79	
+/product/filet-de-saumon-3-pcs-3013211.html	Filet de saumon, 3 pcs	375 g	par kg = 26.64	9.99	
+/product/filets-de-saumon-2-pcs-5328.html	Filets de saumon, 2 pcs	250 g	par kg = 19.80	4.95	4.99
+/product/dos-de-cabillaud-3150.html	Dos de cabillaud	540 g	par kg = 18.50	9.99	
+/product/filets-de-colin-dalaska-3008036.html	Filets de colin d'Alaska	1 kg	par kg = 8.99	8.99	
+/product/filets-de-colin-dalaska-4-pcs-3008195.html	Filets de colin d'Alaska, 4 pcs	400 g	par kg = 8.48	3.39	
+/product/crevettes-geantes-3003398.html	Crevettes géantes	400 g	par kg = 12.48	4.99	
+/product/crevettes-grises-9712.html	Crevettes grises	100 g	par kg = 69.90	6.99	
+/product/crevettes-tapas-3003159.html	Crevettes tapas	140 g	par kg = 21.36	2.99	
+/product/crevettes-marinees-a-lhuile-3011770.html	Crevettes marinées à l'huile	100 g	par kg = 21.90	2.19	
+/product/gambas-ou-cocktail-de-fruits-de-mer-3130.html	Gambas ou cocktail de fruits de mer	300 g/400 g	p.ex. 300 g: par kg = 14.30	4.29	
+/product/batonnets-de-poisson-15-pcs-3001394.html	Bâtonnets de poisson, 15 pcs	450 g	par kg = 9.44	4.25	
+/product/batonnets-de-poisson-15-pcs-5348.html	Bâtonnets de poisson, 15 pcs	15 x 30 g	par kg = 4.20	1.89	
+/product/batonnets-de-poisson-croustillants-15-pcs-3012765.html	Bâtonnets de poisson croustillants, 15 pcs	405 g	par kg = 6.89	2.79	
+/product/petits-pois-3002379.html	Petits pois	1 kg	par kg = 1.75	1.75	
+/product/petits-pois-4301.html	Petits pois	265 g	par kg = 2.23	0.59	
+/product/petits-pois-et-carottes-4364.html	Petits pois et carottes	450 g	par kg = 2.56	1.15	
+/product/petits-pois-pack-de-3-4318.html	Petits pois, pack de 3	3 x 125 g	par kg = 5.57	2.09	
+/product/petits-pois-et-carottes-pack-de-3-4319.html	Petits pois et carottes, pack de 3	3 x 120 g	par kg = 5.53	1.99	2.25
+/product/haricots-verts-3002382.html	Haricots verts	1 kg	par kg = 1.99	1.99	
+/product/haricots-verts-4362.html	Haricots verts	180 g	par kg = 6.06	1.09	1.12
+/product/haricots-verts-6245.html	Haricots verts				
+/product/haricots-verts-entiers-4313.html	Haricots verts entiers	440 g	par kg = 3.52	1.55	
+/product/haricots-verts-extrafins-3015822.html	Haricots verts extrafins				
+/product/fruits-rouges-3004230.html	Fruits rouges	1 l	par l = 1.69	1.69	
+/product/melange-de-fruits-3008741.html	Mélange de fruits	500 g/600 g	p.ex. 500 g: par kg = 7.98	3.99	
+/product/melange-de-noix-et-fruits-secs-5-pcs-3012669.html	Mélange de noix et fruits secs, 5 pcs	5 x 40 g	par kg = 11.45	2.29	
+/product/framboises-6197.html	Framboises				
+/product/confiture-de-framboises-0689.html	Confiture de framboises	450 g	par kg = 4.42	1.99	
+/product/fraise-ou-framboise-4-pcs-3001359.html	Fraise ou framboise, 4 pcs	4 x 115 g	par kg = 5.85	2.69	
+/product/eau-gazeuse-a-la-framboise-et-a-la-fraise-3011039.html	Eau gazeuse à la framboise et à la fraise	6 x 50 cl	par l = 0.76	2.29	
+/product/minigaufres-aux-lentilles-3012665.html	Minigaufres aux lentilles	70 g	par kg = 18.43	1.29	
+/product/spaghetti-1905.html	Spaghetti	500 g	par kg = 0.94	0.47	
+/product/spaghetti-carbonara-3014274.html	Spaghetti carbonara	350 g	par kg = 6.26	2.19	2.29
+/product/spaghettis-complets-1427.html	Spaghettis complets	500 g	par kg = 1.90	0.95	
+/product/spaghetti-n-5-3004403.html	Spaghetti n° 5	500 g	par kg = 4.02	2.01	
+/product/penne-1967.html	Penne	500 g	par kg = 1.14	0.57	
+/product/penne-3006409.html	Penne	500 g	par kg = 2.86	1.43	
+/product/tagliatelle-champignons-ou-penne-arrabbiata-0487.html	Tagliatelle champignons ou penne arrabbiata	400 g	par kg = 6.23	2.49	2.99
+/product/fusilli-3004404.html	Fusilli				
+/product/linguine-3010834.html	Linguine	500 g	par kg = 1.98	0.99	
+/product/lasagne-ou-tagliatelles-4160.html	Lasagne ou tagliatelles	350 g/400 g		3.49	
+/product/nouilles-pour-wok-3001969.html	Nouilles pour wok				
+/product/riz-dessert-1910.html	Riz dessert	400 g	par kg = 2.48	0.99	
+/product/riz-au-lait-3003735.html	Riz au lait	200 g	par kg = 1.95	0.39	
+/product/riz-au-lait-3015165.html	Riz au lait	8 x 100 g	par kg = 2.99	2.39	
+/product/couscous-3002172.html	Couscous	1 kg	par kg = 2.49	2.49	
+/product/farine-favorita-3006096.html	Farine Favorita				
+/product/farine-de-ble-0528.html	Farine de blé	1 kg	par kg = 0.39	0.39	
+/product/farine-de-ble-3001096.html	Farine de blé	1 kg	par kg = 1.38	1.38	
+/product/farine-pour-gateaux-3006813.html	Farine pour gâteaux	1 kg	par kg = 1.75	1.75	
+/product/farine-de-ble-bio-3013239.html	Farine de blé bio	1 kg	par kg = 0.99	0.99	
+/product/flocons-davoine-3001386.html	Flocons d'avoine	500 g	par kg = 1.18	0.59	
+/product/bouillie-de-flocons-davoine-4550.html	Bouillie de flocons d'avoine	5 x 65 g	par kg = 4.58	1.49	
+/product/muesli-premium-3010080.html	Muesli premium	500 g	par kg = 5.98	2.99	
+/product/muesli-aux-fruits-1901.html	Muesli aux fruits	1 kg	par kg = 2.19	2.19	
+/product/muslitos-do-mar-3012919.html	Muslitos do mar	250 g	par kg = 11.96	2.99	
+/product/muesli-bio-croustillant-3011379.html	Muesli bio croustillant	500 g	par kg = 7.70	3.85	
+/product/passata-7108.html	Passata	500 g	par kg = 1.38	0.69	
+/product/passata-rustica-3000372.html	Passata rustica	690 g	par kg = 2.30	1.59	
+/product/passata-bio-3971.html	Passata bio	700 g	par kg = 2.27	1.59	
+/product/passata-de-tomates-3010209.html	Passata de tomates	1 kg	par kg = 1.29	1.29	
+/product/concentre-de-tomates-3009910.html	Concentré de tomates	140 g	par kg = 3.50	0.49	
+/product/concentre-de-tomates-premium-2021.html	Concentré de tomates premium	4 x 70 g	par kg = 5.32	1.49	
+/product/lait-de-coco-4310.html	Lait de coco	400 ml	par l = 2.98	1.19	
+/product/pois-chiches-1681.html	Pois chiches	400 g	par kg = 2.48	0.99	
+/product/pois-chiches-3014896.html	Pois chiches	520 g	par kg = 2.29	1.19	
+/product/pois-chiches-ou-lentilles-pack-de-3-2071.html	Pois chiches ou lentilles, pack de 3	3 x 130 g	par kg = 3.46	1.35	
+/product/haricots-rouges-3007080.html	Haricots rouges	1 kg	par kg = 2.19	2.19	
+/product/haricots-rouges-pack-de-3-2072.html	Haricots rouges, pack de 3	3 x 125 g	par kg = 3.97	1.49	
+/product/haricots-noirs-2159.html	Haricots noirs	520 g	par kg = 2.87	1.49	
+/product/haricots-blancs-2457.html	Haricots blancs	400 g	par kg = 2.48	0.99	
+/product/haricots-blancs-3007081.html	Haricots blancs	1 kg	par kg = 2.49	2.49	
+/product/mais-doux-3005320.html	Maïs doux	285 g	par kg = 2.77	0.79	
+/product/pain-mais-9177.html	Pain maïs	400 g	par kg = 2.98	1.19	
+/product/huile-de-mais-0817.html	Huile de maïs	1 l	par l = 2.99	2.99	
+/product/huile-de-mais-3000638.html	Huile de maïs	750 ml	par l = 5.27	3.95	
+/product/mais-doux-pack-de-3-4308.html	Maïs doux, pack de 3	3 x 140 g	par kg = 3.31	1.39	
+/product/olives-noires-denoyautees-9672.html	Olives noires dénoyautées	160 g	par kg = 5.56	0.89	
+/product/chou-rouge-aux-pommes-4324.html	Chou rouge aux pommes	560 g	par kg = 1.57	0.88	
+/product/chou-rouge-aux-pommes-3-pcs-4321.html	Chou rouge aux pommes, 3 pcs	3 x 200 g	par kg = 4.15	2.49	
+/product/cornichons-extrafins-4408.html	Cornichons extrafins	210 g	par kg = 5.19	1.09	
+/product/cornichons-aigres-doux-4407.html	Cornichons aigres-doux	290 g	par kg = 2.72	0.79	
+/product/tranches-de-cornichons-4257.html	Tranches de cornichons	290 g	par kg = 3.76	1.09	1.15
+/product/confiture-dabricots-4597.html	Confiture d'abricots	450 g	par kg = 3.22	1.45	
+/product/confiture-au-maltitol-0474.html	Confiture au maltitol	330 g	par kg = 6.03	1.99	
+/product/confiture-aux-fraises-3010563.html	Confiture aux fraises	700 g	par kg = 2.27	1.59	
+/product/confiture-de-cerises-4598.html	Confiture de cerises	450 g	par kg = 4.20	1.89	
+/product/confiture-de-fraises-4596.html	Confiture de fraises	450 g	par kg = 3.09	1.39	
+/product/miel-3008904.html	Miel	500 g	par kg = 4.30	2.15	
+/product/miel-dacacia-3000870.html	Miel d'acacia	500 g	par kg = 9.98	4.99	
+/product/miel-liquide-3008905.html	Miel liquide	350 g	par kg = 6.71	2.35	
+/product/miel-bio-3008902.html	Miel bio	340 g	par kg = 7.62	2.59	
+/product/tom-wagner-miel-et-noisettes-250-g-3016843.html	Tom Wagner miel & noisettes, 250 g	250 g	par kg = 26.36	6.59	
+/product/beurre-de-cacahuetes-3005023.html	Beurre de cacahuètes	600 g	par kg = 4.58	2.75	
+/product/beurre-de-cacahuetes-7324.html	Beurre de cacahuètes	500 g	par kg = 5.18	2.59	
+/product/pesto-4723.html	Pesto	190 g	par kg = 6.58	1.25	
+/product/thon-3014902.html	Thon	4 x 65 g	par kg = 23.04	5.99	7.99
+/product/thon-nature-3281.html	Thon nature	84 g	par kg = 22.02	1.85	
+/product/thon-a-lhuile-3007722.html	Thon à l'huile	185 g	par kg = 7.30	1.35	
+/product/thon-au-naturel-3007721.html	Thon au naturel	150 g	par kg = 7.93	1.19	
+/product/thon-au-naturel-3013183.html	Thon au naturel	3 x 56 g	par kg = 14.82	2.49	
+/product/chips-tortilla-3002434.html	Chips tortilla	300 g	par kg = 2.80	0.84	1.05
+/product/cerneaux-de-noix-3010882.html	Cerneaux de noix	200 g	par kg = 15.95	3.19	
+/product/amandes-3008520.html	Amandes	200 g	par kg = 13.45	2.69	
+/product/tartelette-aux-amandes-9188.html	Tartelette aux amandes	pièce		1.09	
+/product/noix-de-cajou-3003575.html	Noix de cajou	500 g	par kg = 9.98	4.99	
+/product/noix-de-cajou-3008253.html	Noix de cajou	200 g	par kg = 12.95	2.59	
+/product/noix-de-cajou-salees-3134.html	Noix de cajou salées	150 g	par kg = 13.27	1.99	
+/product/noix-de-cajou-non-salees-3127.html	Noix de cajou non salées	150 g	par kg = 13.27	1.99	
+/product/melange-de-noix-de-cajou-et-de-cacahuetes-3007828.html	Mélange de noix de cajou et de cacahuètes	200 g	par kg = 11.95	2.39	
+/product/cacahuetes-1844.html	Cacahuètes	500 g	par kg = 3.98	1.99	
+/product/cacahuetes-salees-3011537.html	Cacahuètes salées	500 g	par kg = 2.78	1.39	
+/product/cacahuetes-salees-3605.html	Cacahuètes salées	250 g	par kg = 3.16	0.79	
+/product/huile-darachide-0819.html	Huile d'arachide	1 l	par l = 2.99	2.99	
+/product/latte-macchiato-3006033.html	Latte macchiato	330 ml	par l = 3.00	0.99	
+/product/latte-macchiato-light-3006034.html	Latte macchiato light	330 ml	par l = 3.00	0.99	
+/product/raisins-secs-6430.html	Raisins secs	250 g	par kg = 7.40	1.85	
+/product/couque-ronde-aux-raisins-secs-1047.html	Couque ronde aux raisins secs	pièce		0.69	
+/product/petit-pain-aux-raisins-secs-5947.html	Petit pain aux raisins secs	pièce		0.55	
+/product/petits-pains-aux-raisins-secs-8680.html	Petits pains aux raisins secs	400 g	par kg = 6.23	2.49	2.59
+/product/dattes-molles-0854.html	Dattes molles	250 g	par kg = 5.56	1.39	
+/product/puree-de-pommes-de-terre-3001046.html	Purée de pommes de terre	4 x 125 g	par kg = 4.38	2.19	
+/product/puree-de-pommes-de-terre-5185.html	Purée de pommes de terre	1 kg	par kg = 1.95	1.95	
+/product/compote-de-pommes-avec-morceaux-pack-de-3-2970.html	Compote de pommes avec morceaux, pack de 3	3 x 200 g	par kg = 3.32	1.99	
+/product/fantaisie-au-cacao-maigre-3311.html	Fantaisie au cacao maigre	800 g	par kg = 3.74	2.99	
+/product/ananas-au-jus-pack-de-3-4104.html	Ananas au jus, pack de 3	3 x 227 g	par kg = 3.66	2.49	
+/product/huile-dolive-0317.html	Huile d'olive	75 cl	par l = 9.99	7.49	
+/product/huile-dolive-3007435.html	Huile d'olive	500 ml	par l = 9.58	4.79	
+/product/huile-dolive-culinaire-3891.html	Huile d'olive culinaire	1 l	par l = 7.29	7.29	
+/product/huile-dolive-bio-9822.html	Huile d'olive bio	500 ml	par l = 8.98	4.49	
+/product/huile-dolive-extra-vierge-0860.html	Huile d'olive extra vierge	750 ml	par l = 9.99	7.49	
+/product/huile-vegetale-1525.html	Huile végétale	1 l	par l = 2.35	2.35	
+/product/huile-de-colza-3011814.html	Huile de colza	1 l	par l = 3.39	3.39	
+/product/huile-de-tournesol-0858.html	Huile de tournesol	1 l	par l = 2.25	2.25	
+/product/thon-a-lhuile-vegetale-3294.html	Thon à l'huile végétale	120 g	par kg = 12.92	1.55	
+/product/poivre-noir-moulu-3005065.html	Poivre noir moulu	50 g	par kg = 17.80	0.89	
+/product/paprika-en-poudre-3000432.html	Paprika en poudre	50 g	par kg = 17.80	0.89	
+/product/curry-en-poudre-3000429.html	Curry en poudre	45 g	par kg = 17.56	0.79	
+/product/ketchup-au-curry-3012487.html	Ketchup au curry	875 ml	par l = 2.85	2.49	
+/product/origan-3005067.html	Origan	12 g	par kg = 50.00	0.6	
+/product/thym-3000440.html	Thym	20 g	par kg = 42.50	0.85	
+/product/romarin-3000444.html	Romarin	25 g	par kg = 35.60	0.89	
+/product/noix-de-muscade-moulue-3000431.html	Noix de muscade moulue	50 g	par kg = 27.80	1.39	
+/product/bouillon-de-legumes-degraisse-12-pcs-2303.html	Bouillon de légumes dégraissé, 12 pcs	12 x 10 g	par kg = 3.75	0.45	
+/product/moutarde-3004745.html	Moutarde	190 g	par kg = 13.11	2.49	
+/product/moutarde-a-lancienne-3016306.html	Moutarde à l'ancienne	250 g	par kg = 11.96	2.99	
+/product/moutarde-de-dijon-4406.html	Moutarde de Dijon	370 g	par kg = 1.76	0.65	0.7
+/product/ketchup-3000320.html	Ketchup	500 ml	par l = 4.58	2.29	
+/product/ketchup-3011542.html	Ketchup	500 ml	par l = 1.78	0.89	1.05
+/product/ketchup-aux-tomates-2027.html	Ketchup aux tomates	500 ml	par l = 2.18	1.09	
+/product/mayonnaise-3014584.html	Mayonnaise	450 ml	par l = 6.42	2.89	
+/product/mayonnaise-3408.html	Mayonnaise	550 ml	par l = 4.09	2.25	
+/product/mayonnaise-a-lancienne-1431.html	Mayonnaise à l'ancienne	350 ml	par l = 7.11	2.49	
+/product/mayonnaise-au-citron-0831.html	Mayonnaise au citron	500 ml	par l = 2.70	1.35	
+/product/mayonnaise-au-citron-3004903.html	Mayonnaise au citron	500 ml	par l = 7.10	3.55	
+/product/sucre-cristallise-0506.html	Sucre cristallisé	1 kg	par kg = 0.79	0.79	
+/product/sucre-a-la-vanilline-2482.html	Sucre à la vanilline	15 x 8 g	par kg = 4.92	0.59	
+/product/sauce-soja-3005168.html	Sauce soja	250 ml	par l = 6.76	1.69	
+/product/sauce-soja-3013422.html	Sauce soja				
+/product/chapelure-1737.html	Chapelure	400 g	par kg = 1.63	0.65	
+/product/levure-seche-pack-de-6-2657.html	Levure sèche, pack de 6	6 x 7 g	par kg = 19.52	0.82	
+/product/chou-rouge-6206.html	Chou rouge				
+/product/boulettes-falafel-vegetaliennes-3008015.html	Boulettes falafel végétaliennes	200 g	par kg = 6.95	1.39	
+/product/cervelas-3-pcs-6750.html	Cervelas, 3 pcs	3 x 150 g	par kg = 5.98	2.69	
+/product/frites-0387.html	Frites	1 kg	par kg = 1.35	1.35	
+/product/frites-6004.html	Frites	2.5 kg	par kg = 1.08	2.69	
+/product/frites-belges-3006769.html	Frites belges	875 g	par kg = 3.53	3.09	
+/product/frites-epaisses-2124.html	Frites épaisses	2 kg	par kg = 2.00	3.99	
+/product/margarine-tartinable-0815.html	Margarine tartinable	500 g	par kg = 1.98	0.99	
+/product/patates-douces-9172.html	Patates douces				
+/product/tomates-cerises-en-grappe-3014563.html	Tomates cerises en grappe	500 g	par kg = 6.98	3.49	5.82
+/product/tomates-cocktail-en-grappe-3013102.html	Tomates cocktail en grappe				
+/product/pommes-jonagold-8134.html	Pommes Jonagold				
+/product/pommes-golden-delicious-9171.html	Pommes Golden Delicious				
+/product/pommes-granny-smith-6102.html	Pommes Granny Smith				
+/product/pommes-granny-smith-9159.html	Pommes Granny Smith				
+/product/pommes-pink-lady-3008982.html	Pommes Pink Lady				
+/product/bananes-8272.html	Bananes				
+/product/bananes-junior-fairtrade-3003402.html	Bananes junior Fairtrade				
+/product/bananes-bio-fairtrade-9214.html	Bananes bio Fairtrade	le kg		1.79	2.35
+/product/milkshake-fraise-ou-banane-4933.html	Milkshake fraise ou banane	20 cl	par l = 5.45	1.09	
+/product/poires-conference-3011855.html	Poires Conférence				
+/product/poires-conference-6209.html	Poires Conférence				
+/product/poires-conference-8144.html	Poires Conférence				
+/product/baguette-blanche-0691.html	Baguette blanche	pièce		0.69	
+/product/baguette-fitness-9189.html	Baguette fitness	pièce		1.49	
+/product/baguette-multicereales-3002303.html	Baguette multicéréales	pièce		0.55	
+/product/baguettes-blanches-3009860.html	Baguettes blanches	300 g	par kg = 1.83	0.55	
+/product/baguette-a-lancienne-3002305.html	Baguette à l'ancienne	250 g	par kg = 5.96	1.49	
+/product/wraps-6-pcs-7906.html	Wraps, 6 pcs	370 g	par kg = 4.03	1.49	
+/product/wraps-complets-6-pcs-3002397.html	Wraps complets, 6 pcs	370 g	par kg = 4.73	1.75	
+/product/yaourt-nature-brasse-3017258.html	Yaourt nature brassé	8 x 125 g	par kg = 3.85	3.85	
+/product/yaourt-nature-a-la-grecque-3086.html	Yaourt nature à la grecque	500 g	par kg = 3.58	1.79	
+/product/yaourt-nature-a-la-grecque-pack-de-4-2239.html	Yaourt nature à la grecque, pack de 4	4 x 150 g	par kg = 2.15	1.29	
+/product/beurre-doux-artisanal-3831.html	Beurre doux artisanal	500 g	par kg = 11.98	5.99	
+/product/oeufs-bio-0250.html	Œufs bio	6 pcs	par pce = 0.37	2.19	
+/product/mayonnaise-aux-oeufs-0830.html	Mayonnaise aux œufs	500 ml	par l = 2.58	1.29	
+/product/mayonnaise-aux-oeufs-4372.html	Mayonnaise aux œufs	500 ml	par l = 2.98	1.49	
+/product/oeufs-plein-air-2705.html	Œufs plein air	6 pcs	par pce = 0.27	1.59	
+/product/oeufs-plein-air-3004958.html	Œufs plein air	12 pcs	par pce = 0.24	2.89	
+/product/epinards-en-branches-3002378.html	Épinards en branches	1 kg	par kg = 1.19	1.19	
+/product/riz-1923.html	Riz	500 g	par kg = 2.38	1.19	
+/product/riz-3014073.html	Riz	250 g	par kg = 6.20	1.55	1.76
+/product/riz-basmati-3011332.html	Riz basmati	1 kg	par kg = 1.89	1.89	
+/product/riz-express-3011046.html	Riz express	250 g	par kg = 4.76	1.19	
+/product/chocolat-noir-3010670.html	Chocolat noir	150 g	par kg = 21.00	3.15	
+/product/chocolat-noir-3011251.html	Chocolat noir	100 g	par kg = 19.90	1.99	
+/product/choco-duo-chocolat-noir-3013867.html	Choco duo chocolat noir	125 g	par kg = 10.32	1.29	
+/product/chocolat-petit-dejeuner-noir-3934.html	Chocolat petit-déjeuner noir	16 x 8 g	par kg = 19.45	2.49	
+/product/chocolat-noir-zero-4-pcs-4350.html	Chocolat noir zero, 4 pcs	200 g	par kg = 24.95	4.99	

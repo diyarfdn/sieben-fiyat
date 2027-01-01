@@ -1,0 +1,211 @@
+/prodotto/king-s-crown-cipolle-borettane-000000000000598162	Cipolle borettane	0,34 peso sgocc. (5,56 €/1 peso sgocc.)	(5,56 €/1 peso sgocc.)	1.89	
+/prodotto/king-s-crown-peperoni-in-agrodolce-000000000000636800	Peperoni in agrodolce	0,3 peso sgocc. (6,63 €/1 peso sgocc.)	(6,63 €/1 peso sgocc.)	1.99	
+/prodotto/cucina-polpa-di-pomodoro-000000000000606432	Polpa di pomodoro	400 g (1,13 €/1 kg)	(1,13 €/1 kg)	0.45	
+/prodotto/cucina-pomodori-pelati-interi-000000000000606270	Pomodori pelati interi	400 g (1,13 €/1 kg)	(1,13 €/1 kg)	0.45	0.49
+/prodotto/mutti-passata-di-pomodoro-000000000000299456	Passata di pomodoro	800 g (2,49 €/1 kg)	(2,49 €/1 kg)	1.99	
+/prodotto/good-choice-tramezzini-tonno-e-pomodori-000000000298584002	Tramezzini tonno e pomodori	160 g (11,19 €/1 kg)	(11,19 €/1 kg)	1.79	
+/prodotto/i-colori-del-sapore-pomodori-datterini-000000000000455545	Pomodori datterini	400 g (1,88 €/1 kg)	(1,88 €/1 kg)	0.75	0.79
+/prodotto/good-choice-zucchine-grigliate-000000000299441004	Zucchine grigliate	200 g (9,95 €/1 kg)	(9,95 €/1 kg)	1.99	
+/prodotto/good-choice-melanzane-grigliate-000000000299441003	Melanzane grigliate	200 g (9,95 €/1 kg)	(9,95 €/1 kg)	1.99	
+/prodotto/my-vay-burger-vegano-ai-broccoli-000000000000318407	Burger vegano ai broccoli	160 g (9,69 €/1 kg)	(9,69 €/1 kg)	1.55	1.69
+/prodotto/misura-pan-avena-sesamo-carota-semi-di-zucca-000000000000761990	Pan avena sesamo, carota, semi di zucca	400 g (6,48 €/1 kg)	(6,48 €/1 kg)	2.59	
+/prodotto/good-choice-tramezzino-bresaola-rucola-e-grana-000000000000700777	Tramezzino bresaola, rucola e grana	150 g (13,00 €/1 kg)	(13,00 €/1 kg)	1.95	1.99
+/prodotto/good-choice-spinaci-000000000299441006	Spinaci	220 g (9,05 €/1 kg)	(9,05 €/1 kg)	1.99	
+/prodotto/primana-ravioli-ricotta-e-spinaci-000000000000298824	Ravioli ricotta e spinaci	550 g (4,53 €/1 kg)	(4,53 €/1 kg)	2.49	
+/prodotto/golden-seafood-croccole-di-merluzzo-msc-con-spinaci-000000000277360003	Croccole di merluzzo MSC con spinaci	400 g (8,38 €/1 kg)	(8,38 €/1 kg)	3.35	3.49
+/prodotto/milsani-emmental-bavarese-000000000000309682	Emmental bavarese	400 g (6,23 €/1 kg)	(6,23 €/1 kg)	2.49	2.89
+/prodotto/zuegg-confettura-di-arance-amare-000000000609230001	Confettura di arance amare	320 g (6,22 €/1 kg)	(6,22 €/1 kg)	1.99	
+/prodotto/la-cesta-pane-bauletto-integrale-000000000000299372	Pane bauletto integrale	400 g (2,23 €/1 kg)	(2,23 €/1 kg)	0.89	
+/prodotto/la-cesta-pane-bauletto-multicereali-000000000000299373	Pane bauletto multicereali	400 g (2,23 €/1 kg)	(2,23 €/1 kg)	0.89	
+/prodotto/american-pane-per-sandwich-000000000000101264	Pane per sandwich	750 g (1,59 €/1 kg)	(1,59 €/1 kg)	1.19	1.49
+/prodotto/buon-ora-panini-con-gocce-di-cioccolato-000000000000299429	Panini con gocce di cioccolato	336 g (4,91 €/1 kg)	(4,91 €/1 kg)	1.65	
+/prodotto/bbq-panini-morbidi-per-burger-000000000000309002	Panini morbidi per burger	300 g (6,63 €/1 kg)	(6,63 €/1 kg)	1.99	
+/prodotto/bbq-panini-morbidi-vegani-per-burger-000000000000728580	Panini morbidi vegani per burger	250 g (6,36 €/1 kg)	(6,36 €/1 kg)	1.59	
+/prodotto/buon-ora-croissant-zuccherato-000000000000299492	Croissant zuccherato	400 g (4,48 €/1 kg)	(4,48 €/1 kg)	1.79	
+/prodotto/buon-ora-mini-croissant-000000000000300161	Mini croissant	200 g (5,25 €/1 kg)	(5,25 €/1 kg)	1.05	1.09
+/prodotto/buon-ora-croissant-al-cioccolato-000000000000299093	Croissant al cioccolato	500 g (4,38 €/1 kg)	(4,38 €/1 kg)	2.19	
+/prodotto/cameo-sticks-bretzel-000000000000775209	Sticks & Bretzel	300 g (6,63 €/1 kg)	(6,63 €/1 kg)	1.99	
+/prodotto/milsani-latte-intero-uht-000000000000298260	Latte intero UHT			0.85	
+/prodotto/milsani-latte-uht-parzialmente-scremato-000000000000304029	Latte UHT parzialmente scremato			0.79	
+/prodotto/bonla-latte-uht-scremato-senza-lattosio-000000000000669232	Latte UHT scremato senza lattosio			0.95	
+/prodotto/alpro-bevanda-vegetale-all-avena-000000000520582002	Bevanda vegetale all'avena			2.09	
+/prodotto/my-vay-bevanda-all-avena-bio-000000000000683832	Bevanda all'avena Bio			1.09	
+/prodotto/lyttos-yogurt-greco-al-caffe-000000000269148001	Yogurt greco al caffé	450 g (6,20 €/1 kg)	(6,20 €/1 kg)	2.79	
+/prodotto/lyttos-yogurt-greco-alla-pesca-000000000269148003	Yogurt greco alla pesca	450 g (6,20 €/1 kg)	(6,20 €/1 kg)	2.79	
+/prodotto/lyttos-yogurt-greco-alla-vaniglia-000000000269148002	Yogurt greco alla vaniglia	450 g (6,20 €/1 kg)	(6,20 €/1 kg)	2.79	
+/prodotto/lyttos-yogurt-alla-greca-al-mirtillo-000000000202927009	Yogurt alla greca al mirtillo	600 g (4,15 €/1 kg)	(4,15 €/1 kg)	2.49	
+/prodotto/lyttos-yogurt-alla-greca-all-arancia-rossa-e-melograno-000000000202927006	Yogurt alla greca all'arancia rossa e melograno	600 g (4,15 €/1 kg)	(4,15 €/1 kg)	2.49	
+/prodotto/grandessa-coni-alla-panna-000000000000298852	Coni alla panna	450 g (5,53 €/1 kg)	(5,53 €/1 kg)	2.49	
+/prodotto/buon-ora-frollini-con-panna-000000000000298887	Frollini con panna	700 g (2,50 €/1 kg)	(2,50 €/1 kg)	1.75	
+/prodotto/enjoy-free-panna-uht-da-cucina-senza-lattosio-000000000000531446	Panna UHT da cucina senza lattosio	200 ml (3,45 €/1 l)	(3,45 €/1 l)	0.69	0.75
+/prodotto/philadelphia-original-000000000000298390	Original	220 g (10,86 €/1 kg)	(10,86 €/1 kg)	2.39	
+/prodotto/galbani-fiocchi-di-latte-santa-lucia-000000000000615072	Fiocchi di latte Santa Lucia	180 g (7,17 €/1 kg)	(7,17 €/1 kg)	1.29	
+/prodotto/granarolo-benessere-stracchino-accad-000000000000766658	Stracchino Accadì	160 g (9,94 €/1 kg)	(9,94 €/1 kg)	1.59	
+/prodotto/granarolo-formaggio-italiano-grattugiato-000000000000711552	Formaggio italiano grattugiato	90 g (15,44 €/1 kg)	(15,44 €/1 kg)	1.39	
+/prodotto/villa-alberti-chardonnay-garda-doc-000000000000548732	Chardonnay Garda DOC	750 ml (3,13 €/1 l)	(3,13 €/1 l)	2.35	
+/prodotto/piana-del-ruffo-chardonnay-italia-frizzante-000000000000300807	Chardonnay Italia Frizzante	750 ml (2,25 €/1 l)	(2,25 €/1 l)	1.69	
+/prodotto/milsani-mix-grattugiato-000000000000507312	Mix grattugiato	500 g (5,98 €/1 kg)	(5,98 €/1 kg)	2.99	3.99
+/prodotto/bonla-grattugiato-italiano-xxl-000000000000537711	Grattugiato italiano XXL	250 g (9,96 €/1 kg)	(9,96 €/1 kg)	2.49	
+/prodotto/milsani-mozzarella-grattugiata-xxl-000000000000467760	Mozzarella grattugiata XXL	500 g (6,98 €/1 kg)	(6,98 €/1 kg)	3.49	
+/prodotto/regione-che-vai-pecorino-romano-dop-grattugiato-000000000000179413	Pecorino Romano DOP grattugiato	100 g (16,50 €/1 kg)	(16,50 €/1 kg)	1.65	1.79
+/prodotto/milsani-gouda-olandese-igp-000000000000106896	Gouda Olandese IGP	450 g (7,00 €/1 kg)	(7,00 €/1 kg)	3.15	3.49
+/prodotto/regione-che-vai-asiago-dop-a-fette-000000000000300183	Asiago DOP a fette	100 g (14,90 €/1 kg)	(14,90 €/1 kg)	1.49	1.59
+/prodotto/regione-che-vai-provolone-valpadana-dop-dolce-000000000000299884	Provolone Valpadana DOP dolce	300 g (10,50 €/1 kg)	(10,50 €/1 kg)	3.15	
+/prodotto/bio-natura-feta-bio-dop-000000000000309165	Feta BIO DOP	200 g (14,95 €/1 kg)	(14,95 €/1 kg)	2.99	
+/prodotto/galbani-mozzarella-santa-lucia-000000000000298944	Mozzarella Santa Lucia	0,3 peso sgocc. (10,63 €/1 peso sgocc.)	(10,63 €/1 peso sgocc.)	3.19	
+/prodotto/mandara-mozzarella-di-bufala-000000000000453587	Mozzarella di bufala	0,3 peso sgocc. (12,97 €/1 peso sgocc.)	(12,97 €/1 peso sgocc.)	3.89	
+/prodotto/primana-mozzarella-sticks-xxl-000000000000572331	Mozzarella sticks XXL	700 g (7,13 €/1 kg)	(7,13 €/1 kg)	4.99	
+/prodotto/bonla-ciliegine-di-mozzarella-000000000000173102	Ciliegine di mozzarella	0,15 peso sgocc. (8,33 €/1 peso sgocc.)	(8,33 €/1 peso sgocc.)	1.25	
+/prodotto/cucina-gnocchi-di-patate-000000000000299740	Gnocchi di patate	400 g (3,73 €/1 kg)	(3,73 €/1 kg)	1.49	
+/prodotto/il-tagliere-del-re-pancetta-arrotolata-000000000000718225	Pancetta arrotolata	100 g (11,50 €/1 kg)	(11,50 €/1 kg)	1.15	
+/prodotto/il-tagliere-del-re-pancetta-affumicata-a-cubetti-000000000298716001	Pancetta affumicata a cubetti	200 g (9,95 €/1 kg)	(9,95 €/1 kg)	1.99	
+/prodotto/il-tagliere-del-re-pancetta-dolce-a-cubetti-000000000298716002	Pancetta dolce a cubetti	200 g (9,95 €/1 kg)	(9,95 €/1 kg)	1.99	
+/prodotto/citterio-prosciutto-cotto-alta-qualita-000000000000776083	Prosciutto cotto Alta Qualità	120 g (16,58 €/1 kg)	(16,58 €/1 kg)	1.99	
+/prodotto/il-tagliere-del-re-prosciutto-cotto-000000000000298284	Prosciutto cotto	120 g (10,75 €/1 kg)	(10,75 €/1 kg)	1.29	1.39
+/prodotto/il-tagliere-del-re-prosciutto-cotto-arrosto-000000000000299841	Prosciutto cotto arrosto	100 g (15,90 €/1 kg)	(15,90 €/1 kg)	1.59	1.69
+/prodotto/il-tagliere-del-re-prosciutto-cotto-light-000000000000670969	Prosciutto cotto light	120 g (12,08 €/1 kg)	(12,08 €/1 kg)	1.45	
+/prodotto/il-tagliere-del-re-prosciutto-cotto-nazionale-000000000000299840	Prosciutto cotto nazionale	100 g (18,90 €/1 kg)	(18,90 €/1 kg)	1.89	
+/prodotto/il-podere-salamella-000000000000299269	Salamella	400 g (7,48 €/1 kg)	(7,48 €/1 kg)	2.99	
+/prodotto/regione-che-vai-salame-emiliano-000000000000493641	Salame Emiliano			14.99	
+/prodotto/il-podere-salamella-aperta-senza-pelle-000000000000464027	Salamella aperta senza pelle	260 g (6,88 €/1 kg)	(6,88 €/1 kg)	1.79	1.99
+/prodotto/il-tagliere-del-re-salame-milano-000000000000715602	Salame Milano	150 g (9,93 €/1 kg)	(9,93 €/1 kg)	1.49	
+/prodotto/il-tagliere-del-re-salame-nostrano-000000000000298857	Salame Nostrano	500 g (7,58 €/1 kg)	(7,58 €/1 kg)	3.79	3.99
+/prodotto/il-podere-petto-di-pollo-intero-000000000000298681	Petto di pollo intero	600 g (7,98 €/1 kg)	(7,98 €/1 kg)	4.79	4.88
+/prodotto/il-podere-petto-di-pollo-a-fette-xxl-000000000000299059	Petto di pollo a fette XXL	800 g (8,11 €/1 kg)	(8,11 €/1 kg)	6.49	
+/prodotto/il-podere-tagliata-di-petto-di-pollo-arrosto-000000000000298776	Tagliata di petto di pollo arrosto	280 g (10,25 €/1 kg)	(10,25 €/1 kg)	2.87	2.99
+/prodotto/il-tagliere-del-re-petto-di-pollo-al-forno-000000000000298332	Petto di pollo al forno	140 g (12,79 €/1 kg)	(12,79 €/1 kg)	1.79	
+/prodotto/il-podere-cosce-di-pollo-000000000000447393	Cosce di pollo	1,1 kg (4,72 €/1 kg)	(4,72 €/1 kg)	5.19	
+/prodotto/il-podere-sovracosce-di-pollo-000000000000474440	Sovracosce di pollo	300 g (11,63 €/1 kg)	(11,63 €/1 kg)	3.49	
+/prodotto/il-podere-polpettone-di-tacchino-000000000000299549	Polpettone di tacchino	700 g (6,56 €/1 kg)	(6,56 €/1 kg)	4.59	
+/prodotto/il-tagliere-del-re-petto-di-tacchino-al-forno-000000000000298331	Petto di tacchino al forno	140 g (10,64 €/1 kg)	(10,64 €/1 kg)	1.49	1.55
+/prodotto/no-brand-macinato-di-bovino-000000000000790520	Macinato di bovino	550 g (9,07 €/1 kg)	(9,07 €/1 kg)	4.99	
+/prodotto/il-podere-macinato-misto-xxl-000000000000453082	Macinato misto XXL	800 g (9,36 €/1 kg)	(9,36 €/1 kg)	7.49	
+/prodotto/il-podere-macinato-misto-di-bovino-e-suino-000000000000398153	Macinato misto di bovino e suino	500 g (9,98 €/1 kg)	(9,98 €/1 kg)	4.99	
+/prodotto/no-brand-macinato-misto-di-suino-e-bovino-000000000000790534	Macinato misto di suino e bovino	800 g (7,49 €/1 kg)	(7,49 €/1 kg)	5.99	
+/prodotto/il-podere-pasta-di-salsiccia-000000000000300493	Pasta di salsiccia	250 g (7,56 €/1 kg)	(7,56 €/1 kg)	1.89	
+/prodotto/il-tagliere-del-re-salsiccia-napoli-000000000000723622	Salsiccia Napoli	320 g (8,59 €/1 kg)	(8,59 €/1 kg)	2.75	
+/prodotto/il-podere-pasta-di-salsiccia-xxl-000000000000617292	Pasta di salsiccia XXL	400 g (6,23 €/1 kg)	(6,23 €/1 kg)	2.49	
+/prodotto/il-podere-salsicce-di-tacchino-con-pollo-e-suino-000000000000298303	Salsicce di tacchino con pollo e suino	430 g (5,79 €/1 kg)	(5,79 €/1 kg)	2.49	2.67
+/prodotto/regione-che-vai-arista-000000000000484476	Arista	100 g (18,50 €/1 kg)	(18,50 €/1 kg)	1.85	1.95
+/prodotto/il-podere-lonza-a-fette-000000000000298803	Lonza a fette	400 g (9,48 €/1 kg)	(9,48 €/1 kg)	3.79	
+/prodotto/il-podere-fettine-scelte-di-equino-000000000000298735	Fettine scelte di equino	300 g (16,63 €/1 kg)	(16,63 €/1 kg)	4.99	
+/prodotto/barissimo-capsule-caffe-barista-xxl-000000000000639476	Capsule caffè barista XXL	30 per (0,18 €/1 per)	(0,18 €/1 per)	5.49	
+/prodotto/regione-che-vai-bocconcini-di-mozzarella-di-bufala-campana-dop-000000000000196068	Bocconcini di mozzarella di Bufala Campana DOP	0,3 peso sgocc. (10,97 €/1 peso sgocc.)	(10,97 €/1 peso sgocc.)	3.29	
+/prodotto/fileni-arrosto-di-tacchino-pollo-e-suino-000000000000768299	Arrosto di tacchino, pollo e suino	680 g (8,81 €/1 kg)	(8,81 €/1 kg)	5.99	
+/prodotto/il-podere-coppa-di-suino-con-osso-000000000000473901	Coppa di suino con osso	600 g (7,48 €/1 kg)	(7,48 €/1 kg)	4.49	4.59
+/prodotto/almare-seafood-filetto-di-salmone-000000000000633445	Filetto di salmone	180 g (26,61 €/1 kg)	(26,61 €/1 kg)	4.79	
+/prodotto/golden-seafood-filetti-di-salmone-selvaggio-msc-000000000000285689	Filetti di salmone selvaggio MSC	250 g (12,76 €/1 kg)	(12,76 €/1 kg)	3.19	3.49
+/prodotto/golden-seafood-filetti-di-pangasio-000000000000279506	Filetti di pangasio	900 g (6,10 €/1 kg)	(6,10 €/1 kg)	5.49	
+/prodotto/almare-seafood-gamberetti-000000000580827002	Gamberetti	100 g (19,90 €/1 kg)	(19,90 €/1 kg)	1.99	
+/prodotto/almare-seafood-gamberetti-boreali-000000000580827001	Gamberetti boreali	100 g (19,90 €/1 kg)	(19,90 €/1 kg)	1.99	
+/prodotto/almare-seafood-gamberetti-party-000000000580827003	Gamberetti "party"	100 g (19,90 €/1 kg)	(19,90 €/1 kg)	1.99	
+/prodotto/golden-seafood-code-di-mazzancolle-sgusciate-000000000000328593	Code di mazzancolle sgusciate	240 g (16,04 €/1 kg)	(16,04 €/1 kg)	3.85	
+/prodotto/king-s-crown-piselli-finissimi-000000000000517095	Piselli finissimi	0,28 peso sgocc. (2,46 €/1 peso sgocc.)	(2,46 €/1 peso sgocc.)	0.69	
+/prodotto/i-colori-del-sapore-piselli-finissimi-000000000000559859	Piselli finissimi	450 g (2,11 €/1 kg)	(2,11 €/1 kg)	0.95	0.99
+/prodotto/frosta-fagiolini-e-patate-000000000000777871	Fagiolini e patate	400 g (4,48 €/1 kg)	(4,48 €/1 kg)	1.79	
+/prodotto/i-colori-del-sapore-fagiolini-finissimi-000000000000559846	Fagiolini finissimi	600 g (1,92 €/1 kg)	(1,92 €/1 kg)	1.15	
+/prodotto/yoga-bevanda-ai-frutti-rossi-zero-000000000762218003	Bevanda ai frutti rossi zero	500 ml (1,18 €/1 l)	(1,18 €/1 l)	0.59	
+/prodotto/rio-d-oro-bevanda-alla-frutta-zero-frutti-rossi-000000000330542003	Bevanda alla frutta zero, frutti rossi			0.99	
+/prodotto/bon-ri-lenticchie-rosse-mignon-000000000000595160	Lenticchie rosse mignon	500 g (1,98 €/1 kg)	(1,98 €/1 kg)	0.99	
+/prodotto/i-colori-del-sapore-spaghetti-trafilati-al-bronzo-000000000000305769	Spaghetti trafilati al bronzo	500 g (1,50 €/1 kg)	(1,50 €/1 kg)	0.75	
+/prodotto/cucina-penne-rigate-000000000000182172	Penne rigate			0.85	
+/prodotto/divella-penne-rigate-integrali-000000000000735802	Penne rigate integrali	500 g (1,58 €/1 kg)	(1,58 €/1 kg)	0.79	
+/prodotto/expertiz-penne-a-sfera-3-pezzi-000000000767127002	Penne a sfera, 3 pezzi			0.79	
+/prodotto/home-creation-penne-a-tema-natalizio-4-pezzi-000000000000755071	Penne a tema natalizio, 4 pezzi			1.99	
+/prodotto/expertiz-penne-cancellabili-a-punta-fine-ricariche-per-penne-000000000766020001	Penne cancellabili/a punta fine/ricariche per penne			1.59	
+/prodotto/de-cecco-fusilli-000000000000535491	Fusilli			1.49	2.49
+/prodotto/cucina-tagliatelle-all-uovo-000000000000180302	Tagliatelle all'uovo	500 g (2,58 €/1 kg)	(2,58 €/1 kg)	1.29	
+/prodotto/luciana-mosconi-fettuccine-all-uovo-000000000000736906	Fettuccine all'uovo	250 g (5,16 €/1 kg)	(5,16 €/1 kg)	1.29	
+/prodotto/i-colori-del-sapore-riso-arborio-000000000000261697	Riso Arborio	1 kg (2,39 €/1 kg)	(2,39 €/1 kg)	2.39	2.49
+/prodotto/i-colori-del-sapore-riso-roma-000000000000222267	Riso Roma			2.29	
+/prodotto/i-colori-del-sapore-polenta-pronta-000000000000456025	Polenta pronta			0.59	
+/prodotto/happy-harvest-farina-tipo-00-000000000000454536	Farina tipo 00			0.49	
+/prodotto/fiorentini-fiocchi-di-avena-integrali-bio-000000000000769049	Fiocchi di avena integrali BIO	350 g (2,83 €/1 kg)	(2,83 €/1 kg)	0.99	
+/prodotto/golden-bridge-muesli-alla-frutta-000000000553372001	Müsli alla frutta			2.99	
+/prodotto/golden-bridge-muesli-con-frutta-000000000543360001	Müsli con frutta	750 g (4,39 €/1 kg)	(4,39 €/1 kg)	3.29	
+/prodotto/golden-bridge-muesli-con-meno-zuccheri-000000000543360004	Müsli con meno zuccheri	750 g (4,39 €/1 kg)	(4,39 €/1 kg)	3.29	
+/prodotto/golden-bridge-muesli-con-cioccolato-al-latte-000000000543360002	Müsli con cioccolato al latte	750 g (4,39 €/1 kg)	(4,39 €/1 kg)	3.29	
+/prodotto/golden-bridge-muesli-con-fragola-e-cocco-000000000543360005	Müsli con fragola e cocco	750 g (4,39 €/1 kg)	(4,39 €/1 kg)	3.29	
+/prodotto/cucina-cucina-passata-rustica-classica-000000000606351003	CUCINA Passata rustica classica	690 g (1,43 €/1 kg)	(1,43 €/1 kg)	0.99	
+/prodotto/tandil-ammorbidente-concentrato-000000000000300193	Ammorbidente concentrato	750 ml (1,32 €/1 l)	(1,32 €/1 l)	0.99	
+/prodotto/valfrutta-cooperative-agricole-ceci-000000000000298501	Ceci	0,37 peso sgocc. (3,49 €/1 peso sgocc.)	(3,49 €/1 peso sgocc.)	1.29	
+/prodotto/king-s-crown-mais-dolce-000000000000192131	Mais dolce	0,285 peso sgocc. (2,77 €/1 peso sgocc.)	(2,77 €/1 peso sgocc.)	0.79	
+/prodotto/snack-fun-conetti-di-mais-000000000000744148	Conetti di mais	100 g (8,90 €/1 kg)	(8,90 €/1 kg)	0.89	
+/prodotto/bio-gallette-mais-e-grano-saraceno-000000000000300117	Gallette mais e grano saraceno	100 g (11,90 €/1 kg)	(11,90 €/1 kg)	1.19	1.29
+/prodotto/snack-fun-croccantini-di-mais-al-formaggio-000000000000299858	Croccantini di mais al formaggio	100 g (4,40 €/1 kg)	(4,40 €/1 kg)	0.44	
+/prodotto/cucina-olive-verdi-giganti-denocciolate-000000000000768533	Olive verdi giganti denocciolate	0,34 peso sgocc. (6,74 €/1 peso sgocc.)	(6,74 €/1 peso sgocc.)	2.29	
+/prodotto/king-s-crown-olive-spagnole-nere-denocciolate-000000000201264002	Olive spagnole nere denocciolate	0,16 peso sgocc. (6,81 €/1 peso sgocc.)	(6,81 €/1 peso sgocc.)	1.09	1.19
+/prodotto/king-s-crown-olive-spagnole-verdi-denocciolate-000000000201264003	Olive spagnole verdi denocciolate	0,17 peso sgocc. (6,41 €/1 peso sgocc.)	(6,41 €/1 peso sgocc.)	1.09	1.19
+/prodotto/i-colori-del-sapore-olive-nere-greche-000000000299943002	Olive nere greche	200 g (8,95 €/1 kg)	(8,95 €/1 kg)	1.79	
+/prodotto/happy-harvest-mirtilli-rossi-000000000000550879	Mirtilli rossi	200 g (8,45 €/1 kg)	(8,45 €/1 kg)	1.69	
+/prodotto/zuegg-confettura-ai-fichi-000000000609230004	Confettura ai fichi	320 g (6,22 €/1 kg)	(6,22 €/1 kg)	1.99	
+/prodotto/bio-miele-bio-000000000000625649	Miele BIO	500 g (7,98 €/1 kg)	(7,98 €/1 kg)	3.99	
+/prodotto/grandessa-miele-millefiori-in-squeezer-000000000155962002	Miele millefiori in squeezer	500 g (7,58 €/1 kg)	(7,58 €/1 kg)	3.79	
+/prodotto/fatina-frutta-secca-tostata-pecan-miele-000000000705204003	Frutta secca tostata pecan miele	100 g (25,90 €/1 kg)	(25,90 €/1 kg)	2.59	
+/prodotto/fatina-frutta-secca-tostata-anacardi-al-miele-000000000705204002	Frutta Secca Tostata anacardi al miele	130 g (19,92 €/1 kg)	(19,92 €/1 kg)	2.59	
+/prodotto/golden-bridge-premium-muesli-miele-e-noci-000000000539051003	Premium muesli, miele e noci	500 g (4,78 €/1 kg)	(4,78 €/1 kg)	2.39	2.45
+/prodotto/fiorentini-burro-di-arachidi-100-000000000000719968	Burro di arachidi 100%	500 g (5,98 €/1 kg)	(5,98 €/1 kg)	2.99	
+/prodotto/mutti-pesto-arancione-000000000597975003	Pesto arancione	180 g (11,06 €/1 kg)	(11,06 €/1 kg)	1.99	
+/prodotto/mutti-pesto-giallo-000000000597975002	Pesto giallo	180 g (11,06 €/1 kg)	(11,06 €/1 kg)	1.99	
+/prodotto/mutti-pesto-rosso-000000000597975001	Pesto rosso	180 g (11,06 €/1 kg)	(11,06 €/1 kg)	1.99	
+/prodotto/mutti-pesto-verde-000000000597975004	Pesto verde	180 g (11,06 €/1 kg)	(11,06 €/1 kg)	1.99	
+/prodotto/cucina-pesto-alla-genovese-000000000000602844	Pesto alla genovese	340 g (4,38 €/1 kg)	(4,38 €/1 kg)	1.49	
+/prodotto/fiorital-codino-di-tonno-000000000000584063	Codino di tonno	300 g (15,63 €/1 kg)	(15,63 €/1 kg)	4.69	
+/prodotto/mareblu-tonno-in-olio-di-oliva-000000000000298268	Tonno in olio di oliva	180 g (15,50 €/1 kg)	(15,50 €/1 kg)	2.79	
+/prodotto/almare-seafood-trancetti-di-tonno-000000000000489367	Trancetti di tonno	300 g (9,97 €/1 kg)	(9,97 €/1 kg)	2.99	
+/prodotto/almare-seafood-filetti-di-tonno-al-naturale-000000000000577264	Filetti di tonno al naturale	0,14 peso sgocc. (19,93 €/1 peso sgocc.)	(19,93 €/1 peso sgocc.)	2.79	2.99
+/prodotto/happy-harvest-noci-sgusciate-000000000000153249	Noci Sgusciate	200 g (13,25 €/1 kg)	(13,25 €/1 kg)	2.65	
+/prodotto/happy-harvest-mandorle-pelate-000000000000298871	Mandorle pelate	100 g (13,50 €/1 kg)	(13,50 €/1 kg)	1.35	
+/prodotto/happy-harvest-mandorle-sgusciate-000000000000298872	Mandorle sgusciate	100 g (12,50 €/1 kg)	(12,50 €/1 kg)	1.25	
+/prodotto/happy-harvest-mandorle-tostate-000000000632385003	Mandorle tostate			2.69	
+/prodotto/happy-harvest-anacardi-tostati-000000000632385001	Anacardi tostati			2.69	
+/prodotto/happy-harvest-anacardi-al-naturale-000000000000154214	Anacardi al Naturale	200 g (15,95 €/1 kg)	(15,95 €/1 kg)	3.19	3.39
+/prodotto/fatina-frutta-secca-tostata-anacardi-cacao-000000000705204001	Frutta secca tostata anacardi cacao	130 g (19,92 €/1 kg)	(19,92 €/1 kg)	2.59	
+/prodotto/cameo-arachidi-tostate-e-salate-000000000000776968	Arachidi tostate e salate	300 g (6,30 €/1 kg)	(6,30 €/1 kg)	1.89	
+/prodotto/loacker-biscotti-con-arachidi-000000000728720002	Biscotti con arachidi	80 g (2,74 €/100 G)	(2,74 €/100 G)	2.19	
+/prodotto/happy-harvest-semi-di-girasole-000000000298782001	Semi di girasole	250 g (4,76 €/1 kg)	(4,76 €/1 kg)	1.19	
+/prodotto/happy-harvest-semi-di-lino-000000000298782002	Semi di lino	250 g (4,76 €/1 kg)	(4,76 €/1 kg)	1.19	
+/prodotto/golden-bridge-muesli-con-noci-e-uvetta-000000000553372002	Müsli con noci e uvetta			2.99	
+/prodotto/mamia-bio-pouch-purea-gusto-mela-fragola-e-banana-000000000472668002	Pouch purea gusto mela, fragola e banana	100 g (6,50 €/1 kg)	(6,50 €/1 kg)	0.65	
+/prodotto/mamia-bio-pouch-purea-gusto-mela-pera-e-albicocca-000000000472668005	Pouch purea gusto mela, pera e albicocca	100 g (6,50 €/1 kg)	(6,50 €/1 kg)	0.65	
+/prodotto/mamia-bio-pouch-purea-gusto-mela-pesca-e-mango-000000000472668004	Pouch purea gusto mela, pesca e mango	100 g (6,50 €/1 kg)	(6,50 €/1 kg)	0.65	
+/prodotto/la-cesta-grissini-all-olio-d-oliva-000000000000299607	Grissini all'olio d'oliva	200 g (4,45 €/1 kg)	(4,45 €/1 kg)	0.89	1.09
+/prodotto/rio-mare-sardine-in-olio-di-oliva-000000000000761735	Sardine in olio di oliva	120 g (12,42 €/1 kg)	(12,42 €/1 kg)	1.49	
+/prodotto/nostromo-trancetti-di-tonno-in-olio-di-oliva-xxl-000000000000781296	Trancetti di  tonno in olio di oliva XXL	1 kg (8,99 €/1 kg)	(8,99 €/1 kg)	8.99	
+/prodotto/societa-angelo-parodi-filetti-di-tonno-in-olio-d-oliva-000000000000792873	Filetti di tonno in olio d'oliva	250 g (15,56 €/1 kg)	(15,56 €/1 kg)	3.89	
+/prodotto/crane-intimo-da-sci-per-uomo-e-donna-000000000000745509	Intimo da sci per uomo e donna			14.99	
+/prodotto/le-gusto-rosmarino-000000000298662002	Rosmarino	29 g (27,24 €/1 kg)	(27,24 €/1 kg)	0.79	
+/prodotto/il-tagliere-del-re-prosciutto-cotto-al-rosmarino-000000000000696178	Prosciutto cotto al rosmarino	100 g (18,90 €/1 kg)	(18,90 €/1 kg)	1.89	
+/prodotto/my-vay-affettato-vegetariano-con-peperoncino-000000000111647004	Affettato vegetariano con peperoncino	125 g (15,12 €/1 kg)	(15,12 €/1 kg)	1.89	1.99
+/prodotto/heinz-ketchup-000000000000300987	Ketchup	460 g (5,41 €/1 kg)	(5,41 €/1 kg)	2.49	
+/prodotto/heinz-maionese-000000000000479189	Maionese	415 g (4,80 €/1 kg)	(4,80 €/1 kg)	1.99	
+/prodotto/happy-harvest-zucchero-000000000000299330	Zucchero	1 kg (0,95 €/1 kg)	(0,95 €/1 kg)	0.95	
+/prodotto/happy-harvest-semi-di-sesamo-000000000298782003	Semi di sesamo	250 g (4,76 €/1 kg)	(4,76 €/1 kg)	1.19	
+/prodotto/regione-che-vai-mortadella-bologna-igp-000000000000298337	Mortadella Bologna IGP	150 g (9,93 €/1 kg)	(9,93 €/1 kg)	1.49	
+/prodotto/regione-che-vai-mortadella-di-bologna-igp-000000000000298328	Mortadella di Bologna IGP	150 g (9,93 €/1 kg)	(9,93 €/1 kg)	1.49	
+/prodotto/backetteria-pasta-fillo-000000000000109721	Pasta fillo	500 g (3,38 €/1 kg)	(3,38 €/1 kg)	1.69	
+/prodotto/home-creation-lavagne-per-foto-con-filo-1-2-pezzi-000000000000650067	Lavagne per foto con filo, 1/2 pezzi			4.99	7.99
+/prodotto/cucina-funghi-champignon-trifolati-000000000000633444	Funghi champignon trifolati	180 g (5,28 €/1 kg)	(5,28 €/1 kg)	0.95	0.99
+/prodotto/la-cesta-piadina-arrotolabilissima-000000000000341612	Piadina arrotolabilissima	330 g (3,61 €/1 kg)	(3,61 €/1 kg)	1.19	
+/prodotto/la-cesta-piadina-integrale-000000000000341628	Piadina integrale	300 g (3,17 €/1 kg)	(3,17 €/1 kg)	0.95	
+/prodotto/la-cesta-piadina-sfogliata-000000000000299364	Piadina sfogliata	390 g (2,54 €/1 kg)	(2,54 €/1 kg)	0.99	
+/prodotto/tesoros-del-sur-tortilla-000000000000710832	Tortilla	500 g (5,78 €/1 kg)	(5,78 €/1 kg)	2.89	
+/prodotto/regione-che-vai-piadina-romagnola-igp-alla-riminese-000000000000298725	Piadina romagnola IGP alla Riminese	360 g (2,64 €/1 kg)	(2,64 €/1 kg)	0.95	0.99
+/prodotto/yomo-yogurt-intero-alla-frutta-000000000000770834	Yogurt intero alla frutta	1 kg (2,49 €/1 kg)	(2,49 €/1 kg)	2.49	
+/prodotto/bonla-yogurt-mix-bianco-con-anelli-al-cioccolato-000000000300410001	Yogurt mix bianco con anelli al cioccolato	150 g (4,60 €/1 kg)	(4,60 €/1 kg)	0.69	
+/prodotto/bonla-burro-000000000000435060	Burro	250 g (7,16 €/1 kg)	(7,16 €/1 kg)	1.79	1.89
+/prodotto/lacura-burrocacao-000000000000531186	Burrocacao			1.99	
+/prodotto/bonla-burro-italiano-000000000000299113	Burro italiano	125 g (9,52 €/1 kg)	(9,52 €/1 kg)	1.19	1.25
+/prodotto/bonla-burro-italiano-000000000000514456	Burro italiano	500 g (5,38 €/1 kg)	(5,38 €/1 kg)	2.69	
+/prodotto/milsani-burro-xxl-000000000000299888	Burro XXL	500 g (4,98 €/1 kg)	(4,98 €/1 kg)	2.49	
+/prodotto/i-colori-del-sapore-uova-da-allevamento-da-terra-000000000000481497	Uova da allevamento da terra	6 per (0,32 €/1 per)	(0,32 €/1 per)	1.89	
+/prodotto/i-colori-del-sapore-uova-senza-uso-di-antibiotici-000000000000300448	Uova senza uso di antibiotici	6 per (0,32 €/1 per)	(0,32 €/1 per)	1.89	
+/prodotto/i-colori-del-sapore-uova-medie-da-galline-allevate-a-terra-000000000000587882	Uova medie da galline allevate a terra	10 per (0,30 €/1 per)	(0,30 €/1 per)	2.99	
+/prodotto/good-choice-pasta-sfoglia-000000000110922002	Pasta sfoglia	275 g (2,87 €/1 kg)	(2,87 €/1 kg)	0.79	
+/prodotto/bon-ri-riso-basmati-000000000000488688	Riso Basmati	1 kg (2,29 €/1 kg)	(2,29 €/1 kg)	2.29	2.49
+/prodotto/riso-scotti-riso-baldo-000000000000766813	Riso Baldo	2 kg (1,35 €/1 kg)	(1,35 €/1 kg)	2.69	
+/prodotto/asia-green-garden-riso-alla-cantonese-000000000732741001	Riso alla cantonese	200 g (14,95 €/1 kg)	(14,95 €/1 kg)	2.99	
+/prodotto/bon-ri-riso-a-grani-lunghi-000000000000488808	Riso a grani lunghi			0.99	1.29
+/prodotto/riquet-cioccolato-fondente-000000000000262113	Cioccolato fondente	100 g (8,90 €/1 kg)	(8,90 €/1 kg)	0.89	
+/prodotto/moser-roth-tavoletta-di-cioccolato-dominican-republic-70-000000000155932003	Tavoletta di cioccolato Dominican Republic 70%	100 g (18,50 €/1 kg)	(18,50 €/1 kg)	1.85	
+/prodotto/my-vay-alternativa-vegetale-al-salmone-000000000000490448	Alternativa vegetale al salmone	80 g (27,38 €/1 kg)	(27,38 €/1 kg)	2.19	

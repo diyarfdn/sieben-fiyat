@@ -1,0 +1,512 @@
+/fiches-produits/carottes-6336.html	CAROTTES				
+/fiches-produits/veloute-de-carottes-7200.html	VELOUTÉ DE CAROTTES	1L	L = 1.29	1.29	
+/fiches-produits/oignon-rose-9746.html	OIGNON ROSÉ	1KG	KG = 1.49	1.49	1.99
+/fiches-produits/oignons-eminces-1856.html	OIGNONS ÉMINCÉS	1KG	KG = 1.75	1.75	
+/fiches-produits/oignons-frits-4495.html	OIGNONS FRITS				
+/fiches-produits/oignons-frits-5020462.html	OIGNONS FRITS	150G	KG = 10.60	1.59	
+/fiches-produits/oignons-jaunes-5020767.html	OIGNONS JAUNES	Le filet de 1.5kg	KG = 0.86	1.29	1.69
+/fiches-produits/ail-5005892.html	AIL	100G	KG = 16.90	1.69	
+/fiches-produits/ail-en-bocal-7938.html	AIL EN BOCAL				
+/fiches-produits/ail-et-fines-herbes-5003732.html	AIL ET FINES HERBES	150G	KG = 14.14	2.12	
+/fiches-produits/poireaux-6126.html	POIREAUX	La botte de 1 kg	KG = 1.89	1.89	2.79
+/fiches-produits/tarte-aux-poireaux-8729.html	TARTE AUX POIREAUX	400G	KG = 6.23	2.49	
+/fiches-produits/pommes-de-terre-4322.html	POMMES DE TERRE	530G	KG = 2.44	1.29	
+/fiches-produits/pommes-de-terre-alphabet-5021476.html	POMMES DE TERRE ALPHABET	600G	KG = 2.59	1.55	
+/fiches-produits/batonnets-de-pomme-de-terre-2456.html	BÂTONNETS DE POMME DE TERRE	600G	KG = 5.49	3.29	
+/fiches-produits/croquettes-de-pomme-de-terre-5006800.html	CROQUETTES DE POMME DE TERRE				
+/fiches-produits/pomme-de-terre-de-consommation-6100.html	POMME DE TERRE DE CONSOMMATION				
+/fiches-produits/trio-de-poivrons-1022.html	TRIO DE POIVRONS	600G	KG = 3.59	2.15	
+/fiches-produits/4-verrines-chevre-poivron-5027088.html	4 VERRINES CHÈVRE POIVRON	160g	KG = 18.69	2.99	
+/fiches-produits/tomates-cerises-9826.html	TOMATES CERISES	La barquette de 500g	KG = 3.58	1.79	
+/fiches-produits/tomates-sechees-4368.html	TOMATES SÉCHÉES	160G	KG = 12.44	1.99	
+/fiches-produits/double-concentre-tomate-5024593.html	DOUBLE CONCENTRE TOMATE				
+/fiches-produits/double-concentre-tomate-5027450.html	DOUBLE CONCENTRE TOMATE				
+/fiches-produits/feuilletes-tomate-mozzarella-5026369.html	FEUILLETÉS TOMATE MOZZARELLA				
+/fiches-produits/lasagnes-feta-courgettes-5026421.html	LASAGNES FETA COURGETTES				
+/fiches-produits/veloute-courgettes-chevre-5026309.html	VELOUTÉ COURGETTES CHÈVRE				
+/fiches-produits/brocolis-en-fleurettes-1643.html	BROCOLIS EN FLEURETTES	1KG	KG = 2.19	2.19	
+/fiches-produits/choux-fleurs-en-fleurettes-1642.html	CHOUX-FLEURS EN FLEURETTES	1KG	KG = 1.49	1.49	
+/fiches-produits/butternut-6303.html	BUTTERNUT	La pièce	PIECE = 0.99	0.99	
+/fiches-produits/graines-de-courge-5023569.html	GRAINES DE COURGE				
+/fiches-produits/graines-de-courges-5023571.html	GRAINES DE COURGES				
+/fiches-produits/betteraves-cuites-vapeur-bio-6091.html	BETTERAVES CUITES VAPEUR BIO	500G	KG = 2.18	1.09	
+/fiches-produits/coeur-de-laitue-3282.html	COEUR DE LAITUE	200 g	KG = 4.95	0.99	
+/fiches-produits/coeurs-de-sucrine-6372.html	COEURS DE SUCRINE				
+/fiches-produits/beignets-de-calmars-a-la-romaine-4899.html	BEIGNETS DE CALMARS À LA ROMAINE	400G	KG = 4.60	1.84	
+/fiches-produits/mache-0255.html	MÂCHE	125 g	KG = 7.60	0.95	
+/fiches-produits/croquettes-4613.html	CROQUETTES	4KG	KG = 1.25	4.99	
+/fiches-produits/croquettes-chats-sterilises-5021356.html	CROQUETTES CHATS STÉRILISÉS				
+/fiches-produits/4-verrines-avocat-et-cocktail-de-crevettes-5014970.html	4 VERRINES AVOCAT ET COCKTAIL DE CREVETTES	180G	KG = 22.17	3.99	
+/fiches-produits/gingembre-5022242.html	GINGEMBRE				
+/fiches-produits/shot-gingembre-5020748.html	SHOT GINGEMBRE	0.15L	L = 4.60	0.69	
+/fiches-produits/shot-gingembre-pomme-citron-bio-5025354.html	SHOT GINGEMBRE POMME CITRON BIO	500ML	L = 5.18	2.59	
+/fiches-produits/shot-fruits-rouges-gingembre-6x25cl-5027242.html	SHOT FRUITS ROUGES GINGEMBRE 6X25CL	1.5L	L = 3.33	4.99	
+/fiches-produits/badoitr-zest-citron-vert-5019038.html	BADOIT® ZEST CITRON VERT				
+/fiches-produits/yaourt-a-la-grecque-citron-ou-coco-4781.html	YAOURT À LA GRECQUE CITRON OU COCO	600G	KG = 3.59	2.15	
+/fiches-produits/persil-5005895.html	PERSIL	50G	KG = 19.80	0.99	
+/fiches-produits/ciboulette-5005894.html	CIBOULETTE	50G	KG = 33.00	1.65	
+/fiches-produits/burrata-au-basilic-5024815.html	BURRATA AU BASILIC				
+/fiches-produits/ravioles-au-basilic-5027376.html	RAVIOLES AU BASILIC				
+/fiches-produits/olives-vertes-au-basilic-5010905.html	OLIVES VERTES AU BASILIC				
+/fiches-produits/veloute-tomate-ricotta-basilic-5026311.html	VELOUTÉ TOMATE RICOTTA BASILIC				
+/fiches-produits/bonbons-menthe-fraiche-5297.html	BONBONS MENTHE FRAÎCHE	300 g	KG = 5.27	1.58	
+/fiches-produits/sirop-de-menthe-0325.html	SIROP DE MENTHE	0.75L	L = 2.47	1.85	
+/fiches-produits/sirop-de-menthe-5018565.html	SIROP DE MENTHE				
+/fiches-produits/oranges-6109.html	ORANGES	Le filet de 2kg	KG = 1.15	2.29	
+/fiches-produits/fantar-orange-5027235.html	FANTA® ORANGE				
+/fiches-produits/oranges-a-jus-0754.html	ORANGES À JUS	Le filet de 2kg	KG = 1.25	2.49	
+/fiches-produits/tropicanar-orange-fibres-5026852.html	TROPICANA® ORANGE FIBRES				
+/fiches-produits/tropicana-orange-vitamines-75cl-5026851.html	TROPICANA ORANGE VITAMINES 75CL				
+/fiches-produits/kiwi-jaune-5028143.html	KIWI JAUNE	La barquette de 500 g	KG = 4.58	2.29	2.99
+/fiches-produits/happy-basilr-kiwi-5027661.html	HAPPY BASIL® KIWI	290ML	L = 4.11	1.19	
+/fiches-produits/pain-de-mie-petites-tranches-5003692.html	PAIN DE MIE PETITES TRANCHES	500G	KG = 1.78	0.89	
+/fiches-produits/petit-pain-grille-9554.html	PETIT PAIN GRILLÉ	225G	KG = 3.92	0.88	
+/fiches-produits/6-petits-pains-bretzel-5022329.html	6 PETITS PAINS BRETZEL				
+/fiches-produits/petit-pain-grille-froment-9553.html	PETIT PAIN GRILLE FROMENT	225G	KG = 3.47	0.78	
+/fiches-produits/pain-pita-5019258.html	PAIN PITA	420G	KG = 5.93	2.49	
+/fiches-produits/pain-hamburger-5018130.html	PAIN HAMBURGER				
+/fiches-produits/6-pains-burger-double-5026616.html	6 PAINS BURGER DOUBLE				
+/fiches-produits/8-mini-pains-burger-5016956.html	8 MINI PAINS BURGER				
+/fiches-produits/8-mini-pains-burger-5016957.html	8 MINI PAINS BURGER				
+/fiches-produits/4-bagels-brioches-5019253.html	4 BAGELS BRIOCHÉS				
+/fiches-produits/buche-craquante-au-chocolat-et-mousse-fondante-6616.html	BÛCHE CRAQUANTE AU CHOCOLAT ET MOUSSE FONDANTE				
+/fiches-produits/croissant-3441.html	CROISSANT	50G	KG = 9.00	0.45	
+/fiches-produits/croissants-7334.html	CROISSANTS	400G	KG = 3.20	1.28	1.29
+/fiches-produits/16-croissants-5025724.html	16 CROISSANTS				
+/fiches-produits/6-croissants-5022931.html	6 CROISSANTS	360G	KG = 7.09	2.55	
+/fiches-produits/croissants-fourres-5023620.html	CROISSANTS FOURRÉS				
+/fiches-produits/ancelr-sticks-et-bretzels-5022926.html	ANCEL® STICKS ET BRETZELS	330G	KG = 6.04	1.99	
+/fiches-produits/lait-demi-ecreme-1870.html	LAIT DEMI-ÉCRÉMÉ	50CL	L = 1.58	0.79	
+/fiches-produits/lait-demi-ecreme-5003668.html	LAIT DEMI-ÉCRÉMÉ				
+/fiches-produits/lait-demi-ecreme-5025244.html	LAIT DEMI-ÉCRÉMÉ				
+/fiches-produits/lait-entier-brique-0601.html	LAIT ENTIER BRIQUE	1L	L = 1.08	1.08	
+/fiches-produits/lait-demi-ecreme-brique-0602.html	LAIT DEMI-ÉCRÉMÉ BRIQUE	1L	L = 0.99	0.99	
+/fiches-produits/boisson-avoine-barista-5024903.html	BOISSON AVOINE BARISTA				
+/fiches-produits/boisson-a-lavoine-bio-0627.html	BOISSON À L'AVOINE BIO	1L	L = 1.39	1.39	
+/fiches-produits/yaourt-grec-stracciatella-5024834.html	YAOURT GREC STRACCIATELLA	KG	KG = 2.39	2.39	
+/fiches-produits/yaourt-a-la-grecque-5018630.html	YAOURT À LA GRECQUE				
+/fiches-produits/yaourt-a-la-grecque-5024553.html	YAOURT À LA GRECQUE	1.5KG	KG = 2.46	3.69	
+/fiches-produits/yaourt-a-la-grecque-nature-2363.html	YAOURT À LA GRECQUE NATURE	1KG	KG = 2.15	2.15	
+/fiches-produits/yaourt-a-la-grecque-nature-6704.html	YAOURT À LA GRECQUE NATURE	600 g	KG = 2.15	1.29	
+/fiches-produits/fromage-blanc-5019334.html	FROMAGE BLANC				
+/fiches-produits/fromage-blanc-6555.html	FROMAGE BLANC	1 Kg	KG = 1.98	1.98	
+/fiches-produits/fromage-blanc-0pourcent-5019.html	FROMAGE BLANC 0%	1KG	KG = 1.85	1.85	
+/fiches-produits/fromage-blanc-nature-5605.html	FROMAGE BLANC NATURE	800G	KG = 2.24	1.79	
+/fiches-produits/fromage-blanc-nature-6585.html	FROMAGE BLANC NATURE	800 g	KG = 2.24	1.79	
+/fiches-produits/skyr-5024788.html	SKYR	400G	KG = 4.73	1.89	
+/fiches-produits/skyr-5024980.html	SKYR				
+/fiches-produits/skyr-5024981.html	SKYR				
+/fiches-produits/skyr-myrtille-5016886.html	SKYR MYRTILLE	450G	KG = 5.98	2.69	
+/fiches-produits/skyr-nature-5010663.html	SKYR NATURE				
+/fiches-produits/creme-entiere-liquide-uht-2799.html	CRÈME ENTIÈRE LIQUIDE UHT	600ML	L = 4.34	2.6	
+/fiches-produits/creme-legere-fluide-uht-2815.html	CRÈME LÉGÈRE FLUIDE UHT	600ML	L = 2.94	1.76	
+/fiches-produits/creme-legere-fluide-uht-5004869.html	CRÈME LÉGÈRE FLUIDE UHT				
+/fiches-produits/creme-legere-semi-epaisse-uht-5005779.html	CRÈME LÉGÈRE SEMI-ÉPAISSE UHT	60CL	L = 3.49	2.09	
+/fiches-produits/creme-legere-semi-epaisse-uht-5022897.html	CRÈME LÉGÈRE SEMI-ÉPAISSE UHT	80 cl	L = 3.07	2.45	
+/fiches-produits/creme-fraiche-epaisse-5027671.html	CRÈME FRAÎCHE ÉPAISSE	50CL	L = 3.78	1.89	
+/fiches-produits/creme-fraiche-epaisse-6549.html	CRÈME FRAÎCHE ÉPAISSE	50 cl	L = 3.78	1.89	
+/fiches-produits/creme-fraiche-legere-5012588.html	CRÈME FRAÎCHE LÉGÈRE	450G	KG = 3.00	1.35	
+/fiches-produits/creme-fraiche-bio-3550.html	CRÈME FRAÎCHE BIO	20G	KG = 60.50	1.21	
+/fiches-produits/creme-fraiche-epaisse-legere-1719.html	CRÈME FRAÎCHE ÉPAISSE LÉGÈRE	50CL	L = 2.78	1.39	
+/fiches-produits/fromage-a-tartiner-5019074.html	FROMAGE À TARTINER				
+/fiches-produits/fromage-a-tartiner-5023221.html	FROMAGE À TARTINER	200 g	KG = 7.70	1.54	
+/fiches-produits/fromage-a-tartiner-nature-5003722.html	FROMAGE À TARTINER NATURE	300G	KG = 5.97	1.79	
+/fiches-produits/fromage-frais-aux-fruits-5008316.html	FROMAGE FRAIS AUX FRUITS	720 g	KG = 2.38	1.71	
+/fiches-produits/sauce-au-fromage-frais-5010403.html	SAUCE AU FROMAGE FRAIS				
+/fiches-produits/copeaux-parmesan-125g-5017542.html	COPEAUX PARMESAN 125G	125 G	KG = 23.92	2.99	
+/fiches-produits/parmigiano-reggiano-aop-2240.html	PARMIGIANO REGGIANO AOP	200G	KG = 24.95	4.99	
+/fiches-produits/grana-padano-rape-aop-3438.html	GRANA PADANO RÂPÉ AOP	150G	KG = 14.60	2.19	
+/fiches-produits/emmental-rape-5001773.html	EMMENTAL RÃPÉ				
+/fiches-produits/emmental-rape-5024562.html	EMMENTAL RÂPÉ	1 KG	KG = 6.99	6.99	
+/fiches-produits/fromage-rape-5024097.html	FROMAGE RAPÉ	1KG	KG = 6.99	6.99	
+/fiches-produits/fromage-rape-5027125.html	FROMAGE RÂPÉ				
+/fiches-produits/mozzarella-rapee-5021421.html	MOZZARELLA RÂPÉE				
+/fiches-produits/cheddar-5018204.html	CHEDDAR				
+/fiches-produits/edam-5006858.html	EDAM	200G	KG = 9.25	1.85	
+/fiches-produits/edamame-5022522.html	EDAMAME	400G	KG = 4.98	1.99	
+/fiches-produits/gouda-5025617.html	GOUDA	250G	KG = 7.96	1.99	
+/fiches-produits/gouda-8282.html	GOUDA				
+/fiches-produits/feta-aop-1673.html	FÉTA AOP	200G	KG = 12.25	2.45	
+/fiches-produits/feta-grecque-aop-5018203.html	FETA GRECQUE AOP				
+/fiches-produits/cubes-de-feta-en-saumure-5022672.html	CUBES DE FÉTA EN SAUMURE				
+/fiches-produits/mozzarella-5002787.html	MOZZARELLA				
+/fiches-produits/mozzarella-5003469.html	MOZZARELLA				
+/fiches-produits/mozzarella-5003874.html	MOZZARELLA				
+/fiches-produits/mozzarella-5020145.html	MOZZARELLA				
+/fiches-produits/mozzarella-6415.html	MOZZARELLA				
+/fiches-produits/camembert-1581.html	CAMEMBERT	250G	KG = 7.20	1.8	
+/fiches-produits/camembert-6538.html	CAMEMBERT	250 g	KG = 6.12	1.53	
+/fiches-produits/camembert-pane-5024548.html	CAMEMBERT PANÉ				
+/fiches-produits/petit-brie-6583.html	PETIT BRIE	500G	KG = 6.78	3.39	
+/fiches-produits/camembert-de-caractere-5002769.html	CAMEMBERT DE CARACTÈRE	250G	KG = 7.00	1.75	
+/fiches-produits/gnocchi-5001506.html	GNOCCHI	380G	KG = 2.87	1.09	
+/fiches-produits/gnocchi-box-5022642.html	GNOCCHI BOX	300 g	KG = 8.30	2.49	
+/fiches-produits/gnocchi-box-carbonara-ou-bolognaise-5022641.html	GNOCCHI BOX CARBONARA OU BOLOGNAISE				
+/fiches-produits/ravioli-aux-fromages-5021954.html	RAVIOLI AUX FROMAGES	g	KG = 4.84	1.45	
+/fiches-produits/pate-a-pizza-0796.html	PÂTE À PIZZA	260 g	KG = 3.81	0.99	
+/fiches-produits/flammekueche-5000278.html	FLAMMEKUECHE	800 G	KG = 4.49	3.59	
+/fiches-produits/flammekueche-6678.html	FLAMMEKUECHE	400 g	KG = 5.23	2.09	
+/fiches-produits/houmous-1795.html	HOUMOUS				
+/fiches-produits/houmous-xxl-5019189.html	HOUMOUS XXL				
+/fiches-produits/allumettes-0359.html	ALLUMETTES	200G	KG = 8.45	1.69	
+/fiches-produits/allumettes-0660.html	ALLUMETTES	200G	KG = 7.80	1.56	
+/fiches-produits/allumettes-fumees-5019835.html	ALLUMETTES FUMÉES				
+/fiches-produits/allumettes-longues-5013425.html	ALLUMETTES LONGUES				
+/fiches-produits/allumettes-nature-5019834.html	ALLUMETTES NATURE				
+/fiches-produits/jambon-cuit-5023136.html	JAMBON CUIT				
+/fiches-produits/jambon-superieur-5026412.html	JAMBON SUPÉRIEUR	320 g	KG = 9.04	2.89	
+/fiches-produits/jambon-cuit-superieur-5006944.html	JAMBON CUIT SUPÉRIEUR				
+/fiches-produits/jambon-de-paris-5020535.html	JAMBON DE PARIS	400 g	KG = 9.23	3.69	
+/fiches-produits/jambon-de-paris-5020901.html	JAMBON DE PARIS	240g	KG = 9.55	2.29	
+/fiches-produits/saucisson-lorrain-7503.html	SAUCISSON LORRAIN				
+/fiches-produits/mini-saucissons-5005564.html	MINI SAUCISSONS	75 g	KG = 16.67	1.25	
+/fiches-produits/assortiment-3-saucissons-5025379.html	ASSORTIMENT 3 SAUCISSONS	360G	KG = 12.48	4.49	
+/fiches-produits/rosette-de-lyon-0753.html	ROSETTE DE LYON				
+/fiches-produits/rosettes-de-lyon-6761.html	ROSETTES DE LYON	150G	KG = 14.40	2.16	
+/fiches-produits/saumon-fume-0180.html	SAUMON FUMÉ	300 g	KG = 33.30	9.99	
+/fiches-produits/saumon-fume-5020063.html	SAUMON FUMÉ				
+/fiches-produits/saumon-fume-5025280.html	SAUMON FUMÉ	100g	KG = 24.90	2.49	
+/fiches-produits/saumon-fume-6630.html	SAUMON FUMÉ	200G	KG = 22.15	4.43	
+/fiches-produits/saumon-fume-norvege-5022580.html	SAUMON FUMÉ NORVÈGE	220 g	KG = 20.41	4.49	
+/fiches-produits/blanc-de-poulet-5003209.html	BLANC DE POULET	160 g	KG = 11.00	1.76	
+/fiches-produits/escalopes-de-poulet-5005898.html	ESCALOPES DE POULET	1KG	KG = 10.52	10.52	
+/fiches-produits/filet-de-poulet-5003050.html	FILET DE POULET				
+/fiches-produits/filet-de-poulet-5013829.html	FILET DE POULET	300G	KG = 9.44	2.83	
+/fiches-produits/filets-de-poulet-1359.html	FILETS DE POULET				
+/fiches-produits/cuisses-de-poulet-5003842.html	CUISSES DE POULET				
+/fiches-produits/cuisses-de-poulet-5020033.html	CUISSES DE POULET				
+/fiches-produits/cuisses-de-poulet-5025209.html	CUISSES DE POULET				
+/fiches-produits/cuisses-de-poulet-5034.html	CUISSES DE POULET				
+/fiches-produits/cuisses-de-poulet-5321.html	CUISSES DE POULET	2KG	KG = 3.50	6.99	
+/fiches-produits/escalope-de-dinde-5010284.html	ESCALOPE DE DINDE	500G	KG = 10.24	5.12	
+/fiches-produits/escalopes-de-dinde-4722.html	ESCALOPES DE DINDE				
+/fiches-produits/filet-de-dinde-5014728.html	FILET DE DINDE	750G	KG = 10.52	7.89	
+/fiches-produits/2-escalopes-de-dinde-0747.html	2 ESCALOPES DE DINDE	240G	KG = 14.55	3.49	
+/fiches-produits/2-escalopes-de-dinde-a-la-milanaise-0947.html	2 ESCALOPES DE DINDE À LA MILANAISE	240G	KG = 15.38	3.69	
+/fiches-produits/amandes-hachees-5022365.html	AMANDES HÂCHÉES				
+/fiches-produits/viande-hachee-5009734.html	VIANDE HACHÉE	700G	KG = 11.99	8.39	
+/fiches-produits/viande-hachee-5009881.html	VIANDE HACHÉE	300G	KG = 16.30	4.89	
+/fiches-produits/viande-hachee-5024589.html	Viande hachée				
+/fiches-produits/4-steaks-haches-5003548.html	4 steaks hâchés				
+/fiches-produits/chair-a-saucisse-1765.html	CHAIR À SAUCISSE	400G	KG = 7.48	2.99	
+/fiches-produits/chair-a-saucisse-5017901.html	CHAIR À SAUCISSE				
+/fiches-produits/2-haches-au-porc-5024991.html	2 HACHÉS AU PORC				
+/fiches-produits/4-haches-au-porc-4927.html	4 HACHÉS AU PORC				
+/fiches-produits/saucisse-salsiccia-5020251.html	SAUCISSE SALSICCIA				
+/fiches-produits/saucisse-seche-1329.html	SAUCISSE SÈCHE	250G	KG = 11.80	2.95	
+/fiches-produits/saucisses-cocktail-5025669.html	SAUCISSES COCKTAIL				
+/fiches-produits/saucisses-cocktail-7211.html	SAUCISSES COCKTAIL	340G	KG = 6.71	2.28	
+/fiches-produits/saucisses-fumees-5001477.html	SAUCISSES FUMÉES				
+/fiches-produits/knacki-5000740.html	KNACKI				
+/fiches-produits/10-knacks-6737.html	10 KNACKS	350g	KG = 3.95	1.38	
+/fiches-produits/10-knacki-original-5001093.html	10 KNACKI ORIGINAL	350G	KG = 4.58	1.6	
+/fiches-produits/saucisses-hot-dog-5013025.html	SAUCISSES HOT DOG	400G	KG = 6.48	2.59	
+/fiches-produits/veritables-knacks-dalsace-5020990.html	VÉRITABLES KNACKS D'ALSACE				
+/fiches-produits/cotes-de-porc-echine-4897.html	CÔTES DE PORC ÉCHINE	1KG	KG = 5.90	5.9	
+/fiches-produits/escalope-de-porc-pane-5022525.html	ESCALOPE DE PORC PANÉ				
+/fiches-produits/10-cotes-de-porc-echine-5024407.html	10 CÔTES DE PORC ÉCHINE	1.75KG	KG = 5.71	9.99	
+/fiches-produits/12-cotes-de-porc-echine-8863.html	12 CÔTES DE PORC ÉCHINE				
+/fiches-produits/15-cotes-premieres-de-porc-6786.html	15 CÔTES PREMIÈRES DE PORC				
+/fiches-produits/boeuf-bourguignon-5010089.html	BŒUF BOURGUIGNON***				
+/fiches-produits/48-escargots-a-la-bourguignonne-1489.html	48 ESCARGOTS À LA BOURGUIGNONNE	269G	KG = 31.57	8.49	
+/fiches-produits/12-escargots-prepares-a-la-bourguignonne-5314.html	12 ESCARGOTS PRÉPARÉS À LA BOURGUIGNONNE	89G	KG = 32.03	2.85	
+/fiches-produits/roti-de-porc-5024965.html	RÔTI DE PORC	240g	KG = 8.30	1.99	
+/fiches-produits/saute-de-porc-0664.html	SAUTÉ DE PORC	500G	KG = 8.78	4.39	
+/fiches-produits/epaule-de-porc-desossee-5023223.html	ÉPAULE DE PORC DÉSOSSÉE				
+/fiches-produits/roti-de-porc-cuit-6752.html	RÔTI DE PORC CUIT	150G	KG = 10.00	1.5	
+/fiches-produits/2-rotis-filet-de-porc-6790.html	2 RÔTIS FILET DE PORC				
+/fiches-produits/filet-de-saumon-1536.html	FILET DE SAUMON	190G	KG = 13.11	2.49	
+/fiches-produits/filet-de-saumon-5017026.html	FILET DE SAUMON	750G	KG = 17.32	12.99	
+/fiches-produits/filet-de-saumon-5017043.html	FILET DE SAUMON	500G	KG = 21.58	10.79	
+/fiches-produits/filet-de-saumon-5021475.html	FILET DE SAUMON				
+/fiches-produits/paves-de-saumon-5017044.html	PAVÉS DE SAUMON	250G	KG = 23.96	5.99	
+/fiches-produits/dos-de-cabillaud-9855.html	DOS DE CABILLAUD	540G	KG = 18.50	9.99	
+/fiches-produits/filets-de-colin-5026572.html	FILETS DE COLIN	210G	KG = 19.00	3.99	
+/fiches-produits/filets-de-colin-dalaska-5329.html	FILETS DE COLIN D'ALASKA	1KG	KG = 5.84	5.84	
+/fiches-produits/filets-de-colin-meuniere-5018994.html	FILETS DE COLIN MEUNIÈRE	200G	KG = 13.45	2.69	
+/fiches-produits/5-filets-de-colin-dalaska-panes-5375.html	5 FILETS DE COLIN D'ALASKA PANÉS	800G	KG = 6.44	5.15	
+/fiches-produits/crevettes-marinees-5021609.html	CREVETTES MARINÉES	100G	KG = 19.90	1.99	
+/fiches-produits/crevettes-decortiquees-natures-5012666.html	CREVETTES DÉCORTIQUÉES NATURES				
+/fiches-produits/crevettes-entieres-crues-4874.html	CREVETTES ENTIÈRES CRUES				
+/fiches-produits/crevettes-entieres-cuites-0716.html	CREVETTES ENTIÈRES CUITES	1KG	KG = 7.99	7.99	
+/fiches-produits/crevettes-entieres-cuites-1890.html	CREVETTES ENTIÈRES CUITES	400G	KG = 12.48	4.99	
+/fiches-produits/15-batonnets-de-poisson-5358.html	15 BÂTONNETS DE POISSON	450G	KG = 5.89	2.65	
+/fiches-produits/petits-pois-carottes-4305.html	PETITS POIS CAROTTES	530G	KG = 2.65	1.4	
+/fiches-produits/petits-pois-extra-fins-1861.html	PETITS POIS EXTRA FINS	1KG	KG = 1.81	1.81	
+/fiches-produits/petit-pois-carottes-en-bocal-4442.html	PETIT POIS CAROTTES EN BOCAL	420G	KG = 3.55	1.49	
+/fiches-produits/petits-pois-tres-fins-bio-5006327.html	PETITS POIS TRÈS FINS BIO	600G	KG = 3.99	2.39	
+/fiches-produits/haricots-verts-4349.html	HARICOTS VERTS	440G	KG = 2.73	1.2	
+/fiches-produits/haricots-verts-5005267.html	HARICOTS VERTS	280G	KG = 7.11	1.99	
+/fiches-produits/haricots-verts-extra-fins-1646.html	HARICOTS VERTS EXTRA FINS	1KG	KG = 1.85	1.85	
+/fiches-produits/haricots-verts-extra-fins-4308.html	HARICOTS VERTS EXTRA FINS	440G	KG = 2.80	1.23	
+/fiches-produits/haricots-verts-tres-fins-5007121.html	HARICOTS VERTS TRÈS FINS				
+/fiches-produits/4-batonnets-fruits-rouges-5025802.html	4 BÂTONNETS FRUITS ROUGES				
+/fiches-produits/yoplait-panier-fruits-rouges-8x125g-5025568.html	YOPLAIT PANIER FRUITS ROUGES 8X125G				
+/fiches-produits/petales-de-ble-naturefruits-rouges-5009633.html	PÉTALES DE BLÉ NATURE/FRUITS ROUGES	KG	KG = 1.99	1.99	
+/fiches-produits/pims-framboise-150g-5028417.html	PIM'S FRAMBOISE 150G	0.15KG	KG = 9.94	1.49	
+/fiches-produits/tranches-vege-lentilles-corail-5021839.html	TRANCHES VÉGÉ LENTILLES CORAIL				
+/fiches-produits/lentilles-5024943.html	LENTILLES				
+/fiches-produits/lentilles-preparees-4440.html	LENTILLES PRÉPARÉES	530G	KG = 2.21	1.17	
+/fiches-produits/lentilles-vertes-5024953.html	LENTILLES VERTES				
+/fiches-produits/saucisses-aux-lentilles-2151.html	SAUCISSES AUX LENTILLES	840G	KG = 2.33	1.95	
+/fiches-produits/petit-sale-aux-lentilles-2110.html	PETIT SALÉ AUX LENTILLES	840G	KG = 3.12	2.62	
+/fiches-produits/spaghetti-5000698.html	SPAGHETTI				
+/fiches-produits/spaghettini-5025607.html	SPAGHETTINI	1KG	KG = 1.99	1.99	
+/fiches-produits/spaghettis-1905.html	SPAGHETTIS	500G	KG = 1.38	0.69	
+/fiches-produits/spaghettis-5006770.html	SPAGHETTIS				
+/fiches-produits/spaghetti-bio-5021426.html	SPAGHETTI BIO	500G	KG = 1.58	0.79	
+/fiches-produits/macaroni-1906.html	MACARONI	500G	KG = 1.50	0.75	
+/fiches-produits/penne-5000696.html	PENNE				
+/fiches-produits/penne-5006294.html	PENNE	500G	KG = 1.10	0.55	
+/fiches-produits/penne-5023264.html	PENNE	500G	KG = 1.98	0.99	
+/fiches-produits/rigatoni-5023294.html	RIGATONI				
+/fiches-produits/fusilli-1901.html	FUSILLI	500G	KG = 1.18	0.59	
+/fiches-produits/fusilli-5012844.html	FUSILLI				
+/fiches-produits/fusilli-5026420.html	FUSILLI				
+/fiches-produits/tortillas-1752.html	TORTILLAS	G	KG = 5.98	2.99	
+/fiches-produits/garofalo-fusilli-5023293.html	GAROFALO FUSILLI				
+/fiches-produits/linguine-5010244.html	LINGUINE				
+/fiches-produits/linguine-5019571.html	LINGUINE	500G	KG = 1.80	0.9	
+/fiches-produits/tagliatelles-4565.html	TAGLIATELLES	350G	KG = 2.72	0.95	
+/fiches-produits/linguine-al-bronzo-5023247.html	LINGUINE AL BRONZO				
+/fiches-produits/tagliatelles-aux-epices-5019758.html	TAGLIATELLES AUX EPICES				
+/fiches-produits/vermicelles-5005290.html	VERMICELLES	500G	KG = 1.70	0.85	
+/fiches-produits/nouilles-asiatiques-5022246.html	NOUILLES ASIATIQUES				
+/fiches-produits/nouilles-a-lasiatique-5022576.html	NOUILLES À L'ASIATIQUE	1 kg	KG = 3.99	3.99	
+/fiches-produits/nouilles-express-asiatiques-5023829.html	NOUILLES EXPRESS ASIATIQUES	250G	KG = 4.76	1.19	
+/fiches-produits/nouilles-facon-asiatique-1990.html	NOUILLES FAÇON ASIATIQUE	250G	KG = 4.76	1.19	
+/fiches-produits/nouilles-a-la-chinoise-5006167.html	NOUILLES À LA CHINOISE	900G	KG = 5.77	5.19	
+/fiches-produits/riz-pour-risotto-5013287.html	RIZ POUR RISOTTO	500G	KG = 2.96	1.48	
+/fiches-produits/riz-au-lait-5004440.html	RIZ AU LAIT				
+/fiches-produits/riz-au-lait-vanille-5027138.html	RIZ AU LAIT VANILLE	920G	KG = 3.22	2.96	
+/fiches-produits/riz-au-lait-a-la-vanille-5019342.html	RIZ AU LAIT À LA VANILLE	KG	KG = 1.35	1.35	
+/fiches-produits/la-laitierer-riz-au-lait-a-la-vanille-5010169.html	LA LAITIÈRE® RIZ AU LAIT À LA VANILLE				
+/fiches-produits/couscous-1754.html	COUSCOUS	1 kg	KG = 5.99	5.99	
+/fiches-produits/couscous-2066.html	COUSCOUS	980G	KG = 3.77	3.69	
+/fiches-produits/couscous-moyen-1933.html	COUSCOUS MOYEN	1KG	KG = 1.50	1.5	
+/fiches-produits/couscous-royal-5015274.html	COUSCOUS ROYAL	375G	KG = 6.00	2.25	
+/fiches-produits/boulgour-fin-1-kg-5026298.html	BOULGOUR FIN 1 KG				
+/fiches-produits/boulgour-gros-1-kg-5026297.html	BOULGOUR GROS 1 KG				
+/fiches-produits/quinoa-blanc-400-g-5021574.html	QUINOA BLANC 400 G	400G	KG = 5.63	2.25	
+/fiches-produits/polenta-9633.html	POLENTA				
+/fiches-produits/semoule-moyenne-ou-extra-fine-5005634.html	SEMOULE MOYENNE OU EXTRA-FINE	1KG	KG = 2.09	2.09	
+/fiches-produits/farine-0510.html	FARINE	1KG	KG = 0.65	0.65	
+/fiches-produits/farine-fluide-5005271.html	FARINE FLUIDE	1KG	KG = 0.85	0.85	
+/fiches-produits/farine-de-ble-bio-1842.html	FARINE DE BLÉ BIO	1KG	KG = 0.99	0.99	
+/fiches-produits/farine-de-ble-2-kg-5024586.html	FARINE DE BLÉ 2 KG				
+/fiches-produits/flocons-davoine-1869.html	FLOCONS D'AVOINE	500G	KG = 1.58	0.79	
+/fiches-produits/flocons-davoine-5019150.html	FLOCONS D'AVOINE				
+/fiches-produits/flocon-davoine-bio-5013374.html	FLOCON D'AVOINE BIO	500G	KG = 2.90	1.45	
+/fiches-produits/muesli-croustillant-5019856.html	MUESLI CROUSTILLANT	500G	KG = 4.50	2.25	
+/fiches-produits/muesli-gourmand-5013330.html	MUESLI GOURMAND				
+/fiches-produits/muesli-premium-5022902.html	MUESLI PREMIUM	500G	KG = 5.38	2.69	
+/fiches-produits/muesli-proteine-5023495.html	MUESLI PROTÉINÉ	350G	KG = 7.98	2.79	
+/fiches-produits/mueslis-premium-5020072.html	MUESLIS PREMIUM				
+/fiches-produits/puree-de-tomates-4325.html	PURÉE DE TOMATES	500G	KG = 0.98	0.49	
+/fiches-produits/puree-de-tomates-5027419.html	PURÉE DE TOMATES				
+/fiches-produits/puree-de-tomates-bio-5022461.html	PURÉE DE TOMATES BIO				
+/fiches-produits/pulpe-de-tomates-4480.html	PULPE DE TOMATES	240G	KG = 2.71	0.65	
+/fiches-produits/pulpe-de-tomates-5016434.html	PULPE DE TOMATES				
+/fiches-produits/double-concentre-de-tomates-5011922.html	DOUBLE CONCENTRÉ DE TOMATES	140G	KG = 7.08	0.99	
+/fiches-produits/double-concentre-de-tomates-5014384.html	DOUBLE CONCENTRÉ DE TOMATES				
+/fiches-produits/double-concentre-de-tomates-5028158.html	DOUBLE CONCENTRÉ DE TOMATES				
+/fiches-produits/lait-de-coco-5002342.html	LAIT DE COCO	400ML	L = 3.73	1.49	
+/fiches-produits/lait-de-coco-5023502.html	LAIT DE COCO				
+/fiches-produits/lait-de-coco-5023973.html	LAIT DE COCO				
+/fiches-produits/lait-de-coco-bio-5022732.html	LAIT DE COCO BIO	200ML	L = 4.95	0.99	
+/fiches-produits/yaourt-vegetal-au-lait-de-coco-5009477.html	YAOURT VÉGÉTAL AU LAIT DE COCO	400 g	KG = 4.73	1.89	
+/fiches-produits/pois-chiches-6758.html	POIS CHICHES	265G	KG = 2.84	0.75	
+/fiches-produits/tranches-vege-pois-chiches-5021840.html	TRANCHES VÉGÉ POIS CHICHES				
+/fiches-produits/haricots-rouges-5024944.html	HARICOTS ROUGES				
+/fiches-produits/haricots-rouges-7518.html	HARICOTS ROUGES	250G	KG = 3.00	0.75	
+/fiches-produits/flageolets-verts-4443.html	FLAGEOLETS VERTS	530G	KG = 2.78	1.47	
+/fiches-produits/haricots-blancs-8732.html	HARICOTS BLANCS				
+/fiches-produits/haricots-lingots-6297.html	HARICOTS LINGOTS	600G	KG = 4.99	2.99	
+/fiches-produits/haricots-blanc-geants-5019653.html	HARICOTS BLANC GEANTS				
+/fiches-produits/tranches-vege-haricots-blancs-5021838.html	TRANCHES VÉGÉ HARICOTS BLANCS				
+/fiches-produits/mais-5008776.html	MAÏS				
+/fiches-produits/mais-5016916.html	MAÏS				
+/fiches-produits/mais-croquant-4335.html	MAÏS CROQUANT	285G	KG = 2.99	0.85	
+/fiches-produits/mais-croquant-4357.html	MAÏS CROQUANT	420G	KG = 3.55	1.49	
+/fiches-produits/mais-bio-4437.html	MAÏS BIO	285G	KG = 3.83	1.09	
+/fiches-produits/assortiment-de-choucroute-5022445.html	ASSORTIMENT DE CHOUCROUTE				
+/fiches-produits/choucroute-garnie-dalsace-6600.html	CHOUCROUTE GARNIE D'ALSACE	1kg	KG = 6.99	6.99	
+/fiches-produits/cornichon-5025316.html	CORNICHON				
+/fiches-produits/cornichons-aigre-doux-4496.html	CORNICHONS AIGRE DOUX	850G	KG = 3.17	2.69	
+/fiches-produits/cornichons-aux-vinaigre-5020944.html	CORNICHONS AUX VINAIGRE	360G	KG = 4.42	1.59	
+/fiches-produits/cornichons-en-rondelles-5011383.html	CORNICHONS EN RONDELLES				
+/fiches-produits/cornichons-extra-fins-4416.html	CORNICHONS EXTRA FINS	360G	KG = 4.59	1.65	
+/fiches-produits/capres-5024505.html	CAPRES				
+/fiches-produits/capres-capucines-4407.html	CÂPRES CAPUCINES				
+/fiches-produits/cranberries-5002728.html	CRANBERRIES	200G	KG = 9.95	1.99	
+/fiches-produits/confiture-intense-5021021.html	CONFITURE INTENSE	335G	KG = 6.21	2.08	
+/fiches-produits/confiture-bio-3427.html	CONFITURE BIO	370G	KG = 5.11	1.89	
+/fiches-produits/confiture-extra-dabricots-0784.html	CONFITURE EXTRA D'ABRICOTS	370G	KG = 3.49	1.29	
+/fiches-produits/confiture-extra-fraises-9546.html	CONFITURE EXTRA FRAISES	370G	KG = 3.11	1.15	
+/fiches-produits/confiture-typee-anglaise-2907.html	CONFITURE TYPÉE ANGLAISE				
+/fiches-produits/miel-de-france-5019866.html	MIEL DE FRANCE				
+/fiches-produits/ble-souffle-au-miel-1937.html	BLÉ SOUFFLÉ AU MIEL	750G	KG = 3.99	2.99	
+/fiches-produits/miel-liquide-de-grece-4779.html	MIEL LIQUIDE DE GRÈCE				
+/fiches-produits/cofffret-degustation-de-miels-5019580.html	COFFFRET DÉGUSTATION DE MIELS				
+/fiches-produits/croquant-aux-amandes-et-miel-5011339.html	CROQUANT AUX AMANDES ET MIEL				
+/fiches-produits/beurre-de-cacahuetes-5005083.html	BEURRE DE CACAHUÈTES	600G	KG = 4.99	2.99	
+/fiches-produits/beurre-de-cacahuetes-cremeux-5024541.html	BEURRE DE CACAHUÈTES CRÉMEUX				
+/fiches-produits/barilla-pesto-vert-5021867.html	BARILLA PESTO VERT	190G	KG = 10.48	1.99	
+/fiches-produits/thon-albacore-5025215.html	THON ALBACORE				
+/fiches-produits/filet-de-thon-5022465.html	FILET DE THON				
+/fiches-produits/filet-de-thon-5022468.html	FILET DE THON				
+/fiches-produits/filets-de-thon-1509.html	FILETS DE THON	115G	KG = 17.31	1.99	
+/fiches-produits/miettes-de-thon-5002343.html	MIETTES DE THON	160G	KG = 5.57	0.89	
+/fiches-produits/tortilla-chips-3610.html	TORTILLA CHIPS	300G	KG = 3.30	0.99	
+/fiches-produits/chips-tortillas-bleue-5020166.html	CHIPS TORTILLAS BLEUE				
+/fiches-produits/cerneaux-de-noix-2269.html	CERNEAUX DE NOIX				
+/fiches-produits/cerneaux-de-noix-5004664.html	CERNEAUX DE NOIX				
+/fiches-produits/cerneaux-de-noix-5005424.html	CERNEAUX DE NOIX				
+/fiches-produits/cerneaux-de-noix-5026704.html	CERNEAUX DE NOIX				
+/fiches-produits/amandes-decortiquees-5006438.html	AMANDES DÉCORTIQUÉES				
+/fiches-produits/amandes-effilees-2299.html	AMANDES EFFILÉES				
+/fiches-produits/amandes-grillees-5002721.html	AMANDES GRILLÉES	200G	KG = 14.95	2.99	
+/fiches-produits/amandes-grillees-5022339.html	AMANDES GRILLEES				
+/fiches-produits/noix-de-cajou-5006434.html	NOIX DE CAJOU				
+/fiches-produits/noix-de-cajou-5019216.html	NOIX DE CAJOU				
+/fiches-produits/noix-de-cajou-5019533.html	NOIX DE CAJOU				
+/fiches-produits/mix-cajou-et-cacahuetes-5016930.html	MIX CAJOU ET CACAHUÈTES	200G	KG = 14.95	2.99	
+/fiches-produits/noix-de-cajou-grillees-salees-5003813.html	NOIX DE CAJOU GRILLÉES SALÉES	400G	KG = 9.73	3.89	
+/fiches-produits/cacahuetes-grillees-5019539.html	CACAHUÈTES GRILLÉES				
+/fiches-produits/souffles-cacahuetes-5002668.html	SOUFFLÉS CACAHUÈTES				
+/fiches-produits/souffles-cacahuetes-5019215.html	SOUFFLÉS CACAHUÈTES				
+/fiches-produits/arachides-coques-grillees-5018259.html	ARACHIDES COQUES GRILLÉES				
+/fiches-produits/graines-de-tournesol-pour-oiseaux-5014082.html	GRAINES DE TOURNESOL POUR OISEAUX				
+/fiches-produits/graines-de-chia-bio-5027645.html	GRAINES DE CHIA BIO				
+/fiches-produits/raisins-secs-9793.html	RAISINS SECS	250G	KG = 7.80	1.95	
+/fiches-produits/dattes-branchees-8727.html	DATTES BRANCHÉES				
+/fiches-produits/dattes-medjoul-5019213.html	DATTES MEDJOUL				
+/fiches-produits/dattes-deglet-nour-2266.html	DATTES DEGLET NOUR	500G	KG = 3.78	1.89	
+/fiches-produits/compote-de-pomme-5023003.html	COMPOTE DE POMME	400G	KG = 2.48	0.99	
+/fiches-produits/coupelles-de-puree-de-pommes-5019270.html	COUPELLES DE PUREE DE POMMES				
+/fiches-produits/puree-de-pomme-en-gourde-1976.html	PURÉE DE POMME EN GOURDE	1.8KG	KG = 2.53	4.54	
+/fiches-produits/puree-de-pommes-de-terre-1917.html	PURÉE DE POMMES DE TERRE	500G	KG = 2.70	1.35	
+/fiches-produits/cacao-en-poudre-5022952.html	CACAO EN POUDRE	275G	KG = 10.88	2.99	
+/fiches-produits/noix-de-coco-rapee-2940.html	NOIX DE COCO RÂPÉE	200G	KG = 9.95	1.99	
+/fiches-produits/noix-de-coco-rapee-5005196.html	NOIX DE COCO RÂPÉE				
+/fiches-produits/ananas-en-morceaux-5003322.html	ANANAS EN MORCEAUX	340G	KG = 3.80	1.29	
+/fiches-produits/ananas-en-morceaux-5022439.html	ANANAS EN MORCEAUX				
+/fiches-produits/ananas-en-tranches-au-jus-5004095.html	ANANAS EN TRANCHES AU JUS	340G	KG = 4.68	1.59	1.85
+/fiches-produits/huile-dolive-5006789.html	HUILE D'OLIVE				
+/fiches-produits/huile-dolive-bio-5017262.html	HUILE D'OLIVE BIO				
+/fiches-produits/huile-dolive-extra-premium-5000354.html	HUILE D'OLIVE EXTRA PREMIUM	500ML	L = 10.58	5.29	
+/fiches-produits/huile-dolive-extra-vierge-5022232.html	HUILE D'OLIVE EXTRA VIERGE				
+/fiches-produits/huile-dolive-vierge-extra-8272.html	HUILE D'OLIVE VIERGE EXTRA	2L	L = 5.58	11.15	
+/fiches-produits/huile-de-colza-0821.html	HUILE DE COLZA	1L	L = 1.60	1.6	
+/fiches-produits/huile-de-tournesol-0820.html	HUILE DE TOURNESOL	1L	L = 1.62	1.62	
+/fiches-produits/thon-huile-tournesol-msc-5016921.html	THON HUILE TOURNESOL MSC	185G	KG = 7.52	1.39	
+/fiches-produits/huile-de-tournesol-et-dolive-5010766.html	HUILE DE TOURNESOL ET D'OLIVE				
+/fiches-produits/maquereaux-a-lhuile-de-tournesol-5024651.html	MAQUEREAUX À L'HUILE DE TOURNESOL				
+/fiches-produits/sel-fin-2001.html	SEL FIN	750G	KG = 0.70	0.52	
+/fiches-produits/sel-fin-de-guerande-5002209.html	SEL FIN DE GUÉRANDE	250G	KG = 5.40	1.35	
+/fiches-produits/paprika-doux-2055.html	PAPRIKA DOUX				
+/fiches-produits/pate-de-curry-0645.html	PÂTE DE CURRY				
+/fiches-produits/eminces-de-porc-au-curry-5024585.html	ÉMINCÉS DE PORC AU CURRY				
+/fiches-produits/eminces-de-porc-au-curry-5027105.html	EMINCÉS DE PORC AU CURRY	500G	KG = 5.58	2.79	3.49
+/fiches-produits/cubes-de-filet-de-poulet-au-curry-5025542.html	CUBES DE FILET DE POULET AU CURRY				
+/fiches-produits/puree-creme-et-noix-de-muscade-5024452.html	PURÉE CRÉME ET NOIX DE MUSCADE	500G	KG = 4.98	2.49	
+/fiches-produits/muscadet-sevre-et-maine-sur-lie-aoc-1065.html	MUSCADET SÈVRE ET MAINE SUR LIE AOC	75CL	L = 5.32	3.99	
+/fiches-produits/moutarde-ancienne-5016470.html	MOUTARDE ANCIENNE	350G	KG = 3.12	1.09	
+/fiches-produits/moutarde-de-dijon-4406.html	MOUTARDE DE DIJON	370G	KG = 2.14	0.79	
+/fiches-produits/moutarde-de-dijon-5013979.html	MOUTARDE DE DIJON	430G	KG = 3.17	1.36	
+/fiches-produits/moutarde-de-dijon-5017646.html	MOUTARDE DE DIJON				
+/fiches-produits/ketchup-1825.html	KETCHUP	450G	KG = 3.94	1.77	
+/fiches-produits/ketchup-2058.html	KETCHUP	553g	KG = 2.27	1.25	
+/fiches-produits/ketchup-5004679.html	KETCHUP				
+/fiches-produits/ketchup-5018535.html	KETCHUP				
+/fiches-produits/ketchup-5024098.html	KETCHUP				
+/fiches-produits/mayonnaise-0823.html	MAYONNAISE	465G	KG = 3.42	1.59	
+/fiches-produits/mayonnaise-5022613.html	MAYONNAISE				
+/fiches-produits/mayonnaise-allegee-5019675.html	MAYONNAISE ALLEGÉE	450g	KG = 2.56	1.15	
+/fiches-produits/mayonnaise-classique-5019674.html	MAYONNAISE CLASSIQUE	415G	KG = 4.08	1.69	
+/fiches-produits/mayonnaise-fine-5021913.html	MAYONNAISE FINE				
+/fiches-produits/sucre-en-poudre-0501.html	SUCRE EN POUDRE	1KG	KG = 0.89	0.89	
+/fiches-produits/sucre-vanille-3115.html	SUCRE VANILLÉ	75G	KG = 10.54	0.79	
+/fiches-produits/arome-naturel-de-vanille-5004754.html	ARÔME NATUREL DE VANILLE	20ML	L = 59.50	1.19	
+/fiches-produits/extrait-de-vanille-bio-5022409.html	EXTRAIT DE VANILLE BIO				
+/fiches-produits/vinaigre-blanc-5026559.html	VINAIGRE BLANC				
+/fiches-produits/vinaigre-de-vin-2006.html	VINAIGRE DE VIN	75CL	L = 1.27	0.95	
+/fiches-produits/vinaigre-balsamique-de-modene-2040.html	VINAIGRE BALSAMIQUE DE MODÈNE	500ML	L = 3.10	1.55	
+/fiches-produits/creme-au-vinaigre-balsamique-igp-5902.html	CREME AU VINAIGRE BALSAMIQUE IGP	250ML	L = 7.56	1.89	
+/fiches-produits/vinaigre-balsamique-de-modene-igp-5022289.html	VINAIGRE BALSAMIQUE DE MODENE IGP				
+/fiches-produits/spray-vinaigre-balsamique-de-modene-igp-5022288.html	SPRAY VINAIGRE BALSAMIQUE DE MODENE IGP				
+/fiches-produits/sauce-soja-salee-5014391.html	SAUCE SOJA SALÉE				
+/fiches-produits/sauce-soja-salee-5025682.html	SAUCE SOJA SALÉE	1L	L = 3.99	3.99	
+/fiches-produits/sauce-soja-sucree-5013297.html	SAUCE SOJA SUCRÉE				
+/fiches-produits/sauce-soja-sucree-5020997.html	SAUCE SOJA SUCRÉE				
+/fiches-produits/sauce-soja-sucree-5027427.html	SAUCE SOJA SUCRÉE	1L	L = 3.99	3.99	
+/fiches-produits/gerbler-sesame-5026323.html	GERBLÉ® SÉSAME				
+/fiches-produits/chapelure-1707.html	CHAPELURE	400G	KG = 2.13	0.85	
+/fiches-produits/chapelure-5022360.html	CHAPELURE				
+/fiches-produits/levure-chimique-3116.html	LEVURE CHIMIQUE	66G	KG = 3.94	0.26	
+/fiches-produits/levure-boulangere-fraiche-9777.html	LEVURE BOULANGÈRE FRAÎCHE	42G	KG = 10.72	0.45	
+/fiches-produits/levure-boulangere-seche-5003662.html	LEVURE BOULANGÉRE SÉCHE	30G	KG = 23.00	0.69	
+/fiches-produits/nuggets-ou-falafels-veggie-5026037.html	NUGGETS OU FALAFELS VEGGIE	200 g	KG = 7.95	1.59	
+/fiches-produits/cervelas-1412.html	CERVELAS	400G	KG = 6.63	2.65	
+/fiches-produits/cervelas-en-tranches-5026367.html	CERVELAS EN TRANCHES	200 g	KG = 9.95	1.99	
+/fiches-produits/saucisson-a-lail-0675.html	SAUCISSON À L'AIL	300 g	KG = 6.84	2.05	
+/fiches-produits/mortadelle-de-bologne-igp-5009802.html	MORTADELLE DE BOLOGNE IGP	150g	KG = 13.94	2.09	
+/fiches-produits/assortiment-doignons-frits-ou-echalotes-5025793.html	ASSORTIMENT D'OIGNONS FRITS OU ÉCHALOTES				
+/fiches-produits/frites-4936.html	FRITES				
+/fiches-produits/frites-5360.html	FRITES	2.5KG	KG = 1.05	2.61	
+/fiches-produits/frites-9659.html	FRITES	1KG	KG = 1.55	1.55	
+/fiches-produits/frites-allumettes-5362.html	FRITES ALLUMETTES	1KG	KG = 1.65	1.65	
+/fiches-produits/frites-steakhouse-5005888.html	FRITES STEAKHOUSE	1 KG	KG = 2.29	2.29	
+/fiches-produits/margarine-pour-cuisine-et-patisserie-0812.html	MARGARINE POUR CUISINE ET PÂTISSERIE	500G	KG = 2.58	1.29	
+/fiches-produits/matiere-grasse-pour-tartine-et-cuisson-riche-en-omega-3-0150.html	MATIÉRE GRASSE POUR TARTINE ET CUISSON RICHE EN OMÉGA 3	250 g	KG = 3.96	0.99	
+/fiches-produits/petits-filousr-5014471.html	PETITS FILOUS®				
+/fiches-produits/10-feuilles-de-brick-1537.html	10 FEUILLES DE BRICK	170 g	KG = 5.48	0.93	
+/fiches-produits/lasagnes-au-porc-effiloche-5027133.html	LASAGNES AU PORC EFFILOCHÉ				
+/fiches-produits/frites-de-patates-douce-5014412.html	FRITES DE PATATES DOUCE	500G	KG = 4.98	2.49	
+/fiches-produits/rosti-de-patates-douces-5022588.html	RÖSTI DE PATATES DOUCES				
+/fiches-produits/veloute-patate-douce-chevre-miel-5026310.html	VELOUTÉ PATATE DOUCE CHÈVRE MIEL				
+/fiches-produits/champignons-de-paris-5004719.html	CHAMPIGNONS DE PARIS				
+/fiches-produits/champignons-de-paris-eminces-1858.html	CHAMPIGNONS DE PARIS ÉMINCÉS	1KG	KG = 1.55	1.55	
+/fiches-produits/champignons-de-paris-eminces-4302.html	CHAMPIGNONS DE PARIS ÉMINCÉS	230G	KG = 4.57	1.05	
+/fiches-produits/champignons-de-paris-entiers-1er-choix-4362.html	CHAMPIGNONS DE PARIS ENTIERS, 1ER CHOIX				
+/fiches-produits/champignons-de-paris-pieds-et-morceaux-9514.html	CHAMPIGNONS DE PARIS PIEDS ET MORCEAUX				
+/fiches-produits/pommes-bicolores-6311.html	POMMES BICOLORES	Le kg	KG = 1.49	1.49	
+/fiches-produits/sac-banane-5025441.html	SAC BANANE	L'unité		6	
+/fiches-produits/banane-bio-certifiee-fairtrade-8443.html	BANANE BIO CERTIFIEE FAIRTRADE	Le kilo	KG = 1.49	1.49	
+/fiches-produits/poires-2138.html	POIRES	Le kg	KG = 1.99	1.99	
+/fiches-produits/assortiment-peches-ou-poires-5022440.html	ASSORTIMENT PÊCHES OU POIRES				
+/fiches-produits/baguette-blanche-3270.html	BAGUETTE BLANCHE	250G	KG = 1.12	0.28	
+/fiches-produits/demi-baguette-rustique-4147.html	DEMI BAGUETTE RUSTIQUE	120G	KG = 2.92	0.35	
+/fiches-produits/demi-baguettes-precuites-5004218.html	DEMI BAGUETTES PRÉCUITES	250G	KG = 5.56	1.39	
+/fiches-produits/2-demi-baguettes-precuites-5018531.html	2 DEMI BAGUETTES PRÉCUITES	300G	KG = 2.17	0.65	
+/fiches-produits/wrap-5004114.html	WRAP	190G	KG = 15.74	2.99	
+/fiches-produits/wraps-5024090.html	WRAPS	190g	KG = 10.48	1.99	
+/fiches-produits/wraps-5024092.html	WRAPS	190g	KG = 10.48	1.99	
+/fiches-produits/tortillas-de-ble-5000985.html	TORTILLAS DE BLÉ	1.2KG	KG = 2.50	2.99	
+/fiches-produits/yaourt-nature-5008321.html	YAOURT NATURE	2000 g	KG = 1.13	2.25	
+/fiches-produits/yaourt-nature-5020129.html	YAOURT NATURE				
+/fiches-produits/yaourt-brasse-nature-5008320.html	YAOURT BRASSÉ NATURE	2KG	KG = 1.50	2.99	
+/fiches-produits/yaourt-brasse-nature-5021137.html	YAOURT BRASSÉ NATURE	500G	KG = 1.98	0.99	
+/fiches-produits/yaourt-nature-bio-2241.html	YAOURT NATURE BIO	500 g	KG = 1.90	0.95	
+/fiches-produits/beurre-doux-5025005.html	BEURRE DOUX				
+/fiches-produits/beurre-doux-6572.html	BEURRE DOUX	250G	KG = 9.40	2.35	
+/fiches-produits/beurre-demi-sel-6573.html	BEURRE DEMI-SEL	250G	KG = 9.40	2.35	
+/fiches-produits/beurre-leger-doux-6441.html	BEURRE LÉGER DOUX	250G	KG = 7.00	1.75	
+/fiches-produits/beurre-moule-doux-1625.html	BEURRE MOULÉ DOUX	500G	KG = 9.58	4.79	
+/fiches-produits/creme-aux-oeufs-6521.html	CRÈME AUX ŒUFS	400G	KG = 3.88	1.55	
+/fiches-produits/gaufres-aux-oeufs-5010680.html	GAUFRES AUX OEUFS				
+/fiches-produits/mayonnaise-aux-oeufs-0816.html	MAYONNAISE AUX OEUFS	465G	KG = 3.64	1.69	
+/fiches-produits/oeuf-de-paques-5024322.html	OEUF DE PÂQUES				
+/fiches-produits/oeufs-de-mouettes-5020754.html	OEUFS DE MOUETTES				
+/fiches-produits/epinards-haches-a-la-creme-fraiche-1647.html	ÉPINARDS HACHÉS À LA CRÈME FRAÎCHE	1KG	KG = 1.67	1.67	
+/fiches-produits/riz-basmati-1962.html	RIZ BASMATI	1KG	KG = 1.93	1.93	
+/fiches-produits/riz-basmati-5002959.html	RIZ BASMATI	500G	KG = 4.28	2.14	
+/fiches-produits/riz-basmati-5017302.html	RIZ BASMATI				
+/fiches-produits/riz-jasmin-5010246.html	RIZ JASMIN				
+/fiches-produits/riz-thai-2597.html	RIZ THAÏ	1KG	KG = 1.59	1.59	
+/fiches-produits/chocolat-dessert-corse-2615.html	CHOCOLAT DESSERT CORSÉ	200G	KG = 10.45	2.09	
+/fiches-produits/chocolat-noir-dessert-3823.html	CHOCOLAT NOIR DESSERT	KG	KG = 3.05	3.05	
+/fiches-produits/mignonnette-chocolat-noir-5019292.html	MIGNONNETTE CHOCOLAT NOIR	240g	KG = 23.30	5.59	
+/fiches-produits/tablette-chocolat-noir-5019519.html	TABLETTE CHOCOLAT NOIR	125G	KG = 14.32	1.79	
+/fiches-produits/truffes-chocolat-noir-5026756.html	TRUFFES CHOCOLAT NOIR				
+/fiches-produits/legumineuse-cuisinees-au-chorizo-5027379.html	LEGUMINEUSE CUISINEES AU CHORIZO				

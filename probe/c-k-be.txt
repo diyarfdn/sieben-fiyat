@@ -1,0 +1,457 @@
+/product/wortelen-3003330.html	Wortelen				
+/product/wortelen-6216.html	Wortelen				
+/product/wortelen-8275.html	Wortelen		per kg		
+/product/wortelschijfjes-3002376.html	Wortelschijfjes	1 kg	per kg = 1.25	1.25	
+/product/erwten-en-wortelen-3013266.html	Erwten en wortelen	1 kg	per kg = 1.79	1.79	
+/product/uien-1067.html	Uien				
+/product/uien-3005398.html	Uien				
+/product/dikke-uien-8277.html	Dikke uien		per kg		
+/product/rode-uien-4130.html	Rode uien				
+/product/bio-uien-1038.html	Bio-uien				
+/product/knoflookworst-3005174.html	Knoflookworst	200 g	per kg = 24.95	4.99	
+/product/prei-6897.html	Prei		per kg		
+/product/gesneden-prei-3015231.html	Gesneden prei			1.99	
+/product/lente-uitjes-8374.html	Lente-uitjes				
+/product/aardappelen-6123.html	Aardappelen				
+/product/aardappelschijfjes-6622.html	Aardappelschijfjes	500 g	per kg = 1.98	0.99	
+/product/nicola-aardappelen-6122.html	Nicola-aardappelen				
+/product/zoete-aardappelen-9172.html	Zoete aardappelen		per kg		
+/product/extra-vastkokende-aardappelen-6148.html	Extra vastkokende aardappelen				
+/product/paprikamix-3006787.html	Paprikamix				
+/product/paprikamix-6212.html	Paprikamix				
+/product/paprikapindas-3618.html	Paprikapinda's	200 g	per kg = 4.65	0.93	
+/product/paprikapoeder-3000432.html	Paprikapoeder	50 g	per kg = 17.00	0.85	
+/product/paprikawokkels-6499.html	Paprikawokkels	3 x 100 g	per kg = 17.27	5.18	7.77
+/product/tomaten-8276.html	Tomaten		per kg		
+/product/tomatenblokjes-1897.html	Tomatenblokjes	400 g	per kg = 1.50	0.6	
+/product/vleestomaten-3011856.html	Vleestomaten		per kg		
+/product/gepelde-tomaten-1874.html	Gepelde tomaten	400 g	per kg = 1.48	0.59	
+/product/premium-tomatenketchup-2027.html	Premium tomatenketchup	500 ml	per l = 2.38	1.19	
+/product/komkommer-6211.html	Komkommer				
+/product/courgettes-3005491.html	Courgettes		per kg		
+/product/courgettes-9182.html	Courgettes		per kg		
+/product/aubergines-9174.html	Aubergines		per kg		
+/product/broccoli-3002381.html	Broccoli	1 kg	per kg = 1.79	1.79	
+/product/broccoli-6255.html	Broccoli	500 g	per kg = 1.98	0.99	1.29
+/product/broccolimix-3013267.html	Broccolimix	1 kg	per kg = 2.49	2.49	
+/product/broccolini-3005031.html	Broccolini				
+/product/bloemkool-6208.html	Bloemkool				
+/product/bloemkoolroosjes-3002383.html	Bloemkoolroosjes	1 kg	per kg = 1.15	1.15	
+/product/wittekool-1638.html	Wittekool				
+/product/witte-spitskool-4871.html	Witte spitskool				
+/product/geraspte-wortelen-of-wittekool-0473.html	Geraspte wortelen of wittekool	400 g	per kg = 2.48	0.99	
+/product/spruiten-3002380.html	Spruiten	1 kg	per kg = 1.39	1.39	
+/product/spruiten-6219.html	Spruiten	750 g	per kg = 2.65	1.99	
+/product/geschoonde-spruiten-500-g-3013095.html	Geschoonde spruiten, 500 g				
+/product/butternutpompoen-3002091.html	Butternutpompoen		per kg		
+/product/pompoen-3013091.html	Pompoen		per kg		
+/product/selderijzout-3000434.html	Selderijzout	100 g	per kg = 8.50	0.85	
+/product/fijnproeverssla-2388.html	Fijnproeverssla	150 g	per kg = 8.60	1.29	
+/product/ijsbergsla-2376.html	IJsbergsla	250 g	per kg = 4.36	1.09	
+/product/ijsbergsla-6105.html	IJsbergsla				
+/product/kropsla-2379.html	Kropsla	150 g	per kg = 9.93	1.49	
+/product/multicolorsla-2713.html	Multicolorsla				
+/product/veldsla-2382.html	Veldsla	100 g	per kg = 13.50	1.35	
+/product/veldsla-3016720.html	Veldsla				
+/product/rucola-2370.html	Rucola	75 g	per kg = 10.00	0.75	
+/product/rucola-3006098.html	Rucola				
+/product/bladspinazie-3002378.html	Bladspinazie	1 kg	per kg = 1.09	1.09	
+/product/spinazie-6167.html	Spinazie				
+/product/jonge-spinazie-3012528.html	Jonge spinazie				
+/product/spinazie-met-room-5316.html	Spinazie met room	450 g	per kg = 1.31	0.59	
+/product/radijzen-6230.html	Radijzen				
+/product/snackradijsjes-3014159.html	Snackradijsjes	300 g	per kg = 5.30	1.59	
+/product/radijzen-zonder-loof-3016699.html	Radijzen zonder loof				
+/product/avocado-3015462.html	Avocado				
+/product/avocado-3461.html	Avocado	per stuk		0.99	1.29
+/product/avocados-3-st-3008680.html	Avocado's, 3 st.	2 x 3 st.	per st. = 0.70	4.19	8.38
+/product/gember-3012344.html	Gember				
+/product/biogember-3011860.html	Biogember				
+/product/biogembersap-3001479.html	Biogembersap				
+/product/bruisend-water-met-gember-en-citroengras-6-st-3011038.html	Bruisend water met gember en citroengras, 6 st.	6 x 50 cl	per l = 1.00	2.99	
+/product/citroenen-3014925.html	Citroenen				
+/product/citroenen-6210.html	Citroenen				
+/product/allesreiniger-citroen-3008896.html	Allesreiniger citroen	2 l	per l = 2.75	5.49	
+/product/citroen-of-limoensap-3014413.html	Citroen- of limoensap	200 ml	per l = 1.55	0.31	
+/product/mayonaise-met-citroen-0831.html	Mayonaise met citroen	500 ml	per l = 2.70	1.35	
+/product/limoenen-3002173.html	Limoenen		per kg		
+/product/peterselieworst-3011832.html	Peterselieworst	150 g	per kg = 13.27	1.99	
+/product/platte-peterselie-3009577.html	Platte peterselie				
+/product/biopeterselie-of-biobieslook-3812.html	Biopeterselie of biobieslook				
+/product/basilicum-3005066.html	Basilicum	15 g	per kg = 43.33	0.65	
+/product/biobasilicum-3006150.html	Biobasilicum				
+/product/biobasilicum-4172.html	Biobasilicum				
+/product/tomatenblokjes-met-basilicum-1850.html	Tomatenblokjes met basilicum	400 g	per kg = 2.00	0.8	
+/product/pepermunt-original-3008662.html	Pepermunt original	44 g	per kg = 29.32	1.29	
+/product/suikervrije-kauwgom-met-munt-3015926.html	Suikervrije kauwgom met munt	98 g	per kg = 20.31	1.99	
+/product/perssinaasappels-6111.html	Perssinaasappels				
+/product/sinaasappels-3011767.html	Sinaasappels		per kg		
+/product/sinaasappels-6109.html	Sinaasappels	2 kg	per kg = 1.00	1.99	3.19
+/product/sinaasappelsap-0139.html	Sinaasappelsap	6 x 33 cl	per l = 1.76	3.49	
+/product/sinaasappelsap-3013732.html	Sinaasappelsap	1.5 l	per l = 1.23	1.85	
+/product/druiven-zonder-pitten-3009818.html	Druiven zonder pitten		per kg		
+/product/druivenmix-zonder-pitten-2995.html	Druivenmix zonder pitten				
+/product/pitloze-blauwe-druiven-6128.html	Pitloze blauwe druiven	500 g	per kg = 3.98	1.99	2.19
+/product/pitloze-witte-druiven-6129.html	Pitloze witte druiven	500 g	per kg = 3.58	1.79	1.99
+/product/kiwi-green-8146.html	Kiwi green	per stuk		0.65	1.3
+/product/rode-kiwi-3-st-3007805.html	Rode kiwi, 3 st.	3 st.	per st. = 0.83	2.49	
+/product/kiwi-green-jumbo-4-st-3013096.html	Kiwi green jumbo, 4 st.				
+/product/meergranenbrood-3963.html	Meergranenbrood	600 g	per kg = 3.32	1.99	
+/product/meergranenbrood-4619.html	Meergranenbrood	600 g	per kg = 3.15	1.89	
+/product/volkorenbrood-1715.html	Volkorenbrood	600 g	per kg = 2.75	1.65	
+/product/speciaal-volkorenbrood-1806.html	Speciaal volkorenbrood	600 g	per kg = 2.48	1.49	
+/product/vierkant-meergranenbrood-3015888.html	Vierkant meergranenbrood	800 g	per kg = 3.31	2.65	
+/product/wit-brood-1726.html	Wit brood	800 g	per kg = 1.11	0.89	
+/product/hamburgerbroodjes-3011849.html	Hamburgerbroodjes	300 g	per kg = 4.30	1.29	1.39
+/product/keizerbroodjes-3009847.html	Keizerbroodjes	6 st.		0.62	
+/product/witte-vloerpistolet-3016431.html	Witte vloerpistolet	per stuk		0.39	
+/product/broodjes-8-st-1741.html	Broodjes, 8 st.	8 x 70 g	per kg = 3.20	1.79	
+/product/chocoladebroodjes-6-st-1735.html	Chocoladebroodjes, 6 st.	6 x 45 g	per kg = 5.74	1.55	
+/product/pitavlees-3002568.html	Pitavlees	400 g	per kg = 11.98	4.79	
+/product/kippenvlees-voor-pita-3010807.html	Kippenvlees voor pita	500 g	per kg = 11.18	5.59	6.99
+/product/pitabroodjes-4-st-2050.html	Pitabroodjes, 4 st.	320 g	per kg = 2.16	0.69	
+/product/griekse-pitabroodjes-4-st-3011780.html	Griekse pitabroodjes, 4 st.	420 g	per kg = 3.55	1.49	
+/product/pita-of-pita-pikant-200-g-3011511.html	Pita of pita pikant, 200 g	200 g	per kg = 8.45	1.69	
+/product/hamburgerbroodjes-6-st-3009828.html	Hamburgerbroodjes, 6 st.	300 g	per kg = 4.30	1.29	
+/product/beschuiten-1846.html	Beschuiten	125 g	per kg = 4.40	0.55	
+/product/botercroissant-1104.html	Botercroissant	per stuk		0.49	0.55
+/product/chocoladecroissant-3002304.html	Chocoladecroissant	per stuk		0.79	
+/product/botercroissants-8-st-9540.html	Botercroissants, 8 st.	320 g	per kg = 6.53	2.09	
+/product/croissants-8-st-9160.html	Croissants, 8 st.	8 x 55 g	per kg = 5.80	2.55	
+/product/croissants-met-chocolade-5-st-3013245.html	Croissants met chocolade, 5 st.	240 g	per kg = 8.29	1.99	
+/product/halfvolle-melk-0602.html	Halfvolle melk	1 l	per l = 0.85	0.85	
+/product/halfvolle-melk-1266.html	Halfvolle melk	1 l	per l = 0.95	0.95	
+/product/halfvolle-melk-3002718.html	Halfvolle melk	1 l	per l = 1.35	1.35	
+/product/volle-melk-0601.html	Volle melk	1 l	per l = 0.89	0.89	
+/product/volle-melk-3003331.html	Volle melk	1 l	per l = 1.09	1.09	
+/product/biohaverdrink-3014959.html	Biohaverdrink	1 l	per l = 1.49	1.49	
+/product/barista-haverdrink-3012929.html	Barista-haverdrink	1 l	per l = 1.59	1.59	
+/product/squeezie-kwark-4-st-3010029.html	Squeezie kwark, 4 st.	4 x 80 g	per kg = 5.59	1.79	
+/product/skyrdrink-3013691.html	Skyrdrink	339 ml	per l = 5.28	1.79	
+/product/skyr-natuur-2128.html	Skyr natuur	500 g	per kg = 2.78	1.39	
+/product/skyr-natuur-3016182.html	Skyr natuur			2.49	
+/product/high-protein-skyrdrink-3015134.html	High protein skyrdrink	330 ml	per l = 5.73	1.89	
+/product/skyr-4-st-3014288.html	Skyr, 4 st.	4 x 100 g	per kg = 7.48	2.99	
+/product/slagroom-0618.html	Slagroom	250 ml	per l = 4.76	1.19	1.25
+/product/pudding-met-slagroomswirl-4-st-3012901.html	Pudding met slagroomswirl, 4 st.	4 x 100 g	per kg = 4.48	1.79	
+/product/zure-room-3002722.html	Zure room	200 g	per kg = 6.45	1.29	
+/product/zure-room-3015949.html	Zure room			1.09	
+/product/roomkaas-1660.html	Roomkaas	200 g	per kg = 5.95	1.19	
+/product/roomkaas-3014352.html	Roomkaas	300 g	per kg = 5.97	1.79	1.85
+/product/verse-kaas-1849.html	Verse kaas	200 g	per kg = 6.25	1.25	
+/product/magere-verse-kaas-6027.html	Magere verse kaas	500 g	per kg = 2.18	1.09	
+/product/serranohamrol-met-roomkaas-3008371.html	Serranohamrol met roomkaas	100 g	per kg = 19.90	1.99	
+/product/cottage-cheese-8665.html	Cottage Cheese	200 g	per kg = 4.95	0.99	
+/product/granaatappel-3473.html	Granaatappel				
+/product/granaatappelpitjes-3011096.html	Granaatappelpitjes	90 g	per kg = 21.00	1.89	
+/product/parmezaanse-kaas-6406.html	Parmezaanse kaas	200 g	per kg = 21.95	4.39	
+/product/parmigiano-reggianoschilfers-3002984.html	Parmigiano Reggianoschilfers	125 g	per kg = 29.52	3.69	
+/product/geraspte-grana-padano-dop-3002980.html	Geraspte grana padano DOP	150 g	per kg = 19.93	2.99	
+/product/geraspte-cheddar-3009344.html	Geraspte cheddar	200 g	per kg = 14.95	2.99	
+/product/geraspte-emmental-3013059.html	Geraspte emmental	500 g	per kg = 7.98	3.99	
+/product/geraspte-emmentaler-3001383.html	Geraspte emmentaler	250 g	per kg = 8.36	2.09	
+/product/geraspte-gratinkaas-6591.html	Geraspte gratinkaas	2 x 200 g	per kg = 13.25	2.65	
+/product/geraspte-mozzarella-3001380.html	Geraspte mozzarella	250 g	per kg = 9.96	2.49	
+/product/edamamebonen-3003916.html	Edamamebonen				
+/product/goudabol-3013733.html	Goudabol				
+/product/belegen-gouda-7805.html	Belegen gouda	250 g	per kg = 14.36	3.59	
+/product/gouda-holland-2396.html	Gouda Holland	450 g	per kg = 7.09	3.19	
+/product/gouda-holland-6637.html	Gouda Holland	300 g	per kg = 9.30	2.79	
+/product/saladekaas-3009592.html	Saladekaas	250 g	per kg = 7.56	1.89	1.95
+/product/griekse-fetakaas-6411.html	Griekse fetakaas	200 g	per kg = 10.45	2.09	
+/product/witte-kaas-in-blik-3006622.html	Witte kaas in blik	500 g	per kg = 12.98	6.49	
+/product/buffelmozzarella-3012202.html	Buffelmozzarella	125 g	per kg = 12.72	1.59	
+/product/mozzarella-3002029.html	Mozzarella	125 g	per kg = 11.12	1.39	
+/product/mozzarella-6586.html	Mozzarella	125 g	per kg = 5.52	0.69	
+/product/mozzarellasneetjes-3010105.html	Mozzarellasneetjes	200 g	per kg = 14.95	2.99	
+/product/minimozzarella-5201.html	Minimozzarella	125 g	per kg = 7.36	0.92	0.99
+/product/brie-3009650.html	Brie	per 100 g		2.19	
+/product/brie-6563.html	Brie	200 g	per kg = 7.75	1.55	
+/product/camembert-3000922.html	Camembert	250 g	per kg = 13.40	3.35	
+/product/camembert-6436.html	Camembert	250 g	per kg = 6.36	1.59	
+/product/brie-in-sneetjes-9841.html	Brie in sneetjes	150 g	per kg = 19.93	2.99	
+/product/halloumi-3005645.html	Halloumi	225 g	per kg = 13.29	2.99	3.29
+/product/gnocchi-3013201.html	Gnocchi	600 g	per kg = 3.98	2.39	
+/product/pizzadeeg-6497.html	Pizzadeeg	260 g	per kg = 4.42	1.15	
+/product/hummus-3009005.html	Hummus	150 g	per kg = 13.27	1.99	
+/product/hummus-4886.html	Hummus	200 g	per kg = 4.25	0.85	0.89
+/product/hummus-op-marokkaanse-wijze-3007713.html	Hummus op Marokkaanse wijze	200 g	per kg = 9.95	1.99	2.49
+/product/spekblokjes-3002642.html	Spekblokjes	2 x 125 g	per kg = 11.16	2.79	
+/product/gekookte-hamblokjes-6767.html	Gekookte hamblokjes	2 x 100 g	per kg = 9.75	1.95	
+/product/spekreepjes-2-pack-6790.html	Spekreepjes, 2-pack	2 x 100 g	per kg = 11.25	2.25	
+/product/beenham-6751.html	Beenham	150 g	per kg = 17.93	2.69	
+/product/cobourgham-6706.html	Cobourgham	150 g	per kg = 13.27	1.99	
+/product/schouderham-6705.html	Schouderham	200 g	per kg = 8.25	1.65	
+/product/zwartewoudham-6713.html	Zwartewoudham	200 g	per kg = 14.95	2.99	
+/product/ambachtelijke-ham-6776.html	Ambachtelijke ham	150 g	per kg = 15.27	2.29	
+/product/aperitiefsalami-3998.html	Aperitiefsalami	100 g	per kg = 19.90	1.99	
+/product/aperosalami-3009004.html	Aperosalami	125 g	per kg = 23.92	2.99	
+/product/edelsalami-6001.html	Edelsalami	150 g	per kg = 14.60	2.19	
+/product/kalkoensalami-6740.html	Kalkoensalami	150 g	per kg = 16.60	2.49	2.59
+/product/pepersalami-2837.html	Pepersalami	150 g	per kg = 15.27	2.29	
+/product/gerookte-zalm-3009862.html	Gerookte zalm	100 g	per kg = 32.90	3.29	
+/product/gerookte-zalm-6652.html	Gerookte zalm	200 g	per kg = 21.95	4.39	
+/product/warmgerookte-zalmfilet-3016672.html	Warmgerookte zalmfilet	125 g	per kg = 27.92	3.49	
+/product/kipfilet-3012730.html	Kipfilet	150 g	per kg = 19.27	2.89	
+/product/kipfilet-6761.html	Kipfilet	150 g	per kg = 7.27	1.09	
+/product/kipfilet-6840.html	Kipfilet	150 g	per kg = 17.93	2.69	
+/product/kipfiletblokjes-1065.html	Kipfiletblokjes	1 kg	per kg = 10.99	10.99	
+/product/kipfiletblokjes-3015198.html	Kipfiletblokjes	500 g	per kg = 11.98	5.99	
+/product/kippenbouten-3002387.html	Kippenbouten	2 kg	per kg = 4.50	8.99	
+/product/kippenboutfilet-6971.html	Kippenboutfilet	500 g	per kg = 11.18	5.59	
+/product/kippendijen-3003276.html	Kippendijen	1 kg	per kg = 5.25	5.25	
+/product/kippenbouten-in-aluminium-schaal-3013675.html	Kippenbouten in aluminium schaal	1 kg	per kg = 5.99	5.99	
+/product/kalkoenfiletblokjes-3013398.html	Kalkoenfiletblokjes	400 g	per kg = 14.98	5.99	
+/product/lightkalkoenfilet-2558.html	Lightkalkoenfilet	150 g	per kg = 21.27	3.19	
+/product/kalkoenfilet-ultrafijn-6727.html	Kalkoenfilet, ultrafijn	125 g	per kg = 22.00	2.75	
+/product/gemengde-sla-6667.html	Gemengde sla	200 g	per kg = 3.45	0.69	
+/product/frankfurterworsten-5-st-1311.html	Frankfurterworsten, 5 st.	250 g	per kg = 5.96	1.49	
+/product/hotdog-of-broodje-frikandel-2-st-3896.html	Hotdog of broodje frikandel, 2 st.	218 g	per kg = 9.13	1.99	
+/product/varkenslapjes-3003029.html	Varkenslapjes	800 g	per kg = 8.74	6.99	
+/product/minivarkensschnitzel-3005326.html	Minivarkensschnitzel	800 g	per kg = 9.99	7.99	
+/product/varkenshaasje-flandrien-3011280.html	Varkenshaasje Flandrien				
+/product/varkenshaasje-natuur-3013677.html	Varkenshaasje natuur	500 g, variabel gewicht	per kg = 11.98	5.99	6.39
+/product/varkenshaasje-met-peper-3009364.html	Varkenshaasje met peper	500 g, variabel gewicht	per kg = 15.98	7.99	
+/product/rundsstoofvlees-7111.html	Rundsstoofvlees	500 g	per kg = 14.98	7.49	14.98
+/product/verse-zalmfilet-0259.html	Verse zalmfilet	200 g	per kg = 27.45	5.49	
+/product/zalmfilet-3-st-3013211.html	Zalmfilet, 3 st.	375 g	per kg = 22.91	8.59	
+/product/zalmfilets-2-st-5328.html	Zalmfilets, 2 st.	250 g	per kg = 23.96	5.99	
+/product/verse-zalmfilet-met-vel-3-st-3006617.html	Verse zalmfilet met vel, 3 st.	3 x 125 g	per kg = 15.87	5.95	7.95
+/product/alaskapollakfilets-3008036.html	Alaskapollakfilets	1 kg	per kg = 8.99	8.99	
+/product/kabeljauw-3015779.html	Kabeljauw	4 x 100 g	per kg = 17.38	6.95	
+/product/kabeljauwhaasje-3015382.html	Kabeljauwhaasje	200 g, variabel gewicht	per kg = 31.75	6.35	6.79
+/product/kabeljauwhaasjes-3150.html	Kabeljauwhaasjes	540 g	per kg = 18.50	9.99	
+/product/pangasiusfilet-3245.html	Pangasiusfilet	900 g	per kg = 6.66	5.99	
+/product/reuzengarnalen-3003398.html	Reuzengarnalen	400 g	per kg = 12.48	4.99	
+/product/scampis-3195.html	Scampi's	450 g	per kg = 22.20	9.99	
+/product/scampis-5375.html	Scampi's	450 g	per kg = 15.53	6.99	
+/product/scampisalade-3780.html	Scampisalade	150 g	per kg = 19.93	2.99	
+/product/tapasgarnalen-3003159.html	Tapasgarnalen	140 g	per kg = 21.36	2.99	
+/product/vissticks-15-st-3001394.html	Vissticks, 15 st.	450 g	per kg = 7.09	3.19	
+/product/vissticks-15-st-5348.html	Vissticks, 15 st.	15 x 30 g	per kg = 4.42	1.99	
+/product/crunchy-vissticks-15-st-3012765.html	Crunchy vissticks, 15 st.	405 g	per kg = 6.15	2.49	
+/product/doperwten-4301.html	Doperwten	265 g	per kg = 2.83	0.75	
+/product/erwten-3002379.html	Erwten	1 kg	per kg = 1.59	1.59	1.69
+/product/gedroogde-kikkererwten-3001051.html	Gedroogde kikkererwten	1 kg	per kg = 2.99	2.99	
+/product/gekookte-kikkererwten-3001049.html	Gekookte kikkererwten	400 g	per kg = 2.98	1.19	
+/product/doperwten-3-pack-4318.html	Doperwten, 3-pack	3 x 125 g	per kg = 5.57	2.09	
+/product/sperziebonen-3002382.html	Sperziebonen	1 kg	per kg = 1.65	1.65	
+/product/sperziebonen-4362.html	Sperziebonen	180 g	per kg = 6.61	1.19	
+/product/sperziebonen-6245.html	Sperziebonen				
+/product/hele-sperziebonen-4313.html	Hele sperziebonen	440 g	per kg = 3.61	1.59	
+/product/fruitmix-3008741.html	Fruitmix	500 g/600 g	bijv. 500 g: per kg = 7.98	3.99	
+/product/frambozen-6197.html	Frambozen				
+/product/frambozenconfituur-0689.html	Frambozenconfituur	450 g	per kg = 6.20	2.79	
+/product/minilinzenwafels-3012665.html	Minilinzenwafels	70 g	per kg = 18.43	1.29	
+/product/gedroogde-linzen-3001050.html	Gedroogde linzen	1 kg	per kg = 2.99	2.99	
+/product/kikkererwten-of-linzen-3-pack-2071.html	Kikkererwten of linzen, 3-pack	3 x 130 g	per kg = 3.46	1.35	
+/product/spaghetti-1905.html	Spaghetti	500 g	per kg = 0.94	0.47	
+/product/spaghettigroenten-3011034.html	Spaghettigroenten	400 g	per kg = 4.73	1.89	
+/product/spaghetti-carbonara-3014274.html	Spaghetti carbonara	350 g	per kg = 5.97	2.09	2.29
+/product/macaroni-1906.html	Macaroni	500 g	per kg = 1.24	0.62	
+/product/penne-1967.html	Penne	500 g	per kg = 1.44	0.72	
+/product/macaroni-met-ham-en-kaas-0191.html	Macaroni met ham en kaas	1 kg	per kg = 3.59	3.59	
+/product/macaroni-met-ham-en-kaas-3000637.html	Macaroni met ham en kaas	400 g	per kg = 5.23	2.09	
+/product/tagliatelle-champignons-of-penne-arrabbiata-0487.html	Tagliatelle champignons of penne arrabbiata	400 g	per kg = 5.98	2.39	
+/product/fusilli-1908.html	Fusilli	500 g	per kg = 0.94	0.47	
+/product/fusilli-lux-3004404.html	Fusilli (lux)				
+/product/linguine-3010834.html	Linguine	500 g	per kg = 1.98	0.99	
+/product/verse-tagliatelle-3009006.html	Verse tagliatelle	500 g	per kg = 5.70	2.85	
+/product/lasagne-of-tagliatelle-4160.html	Lasagne of tagliatelle	350 g/400 g		3.49	
+/product/lasagnebladen-8576.html	Lasagnebladen	500 g	per kg = 3.50	1.75	
+/product/kipsoepballetjes-3006609.html	Kipsoepballetjes	500 g	per kg = 6.98	3.49	
+/product/soepballetjes-5335.html	Soepballetjes	500 g	per kg = 6.98	3.49	
+/product/glasnoedels-3012327.html	Glasnoedels				
+/product/instantnoedels-1132.html	Instantnoedels	67 g	per kg = 12.54	0.84	
+/product/instantnoedels-3009840.html	Instantnoedels	85 g	per kg = 7.65	0.65	
+/product/mienoedels-7589.html	Mienoedels	250 g	per kg = 5.96	1.49	
+/product/noedels-3016487.html	Noedels			1.99	
+/product/basmatirijst-3011332.html	Basmatirijst	1 kg	per kg = 1.79	1.79	
+/product/dessertrijst-1910.html	Dessertrijst	400 g	per kg = 2.48	0.99	
+/product/expressrijst-3011046.html	Expressrijst	250 g	per kg = 5.80	1.45	
+/product/rijst-1923.html	Rijst	500 g	per kg = 2.38	1.19	
+/product/rijst-3014073.html	Rijst	250 g	per kg = 7.96	1.99	2.26
+/product/couscous-3001056.html	Couscous	1 kg	per kg = 2.25	2.25	
+/product/couscous-3002172.html	Couscous	1 kg	per kg = 2.49	2.49	
+/product/couscous-met-groenten-3009360.html	Couscous met groenten	1.370 kg	per kg = 7.12	9.75	
+/product/couscous-met-verse-groenten-5990.html	Couscous met verse groenten	870 g	per kg = 9.18	7.99	
+/product/tarwebloem-0528.html	Tarwebloem	1 kg	per kg = 0.39	0.39	
+/product/biotarwebloem-3013239.html	Biotarwebloem	1 kg	per kg = 1.49	1.49	
+/product/zelfrijzende-bloem-2108.html	Zelfrijzende bloem	1 kg	per kg = 1.09	1.09	
+/product/havermout-3001386.html	Havermout	500 g	per kg = 0.98	0.49	
+/product/havermoutpap-4550.html	Havermoutpap	5 x 65 g	per kg = 4.58	1.49	
+/product/vruchtenmuesli-1901.html	Vruchtenmuesli	1 kg	per kg = 2.09	2.09	
+/product/premium-muesli-3010080.html	Premium muesli	500 g	per kg = 5.98	2.99	
+/product/krokante-biomuesli-3011379.html	Krokante biomuesli	500 g	per kg = 7.70	3.85	
+/product/mueslirepen-6-st-3659.html	Mueslirepen, 6 st.	6 st.	per st. = 0.22	1.29	
+/product/mueslirepen-8-st-3014643.html	Mueslirepen, 8 st.	148 g	per kg = 16.82	2.49	
+/product/passata-3010209.html	Passata	1 kg	per kg = 1.18	1.18	
+/product/passata-7108.html	Passata	500 g	per kg = 1.30	0.65	
+/product/biopassata-3971.html	Biopassata	700 g	per kg = 2.36	1.65	
+/product/passata-rustica-3000372.html	Passata rustica	690 g	per kg = 2.16	1.49	
+/product/hele-gepelde-tomaten-3007402.html	Hele gepelde tomaten	800 g	per kg = 1.13	0.9	
+/product/tomatenpuree-3009910.html	Tomatenpuree	140 g	per kg = 3.50	0.49	
+/product/premium-tomatenpuree-2021.html	Premium tomatenpuree	4 x 70 g	per kg = 3.75	1.05	
+/product/kokosmelk-4310.html	Kokosmelk	400 ml	per l = 2.48	0.99	
+/product/rode-kidneybonen-3-pack-2072.html	Rode kidneybonen, 3-pack	3 x 125 g	per kg = 3.97	1.49	
+/product/maisolie-0817.html	Maïsolie	1 l	per l = 2.79	2.79	
+/product/hartige-maiswafels-3012667.html	Hartige maiswafels	4 x 26 g	per kg = 19.13	1.99	
+/product/zoete-mais-3005320.html	Zoete maïs	285 g	per kg = 2.77	0.79	
+/product/zoete-mais-3-pack-4308.html	Zoete maïs, 3-pack	3 x 140 g	per kg = 3.55	1.49	
+/product/ontpitte-zwarte-olijven-9672.html	Ontpitte zwarte olijven	160 g	per kg = 5.56	0.89	
+/product/verse-kalamata-olijven-3009613.html	Verse Kalamata-olijven	200 g	per kg = 14.45	2.89	
+/product/gedroogde-tomaten-4730.html	Gedroogde tomaten	280 g	per kg = 7.11	1.99	
+/product/halfgedroogde-tomaten-8619.html	Halfgedroogde tomaten	140 g	per kg = 16.36	2.29	2.49
+/product/zuurkool-met-vlees-7651.html	Zuurkool met vlees	970 g	per kg = 6.69	6.49	
+/product/rodekool-met-appel-3011551.html	Rodekool met appel	680 g	per kg = 1.41	0.96	
+/product/rodekool-met-appel-4324.html	Rodekool met appel	560 g	per kg = 1.41	0.79	
+/product/rodekool-met-appel-3-st-4321.html	Rodekool met appel, 3 st.	3 x 200 g	per kg = 4.15	2.49	
+/product/augurkenschijven-4257.html	Augurkenschijven	290 g	per kg = 3.41	0.99	
+/product/zoetzure-augurken-4407.html	Zoetzure augurken	290 g	per kg = 3.31	0.96	
+/product/extra-fijne-augurken-4408.html	Extra fijne augurken	210 g	per kg = 5.19	1.09	
+/product/acaciahoning-3000870.html	Acaciahoning	500 g	per kg = 9.98	4.99	
+/product/honing-3008904.html	Honing	500 g	per kg = 3.70	1.85	
+/product/biohoning-3008902.html	Biohoning	340 g	per kg = 7.62	2.59	
+/product/vloeibare-honing-3008905.html	Vloeibare honing	350 g	per kg = 6.26	2.19	2.29
+/product/pindakaas-3005023.html	Pindakaas	600 g	per kg = 4.58	2.75	
+/product/pesto-4723.html	Pesto	190 g	per kg = 6.26	1.19	
+/product/tonijn-3014902.html	Tonijn	4 x 65 g	per kg = 26.88	6.99	9.32
+/product/tonijnsalade-0755.html	Tonijnsalade	200 g	per kg = 4.95	0.99	
+/product/tonijnsalade-2065.html	Tonijnsalade	200 g	per kg = 9.75	1.95	
+/product/tonijnsalade-8947.html	Tonijnsalade	280 g	per kg = 7.68	2.15	
+/product/tonijn-in-olie-3007722.html	Tonijn in olie	185 g	per kg = 8.05	1.49	
+/product/tortillachips-3002434.html	Tortillachips	300 g	per kg = 2.97	0.89	
+/product/walnoten-3000964.html	Walnoten	200 g	per kg = 15.95	3.19	
+/product/walnoten-in-dop-3015227.html	Walnoten in dop	1 kg	per kg = 4.99	4.99	
+/product/walnotenbroodjes-4-st-3016122.html	Walnotenbroodjes 4 st.			1.99	
+/product/droge-worst-met-walnoten-4791.html	Droge worst met walnoten	250 g	per kg = 14.36	3.59	
+/product/amandelen-3008520.html	Amandelen	200 g	per kg = 12.45	2.49	2.69
+/product/cashewnoten-3003575.html	Cashewnoten	500 g	per kg = 9.98	4.99	
+/product/cashewnoten-3008253.html	Cashewnoten	200 g	per kg = 11.95	2.39	
+/product/gezouten-cashewnoten-3134.html	Gezouten cashewnoten	150 g	per kg = 13.27	1.99	
+/product/ongezouten-cashewnoten-3127.html	Ongezouten cashewnoten	150 g	per kg = 13.27	1.99	
+/product/cashew-en-pindamix-3007828.html	Cashew- en pindamix	200 g	per kg = 9.95	1.99	2.39
+/product/chocopindas-3011328.html	Chocopinda's	400 g	per kg = 5.98	2.39	
+/product/zoute-pindas-3605.html	Zoute pinda's	250 g	per kg = 2.76	0.69	
+/product/ongezouten-zonnebloempitten-3015811.html	Ongezouten zonnebloempitten	250 g	per kg = 9.96	2.49	
+/product/meray-zonnebloempitten-250-g-3006636.html	Meray-zonnebloempitten, 250 g	250 g	per kg = 9.96	2.49	
+/product/latte-macchiato-3006033.html	Latte macchiato	330 ml	per l = 3.00	0.99	
+/product/latte-macchiato-light-3006034.html	Latte macchiato light	330 ml	per l = 3.00	0.99	
+/product/rozijnen-6430.html	Rozijnen	250 g	per kg = 7.40	1.85	
+/product/rozijnenbrood-1826.html	Rozijnenbrood	600 g	per kg = 4.32	2.59	
+/product/rozijnenbroodje-5947.html	Rozijnenbroodje	per stuk		0.55	
+/product/minirozijnenbollen-8680.html	Minirozijnenbollen	400 g	per kg = 6.23	2.49	2.59
+/product/medjooldadels-1522.html	Medjooldadels	300 g	per kg = 13.30	3.99	4.99
+/product/zachte-dadels-0854.html	Zachte dadels	250 g	per kg = 3.96	0.99	
+/product/peer-appel-dadelstroop-2903.html	Peer-appel-dadelstroop	450 g	per kg = 4.42	1.99	
+/product/appelcompote-met-stukken-4101.html	Appelcompote met stukken	570 g	per kg = 1.56	0.89	
+/product/appelmoes-3-st-8040.html	Appelmoes, 3 st.	3 x 200 g	per kg = 3.32	1.99	
+/product/appelcompote-met-stukken-3-pack-2970.html	Appelcompote met stukken, 3-pack	3 x 200 g	per kg = 3.32	1.99	
+/product/suikerwafels-met-cacao-9670.html	Suikerwafels met cacao	8 x 57.5 g	per kg = 4.24	1.95	
+/product/cacao-en-wheat-pillows-8259.html	Cacao & wheat pillows	750 g	per kg = 4.79	3.59	
+/product/kersenconfituur-4598.html	Kersenconfituur	450 g	per kg = 3.67	1.65	
+/product/belgische-kersen-6237.html	Belgische kersen				
+/product/wafels-met-kersen-6844.html	Wafels met kersen	320 g	per kg = 10.91	3.49	
+/product/ananassap-3000111.html	Ananassap	1 l	per l = 2.39	2.39	
+/product/ananasstukjes-3011348.html	Ananasstukjes	560 g	per kg = 2.95	1.65	
+/product/ananasstukjes-3015254.html	Ananasstukjes	260 g	per kg = 9.42	2.45	
+/product/ananas-op-sap-3-pack-4104.html	Ananas op sap, 3-pack	3 x 227 g	per kg = 3.89	2.65	
+/product/olijfolie-3007435.html	Olijfolie	500 ml	per l = 9.98	4.99	5.39
+/product/culinaire-olijfolie-3891.html	Culinaire olijfolie	1 l	per l = 5.99	5.99	
+/product/griekse-olijfolie-3011848.html	Griekse olijfolie	500 ml	per l = 11.98	5.99	
+/product/bio-olijfolie-9822.html	Bio-olijfolie	500 ml	per l = 11.78	5.89	
+/product/extra-vierge-olijfolie-0860.html	Extra vierge olijfolie	750 ml	per l = 9.99	7.49	
+/product/arachideolie-0819.html	Arachideolie	1 l	per l = 2.99	2.99	
+/product/koolzaadolie-3011814.html	Koolzaadolie	1 l	per l = 2.49	2.49	
+/product/zonnebloemolie-0858.html	Zonnebloemolie	1 l	per l = 2.19	2.19	
+/product/sardines-in-zonnebloemolie-2012.html	Sardines in zonnebloemolie	120 g	per kg = 9.08	1.09	
+/product/zout-2063.html	Zout	750 g	per kg = 1.00	0.75	
+/product/boter-met-zeezout-4854.html	Boter met zeezout	250 g	per kg = 14.60	3.65	
+/product/peper-en-zoutbroodje-3016149.html	Peper- en zoutbroodje	per stuk		0.79	
+/product/max-peper-en-zout-3008676.html	Max peper en zout	275 g	per kg = 7.96	2.19	
+/product/pepermix-3011595.html	Pepermix				
+/product/pave-met-peper-0224.html	Pavé met peper	150 g	per kg = 19.93	2.99	
+/product/currypoeder-3000429.html	Currypoeder	45 g	per kg = 16.67	0.75	0.79
+/product/kipfilet-met-curry-3664.html	Kipfilet met curry	150 g	per kg = 18.60	2.79	
+/product/oregano-3005067.html	Oregano	12 g	per kg = 50.00	0.6	
+/product/tijm-3000440.html	Tijm	20 g	per kg = 42.50	0.85	
+/product/rozemarijn-3000444.html	Rozemarijn	25 g	per kg = 35.60	0.89	
+/product/gemalen-nootmuskaat-3000431.html	Gemalen nootmuskaat	50 g	per kg = 27.00	1.35	
+/product/vetarme-groentebouillon-12-st-2303.html	Vetarme groentebouillon, 12 st.	12 x 10 g	per kg = 3.25	0.39	
+/product/dijonmosterd-4406.html	Dijonmosterd	370 g	per kg = 2.95	1.09	
+/product/mosterdgebraad-3011127.html	Mosterdgebraad	500 g, variabel gewicht	per kg = 14.98	7.49	
+/product/mosterdspek-8166.html	Mosterdspek	150 g	per kg = 17.27	2.59	
+/product/curryketchup-3002628.html	Curryketchup	425 ml	per l = 6.80	2.89	
+/product/curryketchup-3012487.html	Curryketchup	875 ml	per l = 2.85	2.49	
+/product/ketchup-3000320.html	Ketchup	500 ml	per l = 5.98	2.99	
+/product/ketchup-3011542.html	Ketchup	500 ml	per l = 1.18	0.59	0.75
+/product/mayonaise-3014584.html	Mayonaise	450 ml	per l = 6.42	2.89	
+/product/mayonaise-3408.html	Mayonaise	550 ml	per l = 3.98	2.19	
+/product/mayonaise-a-lancienne-1431.html	Mayonaise à l'ancienne	350 ml	per l = 7.11	2.49	
+/product/mayonaise-met-citroen-6991.html	Mayonaise met citroen	500 ml	per l = 2.98	1.49	
+/product/bloemsuiker-3010342.html	Bloemsuiker	250 g	per kg = 2.60	0.65	
+/product/fijnekorrelsuiker-0501.html	Fijnekorrelsuiker	1 kg	per kg = 1.19	1.19	
+/product/kristalsuiker-0506.html	Kristalsuiker	1 kg	per kg = 0.69	0.69	
+/product/suikerklontjes-8174.html	Suikerklontjes	1 kg	per kg = 0.95	0.95	0.99
+/product/vanillinesuiker-2482.html	Vanillinesuiker	15 x 8 g	per kg = 4.92	0.59	
+/product/sojasaus-3005168.html	Sojasaus	250 ml	per l = 5.96	1.49	
+/product/sojasaus-3013422.html	Sojasaus				
+/product/paneermeel-1737.html	Paneermeel	400 g	per kg = 1.48	0.59	
+/product/bakpoeder-10-x-15-g-3009886.html	Bakpoeder, 10 x 15 g			0.82	
+/product/droge-gist-6-pack-2657.html	Droge gist, 6-pack	6 x 7 g	per kg = 23.57	0.99	
+/product/rodekool-6206.html	Rodekool				
+/product/vegan-falafelballetjes-3008015.html	Vegan falafelballetjes	200 g	per kg = 6.95	1.39	
+/product/mortadella-3002657.html	Mortadella	150 g	per kg = 13.27	1.99	
+/product/zilveruitjes-4403.html	Zilveruitjes	190 g	per kg = 3.37	0.64	
+/product/frietaardappelen-3005502.html	Frietaardappelen				
+/product/frietaardappelen-6200.html	Frietaardappelen				
+/product/frieten-0387.html	Frieten	1 kg	per kg = 1.39	1.39	
+/product/frieten-6004.html	Frieten	2.5 kg	per kg = 1.12	2.79	
+/product/ovenfrieten-3009362.html	Ovenfrieten	1 kg	per kg = 1.79	1.79	
+/product/smeermargarine-0815.html	Smeermargarine	500 g	per kg = 2.18	1.09	
+/product/becel-proactiv-0946.html	Becel ProActiv	250 g	per kg = 10.60	2.65	
+/product/smeermargarine-light-0813.html	Smeermargarine light	250 g	per kg = 3.40	0.85	
+/product/smeermargarine-soja-5060.html	Smeermargarine soja	250 g	per kg = 3.96	0.99	
+/product/kerstomaatjes-3002164.html	Kerstomaatjes				
+/product/kerstomaatjes-3007434.html	Kerstomaatjes				
+/product/snoeptomaatjes-1066.html	Snoeptomaatjes				
+/product/snoeptomaatjes-6617.html	Snoeptomaatjes	500 g	per kg = 6.38	3.19	6.38
+/product/champignons-6226.html	Champignons				
+/product/kastanjechampignons-6145.html	Kastanjechampignons				
+/product/fijne-champignons-6260.html	Fijne champignons				
+/product/gesneden-champignons-1152.html	Gesneden champignons	300 g	per kg = 7.97	2.39	
+/product/gesneden-champignons-3010874.html	Gesneden champignons	230 g	per kg = 4.09	0.94	
+/product/bergsinaasappels-3014144.html	Bergsinaasappels				
+/product/bloedsinaasappels-3014155.html	Bloedsinaasappels				
+/product/boskoopappels-6179.html	Boskoopappels				
+/product/chocosinaasappelen-3014154.html	Chocosinaasappelen				
+/product/bananen-8272.html	Bananen		per kg		
+/product/houthakkersstokbrood-3007203.html	Houthakkersstokbrood	400 g	per kg = 3.98	1.59	
+/product/kruidenbaguette-6347.html	Kruidenbaguette	175 g	per kg = 5.66	0.99	
+/product/meergranenstokbroodje-3002303.html	Meergranenstokbroodje	per stuk		0.55	
+/product/bruin-stokbroodje-0895.html	Bruin stokbroodje	per stuk		0.49	
+/product/fitness-stokbrood-9189.html	Fitness-stokbrood	per stuk		1.49	
+/product/volkorenwraps-6-st-3002397.html	Volkorenwraps, 6 st.	370 g	per kg = 4.73	1.75	
+/product/wraps-6-st-7906.html	Wraps, 6 st.	370 g	per kg = 4.03	1.49	
+/product/magere-drinkyoghurt-3000147.html	Magere drinkyoghurt	75 cl	per l = 1.85	1.39	
+/product/magere-fruityoghurt-3361.html	Magere fruityoghurt	4 x 125 g	per kg = 2.90	1.45	
+/product/magere-natuuryoghurt-5893.html	Magere natuuryoghurt	500 g	per kg = 1.98	0.99	
+/product/magere-yoghurt-2112.html	Magere yoghurt	8 x 125 g	per kg = 1.19	1.19	
+/product/volle-yoghurt-3005079.html	Volle yoghurt	1 kg	per kg = 3.59	3.59	
+/product/boter-3011839.html	Boter	250 g	per kg = 15.96	3.99	
+/product/halfvolle-boter-6575.html	Halfvolle boter	250 g	per kg = 10.76	2.69	
+/product/artisanale-zachte-boter-3831.html	Artisanale zachte boter	500 g	per kg = 11.98	5.99	
+/product/minigaletten-met-boter-6052.html	Minigaletten met boter	300 g	per kg = 8.97	2.69	
+/product/scharreleieren-3002727.html	Scharreleieren	6 st.	per st. = 0.35	2.09	
+/product/scharreleieren-3002728.html	Scharreleieren	12 st.	per st. = 0.22	2.59	
+/product/scharreleieren-3011902.html	Scharreleieren	18 st.	per st. = 0.19	3.45	3.49
+/product/vrije-uitloopeieren-2705.html	Vrije-uitloopeieren	6 st.	per st. = 0.37	2.19	
+/product/vrije-uitloopeieren-3004958.html	Vrije-uitloopeieren	12 st.	per st. = 0.33	3.99	
+/product/bladerdeeg-6632.html	Bladerdeeg	230 g	per kg = 2.57	0.59	
+/product/snelkookrijst-1911.html	Snelkookrijst	4 x 125 g	per kg = 1.78	0.89	
+/product/ontbijtchocolade-puur-3934.html	Ontbijtchocolade puur	16 x 8 g	per kg = 16.80	2.15	
+/product/pure-chocolade-3010670.html	Pure chocolade	150 g	per kg = 21.27	3.19	
+/product/pure-chocolade-3011251.html	Pure chocolade	100 g	per kg = 18.50	1.85	
+/product/pure-chocolade-3958.html	Pure chocolade	2 x 200 g	per kg = 8.23	3.29	
+/product/choco-duo-pure-chocolade-3013867.html	Choco duo pure chocolade	125 g	per kg = 10.32	1.29	
+/product/plantaardig-alternatief-voor-yoghurt-3000684.html	Plantaardig alternatief voor yoghurt	500 g	per kg = 3.58	1.79	
