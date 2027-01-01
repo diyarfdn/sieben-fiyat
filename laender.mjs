@@ -7,11 +7,13 @@
 import { allowed, links } from './lesen.mjs';
 import { page } from './seite.mjs';
 
-export const HOST = { gb: 'https://www.aldi.co.uk', ie: 'https://www.aldi.ie', at: 'https://www.hofer.at', ch: 'https://www.aldi-suisse.ch', it: 'https://www.aldi.it', nl: 'https://www.aldi.nl', be: 'https://www.aldi.be', fr: 'https://www.aldi.fr', lu: 'https://www.aldi.lu', es: 'https://www.aldi.es', au: 'https://www.aldi.com.au', us: 'https://www.foodlion.com', no: 'https://oda.com', fi: 'https://www.s-kaupat.fi', se: 'https://www.willys.se', dk: 'https://shop.rema1000.dk', ca: 'https://www.realcanadiansuperstore.ca', tr: 'https://api.marketfiyati.org.tr' };
+export const HOST = { gb: 'https://www.aldi.co.uk', ie: 'https://www.aldi.ie', at: 'https://www.hofer.at', ch: 'https://www.aldi-suisse.ch', it: 'https://www.aldi.it', nl: 'https://www.aldi.nl', be: 'https://www.aldi.be', fr: 'https://www.aldi.fr', lu: 'https://www.aldi.lu', es: 'https://www.aldi.es', au: 'https://www.aldi.com.au', us: 'https://www.foodlion.com', no: 'https://oda.com', fi: 'https://www.s-kaupat.fi', se: 'https://www.willys.se', dk: 'https://shop.rema1000.dk', ca: 'https://www.gianttiger.com', sg: 'https://coldstorage.com.sg', jp: 'https://seijoishii.com', tr: 'https://api.marketfiyati.org.tr' };
 /** chains behind the Turkish service, and their short names in the app */
 const CHAIN = [{ a101: 'A1', bim: 'BI', sok: 'SO', tarim_kredi: 'TK' }, { migros: 'MI', carrefour: 'CF' }];
 /** a product that was not seen for so many days loses its shop: the app then calls the price estimated */
 const FORGET = 21;
+/** official averages (Japan) come once a month */
+const MONTHLY = { ST: 75 };
 const days = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
 
 /**
@@ -31,7 +33,7 @@ export function update(old, got, seen, today) {
     if (!shop) return row; now[key] = last;
     // an offer that could not be read again is not carried on
     const keep = days(last.d, today) > 1 && row[4] ? [pack, label, row[4], shop] : row;
-    return days(last.d, today) > FORGET ? [pack, label, last.b, ''] : keep;
+    return days(last.d, today) > (MONTHLY[shop] ?? FORGET) ? [pack, label, last.b, ''] : keep;
   });
   return { file: { v: 2, land: old.land, stand: read ? today : old.stand, s }, seen: now, read };
 }
@@ -43,41 +45,65 @@ export async function visit(c, pins, get, log) {
   if (c === 'tr') return turkey(pins, get, log);
   const robots = await get(`${host}/robots.txt`).catch(() => ''), may = (p) => allowed(robots, p); let bad = 0;
   if (c === 'se') {
-    const want = new Map(Object.entries(pins).map(([id, u]) => [u, id])), cats = [...new Set((await sitemap(get, `${host}/sitemap.xml`, /Category/)).map((u) => u.replace(/^.*\/sortiment\//, '')))].filter((u) => /^(frukt|mejeri|kott|chark|fisk|skafferi|brod|fryst|vegetar|fardigmat)/.test(u) && u.split('/').length === 2);
+    const want = new Map(Object.entries(pins).map(([id, u]) => { const [code, part] = u.split('#'); return [code, [id, Number(part) || 1]]; })), cats = [...new Set((await sitemap(get, `${host}/sitemap.xml`, /Category/)).map((u) => u.replace(/^.*\/sortiment\//, '')))].filter((u) => /^(frukt|mejeri|kott|chark|fisk|skafferi|brod|fryst|vegetar|fardigmat)/.test(u) && u.split('/').length === 2);
     for (const k of cats) for (let n = 0; n < 8; n++) {
       if (!may(`/c/${k}`)) break; let j; try { j = JSON.parse(await get(`${host}/c/${k}?size=100&page=${n}`)); } catch { bad++; break; }
-      for (const p of j.results ?? []) if (want.has(p.code)) got[`${want.get(p.code)}.0`] = swedish(p); await wait(700); if ((j.results ?? []).length < 100) break;
+      for (const p of j.results ?? []) { const w = want.get(p.code); if (w) got[`${w[0]}.0`] = part(swedish(p), w[1]); } await wait(700); if ((j.results ?? []).length < 100) break;
     }
   } else if (c === 'dk') {
     const all = await sitemap(get, `${host}/sitemap.xml`, /products-\d/), at = new Map(all.map((u) => [/\/(\d+)-[^/]*$/.exec(u)?.[1], u]));
     for (const [id, n] of Object.entries(pins)) { const u = at.get(String(n)); if (!u || !may(new URL(u).pathname)) { bad++; continue; } try { const g = danish(await get(u), n); if (g) got[`${id}.0`] = g; else bad++; } catch { bad++; } await wait(450); }
-  } else if (c === 'ca') {
-    // only the shelves carry prices here, and the food shelves are the first part of the site map
-    const want = new Map(Object.entries(pins).map(([id, u]) => [u.split('/').pop(), id])), cats = new Set(); let slow = 0;
-    for (const m of links(await get(`${host}/sitemap.xml`))) for (const u of /\/c\//.test(m) ? [m] : links(await get(m).catch(() => ''))) { const p = u.replace(/&amp;/g, '&').split('?')[0]; if (/\/(en\/food|fr\/alimentation)\/.*\/c\/\d+/.test(p) && !/juice|jus|drink|boisson|candy|bonbon|baby|bebe|pet|animaux|snack|collation/.test(p) && may(new URL(p).pathname)) cats.add(p); }
-    for (const u of cats) { let t; try { t = await get(u); } catch (e) { if (e.stop || ++slow > 8) { log(`ca: ${e.message}`); break; } continue; } for (const [code, g] of canadian(t)) if (want.has(code)) got[`${want.get(code)}.0`] = g; await wait(600); }
   } else {
-    let refused = 0;
-    for (const [id, u] of Object.entries(pins)) {
-      const url = u.startsWith('http') ? u : host + u; if (!may(new URL(url).pathname)) { bad++; continue; }
-      try { const p = page(await get(url)); if (p.price) got[`${id}.0`] = { price: p.price, was: p.was ?? undefined }; else bad++; refused = 0; } catch (e) { bad++; if (e.stop && ++refused > 3 || e.message === "out of time") { log(`${c}: ${e.message}`); break; } }
-      await wait(450);
-    }
+    // a country can have a second shop: its products stand in pins.json with their whole address
+    const shops = new Map(); for (const [id, u] of Object.entries(pins)) { const [url, part] = (u.startsWith('http') ? u : host + u).split('#'), h = new URL(url).origin; if (!shops.has(h)) shops.set(h, []); shops.get(h).push([id, url, Number(part) || 1]); }
+    await Promise.all([...shops].map(async ([h, list]) => {
+      const rules = h === host ? robots : await get(`${h}/robots.txt`).catch(() => ''), ok = (p) => allowed(rules, p); let refused = 0;
+      if (h === LIDL) { bad += await lidl(h, list, ok, get, got, log); return; }
+      const shopify = SHOPIFY.has(h);
+      for (const [id, url, share] of list) {
+        const u = shopify ? `${url}.js` : url; if (!ok(new URL(u).pathname)) { bad++; continue; }
+        try { const t = await get(u), p = shopify ? shop(t) : h === HOST.sg ? singapore(t) : h === LUX ? luxembourg(t, u.split('/').pop()) : page(t); if (p?.price) got[`${id}.0`] = part(p, share); else bad++; refused = 0; } catch (e) { bad++; if ((e.stop && ++refused > 3) || e.message === 'out of time') { log(`${c}: ${e.message}`); break; } if (e.stop) await wait(20000); }
+        await wait(shopify ? 2600 : h === LUX ? 7000 : 450);
+      }
+    }));
   }
   log(`${c}: ${Object.keys(got).length} of ${Object.keys(pins).length} read${bad ? `, ${bad} not found` : ''}`); return got;
 }
 async function sitemap(get, url, part) { const out = []; for (const m of links(await get(url)).map((u) => u.replace(/&amp;/g, '&'))) if (part.test(m)) out.push(...links(await get(m)).map((u) => u.replace(/&amp;/g, '&'))); return out; }
+const round = (x) => Math.round(x * 100) / 100;
+/** the price of a part of a pack, or of a piece of what is sold by the kilo */
+const part = (p, share) => ({ price: round(p.price * share), was: p.was ? round(p.was * share) : undefined });
+/** shops built on Shopify answer with the product as data; they want few questions per minute */
+const SHOPIFY = new Set(['https://www.gianttiger.com', 'https://www.harrisfarm.com.au', 'https://seijoishii.com', 'https://www.planetorganic.com', 'https://evergreen.ie']), LIDL = 'https://www.lidl.com', LUX = 'https://luxcaddy.lu';
+export function shop(text) { const j = JSON.parse(text), price = j.price / 100, was = j.compare_at_price / 100; return j.available === false || !(price > 0) ? { price: null } : { price, was: was > price ? was : undefined }; }
+export function singapore(t) {
+  const a = t.indexOf('product-info__name'), d = t.slice(Math.max(0, a), a + 12000), price = Number(/product-info__price__[^>]*>\s*(?:<[^>]*>)*\s*\$([\d.]+)/.exec(t)?.[1]), was = Number(/(?:original|old|strike|was)[^>]*>\s*\$([\d.]+)/i.exec(d)?.[1]); return { price: price > 0 ? price : null, was: was > price ? was : undefined };
+}
+/** Lidl shows its prices on the shelves: one flat list in which every number points to another place */
+export function shelf(html) {
+  const out = new Map(); for (const s of html.matchAll(/<script[^>]*>(\[[\s\S]*?\])<\/script>/g)) {
+    let a; try { a = JSON.parse(s[1]); } catch { continue; } const at = (i) => (typeof i === 'number' ? a[i] : i);
+    for (const x of a) if (x && typeof x === 'object' && !Array.isArray(x) && 'fullTitle' in x && 'price' in x) { const p = at(x.price), price = at(p?.price), was = at(p?.oldPrice) ?? at(at(p?.discount)?.deletedPrice); if (price > 0) out.set(String(at(x.itemId ?? x.erpNumber)), { price, was: was > price ? was : undefined }); }
+  } return out;
+}
+/** the page of the Luxembourg shop is a function whose values stand at its end; prices are in cents */
+export function luxembourg(t, id) {
+  const a = t.indexOf('window.__NUXT__=(function('), names = /\(function\(([^)]*)\)\{/.exec(t.slice(a, a + 60000)), e = t.lastIndexOf('}('), z = t.indexOf('</script>', e); if (a < 0 || !names || e < a) return null;
+  const list = [...t.slice(e + 2, z).matchAll(/"(?:[^"\\]|\\.)*"|-?(?:\d+\.?\d*|\.\d+)(?:e-?\d+)?|true|false|null|void 0|\{\}|\[\]|Array\(\d+\)|new Date\([^)]*\)/g)].map(([x]) => (x[0] === '"' ? JSON.parse(x) : /^-?[\d.]/.test(x) ? Number(x) : null));
+  const at = Object.fromEntries(names[1].split(',').map((n, i) => [n, list[i]])), val = (x) => (/^-?[\d.]+$/.test(x) ? Number(x) : x[0] === '"' ? JSON.parse(x) : at[x]);
+  for (const m of t.matchAll(/\{id:([\w$]+),name:(?:"(?:[^"\\]|\\.)*"|[\w$]+),sellingData:\{price:([\w$.]+)/g)) if (String(val(m[1])) === String(id)) return { price: val(m[2]) / 100 };
+  return null;
+}
+async function lidl(h, list, ok, get, got, log) {
+  const want = new Map(list.map(([id, u]) => [u.split('/').pop(), id])), names = new Set(list.map(([, u]) => u.split('/').at(-2))), pages = new Set(); let n = 0;
+  for (const m of links(await get(`${h}/static/sitemap.xml`))) if (/pages|explore/.test(m)) for (const u of links(await get(m).catch(() => ''))) { const p = new URL(u).pathname.split('/'); if (p[1] === 'h' && names.has(p[2])) pages.add(u); }
+  for (const u of pages) { if (!ok(new URL(u).pathname)) continue; try { for (const [k, g] of shelf(await get(u))) if (want.has(k)) { got[`${want.get(k)}.0`] = g; n++; } } catch (e) { if (e.stop) { log(`lidl: ${e.message}`); break; } } await wait(600); }
+  return Math.max(0, want.size - n);
+}
 /** offers for everybody count, those for members do not */
 export function swedish(p) {
   const price = Number(p.priceValue ?? p.priceNoUnit), o = (p.potentialPromotions ?? []).find((q) => q.campaignType === 'GENERAL' && !/^\d+ för/i.test(q.conditionLabel ?? '') && /^Spara/i.test(q.conditionLabel ?? '')), low = Number(o?.price?.value);
   return low > 0 && low < price ? { price: low, was: price } : { price };
-}
-/** every product on a Canadian shelf: number -> price, and the usual price while it is on offer */
-export function canadian(html) {
-  const out = new Map(), t = html.replace(/\\"/g, '"');
-  for (const m of t.matchAll(/"sku":"(\d{8,}_(?:EA|KG|C\d+))"[\s\S]{0,4000}?"price":"?([\d.]+)/g)) out.set(m[1], { price: Number(m[2]) });
-  for (const m of t.matchAll(/"(?:productId|code|articleNumber)":"(\d{8,}_(?:EA|KG|C\d+))"/g)) { const g = out.get(m[1]); if (!g || g.was) continue; const near = t.slice(m.index, m.index + 2600), next = near.slice(20).search(/"(?:productId|code|articleNumber)":"\d{8,}_/), w = Number((next > 0 ? near.slice(0, next + 20) : near).match(/"wasPrice":"?\$?([\d.]+)/)?.[1]); if (w > g.price) g.was = w; }
-  return out;
 }
 /** the shop's page carries its data as one flat list in which every number points to another place */
 export function danish(html, id) {

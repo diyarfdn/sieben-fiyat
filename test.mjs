@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'; import { test } from 'node:test'; import { readFileSync } from 'node:fs';
-import { canadian, danish, swedish, turkish, update } from './laender.mjs';
+import { danish, luxembourg, shelf as lidl, shop, singapore, swedish, turkish, update, visit } from './laender.mjs';
+import { page } from './seite.mjs';
 import { allowed, build, find, german, offers, index, moved, packs, products, shelf, stems } from './lesen.mjs';
 const card = (slug, id, brand, name, pack, unit, price, extra = '') => `<div class="tile" title="${name}"><a href="/produkt/${slug}-${id}" class="x"><img src="a.webp"><svg><path d="M1 2,99 €"/></svg><div>${extra}</div><p>${brand}</p><p>${name}</p><p>${pack}</p><p>(${unit}&nbsp;€/1 kg)</p><span>${price}&nbsp;€</span></a><button>Zur Einkaufsliste</button></div>`;
 const PAGE = '<html>' + [
@@ -52,6 +53,25 @@ test('a country: today\'s price, the offer, a jump that is believed the second t
 test('the languages of the shops', () => {
   assert.deepEqual(swedish({ priceValue: 33.9, potentialPromotions: [{ campaignType: 'GENERAL', conditionLabel: 'Spara 4,00 kr/st', price: { value: 29.9 } }] }), { price: 29.9, was: 33.9 }); assert.deepEqual(swedish({ priceValue: 33.9, potentialPromotions: [{ campaignType: 'LOYALTY', conditionLabel: 'Spara 4,00 kr/st', price: { value: 29.9 } }] }), { price: 33.9 });
   assert.deepEqual(danish('<script type="application/json">[1,{"id":2,"underline":3,"prices":4},46101,"500 GR.",[5,6],{"price":7},{"price":8},12.5,15]</script>', 46101), { price: 12.5, was: 15 });
-  assert.deepEqual([...canadian('<script>{"name":"Milk","sku":"20188873_EA","description":"x","offers":{"price":5.49}}</script>{\\"productId\\":\\"20188873_EA\\",\\"wasPrice\\":\\"$6.29\\"}')], [['20188873_EA', { price: 5.49, was: 6.29 }]]);
+assert.deepEqual(shop('{"price":297,"compare_at_price":397,"available":true}'), { price: 2.97, was: 3.97 }); assert.equal(shop('{"price":297,"available":false}').price, null);
+  assert.deepEqual(singapore('<h1 class="product-info__name">Milk</h1><div class="product-info__price__x"><span>$5.35</span></div><del class="was">$6.95</del><i class="product-info__atc">'), { price: 5.35, was: 6.95 });
+  assert.deepEqual([...lidl('<script>[1,{"fullTitle":2,"price":3,"itemId":4},"Milk",{"price":5,"oldPrice":6},"11237181",1.97,2.49]</script>')], [['11237181', { price: 1.97, was: 2.49 }]]);
   assert.deepEqual(turkish({ productDepotInfoList: [{ marketAdi: 'migros', price: 50 }, { marketAdi: 'a101', price: 42 }, { marketAdi: 'bim', price: 40 }] }, 0), { price: 40, shop: 'BI' });
+});
+
+test('Luxembourg writes its page as a function, Sweden sells a whole cabbage', async () => {
+  const nuxt = (id) => `<script>window.__NUXT__=(function(a,b,c,d){return {x:[{id:a,name:b,sellingData:{price:c,unit:d}},{id:77,name:"Salt \\"fin\\"",sellingData:{price:95}}]}}(${id},"Carrots 1 kg",249,null));</script>`;
+  assert.deepEqual(luxembourg(nuxt(4711), '4711'), { price: 2.49 }); assert.deepEqual(luxembourg(nuxt(4711), '77'), { price: 0.95 }); assert.equal(luxembourg(nuxt(4711), '5'), null); assert.equal(luxembourg('<html></html>', '5'), null);
+  const map = { 'https://www.willys.se/sitemap.xml': '<loc>https://www.willys.se/Category.xml</loc>', 'https://www.willys.se/Category.xml': '<loc>https://www.willys.se/sortiment/frukt-och-gront/kal</loc>' };
+  const got = await visit('se', { rkohl: '100_KG#0.45', lauch: '200_KG' }, async (u) => (/robots/.test(u) ? '' : map[u] ?? JSON.stringify({ results: [{ code: '100_KG', priceValue: 20 }, { code: '200_KG', priceValue: 9.9 }] })), () => {});
+  assert.deepEqual(got, { 'rkohl.0': { price: 9, was: undefined }, 'lauch.0': { price: 9.9, was: undefined } });
+});
+
+test('two shops in one country, and a price per kilo that becomes the price of a pack', async () => {
+  const ld = (p) => `<h1>x</h1><script type="application/ld+json">{"@type":"Product","name":"x","offers":{"price":"${p}","priceCurrency":"EUR"}}</script>`, asked = [];
+  const pages = { 'https://www.hofer.at/a': ld(1.99), 'https://www.mpreis.at/shop/p/b': ld(3.49), 'https://www.mpreis.at/shop/p/c': ld(20) };
+  const get = async (u) => { asked.push(u); if (/robots/.test(u)) return u.includes('mpreis') ? 'User-agent: *\nDisallow: /cart' : ''; return pages[u]; };
+  const got = await visit('at', { milch: '/a', tomate: 'https://www.mpreis.at/shop/p/b', lachs: 'https://www.mpreis.at/shop/p/c#0.2' }, get, () => {});
+  assert.deepEqual(got, { 'milch.0': { price: 1.99, was: undefined }, 'tomate.0': { price: 3.49, was: undefined }, 'lachs.0': { price: 4, was: undefined } }); assert.ok(asked.includes('https://www.mpreis.at/robots.txt'));
+  assert.equal(page('<h1>Carote</h1><span>Prezzo intero: € 3,98</span>' + ld(3.58)).was, 3.98);
 });

@@ -17,5 +17,7 @@ export function page(t) {
   else unit = strip(/(?:per|pr\.?)\s*(?:kg|l|stk)|[\d.,]+\s*(?:kr|€|\$)?\s*\/\s*(?:kg|l|lb|oz)\b/i.exec(t.replace(/<script[\s\S]*?<\/script>/g, ''))?.[0] ?? '');
   // the line under the name: "120 g, Blue Dragon"
   if (!size) size = g(/<h1[^>]*>[\s\S]{0,400}?<\/h1>(?:\s*<div[^>]*>\s*<\/div>)*\s*<p[^>]*>([\s\S]{0,160}?)<\/p>/) || g(/"packageSize":"([^"]{1,60})"/) || g(/package-size[^>]*>([\s\S]{0,120}?)<\//) || g(/\\"packageSize\\":\\"([^"\\]{1,60})/);
+  // Cortilia in Italy writes the old price into the sentence for screen readers
+  was ??= num(/Prezzo intero:(?:<[^>]*>|\s|€)*([\d.,]+)/.exec(t)?.[1]);
   return { name, size, unit, price, was: was && price && was > price ? was : null };
 }
