@@ -1,0 +1,7 @@
+/product/everyday-essentials-fat-free-natural-yogurt-000000000000416735	Fat Free Natural Yogurt	500 g (£0.11/100 G)	(£0.11/100 G)	0.55	
+/product/brooklea-authentic-greek-yogurt-000000000656970001	Authentic Greek Yogurt	1 kg (£3.69/1 KG)	(£3.69/1 KG)	3.69	
+/product/brooklea-greek-style-yogurt-000000000000416734	Greek Style Yogurt	500 g (£1.78/1 KG)	(£1.78/1 KG)	0.89	0.95
+/product/lyttos-greek-yoghurt-10-fat-000000000000268881	Greek Yoghurt 10% Fat	500 g (£3.98/1 KG)	(£3.98/1 KG)	1.99	
+/product/brooklea-fat-free-greek-style-yogurt-000000000000422093	Fat Free Greek Style Yogurt	500 g (£0.18/100 G)	(£0.18/100 G)	0.89	0.95
+/product/brooklea-fat-free-greek-style-yogurt-000000000422258001	Fat Free Greek Style Yogurt	1 kg (£1.49/1 KG)	(£1.49/1 KG)	1.49	
+/product/brooklea-coconut-greek-style-yogurt-000000000423413011	Coconut Greek Style Yogurt	450 g (£2.20/1 KG)	(£2.20/1 KG)	0.99	1.19
