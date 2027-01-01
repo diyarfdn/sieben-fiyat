@@ -2,7 +2,7 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { allowed, build, index, links, near, products } from './lesen.mjs';
 const SITE = 'https://www.aldi-sued.de', AGENT = `SiebenPreisRoboter/1.0 (+https://github.com/${process.env.GITHUB_REPOSITORY ?? 'sieben-fiyat'})`;
-const FOOD = /\/produkte\/(backwaren|milchprodukte|kaese|fleisch|wurst|nudeln|konserven|tiefkuehl|saucen|obst|gemuese|suess|snacks|salziges|backen|getraenke\/milch|kuehl|vegetarisch|vegan|bio|feinkost|fruehstueck)/;
+const FOOD = /\/produkte\/(backwaren|backzutaten|asiatische|italienischer|griechischer|milchprodukte|kaese|fleisch|wurst|nudeln|konserven|tiefkuehl|saucen|obst|gemuese|suess|snacks|salziges|backen|getraenke\/milch|kuehl|vegetarisch|vegan|bio|feinkost|fruehstueck)/;
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 async function get(url, tries = 2) {
   for (let i = 0; ; i++) {
@@ -36,7 +36,7 @@ const cpi = await official().catch((e) => { notes.push(`Eurostat: ${e.message}`)
 const r = build(basis, seen, cpi, today, read('zuordnung.json', {}));
 console.log(`${r.read} of ${r.known} ALDI prices read today`); notes.forEach((n) => console.log('!', n));
 writeFileSync('index.json', JSON.stringify(cpi) + '\n'); writeFileSync('zuordnung.json', JSON.stringify(r.map, null, 1) + '\n');
-const missing = Object.entries(basis.items).flatMap(([id, i]) => i.sell.flatMap((s, c) => (s[3] === 'AS' && !r.map[`${id}.${c}`] ? [`${id}.${c} ${i.names[0]} ${s[1]} ${s[2]}  <  ${near(i, seen).map((p) => `${p.slug} ${p.price}`).join(' | ')}`] : [])));
+const missing = Object.entries(basis.items).flatMap(([id, i]) => i.sell.flatMap((s, c) => (s[3] === 'AS' && !r.map[`${id}.${c}`] ? [`${id}.${c} ${i.names[0]} ${s[1]} ${s[2]}  <  ${near(i, c, seen).map((p) => `${p.slug} ${p.price}`).join(' | ')}`] : [])));
 writeFileSync('bericht.txt', `${today}\n${r.read} of ${r.known} read\n${notes.join('\n')}\n\nno product found yet:\n${missing.join('\n')}\n\nfound:\n${Object.entries(r.map).map(([k, v]) => `${k} ${v.price} ${v.slug ?? v.id}`).join('\n')}\n`);
 // too little was read: the old file stays, its day tells the app how old the prices are, and GitHub sends a mail
 if (r.read < r.known * 0.3) { console.error('::error::too few prices read, fiyat.json stays as it was'); process.exit(1); }

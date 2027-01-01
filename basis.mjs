@@ -10,6 +10,12 @@ const SPECIAL = {
 };
 const GROUP = Object.fromEntries(Object.entries(SPECIAL).flatMap(([c, l]) => l.split(' ').map((id) => [id, c])));
 const AISLE = { veg: 'CP0117', bread: 'CP0111', cold: 'CP0114', meat: 'CP0112', dry: 'CP0111', frozen: 'CP0117', staple: 'CP0119' };
-const items = Object.fromEntries(d.items.map((g) => [g.id, { names: [...new Set(`${g.shop?.de ?? ''}|${g.name.de}`.split('|').filter(Boolean))], group: GROUP[g.id] ?? AISLE[g.aisle], sell: g.sell }]));
+/** words a product may not have in its name, so that a salad with ham does not pass for ham */
+const NOT = {
+  speck: 'salat|penne|nudel|pizza', oliven: 'oel|grissin|brot|ciabatta|antipasti', trockentomaten: 'salat|makkaroni|sauce|aufstrich', thunfisch: 'gemuese|salat|pizza|aufstrich', lyoner: 'salat|gefluegel', eier: 'gekocht|bunte|likoer|nudel|spaetzle', meerrettich: 'sahne',
+  pesto: 'rosso|calabrese', mozzarella: 'light|rolle|burrata|mini', rlinsen: 'berg|teller|beluga|suppe', linsen: 'rote|beluga|suppe', sgulasch: 'gyros|suppe', gulasch: 'suppe', kartoffel: 'kruest|knoed|puffer|wedges|salat|suppe|suess|chips', toast: 'broetchen', baguette: 'butter|meggle|chili|salami', schokolade: 'keks|muesli', milch: 'reis|schnitte|shake|mandel|hafer|soja',
+  joghurt: 'drink|frucht|erdbeer|griech', reis: 'milchreis|waffel|nudel', mais: 'waffel|chips|snack', tomate: 'mark|sauce', senf: 'sauce|creme|hering|honig|gurken', zimt: 'porridge|chips|milchreis|pudding|sterne', zucker: 'ohne|weniger|trauben|vanille|puder', kaese: 'kuchen|spaetzle', hefe: 'weizen', mandeln: 'gebrannt|schoko', spaghetti: 'sauce|gericht|bolognese', honig: 'senf|melone', salami: 'pizza|snack|gefluegel', schinken: 'salat|pizza|nudel|wuerfel', knaecke: 'snack', butter: 'kraeuter|milch|keks|knoblauch', mayo: 'remoulade|salat', ketchup: 'curry|gewuerz',
+};
+const items = Object.fromEntries(d.items.map((g) => [g.id, { names: [...new Set(`${g.shop?.de ?? ''}|${g.name.de}`.split('|').filter(Boolean))], group: GROUP[g.id] ?? AISLE[g.aisle], ...(NOT[g.id] ? { not: NOT[g.id] } : {}), sell: g.sell }]));
 writeFileSync('basis.json', JSON.stringify({ stand: d.stand, items }, null, 0) + '\n');
 console.log(Object.keys(items).length, 'ingredients, base day', d.stand);
