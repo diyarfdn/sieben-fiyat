@@ -48,6 +48,8 @@ export function find(item, col, list) {
   const cost = (p) => Math.abs(p.price - base) * 10 + (col === 0 && inBio(p) ? 1 : 0) - st.filter((w) => plain(p.slug).includes(w)).length * 0.5 + p.slug.length / 200;
   return fit.sort((a, b) => cost(a) - cost(b))[0] ?? null;
 }
+/** what the shop has under that name, for the report */
+export const near = (item, list) => { const st = stems(item.names); return list.filter((p) => st.some((w) => plain(p.slug).includes(w))).slice(0, 6); };
 export const shelf = (v) => Math.max(0.19, Math.round(Math.round(v * 10) * 10 - 1) / 100);
 /** Eurostat's answer as { CP0111: { '2026-12': 101.2 } } */
 export function index(j) {
@@ -66,7 +68,7 @@ export function build(basis, seen, cpi, today, memory) {
     const key = `${id}.${col}`, f = moved(cpi[item.group], month);
     if (shop === 'AS') {
       known++; const old = map[key], hit = old ? seen.find((q) => q.id === old.id) : find(item, col, seen);
-      if (hit && hit.price >= base * 0.4 && hit.price <= base * 2.5) { read++; map[key] = { id: hit.id, price: hit.price, day: today }; return [hit.price, 'AS']; }
+      if (hit && hit.price >= base * 0.4 && hit.price <= base * 2.5) { read++; map[key] = { id: hit.id, slug: hit.slug, price: hit.price, day: today }; return [hit.price, 'AS']; }
       if (old && (Date.parse(today) - Date.parse(old.day)) / 864e5 <= 21) return [old.price, 'AS'];
     }
     if (Math.abs(f - 1) < 0.004) return [base, shop];
