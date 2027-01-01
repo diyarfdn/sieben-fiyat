@@ -1,15 +1,8 @@
-13
-STOP 429
-/en/categories/121/fruit-and-vegetables
-/en/categories/13/butcher
-/en/categories/163/seafood
-/en/categories/2/dairy-products
-/en/categories/14/bakery
-/en/categories/334/deep-frozen
-/en/categories/3/savoury-groceries
-/en/categories/5059/sweet-groceries
-/en/categories/5668/specialties-from-the-world
-/en/categories/150/organic-products
-/en/categories/5/fruits
-/en/categories/101/vegetables
-/en/categories/128/fresh-herbs-spices
+170
+0
+/en/categories/121/fruit-and-vegetables 287 names 287 values
+/en/categories/5/fruits 280 names 280 values
+/en/categories/101/vegetables 290 names 290 values
+/en/categories/128/fresh-herbs-spices 333 names 333 values
+/en/categories/3/savoury-groceries 289 names 289 values
+/en/categories/5059/sweet-groceries 287 names 287 values
