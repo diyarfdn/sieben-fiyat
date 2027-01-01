@@ -4,29 +4,9 @@ import { gunzipSync } from 'node:zlib';
 import { allowed } from './lesen.mjs';
 import { page } from './seite.mjs';
 const AGENT = 'SiebenPreisRoboter/1.0 (+https://github.com/diyarfdn/sieben-fiyat)', wait = (ms) => new Promise((r) => setTimeout(r, ms));
-async function get(u) { const r = await fetch(u, { headers: { 'user-agent': AGENT, 'accept-language': 'en' }, signal: AbortSignal.timeout(25000) }); const b = Buffer.from(await r.arrayBuffer()); let t; try { t = (b[0] === 0x1f && b[1] === 0x8b ? gunzipSync(b) : b).toString('utf8'); } catch { t = ''; } return { s: r.status, t, u: r.url }; }
+async function get(u, lang = 'en') { const r = await fetch(u, { headers: { 'user-agent': AGENT, 'accept-language': lang }, signal: AbortSignal.timeout(25000) }); const b = Buffer.from(await r.arrayBuffer()); let t; try { t = (b[0] === 0x1f && b[1] === 0x8b ? gunzipSync(b) : b).toString('utf8'); } catch { t = ''; } return { s: r.status, t, u: r.url }; }
 const locs = (x) => [...x.matchAll(/<loc>\s*(?:<!\[CDATA\[)?\s*([^<\]]+?)\s*(?:\]\]>)?\s*<\/loc>/g)].map((m) => m[1].replace(/&amp;/g, '&'));
-const SHOPS = {
-  ca: 'voila.ca www.metro.ca www.saveonfoods.com www.iga.net www.gianttiger.com www.walmart.ca www.tntsupermarket.com shop.longos.com www.costco.ca www.well.ca www.pccoop.ca www.calgarycoop.com',
-  at: 'shop.billa.at www.billa.at www.gurkerl.at www.interspar.at www.spar.at www.mpreis.at www.unimarkt.at www.penny.at www.lidl.at www.adeg.at',
-  it: 'www.carrefour.it www.esselunga.it spesaonline.esselunga.it spesaonline.conad.it www.cosicomodo.it www.easycoop.com www.tigros.it www.lidl.it www.penny.it www.iperalspesaonline.it www.cicalia.com www.bennet.com www.pampanorama.it www.eurospin.it www.sezamo.it',
-  is: 'www.kronan.is kronan.is www.netto.is netto.is www.samkaup.is bonus.is www.hagkaup.is www.heimkaup.is',
-  sg: 'www.fairprice.com.sg coldstorage.com.sg shengsiong.com.sg giant.sg www.littlefarms.com www.ryansgrocery.com',
-  jp: 'shop.aeon.com www.iy-net.jp netsuper.rakuten.co.jp www.costco.co.jp www.life-netsuper.jp www.oisix.com www.seiyu.co.jp www.mandai-netsuper.com delivery-store.daimaru.co.jp www.kakuyasu.co.jp www.itoyokado.co.jp',
-  kr: 'www.kurly.com emart.ssg.com www.homeplus.co.kr mfront.homeplus.co.kr www.lotteon.com www.costco.co.kr www.oasis.co.kr',
-  ch: 'www.migros.ch www.coop.ch www.farmy.ch www.lidl.ch www.denner.ch',
-  fr: 'www.auchan.fr www.carrefour.fr www.houra.fr www.monoprix.fr courses.monoprix.fr www.intermarche.com www.lidl.fr www.coursesu.com',
-  be: 'www.colruyt.be www.delhaize.be www.carrefour.be www.lidl.be',
-  nl: 'www.ah.nl www.jumbo.com www.dirk.nl www.plus.nl www.hoogvliet.com www.vomar.nl www.lidl.nl',
-  es: 'tienda.mercadona.es www.dia.es www.carrefour.es tienda.consum.es www.compraonline.alcampo.es supermercado.eroski.es www.lidl.es www.condisline.com',
-  lu: 'www.auchan.lu www.luxcaddy.lu www.cactus.lu www.delhaize.lu www.pall-center.lu',
-  gb: 'www.tesco.com groceries.morrisons.com www.sainsburys.co.uk www.waitrose.com www.ocado.com www.iceland.co.uk groceries.asda.com',
-  ie: 'www.dunnesstoresgrocery.com shop.supervalu.ie www.tesco.ie shop.musgravemarketplace.ie',
-  au: 'www.woolworths.com.au www.coles.com.au www.igashop.com.au www.harrisfarm.com.au',
-  de: 'www.bringmeister.de www.globus.de www.edeka24.de www.penny.de',
-};
 const GOOD = /product|produkt|prodott|producto|produit|item|vara|vorur|goods|sku|artikel|detail|shop|food|lebensmittel/i, FOOD = /milk|milch|latte|leche|lait|melk|butter|burro|onion|zwiebel|cipoll|tomat|rice|mjolk|carrot|karott|pasta/i;
-mkdirSync('yokla', { recursive: true });
 async function one(host) {
   const o = [`== ${host}`]; const log = (x) => o.push(x);
   try {
@@ -41,5 +21,31 @@ async function one(host) {
   } catch (e) { log(`ERR ${e.cause?.code ?? e.message}`); }
   return o;
 }
-await Promise.all(Object.entries(SHOPS).map(async ([c, l]) => { const out = []; await Promise.all(l.split(' ').map(async (h) => { const r = await Promise.race([one(h), wait(240000).then(() => [`== ${h}`, 'too slow'])]); out.push(r.join('\n')); })); writeFileSync(`yokla/${c}.txt`, out.join('\n\n')); }));
+
+mkdirSync('yokla', { recursive: true }); mkdirSync('yokla/l', { recursive: true });
+const put = (n, t) => writeFileSync(`yokla/${n}.txt`, t);
+const robots = {}; const may = async (u) => { const h = new URL(u); robots[h.host] ??= await get(`${h.origin}/robots.txt`).then((r) => (/<html|<!doctype/i.test(r.t) ? '' : r.t), () => ''); return allowed(robots[h.host], h.pathname + h.search); };
+async function all(map, part = /./, max = 80) { const out = [], q = [map]; let n = 0; while (q.length && n++ < max) { const m = q.shift(); try { const l = locs((await get(m)).t).map((u) => new URL(u, m).href), sub = l.filter((u) => /sitemap|\.xml|\.gz/i.test(u)); if (sub.length > l.length / 2) q.push(...sub.filter((u) => part.test(u))); else out.push(...l); } catch (e) { out.push(`# ${m} ${e.message}`); } await wait(300); } return out; }
+/** what stands around every price on a page, for writing a reader */
+const around = (t, re = /(?:price|preis|prezzo|precio|prix|verd|amount)/gi, n = 14) => { const u = t.replace(/<style[\s\S]*?<\/style>/g, '').replace(/--[a-z-]*price[a-z-]*:/g, ''); const o = []; let last = -400; for (const m of u.matchAll(re)) { if (m.index - last < 300) continue; last = m.index; o.push(u.slice(Math.max(0, m.index - 160), m.index + 260).replace(/\s+/g, ' ')); if (o.length >= n) break; } return o.join('\n---\n'); };
+const look = async (name, u, lang) => { try { if (!(await may(u))) { put(name, `no ${u}`); return; } const r = await get(u, lang); put(name, `${u} ${r.s} ${r.t.length}\n${JSON.stringify(page(r.t))}\n${[...r.t.matchAll(/<script[^>]*ld\+json[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1].slice(0, 1200)).join('\n')}\n=====\n${around(r.t)}`); return r.t; } catch (e) { put(name, `${u} ${e.cause?.code ?? e.message}`); } };
+const list = async (name, map, part, max) => { const l = await all(map, part, max); put(`l/${name}`, l.join('\n')); return l; };
+const jobs = {
+  ca: async () => { const l = await list('ca', 'https://www.gianttiger.com/sitemap.xml', /products_/, 70); await look('s-ca', 'https://www.gianttiger.com/products/frenchs-tomato-ketchup-1l-1'); await look('s-ca2', 'https://www.gianttiger.com/products/frenchs-tomato-ketchup-1l-1.js'); await list('ca-c', 'https://www.gianttiger.com/sitemap.xml', /collections/, 20); },
+  at: async () => { await list('at', 'https://www.mpreis.at/sitemap.xml', /products/, 30); await look('s-at', 'https://www.mpreis.at/shop/p/alnatura-bio-tomatensauce-klassik-365202', 'de'); await look('s-at2', 'https://www.mpreis.at/shop/c/lebensmittel/milch-eier/milch-30552924', 'de'); },
+  it: async () => { const l = await list('it', 'https://spesaonline.conad.it/sitemap.xml', /products/, 5); await look('s-it', l.find((u) => /latte-intero/.test(u)) ?? l[0], 'it'); await look('s-it2', 'https://spesaonline.conad.it/c/frutta-e-verdura--01', 'it'); },
+  it2: async () => { const m = locs((await get('https://www.cosicomodo.it/sitemap.xml')).t); put('s-it3', m.join('\n')); const l = await list('it-g', new URL(m[0], 'https://www.cosicomodo.it').href, /prod|item|categ/i, 25); const p = l.filter((u) => /latte|cipoll|pasta/i.test(u)); await look('s-it4', p[0] ?? l[0], 'it'); await look('s-it5', p[9] ?? l.at(-1), 'it'); },
+  is: async () => { await list('is', 'https://www.heimkaup.is/products-sitemap.xml', /./, 3); await list('is2', 'https://www.hagkaup.is/sitemap.xml', /products/, 30); await list('is3', 'https://www.heimkaup.is/product-categories-sitemap.xml', /./, 3); await look('s-is', 'https://www.heimkaup.is/p/malt-6x330ml-gler-42425'); },
+  sg: async () => { await list('sg', 'https://coldstorage.com.sg/sitemap_product.xml', /./, 3); await list('sg-c', 'https://coldstorage.com.sg/sitemap_category.xml', /./, 3); await look('s-sg', 'https://coldstorage.com.sg/product/san-remo-pulse-pasta-penne-250g'); },
+  kr: async () => { const i = await get('https://www.kurly.com/robots.txt'); put('s-kr0', i.t); await look('s-kr', 'https://www.kurly.com/search?sword=' + encodeURIComponent('양파'), 'ko'); await look('s-kr2', 'https://www.kurly.com/categories/907', 'ko'); const t = await look('s-kr3', 'https://www.kurly.com/goods/1001469685', 'ko'); put('s-kr4', (/__NEXT_DATA__[^>]*>([\s\S]{0,6000})/.exec(t ?? '') ?? [])[1] ?? ''); const a = await get('https://api.kurly.com/robots.txt').catch((e) => ({ s: e.message, t: '' })); put('s-kr5', `${a.s} ${a.t.slice(0, 500)}`); },
+  es: async () => { await list('es', (/sitemap:\s*(\S+)/i.exec((await get('https://www.dia.es/robots.txt')).t) ?? [])[1] ?? 'https://www.dia.es/sitemap.xml', /./, 20); await look('s-es', 'https://www.dia.es/verduras/patatas-y-zanahorias/c/L2028', 'es'); await look('s-es2', 'https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/c/L2020', 'es'); },
+  be: async () => { const t = await look('s-be', 'https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Tomates/Tomates-cerises/c/v2FRUVEGTOMSNA', 'fr'); put('s-be2', [...(t ?? '').matchAll(/"formattedValue[^]{0,300}/g)].slice(0, 5).map((m) => m[0]).join('\n') + '\n' + [...(t ?? '').matchAll(/"Product:[^]{0,1500}/g)].slice(0, 2).map((m) => m[0]).join('\n')); await list('be', (/sitemap:\s*(\S+)/i.exec((await get('https://www.delhaize.be/robots.txt')).t) ?? [])[1] ?? 'https://www.delhaize.be/sitemap.xml', /./, 30); },
+  au: async () => { await list('au', 'https://www.harrisfarm.com.au/sitemap.xml', /products/, 30); await look('s-au', 'https://www.harrisfarm.com.au/products/ayam-coconut-milk-11651'); },
+  fr: async () => { const r = (await get('https://www.houra.fr/robots.txt')).t; put('s-fr0', r.slice(0, 3000)); await look('s-fr', 'https://www.houra.fr', 'fr'); await list('fr', (/sitemap:\s*(\S+)/i.exec(r) ?? [])[1] ?? 'https://www.houra.fr/sitemap.xml', /./, 20); },
+  ca2: async () => { const r = await fetch('https://www150.statcan.gc.ca/n1/tbl/csv/18100245-eng.zip', { headers: { 'user-agent': AGENT }, signal: AbortSignal.timeout(60000) }); put('s-statcan', `${r.status} ${r.headers.get('content-length')}`); if (r.ok) writeFileSync('yokla/statcan.zip', Buffer.from(await r.arrayBuffer())); },
+  jp: async () => { const o = []; for (const u of ['https://www.e-stat.go.jp/stat-search/files?toukei=00200571', 'https://www.stat.go.jp/data/kouri/doukou/3.html', 'https://www.e-stat.go.jp/robots.txt']) { try { const r = await get(u, 'ja'); o.push(`${u} ${r.s} ${r.t.length}\n${[...r.t.matchAll(/href="([^"]*(?:statInfId|xlsx?|csv|stat-search)[^"]*)"[^>]*>([^<]{0,80})/g)].slice(0, 50).map((m) => m[1] + ' ' + m[2]).join('\n')}`); } catch (e) { o.push(`${u} ${e.message}`); } } put('s-jp', o.join('\n\n')); },
+  jp2: async () => { const o = []; for (const h of 'www.nissinworlddelica.com www.themeatguy.jp shop.trial-net.co.jp www.yaoko-net.com netsuper.beisia.co.jp www.cainz.com www.lohaco.yahoo.co.jp lohaco.yahoo.co.jp www.e-kinokuniya.com shop.kaldi.co.jp www.kaldi.co.jp seijoishii.com www.seijoishii.com shop.gyomusuper.jp www.gyomusuper.jp www.coop-takuhai.jp www.radishbo-ya.co.jp takuhai.daichi-m.co.jp www.amazon.co.jp store.tabechoku.com www.tabechoku.com www.oisix.com www.tokubai.co.jp tokubai.co.jp netsuper.izumi.jp www.ydonline.jp ec.maxvalu.co.jp www.fujinetsuper.jp shop.fresta.co.jp netsuper.heiwado.jp www.kohyoonline.jp'.split(' ')) { o.push(...(await Promise.race([one(h), wait(60000).then(() => [`== ${h}`, 'slow'])]))); put('s-jp2', o.join('\n')); } },
+  lidl: async () => { await Promise.all('www.lidl.co.uk www.lidl.ie www.lidl.fr www.lidl.nl www.lidl.ch www.lidl.lu www.lidl.be www.lidl.at www.lidl.it www.lidl.es www.lidl.de'.split(' ').map(async (h) => { const o = []; try { const l = await all(`https://${h}/static/sitemap.xml`, /product|pages|explore/, 8), f = l.filter((u) => /\/h\//.test(u)); o.push(`${h} ${l.length} ${f.length}`, ...f.filter((u) => /milch|milk|lait|latte|leche|melk|zuivel|cheese|kaese|fromage|kaas|formagg|queso|fruit|obst|gemuese|legume|groente|verdur|brot|bread|pain|brood|pane\b|fleisch|meat|viande|vlees|carne|food|lebensmittel|epicerie|pasta|reis|rice|fisch|fish|poisson|frozen|tiefk|surgel/i.test(u)).slice(0, 80)); const s = f.find((u) => /milch|milk|lait|latte|leche|zuivel/i.test(u)); if (s) { const t = (await get(s)).t; o.push(`PAGE ${s} ${t.length}`, [...t.matchAll(/data-gridbox-impression="([^"]{0,500})/g)].slice(0, 6).map((m) => decodeURIComponent(m[1])).join('\n'), around(t, /"(?:price|fullTitle)"/g, 6)); } } catch (e) { o.push(e.message); } put(`lidl-${h.slice(9)}`, o.join('\n')); })); },
+};
+await Promise.all(Object.entries(jobs).map(([k, f]) => Promise.race([f(), wait(1100000)]).catch((e) => put(`ERR-${k}`, e.stack))));
 process.exit(0);
