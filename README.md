@@ -26,7 +26,7 @@ Kullanıcı adın ya da depo adın farklıysa uygulamadaki `src/state/live.ts` d
 | Fransa | ALDI | Mon-marché |
 | İspanya | ALDI | Dia |
 | İtalya | ALDI | Cortilia |
-| ABD | Food Lion | Lidl |
+| ABD | Food Lion, Lidl, Hannaford ve Giant Food (ortadaki fiyat) | |
 | Kanada | Giant Tiger | |
 | Avustralya | ALDI | Harris Farm |
 | Singapur | Cold Storage | |
@@ -60,3 +60,7 @@ Kullanıcı adın ya da depo adın farklıysa uygulamadaki `src/state/live.ts` d
 - `bericht.txt`, `laender.txt`: son çalışmanın raporu
 - `tokio.py`, `tokio.json`: Tokyo'nun resmi ortalama fiyatlarını ayda bir okur
 - `test.mjs`: testler, her çalışmadan önce koşar
+
+**ABD:** fiyat tek marketten değil, dört marketin (Food Lion, Lidl, Hannaford, Giant Food) ortasındaki fiyattır. `pins.json` içinde bir malzemenin yanında birkaç adres varsa robot hepsini okur ve ortadakini alır. O gün okunamayan market son bilinen fiyatıyla sayılır.
+
+**Türkiye indirimleri:** robot her zincirin günlük fiyatını 28 gün saklar. Bir ürün, aynı zincirin son günlerdeki olağan fiyatından en az %8 ucuzsa indirim sayılır. Bunun için en az 5 günlük kayıt gerekir.

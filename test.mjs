@@ -56,7 +56,7 @@ test('the languages of the shops', () => {
 assert.deepEqual(shop('{"price":297,"compare_at_price":397,"available":true}'), { price: 2.97, was: 3.97 }); assert.equal(shop('{"price":297,"available":false}').price, 2.97); assert.equal(shop('{"price":297,"available":false}', false).price, null);
   assert.deepEqual(singapore('<h1 class="product-info__name">Milk</h1><div class="product-info__price__x"><span>$5.35</span></div><del class="was">$6.95</del><i class="product-info__atc">'), { price: 5.35, was: 6.95 });
   assert.deepEqual([...lidl('<script>[1,{"fullTitle":2,"price":3,"itemId":4},"Milk",{"price":5,"oldPrice":6},"11237181",1.97,2.49]</script>')], [['11237181', { price: 1.97, was: 2.49 }]]);
-  assert.deepEqual(turkish({ productDepotInfoList: [{ marketAdi: 'migros', price: 50 }, { marketAdi: 'a101', price: 42 }, { marketAdi: 'bim', price: 40 }] }, 0), { price: 40, shop: 'BI' });
+  assert.deepEqual(turkish({ productDepotInfoList: [{ marketAdi: 'migros', price: 50 }, { marketAdi: 'a101', price: 42 }, { marketAdi: 'bim', price: 40 }] }, 0), { price: 40, shop: 'BI', chains: { BI: 40, A1: 42 } });
 });
 
 test('Luxembourg writes its page as a function, Sweden sells a whole cabbage', async () => {
@@ -74,4 +74,18 @@ test('two shops in one country, and a price per kilo that becomes the price of a
   const got = await visit('at', { milch: '/a', tomate: 'https://www.mpreis.at/shop/p/b', lachs: 'https://www.mpreis.at/shop/p/c#0.2' }, get, () => {});
   assert.deepEqual(got, { 'milch.0': { price: 1.99, was: undefined }, 'tomate.0': { price: 3.49, was: undefined }, 'lachs.0': { price: 4, was: undefined } }); assert.ok(asked.includes('https://www.mpreis.at/robots.txt'));
   assert.equal(page('<h1>Carote</h1><span>Prezzo intero: € 3,98</span>' + ld(3.58)).was, 3.98);
+});
+test('several shops for one ingredient: the middle price, offers do not count, and a shop that is silent keeps its last one', async () => {
+  const ld = (p) => `<h1>x</h1><script type="application/ld+json">{"@type":"Product","name":"x","offers":{"price":"${p}","priceCurrency":"USD"}}</script>`, pages = { 'https://www.foodlion.com/a': ld(4), 'https://hannaford.com/b': ld(3), 'https://giantfood.com/c': ld(9) };
+  const get = async (u) => { if (/robots/.test(u)) return ''; if (!pages[u]) throw new Error('404'); return pages[u]; }, pins = { tomate: ['/a', 'https://hannaford.com/b#2', 'https://giantfood.com/c'], milch: '/a' };
+  const one = await visit('us', pins, get, () => {}); assert.equal(one['tomate.0'].price, 6); assert.equal(one['milch.0'].price, 4);
+  const old = { v: 2, land: 'us', stand: '2027-01-01', s: { tomate: [[1, 'pc:1', 6, 'US']], milch: [[1, 'ml:1', 4, 'FL']] } }, a = update(old, one, {}, '2027-01-02'); assert.deepEqual(a.file.s.tomate[0], [1, 'pc:1', 6, 'US']);
+  delete pages['https://giantfood.com/c']; pages['https://hannaford.com/b'] = ld(3.5); const b = update(a.file, await visit('us', pins, get, () => {}), a.seen, '2027-01-03'); assert.equal(b.file.s.tomate[0][2], 7);
+});
+test('Turkey: an offer is what costs clearly less than the same chain asked before', () => {
+  let f = { v: 2, land: 'tr', stand: '2027-01-01', s: { milch: [[1000, 'ml:1000', 50, 'BI']] } }, seen = {};
+  const day = (d, chains) => { const [shop, price] = Object.entries(chains).sort((a, b) => a[1] - b[1])[0], r = update(f, { 'milch.0': { price, shop, chains } }, seen, `2027-01-${String(d).padStart(2, '0')}`); f = r.file; seen = JSON.parse(JSON.stringify(r.seen)); return f.s.milch[0]; };
+  for (let d = 2; d < 8; d++) assert.deepEqual(day(d, { BI: 50, A1: 52 }), [1000, 'ml:1000', 50, 'BI']);
+  assert.deepEqual(day(8, { BI: 50, A1: 39.9 }), [1000, 'ml:1000', 39.9, 'A1', 52]); assert.deepEqual(day(8, { BI: 50, A1: 39.9 }), [1000, 'ml:1000', 39.9, 'A1', 52]);
+  for (let d = 9; d < 18; d++) day(d, { BI: 50, A1: 39.9 }); assert.equal(day(18, { BI: 50, A1: 39.9 })[4], undefined); assert.deepEqual(day(19, { BI: 49, A1: 51 }), [1000, 'ml:1000', 49, 'BI']);
 });
