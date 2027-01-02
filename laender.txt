@@ -5,10 +5,10 @@ be: 136 of 136 read
 ca: 165 of 165 read
 ch: 155 of 155 read
 dk: 161 of 161 read
-es: 167 of 169 read, 2 not found
+es: 169 of 169 read
 fi: 178 of 178 read
 fr: 178 of 178 read
-gb: 169 of 169 read
+gb: 168 of 169 read, 1 not found
 ie: 170 of 170 read
 it: 160 of 160 read
 jp: 67 of 67 read
