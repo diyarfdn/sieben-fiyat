@@ -3,731 +3,731 @@
   "id": "000000000000273493",
   "slug": "king-s-crown-rote-bete-430-g",
   "price": 1.19,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "brot.0": {
   "id": "000000000000187722",
   "slug": "zitterwaelder-rheinisches-vollkornbrot-fein-400-g",
   "price": 1.19,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "brot.2": {
   "id": "000000000000495763",
   "slug": "nur-nur-natur-bio-roggenvollkornbrot-375-g",
   "price": 0.95,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "broetchen.0": {
   "id": "000000000187007001",
   "slug": "goldaehren-weizenbroetchen-0-3-kg",
   "price": 0.59,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "wrap.0": {
   "id": "000000000000665948",
   "slug": "goldaehren-weizen-wraps-496-g",
   "price": 1.59,
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "was": 1.69
  },
  "burgerbun.0": {
   "id": "000000000000546202",
   "slug": "goldaehren-brioche-burger-broetchen-300-g",
   "price": 1.69,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "bagel.0": {
   "id": "000000000187472003",
   "slug": "goldaehren-bagels-340-g-korn",
   "price": 1.59,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "knaecke.0": {
   "id": "000000000187193002",
   "slug": "goldaehren-knaeckebrot-250-g-sesam",
   "price": 1.29,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "croissant.0": {
   "id": "000000000211981001",
   "slug": "wonnemeyer-fruehstuecksbackwaren-340-g-croissants",
   "price": 1.39,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "laugen.0": {
   "id": "000000000000191430",
   "slug": "goldaehren-laugenbrezen-868-g",
   "price": 1.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "laugenstange.0": {
   "id": "000000000000187409",
   "slug": "meine-backwelt-laugenstange",
   "price": 0.39,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "milch.0": {
   "id": "000000000000329347",
   "slug": "milsani-h-milch-3-5-fett-1-l",
   "price": 0.95,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "milch.2": {
   "id": "000000000000551243",
   "slug": "bio-bio-h-vollmilch-3-8-fett-1-l",
   "price": 1.25,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "haferdrink.0": {
   "id": "000000000000480580",
   "slug": "my-vay-bio-haferdrink-natur-1-l",
   "price": 0.9,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "haferdrink.2": {
   "id": "000000000000480580",
   "slug": "my-vay-bio-haferdrink-natur-1-l",
   "price": 0.9,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "joghurt.0": {
   "id": "000000000000202925",
   "slug": "milsani-joghurt-3-5-fett-500-g-milder-naturjoghurt",
   "price": 0.89,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "gjoghurt.0": {
   "id": "000000000000202926",
   "slug": "lyttos-joghurt-nach-griechischer-art-natur-600-g",
   "price": 1.39,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "quark.0": {
   "id": "000000000000558448",
   "slug": "milsani-speisequark-250-g-20-fett",
   "price": 0.69,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "skyr.0": {
   "id": "000000000000203092",
   "slug": "milsani-skyr-500-g",
   "price": 1.29,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "cremefraiche.0": {
   "id": "000000000000202669",
   "slug": "milsani-h-schmand-200-g",
   "price": 0.79,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "butter.0": {
   "id": "000000000000801076",
   "slug": "no-brand-butter-genuss-250-g",
   "price": 0.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "frischkaese.0": {
   "id": "000000000000202491",
   "slug": "milsani-frischkaese-300-g-natur",
   "price": 1.69,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "reibekaese.0": {
   "id": "000000000203901001",
   "slug": "milsani-gratinkaese-gerieben-250-g-der-leichte",
   "price": 1.79,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "kaese.0": {
   "id": "000000000000202842",
   "slug": "milsani-kaese-aufschnitt-250-g",
   "price": 1.89,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "feta.0": {
   "id": "000000000204547002",
   "slug": "lyttos-hirtenkaese-250-g",
   "price": 1.59,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "feta.2": {
   "id": "000000000000202291",
   "slug": "gut-bio-bio-feta-200-g",
   "price": 2.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "camembert.0": {
   "id": "000000000000589036",
   "slug": "milsani-deutscher-camembert-125-g",
   "price": 0.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "eier.2": {
   "id": "000000000000205137",
   "slug": "bio-bio-eier-10er-packung",
   "price": 3.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "gnocchi.0": {
   "id": "000000000635994003",
   "slug": "cucina-gnocchi-500-g",
   "price": 0.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "spaetzle.0": {
   "id": "000000000211588001",
   "slug": "landfreude-eierspaetzle-500-g",
   "price": 1.69,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "schupfnudeln.0": {
   "id": "000000000211588002",
   "slug": "landfreude-schupfnudeln-500-g",
   "price": 1.69,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "tortelloni.0": {
   "id": "000000000211237004",
   "slug": "cucina-nobile-tortelloni-400-g-kaese",
   "price": 1.69,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "pizzateig.0": {
   "id": "000000000000211639",
   "slug": "cucina-pizzateig-550-g",
   "price": 0.99,
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "was": 1.29
  },
  "hummus.0": {
   "id": "000000000202835002",
   "slug": "wonnemeyer-hummus-200-g-natur",
   "price": 0.79,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "tofu.0": {
   "id": "000000000648517001",
   "slug": "my-vay-bio-tofu-natur-400-g",
   "price": 2.29,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "tofu.2": {
   "id": "000000000648517001",
   "slug": "my-vay-bio-tofu-natur-400-g",
   "price": 2.29,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "rtofu.0": {
   "id": "000000000648517002",
   "slug": "my-vay-bio-tofu-geraeuchert-360-g",
   "price": 2.29,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "schinken.0": {
   "id": "000000000202911001",
   "slug": "gut-drei-eichen-kochschinken-genuss-100-g-saft-kochschinken",
   "price": 1.69,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "salami.0": {
   "id": "000000000000620333",
   "slug": "gut-drei-eichen-herzhafte-edelsalami-150-g",
   "price": 1.39,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "rlachs.0": {
   "id": "000000000761135001",
   "slug": "almare-seafood-lachsfilet-120-g-geraeuchert",
   "price": 1.69,
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "was": 1.79
  },
  "haehnchen.0": {
   "id": "000000000000211427",
   "slug": "meine-metzgerei-haehnchen-brustfilet-600-g",
   "price": 6.79,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "keule.0": {
   "id": "000000000000213471",
   "slug": "meine-metzgerei-haehnchen-schenkel-mit-rueckenstueck-1-1-kg",
   "price": 5.29,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "hack.0": {
   "id": "000000000000648898",
   "slug": "meine-metzgerei-hackfleisch-gemischt-500-g",
   "price": 4.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "hack.2": {
   "id": "000000000000211987",
   "slug": "bio-bio-hackfleisch-gemischt-400-g",
   "price": 5.79,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "bratwurst.0": {
   "id": "000000000000766974",
   "slug": "meine-metzgerei-schweine-bratwurst-400-g",
   "price": 2.79,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "wiener.0": {
   "id": "000000000000205626",
   "slug": "gut-drei-eichen-wiener-wu-rstchen-400-g",
   "price": 2.89,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "schnitzel.0": {
   "id": "000000000000212000",
   "slug": "meine-metzgerei-schweine-minutensteaks-400-g",
   "price": 2.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "gulasch.0": {
   "id": "000000000000550918",
   "slug": "meine-metzgerei-rindergulasch-500-g",
   "price": 7.79,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "leberkaese.0": {
   "id": "000000000000535492",
   "slug": "meine-metzgerei-leberkaese-450-g",
   "price": 3.79,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "lachs.0": {
   "id": "000000000000267461",
   "slug": "golden-seafood-lachsfiletportionen-500-g",
   "price": 7.49,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "garnelen.0": {
   "id": "000000000000191673",
   "slug": "golden-seafood-garnelen-720-g",
   "price": 7.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "fischstaebchen.0": {
   "id": "000000000000191386",
   "slug": "golden-seafood-fischstaebchen-450-g",
   "price": 2.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "erbsen.0": {
   "id": "000000000269837001",
   "slug": "all-seasons-gemuesesortiment-1-kg-erbsen",
   "price": 2.39,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "bohnen.0": {
   "id": "000000000584724001",
   "slug": "bio-bio-gemuesesortiment-750-g-junge-bohnen",
   "price": 2.69,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "linsen.0": {
   "id": "000000000194190005",
   "slug": "bio-bio-huelsenfruechte-500-g-berglinsen",
   "price": 1.45,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "linsen.2": {
   "id": "000000000194190005",
   "slug": "bio-bio-huelsenfruechte-500-g-berglinsen",
   "price": 1.45,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "spaghetti.0": {
   "id": "000000000000631119",
   "slug": "cucina-spaghetti-500-g",
   "price": 0.59,
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "was": 0.69
  },
  "spaghetti.2": {
   "id": "000000000632130002",
   "slug": "bio-bio-spaghetti-500-g-vollkorn",
   "price": 0.85,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "penne.0": {
   "id": "000000000000630863",
   "slug": "cucina-penne-500-g",
   "price": 0.59,
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "was": 0.69
  },
  "fusilli.0": {
   "id": "000000000000631120",
   "slug": "cucina-fusilli-500-g",
   "price": 0.59,
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "was": 0.69
  },
  "lasagneplatten.0": {
   "id": "000000000000635511",
   "slug": "cucina-lasagneblaetter-500-g",
   "price": 0.99,
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "was": 1.19
  },
  "mienudeln.0": {
   "id": "000000000000664473",
   "slug": "asia-green-garden-mie-nudeln-250-g",
   "price": 0.89,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "reis.0": {
   "id": "000000000000194038",
   "slug": "bon-ri-kochbeutel-reis-500-g",
   "price": 0.79,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "milchreis.0": {
   "id": "000000000000107797",
   "slug": "bon-ri-milchreis-500-g",
   "price": 0.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "haferflocken.0": {
   "id": "000000000000577773",
   "slug": "nur-nur-natur-bio-haferflocken-zart-500-g",
   "price": 0.85,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "muesli.0": {
   "id": "000000000635201001",
   "slug": "bio-bio-basis-muesli-750-g-5-kornmix",
   "price": 1.69,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "muesli.2": {
   "id": "000000000635201001",
   "slug": "bio-bio-basis-muesli-750-g-5-kornmix",
   "price": 1.69,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "passata.0": {
   "id": "000000000000263580",
   "slug": "king-s-crown-passierte-tomaten-500-g",
   "price": 0.65,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "tomatenmark.0": {
   "id": "000000000000381423",
   "slug": "king-s-crown-tomatenmark-200-g",
   "price": 0.89,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "weissebohnen.0": {
   "id": "000000000317116002",
   "slug": "king-s-crown-weisse-riesenbohnen-im-glas-210-g-im-aufguss",
   "price": 0.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "mais.0": {
   "id": "000000000000192131",
   "slug": "king-s-crown-sonnenmais-285-g",
   "price": 0.89,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "oliven.2": {
   "id": "000000000484535001",
   "slug": "bio-bio-oliven-entsteint-180-g-gruen",
   "price": 1.79,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "sauerkraut.0": {
   "id": "000000000000332495",
   "slug": "king-s-crown-weinsauerkraut-500-g",
   "price": 0.89,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "rotkohl.2": {
   "id": "000000000586762001",
   "slug": "nur-nur-natur-bio-apfelrotkohl-520-g",
   "price": 1.49,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "kapern.0": {
   "id": "000000000595012001",
   "slug": "gourmet-finest-cuisine-bio-gourmet-kapern-180-g-olivenoel",
   "price": 3.49,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "honig.0": {
   "id": "000000000000554118",
   "slug": "grandessa-bluetenhonig-500-g",
   "price": 3.29,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "erdnussmus.0": {
   "id": "000000000633629001",
   "slug": "grandessa-erdnusscreme-340-g-creamy",
   "price": 1.7,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "knoedel.0": {
   "id": "000000000263054001",
   "slug": "landfreude-knoedel-im-kochbeutel-200-g-semmelknoedel",
   "price": 0.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "walnuesse.0": {
   "id": "000000000000271186",
   "slug": "farmer-naturals-walnusskerne-200-g",
   "price": 2.49,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "mandeln.0": {
   "id": "000000000000185143",
   "slug": "back-family-mandeln-gehobelt-100-g",
   "price": 1.25,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "sonnenblumenkerne.0": {
   "id": "000000000000644575",
   "slug": "farmer-naturals-sonnenblumenkerne-400-g",
   "price": 1.19,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "leinsamen.0": {
   "id": "000000000541215002",
   "slug": "bio-bio-leinsamen-500-g-leinsamen-geschrotet",
   "price": 1.55,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "chia.0": {
   "id": "000000000541215003",
   "slug": "bio-bio-chiasamen-250-g",
   "price": 1.55,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "datteln.0": {
   "id": "000000000000724556",
   "slug": "aldi-datteln-getrocknet-und-entsteint-200-g",
   "price": 1.29,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "schokolade.0": {
   "id": "000000000187133003",
   "slug": "back-family-raspelschokolade-100-g-zartbitter",
   "price": 0.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "kirschen.0": {
   "id": "000000000000191752",
   "slug": "sweet-valley-sauerkirschen-350-g",
   "price": 3.69,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "rapsoel.0": {
   "id": "000000000000194677",
   "slug": "bellasan-natives-rapsoel-500-ml",
   "price": 1.39,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "salz.0": {
   "id": "000000000000194379",
   "slug": "le-gusto-jodsalz-500-g",
   "price": 0.29,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "pfeffer.0": {
   "id": "000000000000194341",
   "slug": "le-gusto-schwarzer-pfeffer-gemahlen-50-g",
   "price": 0.85,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "paprikapulver.0": {
   "id": "000000000000194339",
   "slug": "le-gusto-paprika-edelsuess-gemahlen-50-g",
   "price": 0.75,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "oregano.0": {
   "id": "000000000317380002",
   "slug": "le-gusto-kraeutersortiment-oregano-12-g",
   "price": 0.75,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "thymian.0": {
   "id": "000000000317380005",
   "slug": "le-gusto-kraeutersortiment-thymian-20-g",
   "price": 0.75,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "bruehe.0": {
   "id": "000000000000676926",
   "slug": "bio-premium-bio-gemuesebruehe-290-g",
   "price": 2.85,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "balsamico.0": {
   "id": "000000000646844001",
   "slug": "cucina-balsamico-di-modena-igp-500-ml-balsamico",
   "price": 1.49,
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "was": 1.69
  },
  "falafel.0": {
   "id": "000000000505846001",
   "slug": "my-vay-vegane-falafel-200-g",
   "price": 1.79,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "pommes.0": {
   "id": "000000000000191682",
   "slug": "speisezeit-pommes-frites-1-kg",
   "price": 1.59,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "margarine.0": {
   "id": "000000000000211159",
   "slug": "bellasan-margarine-250-g",
   "price": 0.79,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "mozzarella.0": {
   "id": "000000000202689001",
   "slug": "cucina-mozzarella-125-g-classic",
   "price": 0.89,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "eier.0": {
   "id": "000000000000205265",
   "slug": "landfreude-eier-aus-freilandhaltung-10er-packung",
   "price": 2.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "sgulasch.0": {
   "id": "000000000000211993",
   "slug": "meine-metzgerei-gulasch-vom-schwein-500-g",
   "price": 3.79,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "rlinsen.0": {
   "id": "000000000194190004",
   "slug": "bio-bio-huelsenfruechte-500-g-rote-linsen",
   "price": 1.45,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "rlinsen.2": {
   "id": "000000000194190004",
   "slug": "bio-bio-huelsenfruechte-500-g-rote-linsen",
   "price": 1.45,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "mehl.0": {
   "id": "000000000000188687",
   "slug": "back-family-qualitaets-weizenmehl-type-405-1-kg",
   "price": 0.59,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "oliven.0": {
   "id": "000000000201264003",
   "slug": "king-s-crown-oliven-entsteint-gruene-hojiblanca-170-g",
   "price": 1.29,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "pesto.0": {
   "id": "000000000603835002",
   "slug": "cucina-pesto-190-g-genovese",
   "price": 0.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "thunfisch.0": {
   "id": "000000000000309672",
   "slug": "almare-seafood-thunfischfilet-in-eigenem-saft-150-g",
   "price": 1.29,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "zimt.0": {
   "id": "000000000000710971",
   "slug": "le-gusto-zimt-68-g",
   "price": 0.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "zucker.0": {
   "id": "000000000285258001",
   "slug": "no-brand-brauner-rohzucker-0-5-kg-fein",
   "price": 1.29,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "staerke.0": {
   "id": "000000000000187296",
   "slug": "goldaehren-speisestaerke-400-g",
   "price": 0.79,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "paniermehl.0": {
   "id": "000000000000187194",
   "slug": "goldaehren-paniermehl-1-kg",
   "price": 1.49,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "backpulver.0": {
   "id": "000000000000186882",
   "slug": "back-family-backpulver-150-g",
   "price": 0.45,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "hefe.0": {
   "id": "000000000000186912",
   "slug": "back-family-trockenbackhefe-42-g",
   "price": 0.49,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "baguette.0": {
   "id": "000000000000334712",
   "slug": "meine-backwelt-rustikales-baguette-250-g",
   "price": 0.49,
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "was": 0.65
  },
  "sahne.0": {
   "id": "000000000000555154",
   "slug": "milsani-schlagsahne-200-g",
   "price": 0.89,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "bandnudeln.0": {
   "id": "000000000000489111",
   "slug": "landfreude-bandnudeln-500-g",
   "price": 1.19,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "senf.0": {
   "id": "000000000000194108",
   "slug": "delikato-delikatess-senf-mittelscharf-200-ml",
   "price": 0.59,
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "was": 0.69
  },
  "meerrettich.0": {
   "id": "000000000193921001",
   "slug": "delikato-meerrettich-tafel-meerrettich-190-g",
   "price": 0.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "ketchup.0": {
   "id": "000000000000575313",
   "slug": "delikato-tomaten-ketchup-500-ml",
   "price": 0.89,
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "was": 1.29
  },
  "mayo.0": {
   "id": "000000000000706943",
   "slug": "delikato-mayonnaise-500-ml",
   "price": 1.69,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "speck.0": {
   "id": "000000000204066002",
   "slug": "bio-bio-schinkenwuerfel-80-g",
   "price": 1.99,
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  }
 }

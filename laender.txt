@@ -1,11 +1,11 @@
-2027-01-01
+2027-01-02
 at: 186 of 186 read
 au: 189 of 189 read
 be: 136 of 136 read
 ca: 165 of 165 read
 ch: 155 of 155 read
 dk: 161 of 161 read
-es: 169 of 169 read
+es: 167 of 169 read, 2 not found
 fi: 178 of 178 read
 fr: 178 of 178 read
 gb: 169 of 169 read
@@ -18,4 +18,5 @@ no: 179 of 179 read
 se: 195 of 195 read
 sg: 156 of 156 read
 tr: 298 of 298 read
-us: 177 of 177 read
+tr: 79 marked as offers, such as karotte carrefour 39.95 true 0.33361134 null | karotte carrefour 39.95 true 0.33361134 null | rzwiebel carrefour 49.95 true 0.16611019 null | rzwiebel carrefour 49.95 true 0.16611019 null | champignon carrefour 49.95 true 0.28591847 null | avocado sok 39.9 true 0.2004008 null | avocado carrefour 49.95 true 0.16611019 null | zitrone sok 31 true 0.20512821 null | basilikum migros 33.71 true 0.25005564 null | apfel sok 55.9 true 0.378198 null | apfel sok 55.9 true 0.378198 null | banane sok 87 true 0.23684211 null | banane sok 87 true 0.23684211 null | birne sok 59.9 true 0.3337041 null | birne sok 71.9 true 0.20022246 null | orange sok 35.9 true 0.20044543 null | orange carrefour 29.95 true 0.4004004 null | kiwi sok 31.9 true 0.36072147 null | brot migros 90.5 true 0.24551895 null | wrap migros 125 true 0.24676105 null | croissant migros 32.87 true 0.29989353 null | haferdrink bim 99 true 0.3773585 null | haferdrink migros 149.95 true 0.34087914 null | haferdrink carrefour 149.95 true 0.33340743 null | haferdrink bim 99 true 0.3773585 null
+us: 187 of 187 read
