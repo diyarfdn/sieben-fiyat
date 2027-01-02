@@ -53,6 +53,7 @@ Kullanıcı adın ya da depo adın farklıysa uygulamadaki `src/state/live.ts` d
 
 - `preise/`: uygulamanın okuduğu dosyalar, ülke başına bir tane
 - `pins.json`: hangi ülkede hangi malzeme için hangi ürün okunuyor
+- `preise/us.json` ve `preise/tr.json` içinde `x`: her marketin kendi fiyatı (kullanıcı marketini seçince bunlar gösterilir)
 - `gelesen.json`: her fiyatın en son okunduğu gün
 - `fiyat.json`: Almanya için ara dosya
 - `basis.json`: başlangıç fiyatları. Uygulamaya yeni malzeme eklenince: `node basis.mjs ../src/data/zutaten.json`
@@ -63,4 +64,4 @@ Kullanıcı adın ya da depo adın farklıysa uygulamadaki `src/state/live.ts` d
 
 **ABD:** fiyat tek marketten değil, dört marketin (Food Lion, Lidl, Hannaford, Giant Food) ortasındaki fiyattır. `pins.json` içinde bir malzemenin yanında birkaç adres varsa robot hepsini okur ve ortadakini alır. O gün okunamayan market son bilinen fiyatıyla sayılır.
 
-**Türkiye indirimleri:** robot her zincirin günlük fiyatını 28 gün saklar. Bir ürün, aynı zincirin son günlerdeki olağan fiyatından en az %8 ucuzsa indirim sayılır. Bunun için en az 5 günlük kayıt gerekir.
+**Türkiye indirimleri:** marketfiyati.org.tr her üründe indirim olup olmadığını ve oranını bildirir, eski fiyat bu orandan hesaplanır. Ayrıca robot her zincirin fiyatını 28 gün saklar: servis bildirmese de aynı zincirde olağan fiyattan en az %8 ucuz olan ürün indirim sayılır (en az 5 günlük kayıt gerekir).

@@ -10,6 +10,8 @@ import { page } from './seite.mjs';
 export const HOST = { gb: 'https://www.aldi.co.uk', ie: 'https://www.aldi.ie', at: 'https://www.hofer.at', ch: 'https://www.aldi-suisse.ch', it: 'https://www.aldi.it', nl: 'https://www.aldi.nl', be: 'https://www.aldi.be', fr: 'https://www.aldi.fr', lu: 'https://www.aldi.lu', es: 'https://www.aldi.es', au: 'https://www.aldi.com.au', us: 'https://www.foodlion.com', no: 'https://oda.com', fi: 'https://www.s-kaupat.fi', se: 'https://www.willys.se', dk: 'https://shop.rema1000.dk', ca: 'https://www.gianttiger.com', sg: 'https://coldstorage.com.sg', jp: 'https://seijoishii.com', tr: 'https://api.marketfiyati.org.tr' };
 /** chains behind the Turkish service, and their short names in the app */
 const CHAIN = [{ a101: 'A1', bim: 'BI', sok: 'SO', tarim_kredi: 'TK' }, { migros: 'MI', carrefour: 'CF' }];
+/** the American shops, by their address */
+const AMERICA = { 'foodlion.com': 'FL', 'lidl.com': 'LI', 'hannaford.com': 'HA', 'giantfood.com': 'GI' };
 /** a product that was not seen for so many days loses its shop: the app then calls the price estimated */
 const FORGET = 21;
 /** official averages (Japan) come once a month */
@@ -49,6 +51,16 @@ export function update(old, got, seen, today) {
   return { file: { v: 2, land: old.land, stand: read ? today : old.stand, s }, seen: now, read };
 }
 
+/** what each single chain asks, for people who name their shop: code -> 'ingredient.column' -> price. Older than a week does not count. */
+export function single(c, seen, today) {
+  const x = {}, put = (code, key, p) => { if (code && p > 0) (x[code] ??= {})[key] = round(p); };
+  for (const [key, v] of Object.entries(seen)) {
+    if (c === 'us' && days(v.d, today) <= 7) for (const [url, p] of Object.entries(v.p ?? {})) put(AMERICA[new URL(url).hostname.replace(/^www\./, '')], key, p);
+    if (c === 'tr') for (const [code, l] of Object.entries(v.h ?? {})) { const q = l[l.length - 1]; if (q && days(q[0], today) <= 7) put(code, key, q[1]); }
+  }
+  return Object.keys(x).length ? x : null;
+}
+
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 /** reads what stands in pins for one country */
 export async function visit(c, pins, get, log) {
@@ -66,7 +78,7 @@ export async function visit(c, pins, get, log) {
     for (const [id, n] of Object.entries(pins)) { const u = at.get(String(n)); if (!u || !may(new URL(u).pathname)) { bad++; continue; } try { const g = danish(await get(u), n); if (g) got[`${id}.0`] = g; else bad++; } catch { bad++; } await wait(450); }
   } else {
     // a country can have a second shop: its products stand in pins.json with their whole address
-    const shops = new Map(); for (const [id, pin] of Object.entries(pins)) for (const u of [pin].flat()) { const [url, part] = (u.startsWith('http') ? u : host + u).split('#'), h = new URL(url).origin; if (!shops.has(h)) shops.set(h, []); shops.get(h).push([id, url, Number(part) || 1, Array.isArray(pin) ? pin.map((x) => address(x, host)) : null]); }
+    const shops = new Map(); for (const [id, pin] of Object.entries(pins)) for (const u of [pin].flat()) { const [url, part] = (u.startsWith('http') ? u : host + u).split('#'), h = new URL(url).origin; if (!shops.has(h)) shops.set(h, []); shops.get(h).push([id, url, Number(part) || 1, Array.isArray(pin) || c === 'us' ? [pin].flat().map((x) => address(x, host)) : null]); }
     await Promise.all([...shops].map(async ([h, list]) => {
       const rules = h === host ? robots : await get(`${h}/robots.txt`).catch(() => ''), ok = (p) => allowed(rules, p); let refused = 0;
       if (h === LIDL) { bad += await lidl(h, list, ok, get, got, log); return; }
@@ -133,18 +145,19 @@ export function danish(html, id) {
   return null;
 }
 async function turkey(pins, get, log) {
-  const got = {}, flagged = []; let n = 0;
+  const got = {}; let n = 0;
   for (const [id, two] of Object.entries(pins)) for (const [col, p] of two.entries()) {
     if (!p) continue; n++;
     try {
-      const j = JSON.parse(await get(`${HOST.tr}/api/v2/search`, { keywords: p.q, pages: 0, size: 60, latitude: 41.01, longitude: 28.97, distance: 5 })), x = (j.content ?? []).find((y) => y.id === p.id); if (x) { for (const d of x.productDepotInfoList ?? []) if (d.discount || d.promotionText) flagged.push(`${id} ${d.marketAdi} ${d.price} ${d.discount} ${d.discountRatio} ${d.promotionText}`); const g = turkish(x, col); if (g) got[`${id}.${col}`] = g; }
+      const j = JSON.parse(await get(`${HOST.tr}/api/v2/search`, { keywords: p.q, pages: 0, size: 60, latitude: 41.01, longitude: 28.97, distance: 5 })), x = (j.content ?? []).find((y) => y.id === p.id); if (x) { const g = turkish(x, col); if (g) got[`${id}.${col}`] = g; }
     } catch (e) { if (e.stop) { log(`tr: ${e.message}`); return got; } }
     await wait(500);
   }
-  log(`tr: ${Object.keys(got).length} of ${n} read`); if (flagged.length) log(`tr: ${flagged.length} marked as offers, such as ${flagged.slice(0, 25).join(' | ')}`); return got;
+  log(`tr: ${Object.keys(got).length} of ${n} read, ${Object.values(got).filter((g) => g.was).length} on offer`); return got;
 }
 /** the cheapest chain of this kind that has the product */
 export function turkish(x, col) {
   const l = (x.productDepotInfoList ?? []).filter((d) => CHAIN[col][d.marketAdi] && d.price > 0).sort((a, b) => a.price - b.price); const chains = {}; for (const d of l) chains[CHAIN[col][d.marketAdi]] ??= d.price;
-  return l.length ? { price: l[0].price, shop: CHAIN[col][l[0].marketAdi], chains } : null;
+  const q = Number(l[0]?.discountRatio), was = l[0]?.discount === true && q > 0.04 && q < 0.7 ? round(l[0].price / (1 - q)) : 0; // the service names the share taken off: 39.95 at 0.33361 was 59.95
+  return l.length ? { price: l[0].price, shop: CHAIN[col][l[0].marketAdi], chains, ...(was && { was }) } : null;
 }

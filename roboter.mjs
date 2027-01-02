@@ -1,7 +1,7 @@
 /** reads today's prices in every country and writes preise/<country>.json; started every morning by GitHub, see README.md */
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
-import { HOST, update, visit } from './laender.mjs';
+import { HOST, single, update, visit } from './laender.mjs';
 import { allowed, build, german, index, links, near, products } from './lesen.mjs';
 // what was written while the shops were being looked for
 for (const f of ['probe', 'probe.mjs', 'kandidaten.json', 'yokla', 'yokla.mjs']) if (existsSync(f)) rmSync(f, { recursive: true });
@@ -56,7 +56,7 @@ async function ask(url, body) {
 }
 const pins = read('pins.json', {}), seenDays = read('gelesen.json', {}), lines = [];
 await Promise.all(Object.keys(HOST).filter((c) => pins[c] && existsSync(`preise/${c}.json`)).map(async (c) => {
-  try { const u = update(read(`preise/${c}.json`), await visit(c, pins[c], ask, (x) => { lines.push(x); console.log(x); }), seenDays[c] ?? {}, today); seenDays[c] = u.seen; writeFileSync(`preise/${c}.json`, JSON.stringify(u.file) + '\n'); } catch (e) { lines.push(`${c}: ${e.message}`); console.log('!', c, e.message); }
+  try { const u = update(read(`preise/${c}.json`), await visit(c, pins[c], ask, (x) => { lines.push(x); console.log(x); }), seenDays[c] ?? {}, today); seenDays[c] = u.seen; const x = single(c, u.seen, today); writeFileSync(`preise/${c}.json`, JSON.stringify(x ? { ...u.file, x } : u.file) + '\n'); } catch (e) { lines.push(`${c}: ${e.message}`); console.log('!', c, e.message); }
 }));
 writeFileSync('gelesen.json', JSON.stringify(seenDays) + '\n'); writeFileSync('laender.txt', `${today}\n${lines.sort().join('\n')}\n`);
 // too little was read: the old file stays, its day tells the app how old the prices are, and GitHub sends a mail

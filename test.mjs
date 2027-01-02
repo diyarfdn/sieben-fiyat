@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'; import { test } from 'node:test'; import { readFileSync } from 'node:fs';
-import { danish, luxembourg, shelf as lidl, shop, singapore, swedish, turkish, update, visit } from './laender.mjs';
+import { danish, luxembourg, shelf as lidl, shop, singapore, swedish, turkish, update, visit, single } from './laender.mjs';
 import { page } from './seite.mjs';
 import { allowed, build, find, german, offers, index, moved, packs, products, shelf, stems } from './lesen.mjs';
 const card = (slug, id, brand, name, pack, unit, price, extra = '') => `<div class="tile" title="${name}"><a href="/produkt/${slug}-${id}" class="x"><img src="a.webp"><svg><path d="M1 2,99 €"/></svg><div>${extra}</div><p>${brand}</p><p>${name}</p><p>${pack}</p><p>(${unit}&nbsp;€/1 kg)</p><span>${price}&nbsp;€</span></a><button>Zur Einkaufsliste</button></div>`;
@@ -88,4 +88,11 @@ test('Turkey: an offer is what costs clearly less than the same chain asked befo
   for (let d = 2; d < 8; d++) assert.deepEqual(day(d, { BI: 50, A1: 52 }), [1000, 'ml:1000', 50, 'BI']);
   assert.deepEqual(day(8, { BI: 50, A1: 39.9 }), [1000, 'ml:1000', 39.9, 'A1', 52]); assert.deepEqual(day(8, { BI: 50, A1: 39.9 }), [1000, 'ml:1000', 39.9, 'A1', 52]);
   for (let d = 9; d < 18; d++) day(d, { BI: 50, A1: 39.9 }); assert.equal(day(18, { BI: 50, A1: 39.9 })[4], undefined); assert.deepEqual(day(19, { BI: 49, A1: 51 }), [1000, 'ml:1000', 49, 'BI']);
+});
+test('Turkey: the service says how much was taken off', () => {
+  assert.deepEqual(turkish({ productDepotInfoList: [{ marketAdi: 'carrefour', price: 39.95, discount: true, discountRatio: 0.33361134 }, { marketAdi: 'migros', price: 59.5, discount: false, discountRatio: null }] }, 1), { price: 39.95, shop: 'CF', chains: { CF: 39.95, MI: 59.5 }, was: 59.95 });
+});
+test('every chain with its own price, for people who name their shop', () => {
+  assert.deepEqual(single('us', { 'milch.0': { d: '2027-01-02', p: { 'https://www.foodlion.com/a': 4, 'https://hannaford.com/b': 3.005 } }, 'tomate.0': { d: '2026-12-01', p: { 'https://giantfood.com/c': 2 } } }, '2027-01-03'), { FL: { 'milch.0': 4 }, HA: { 'milch.0': 3.01 } });
+  assert.deepEqual(single('tr', { 'milch.1': { d: '2027-01-02', h: { MI: [['2027-01-01', 50], ['2027-01-02', 51]], CF: [['2026-12-01', 40]] } } }, '2027-01-03'), { MI: { 'milch.1': 51 } }); assert.equal(single('at', {}, '2027-01-03'), null);
 });
